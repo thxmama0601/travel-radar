@@ -1,0 +1,1984 @@
+{
+  "date": "2026-12-12",
+  "cutoff": "2026-12-12 10:06:17 Asia/Taipei（日本11:06:17 Asia/Tokyo）",
+  "scopeNote": "本期15個不同事件候選線索，4題完成核心交叉查核與12串草稿，11題尚未達發布門檻。未湊10題；未核題的八項、星等及分潤保留未評估，不能偽造分數。先核候選與評分，再按總分排序；全部熱度未確認，不能建立本期社群熱榜。搜尋檢視北海道、東北、關東、北陸、中部、關西、中國地方、四國、九州與沖繩；不表示各區都有合格題。最新歷史報告為12/1，本期不回填12/2～11或宣稱那些日期已發布。",
+  "trends": [
+    "已查證：JR東日本12/11公布Suica六區整合，2027/3/13始發生效。",
+    "已查證：新規不代表所有JR站或全日本IC區域都開放跨區。",
+    "已查證：岡山—桃園2027/3/28起週10往返，新增週六第二班。",
+    "已查證：Banta海邊點燈今天開始，餐飲利用才免另收入場費；食物最後點餐20:30 JST。",
+    "已查證：JR東海明年3/13增加5班定期Nozomi；13班運轉時段包含臨時列車。",
+    "編輯觀察：今天適合把明年交通變更和今晚可用的活動分開呈現，避免讀者立即套用未生效規則。",
+    "社群限制：未取得符合雙作者與互動核對門檻的原貼，不能把上述題目稱為Threads熱榜。"
+  ],
+  "top10": [
+    {
+      "id": "suica-six-areas-20261211",
+      "title": "Suica六區將合併，但要等2027年3月13日才生效",
+      "category": "交通／政策",
+      "region": "關東、東北、新潟：JR東日本Suica區域",
+      "announcementDate": "2026/12/11官方；Impress Watch同日15:06 JST",
+      "eventDate": "2027/3/13始發起",
+      "freshness": "48小時內公告；官方未列時刻，不斷言精確24小時",
+      "stars": {
+        "viral": 5,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "lifecycle": "1個月以上",
+      "publishDecision": "現在發",
+      "publishAt": "12/12 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）",
+      "why": "台灣自由行旅客常把全國互通誤讀成可以跨區搭車；新規生效日和適用邊界很適合轉傳旅伴。",
+      "facts": "首都圈、仙台、新潟、青森、盛岡、秋田六區2027/3/13合一；7條線32站新增服務，包含越後湯澤、鶴岡、氣仙沼。另有同日開業的豐岡だるま站，不混入32站。現行官方仍要求在一個可用區域內完結，跨區須事先買票。這不是全日本所有IC區域合併，也不是所有JR站都能用；新幹線定期券擴大不等於一般遊客可直接刷餘額搭全部新幹線。沒有宣稱票價打折。",
+      "sources": [
+        {
+          "label": "JR東日本原公告",
+          "url": "https://www.jreast.co.jp/press/2026/20261211_ho01.pdf"
+        },
+        {
+          "label": "Impress Watch報導",
+          "url": "https://www.watch.impress.co.jp/docs/news/2164088.html"
+        },
+        {
+          "label": "現行Suica範圍與跨區限制",
+          "url": "https://www.jreast.co.jp/suica/area/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "規則解說為主，並無因六區合併而必買的新票券；不硬接JR Pass或住宿。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "queries": [
+        "Suica 統合 2026 12月11 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com",
+        "Suica 統合 2026 12月11 site:ptt.cc OR site:dcard.tw OR site:threads.com OR site:x.com",
+        "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+      ],
+      "score": 93,
+      "scoreBreakdown": {
+        "即時性": 19,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 15,
+        "實用性": 15,
+        "稀缺性": 9,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=VEdSCv1azO4",
+            "label": "東京交通更新影片索引",
+            "reason": "7個月前影片，不是12/11公告的48小時內討論。"
+          }
+        ],
+        "queries": [
+          "Suica 統合 2026 12月11 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com",
+          "Suica 統合 2026 12月11 site:ptt.cc OR site:dcard.tw OR site:threads.com OR site:x.com",
+          "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "Suica要能跨越JR東日本原本的六個區域了，但日期是2027年3月13日，不是現在。\n\nJR東日本12/11公告：首都圈、仙台、新潟、青森、盛岡、秋田六區將合併。近期去日本的人先別照新規刷卡跨區；春天以後出發，才把這項變更納入交通安排。",
+          "這次還有32個車站新增Suica服務，包含越後湯澤、鶴岡、氣仙沼等站。對安排新潟或東北行程的人，比「西瓜卡升級」這句話更實用的是：你的出發站和到達站，是否都在可用範圍。\n\n六區合併不等於全日本IC區域合併，也不代表JR東日本所有車站都同步開放。請依官方站名表逐站核對。",
+          "如果你在2027年3月13日前搭車，仍按目前規則處理：Suica作為在來線乘車券，要在同一可用區域內完成旅程；跨不同區域，先買適用車票。\n\n公告也談到新幹線「定期券」，那是另一套使用條件，不能推論成觀光客拿普通Suica就能直接刷所有新幹線。\n\n行前先核對日期與兩端車站，再決定購票方式。官方公告及新增站名表：https://www.jreast.co.jp/press/2026/20261211_ho01.pdf"
+        ],
+        "angles": [
+          {
+            "name": "生效日期",
+            "opening": "Suica六區合併是真的，但今年冬天去日本還不能照新規跨區。"
+          },
+          {
+            "name": "跨區避錯",
+            "opening": "全國互通和跨區乘車是兩回事，Suica這次改的是JR東日本六區。"
+          },
+          {
+            "name": "新潟行程",
+            "opening": "越後湯澤也列入新增Suica站，開始日是2027年3月13日。"
+          },
+          {
+            "name": "東北自由行",
+            "opening": "東北行程先看兩端車站，六區合併仍不等於所有站都可刷。"
+          },
+          {
+            "name": "新幹線誤讀",
+            "opening": "公告寫到新幹線定期券，不代表普通Suica能直接刷全部新幹線。"
+          }
+        ],
+        "images": [
+          {
+            "description": "可查找官方公告圖表／主視覺；商用及轉貼授權未確認。建議自行重畫日期／條件資訊圖，不將官宣或示意圖當成今日現場。",
+            "url": "https://www.jreast.co.jp/press/2026/20261211_ho01.pdf"
+          }
+        ],
+        "extensions": [
+          "延伸跨區搭車與生效日期解說，不硬接分潤。"
+        ]
+      }
+    },
+    {
+      "id": "okayama-taipei-summer-20261211",
+      "title": "桃園—岡山明年夏季增至每週10往返，新增週六第二班",
+      "category": "交通／航空",
+      "region": "中國地方岡山機場、台灣桃園機場",
+      "announcementDate": "2026/12/11岡山縣公告；KSB同日16:11 JST",
+      "eventDate": "2027/3/28起夏季班表；本次未核個別班次開賣日",
+      "freshness": "48小時內；官方僅日期，媒體時間可核",
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "低",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/12 20:00 Asia/Taipei（編輯建議）",
+      "why": "直接影響台灣旅客的週末出發／返台選項；航班增加不等於特價，適合先談班表再談訂票。",
+      "facts": "岡山縣12/11宣布2027/3/28起由週9往返增至10往返，原每日1往返與週四、日加班，再增加週六。KSB報導營運者台灣虎航。官方PDF及媒體時刻交叉：每日桃園11:30→岡山15:05、岡山15:55→桃園17:40；木土日第二班桃園12:50→岡山16:30、岡山17:55→桃園20:00，皆當地時間。KSB正文現行曜日文字重複木曜日，故不照抄其現行逐日表；新班表以縣府PDF核對。機票售價、增班席位販售、庫存與行李包含尚未確認，不引用過期促銷。",
+      "sources": [
+        {
+          "label": "岡山縣官方公告",
+          "url": "https://www.pref.okayama.lg.jp/site/presssystem/1070058.html"
+        },
+        {
+          "label": "官方班表PDF",
+          "url": "https://www.pref.okayama.lg.jp/uploaded/life/1070058_10372436_misc.pdf"
+        },
+        {
+          "label": "KSB瀨戶內海放送原文",
+          "url": "https://news.ksb.co.jp/article/17125286"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "有明確機票與住宿需求，但新增班次實售／票價未核；先確認航班再銜接訂房，不能把一般查詢頁說成增班已可買。",
+        "products": [
+          "桃園—岡山機票查詢",
+          "岡山市住宿"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Booking.com"
+        ],
+        "commentOpening": "如果打算用岡山進出，先確認實際飛行日與含行李總價，再比較住宿。下面的查詢頁不代表新增班次已開賣，也不含活動或交通套票。",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "queries": [
+        "岡山 台北 2026 12月11 site:threads.com OR site:facebook.com OR site:x.com OR site:ptt.cc",
+        "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+      ],
+      "score": 91,
+      "scoreBreakdown": {
+        "即時性": 19,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 14,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.ptt.cc/bbs/Japan_Travel/M.1788508057.A.072.html",
+            "label": "PTT冬季航班表",
+            "reason": "3個月前文章且主題為冬季，不能套成夏季增班熱度。"
+          }
+        ],
+        "queries": [
+          "岡山 台北 2026 12月11 site:threads.com OR site:facebook.com OR site:x.com OR site:ptt.cc",
+          "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。",
+          "pages": [
+            {
+              "title": "岡山航班查詢",
+              "url": "https://tw.trip.com/flights/to-okayama/airfares-okj/",
+              "kind": "交通查詢",
+              "reason": "可自行設定桃園出發與2027年實際日期，不引用頁面快取票價。",
+              "checks": "僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。",
+              "checkedAt": "2026-12-12T10:05:46+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "booking",
+          "note": "已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。",
+          "pages": [
+            {
+              "title": "岡山市住宿列表",
+              "url": "https://www.booking.com/city/jp/okayama.html",
+              "kind": "住宿列表",
+              "reason": "航班與行程確定後再比較住宿，不要求為增班消息立即訂房。",
+              "checks": "僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。",
+              "checkedAt": "2026-12-12T10:05:46+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "kkday",
+          "note": "搜尋未找到此次桃園—岡山新增航班的適用商品頁；不以無關日本行程替代。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "搜尋未找到此次桃園—岡山新增航班的適用商品頁；不以無關日本行程替代。",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "明年春天想飛岡山，週六會多一個航班選項。\n\n岡山縣12/11宣布，桃園—岡山從2027年3月28日起，由每週9往返增為10往返。台灣虎航原本每天一班，週四、週日有第二班；夏季班表再加入週六第二班。這次是既有航線增班，不是新航點。",
+          "先把夏季班表存成行程筆記，以下都是各地當地時間，日本比台灣快1小時：\n\n每日班次：\n• 桃園11:30 → 岡山15:05\n• 岡山15:55 → 桃園17:40\n\n週四、六、日第二班：\n• 桃園12:50 → 岡山16:30\n• 岡山17:55 → 桃園20:00\n\n想週六出發或回台的人，可以比較兩組時間。冬季班表不同，別直接套用。",
+          "增班消息不等於優惠機票公告。本次尚未確認新增班次的開賣、空位及含行李總價，也不能把先前的促銷價當成現在售價。\n\n下一步先用實際日期查航班，再核對機場代碼TPE／OKJ、行李與退改條件，確認後才接住宿。若已有訂位，仍以航空公司通知和訂位紀錄為準。\n\n岡山縣公告與班表下載：https://www.pref.okayama.lg.jp/site/presssystem/1070058.html"
+        ],
+        "angles": [
+          {
+            "name": "週末規劃",
+            "opening": "明年3/28起飛岡山，週六多一班可以比較。"
+          },
+          {
+            "name": "班表收藏",
+            "opening": "桃園—岡山夏季班表增加週六第二班，時間要看各地當地時間。"
+          },
+          {
+            "name": "增班非促銷",
+            "opening": "岡山航班增加了，但這不是一則已確認特價的消息。"
+          },
+          {
+            "name": "回程選擇",
+            "opening": "週六從岡山回台灣，明年夏季多一個傍晚選項。"
+          },
+          {
+            "name": "冬夏別混用",
+            "opening": "現在的岡山冬季班表，不能直接拿來排明年3月底以後的行程。"
+          }
+        ],
+        "images": [
+          {
+            "description": "可查找官方公告圖表／主視覺；商用及轉貼授權未確認。建議自行重畫日期／條件資訊圖，不將官宣或示意圖當成今日現場。",
+            "url": "https://www.pref.okayama.lg.jp/site/presssystem/1070058.html"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：依實際旅行日期補交通、住宿比較；不聲稱已確認票房、庫存、最低價或佣金。"
+        ]
+      }
+    },
+    {
+      "id": "illumibanta-opening-20261212",
+      "title": "沖繩海邊點燈今晚開始：餐飲利用才免入場費，雙人野餐5,000日圓",
+      "category": "季節情報／美食／活動",
+      "region": "沖繩讀谷村儀間560，Banta Cafe",
+      "announcementDate": "2026/10/27 11:00 JST品牌原公告；官網活動頁無發布時刻",
+      "eventDate": "2026/12/12～2027/2/28；點燈日落～21:30 JST，夜間餐飲18:00起",
+      "freshness": "超過7天例外：今天正式開始；不將12/3部落格更新冒充新公告",
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 4
+      },
+      "risk": "低",
+      "lifecycle": "1個月以上",
+      "publishDecision": "現在發",
+      "publishAt": "12/12 12:30 Asia/Taipei（編輯建議；赴沖繩者晚間出門前）",
+      "why": "今天開幕且有明確消費門檻與點餐截止，能直接幫讀者安排今晚；海邊夜景有視覺吸引力。",
+      "facts": "需利用Banta Cafe或Olu Grill才免另收入場費，非完全零消費。夜間營業18:00～21:30，食物最後點餐20:30、飲料21:00；日落點燈和餐飲開始不同。雙人夜間野餐5,000日圓，含兩款飯糰、湯、馬卡龍、2飲料與燈籠／地墊借用，限量、不可預約，不保證今日庫存。今日爵士19:00與20:00各約30分鐘，市集第一場12/19不是今天。荒天可能取消，尚未取得今晚現場運作觀測。品牌PR TIMES僅作原公布日期，不算第二次獨立採訪；交叉部落格為依官方整理，非現場採訪，其示意圖不能作現場照。",
+      "sources": [
+        {
+          "label": "官方活動、菜單與限制",
+          "url": "https://banta-cafe.com/illumibanta/"
+        },
+        {
+          "label": "品牌原公告日期",
+          "url": "https://prtimes.jp/main/html/rd/p/000002548.000033064.html"
+        },
+        {
+          "label": "美らトリップ獨立編輯攻略（依官方整理）",
+          "url": "https://chawanblog.net/illumi-banta-2026-2027-guide/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "活動可直接餐飲利用、不需為入場訂飯店；冬季讀谷住宿能自然延伸，但今天赴現場者可能已訂好住宿。",
+        "products": [
+          "讀谷村住宿列表"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Booking.com"
+        ],
+        "commentOpening": "如果原本就打算在讀谷住一晚，可比較這一帶的住宿與夜間回程安排。房費不包含Banta Cafe餐飲，點燈也不用以訂房換入場資格。",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "queries": [
+        "2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com",
+        "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+      ],
+      "score": 90,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 18,
+        "社群討論潛力": 13,
+        "實用性": 14,
+        "稀缺性": 8,
+        "視覺吸引力": 10,
+        "標題吸引力": 4,
+        "延伸內容價值": 3
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com",
+          "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。",
+          "pages": [
+            {
+              "title": "讀谷村住宿列表",
+              "url": "https://jp.trip.com/hotels/yomitan-hotels-list-50340/",
+              "kind": "住宿列表",
+              "reason": "供原本安排讀谷住宿者比較，非含餐飲套餐。",
+              "checks": "僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。",
+              "checkedAt": "2026-12-12T10:04:52+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "booking",
+          "note": "已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。",
+          "pages": [
+            {
+              "title": "讀谷村住宿列表",
+              "url": "https://www.booking.com/city/jp/yomitan.html",
+              "kind": "住宿列表",
+              "reason": "需輸入實際日期；不是Banta Cafe野餐預訂。",
+              "checks": "僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。",
+              "checkedAt": "2026-12-12T10:04:52+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "kkday",
+          "note": "搜尋僅找到讀谷其他餐廳，與Banta夜間野餐不符，沒有推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "讀谷目的地頁https://www.klook.com/ja/destination/c52041-yomitan/開啟失敗，不能僅憑索引列為已核。",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "沖繩讀谷的海邊點燈，今晚12/12開始，一路到2027年2月28日。\n\n「イルミーバンタ」不另收入場費，但要利用Banta Cafe或Olu Grill，不能解讀成完全不用消費。想把沖繩的晚上留給海景，可以先看這個餐飲加散步的安排。",
+          "兩個人想在海邊吃點東西，夜間野餐套餐是5,000日圓／2人份，不是單人價。\n\n內容有兩款飯糰、蛤蜊濃湯、馬卡龍、兩杯飲料，並借用燈籠與地墊。套餐數量有限、不接受預約，要當天現場點；目前沒有確認今晚剩餘數量，不保證抵達就買得到。\n\n也別把套餐價格當成每個人都必須買的入場票。",
+          "時間請分開記，日本時間：\n• 點燈：日落至21:30\n• 夜間餐飲：18:00起\n• 食物最後點餐：20:30\n• 飲料最後點餐：21:00\n\n今天另有19:00、20:00的爵士演出，各約30分鐘；手作市集則從12/19才有，別以為今晚也開。地點在讀谷村儀間560。出門前再看官方天候通知，荒天可能取消。\n\n活動、菜單與日程：https://banta-cafe.com/illumibanta/"
+        ],
+        "angles": [
+          {
+            "name": "今晚行程",
+            "opening": "沖繩今晚開始海邊點燈，免入場費的條件要先看。"
+          },
+          {
+            "name": "雙人野餐",
+            "opening": "5,000日圓是兩人份夜間野餐，還能借燈籠和地墊。"
+          },
+          {
+            "name": "點餐避錯",
+            "opening": "21:30熄燈，不代表食物能點到21:30。"
+          },
+          {
+            "name": "活動日曆",
+            "opening": "今晚有爵士，市集要等12/19，別把兩張日程混在一起。"
+          },
+          {
+            "name": "冬季沖繩",
+            "opening": "冬天的沖繩夜晚，也能安排一場海邊餐飲與點燈散步。"
+          }
+        ],
+        "images": [
+          {
+            "description": "可查找官方公告圖表／主視覺；商用及轉貼授權未確認。建議自行重畫日期／條件資訊圖，不將官宣或示意圖當成今日現場。",
+            "url": "https://banta-cafe.com/illumibanta/"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：依實際旅行日期補交通、住宿比較；不聲稱已確認票房、庫存、最低價或佣金。"
+        ]
+      }
+    },
+    {
+      "id": "nozomi-timetable-20261211",
+      "title": "明年3/13起Nozomi增5班定期列車：「每小時13班」有適用條件",
+      "category": "交通",
+      "region": "關東／中部／關西：東京—名古屋—京都—新大阪",
+      "announcementDate": "2026/12/11官方；鐵道com同日17:09 JST",
+      "eventDate": "2027/3/13改點；臨時列車依指定運轉日",
+      "freshness": "48小時內公告；官方沒有時刻，媒體為24小時內",
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 4
+      },
+      "risk": "中",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/12 19:00 Asia/Taipei（編輯建議）",
+      "why": "旅客容易將運轉能力當成每天固定班表；定期5班與臨時增班拆開，才有助安排春季跨城。",
+      "facts": "JR東海2027/3/13改點將東京—新大阪既有臨時Nozomi下行2班、上行3班定期化。下行東京11:21與12:21；上行新大阪11:57、12:57、13:57，均日本時間。每小時可運轉13班的時段擴至上下合計18時段，包含臨時列車，並非每天每小時13班；沒有保證自由席空位。官網PDF和鐵道com交叉；不把更大改點包中的夜行、自由席調整另拆為已核題。",
+      "sources": [
+        {
+          "label": "JR東海原公告及時刻表",
+          "url": "https://jr-central.co.jp/news/release/_pdf/000046252.pdf"
+        },
+        {
+          "label": "鐵道com改點報導",
+          "url": "https://www.tetsudo.com/news/4330/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "適合接東海道新幹線路線查詢，但新班表距今仍有3個月，平台是否開賣未核；不能把查詢頁當新增班次可購證據。",
+        "products": [
+          "東海道新幹線單程車票查詢"
+        ],
+        "platforms": [
+          "Trip.com",
+          "KKday",
+          "Klook"
+        ],
+        "commentOpening": "春季有東京、名古屋、京都或大阪跨城需求，可以用實際日期比較車次。下列是路線查詢，不代表新增班次已開賣；取票與退改依所選商品確認。",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "queries": [
+        "2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com",
+        "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+      ],
+      "score": 87,
+      "scoreBreakdown": {
+        "即時性": 19,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 12,
+        "實用性": 14,
+        "稀缺性": 7,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=bg4n-CA-2fQ",
+            "label": "東海電視改點新聞影片",
+            "reason": "原頁開啟失敗；索引數字不採用，也未取得第二作者原始互動。"
+          }
+        ],
+        "queries": [
+          "2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com",
+          "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。",
+          "pages": [
+            {
+              "title": "京都→新橫濱路線查詢",
+              "url": "https://jp.trip.com/trains/japan/route/kyoto-to-shin-yokohama/",
+              "kind": "交通查詢",
+              "reason": "東海道上行路線示例；僅適合這個方向，請改實際日期，不當新班次已售。",
+              "checks": "僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。",
+              "checkedAt": "2026-12-12T10:04:52+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "booking",
+          "note": "沒有必須綁定的住宿城市或已核對的班次商品，不硬配飯店。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已讀https://www.kkday.com/ja/transportation/japan-rail/shinkansen，頁面同時出現QR直接乘車及QR換紙票說明，未確認此次路線適用票種，暫不列可帶入推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。",
+          "pages": [
+            {
+              "title": "東海道新幹線查詢",
+              "url": "https://www.klook.com/zh-TW/japan-rail/shinkansen/tokaido-shinkansen/",
+              "kind": "交通查詢",
+              "reason": "可設定出發站、目的地和日期，不引用未核優惠碼或快取平均票價。",
+              "checks": "僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。",
+              "checkedAt": "2026-12-12T10:04:52+08:00",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "draft": {
+        "threads": [
+          "看到「Nozomi每小時13班」，先別把它當成每天都能照搭的班表。\n\nJR東海12/11公布2027年3月13日改點：東京—新大阪有5班既有臨時列車改成定期列車；另外擴大能安排每小時13班Nozomi的時段。這兩件事要分開看，而且都不是今年冬天立即生效。",
+          "新增定期列車分成東京出發2班、新大阪出發3班。日本時間如下：\n\n• 東京出發：11:21、12:21\n• 新大阪出發：11:57、12:57、13:57\n\n如果春季打算午前後換城市，這些班次值得放進備選。所謂13班運轉時段，則包含需求較高日期才安排的臨時列車；實際旅行日仍要查當日班表。",
+          "班次增加不等於一定有座位，也不等於票價打折。本次沒有核到這些新班次在各平台的實售狀況，不會推薦你現在直接買某一班。\n\n排好日期與方向後，再查列車、座位種類、取票方式和退改條件。若旅程在3/13之前，仍照目前時刻安排，不套用春季公告。\n\nJR東海完整改點資料：https://jr-central.co.jp/news/release/_pdf/000046252.pdf"
+        ],
+        "angles": [
+          {
+            "name": "13班誤讀",
+            "opening": "Nozomi每小時13班，是可運轉的時段與能力，不是每天固定13班。"
+          },
+          {
+            "name": "午間跨城",
+            "opening": "明年3/13起，東京—新大阪有5班臨時Nozomi改成定期。"
+          },
+          {
+            "name": "日期",
+            "opening": "今年冬天的日本行，別直接套用剛公布的春季新幹線班表。"
+          },
+          {
+            "name": "車次收藏",
+            "opening": "東京11:21、12:21，是此次新增定期Nozomi的兩個出發時刻。"
+          },
+          {
+            "name": "座位提醒",
+            "opening": "增班不等於保證有位，春季行程仍要查實際乘車日。"
+          }
+        ],
+        "images": [
+          {
+            "description": "可查找官方公告圖表／主視覺；商用及轉貼授權未確認。建議自行重畫日期／條件資訊圖，不將官宣或示意圖當成今日現場。",
+            "url": "https://jr-central.co.jp/news/release/_pdf/000046252.pdf"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：依實際旅行日期補交通、住宿比較；不聲稱已確認票房、庫存、最低價或佣金。"
+        ]
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "suica-six-areas-20261211",
+      "title": "Suica六區將合併，但要等2027年3月13日才生效",
+      "category": "交通／政策",
+      "region": "關東、東北、新潟：JR東日本Suica區域",
+      "announcementDate": "2026/12/11官方；Impress Watch同日15:06 JST",
+      "eventDate": "2027/3/13始發起",
+      "freshness": "48小時內公告；官方未列時刻，不斷言精確24小時",
+      "stars": {
+        "viral": 5,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "lifecycle": "1個月以上",
+      "publishDecision": "現在發",
+      "publishAt": "12/12 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）",
+      "why": "台灣自由行旅客常把全國互通誤讀成可以跨區搭車；新規生效日和適用邊界很適合轉傳旅伴。",
+      "facts": "首都圈、仙台、新潟、青森、盛岡、秋田六區2027/3/13合一；7條線32站新增服務，包含越後湯澤、鶴岡、氣仙沼。另有同日開業的豐岡だるま站，不混入32站。現行官方仍要求在一個可用區域內完結，跨區須事先買票。這不是全日本所有IC區域合併，也不是所有JR站都能用；新幹線定期券擴大不等於一般遊客可直接刷餘額搭全部新幹線。沒有宣稱票價打折。",
+      "sources": [
+        {
+          "label": "JR東日本原公告",
+          "url": "https://www.jreast.co.jp/press/2026/20261211_ho01.pdf"
+        },
+        {
+          "label": "Impress Watch報導",
+          "url": "https://www.watch.impress.co.jp/docs/news/2164088.html"
+        },
+        {
+          "label": "現行Suica範圍與跨區限制",
+          "url": "https://www.jreast.co.jp/suica/area/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "規則解說為主，並無因六區合併而必買的新票券；不硬接JR Pass或住宿。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "queries": [
+        "Suica 統合 2026 12月11 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com",
+        "Suica 統合 2026 12月11 site:ptt.cc OR site:dcard.tw OR site:threads.com OR site:x.com",
+        "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+      ],
+      "score": 93,
+      "scoreBreakdown": {
+        "即時性": 19,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 15,
+        "實用性": 15,
+        "稀缺性": 9,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=VEdSCv1azO4",
+            "label": "東京交通更新影片索引",
+            "reason": "7個月前影片，不是12/11公告的48小時內討論。"
+          }
+        ],
+        "queries": [
+          "Suica 統合 2026 12月11 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com",
+          "Suica 統合 2026 12月11 site:ptt.cc OR site:dcard.tw OR site:threads.com OR site:x.com",
+          "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。",
+          "pages": []
+        }
+      ],
+      "reason": "入選；已讀官方與交叉頁，來源性質與限制見facts。"
+    },
+    {
+      "id": "okayama-taipei-summer-20261211",
+      "title": "桃園—岡山明年夏季增至每週10往返，新增週六第二班",
+      "category": "交通／航空",
+      "region": "中國地方岡山機場、台灣桃園機場",
+      "announcementDate": "2026/12/11岡山縣公告；KSB同日16:11 JST",
+      "eventDate": "2027/3/28起夏季班表；本次未核個別班次開賣日",
+      "freshness": "48小時內；官方僅日期，媒體時間可核",
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "低",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/12 20:00 Asia/Taipei（編輯建議）",
+      "why": "直接影響台灣旅客的週末出發／返台選項；航班增加不等於特價，適合先談班表再談訂票。",
+      "facts": "岡山縣12/11宣布2027/3/28起由週9往返增至10往返，原每日1往返與週四、日加班，再增加週六。KSB報導營運者台灣虎航。官方PDF及媒體時刻交叉：每日桃園11:30→岡山15:05、岡山15:55→桃園17:40；木土日第二班桃園12:50→岡山16:30、岡山17:55→桃園20:00，皆當地時間。KSB正文現行曜日文字重複木曜日，故不照抄其現行逐日表；新班表以縣府PDF核對。機票售價、增班席位販售、庫存與行李包含尚未確認，不引用過期促銷。",
+      "sources": [
+        {
+          "label": "岡山縣官方公告",
+          "url": "https://www.pref.okayama.lg.jp/site/presssystem/1070058.html"
+        },
+        {
+          "label": "官方班表PDF",
+          "url": "https://www.pref.okayama.lg.jp/uploaded/life/1070058_10372436_misc.pdf"
+        },
+        {
+          "label": "KSB瀨戶內海放送原文",
+          "url": "https://news.ksb.co.jp/article/17125286"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "有明確機票與住宿需求，但新增班次實售／票價未核；先確認航班再銜接訂房，不能把一般查詢頁說成增班已可買。",
+        "products": [
+          "桃園—岡山機票查詢",
+          "岡山市住宿"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Booking.com"
+        ],
+        "commentOpening": "如果打算用岡山進出，先確認實際飛行日與含行李總價，再比較住宿。下面的查詢頁不代表新增班次已開賣，也不含活動或交通套票。",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "queries": [
+        "岡山 台北 2026 12月11 site:threads.com OR site:facebook.com OR site:x.com OR site:ptt.cc",
+        "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+      ],
+      "score": 91,
+      "scoreBreakdown": {
+        "即時性": 19,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 14,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.ptt.cc/bbs/Japan_Travel/M.1788508057.A.072.html",
+            "label": "PTT冬季航班表",
+            "reason": "3個月前文章且主題為冬季，不能套成夏季增班熱度。"
+          }
+        ],
+        "queries": [
+          "岡山 台北 2026 12月11 site:threads.com OR site:facebook.com OR site:x.com OR site:ptt.cc",
+          "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。",
+          "pages": [
+            {
+              "title": "岡山航班查詢",
+              "url": "https://tw.trip.com/flights/to-okayama/airfares-okj/",
+              "kind": "交通查詢",
+              "reason": "可自行設定桃園出發與2027年實際日期，不引用頁面快取票價。",
+              "checks": "僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。",
+              "checkedAt": "2026-12-12T10:05:46+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "booking",
+          "note": "已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。",
+          "pages": [
+            {
+              "title": "岡山市住宿列表",
+              "url": "https://www.booking.com/city/jp/okayama.html",
+              "kind": "住宿列表",
+              "reason": "航班與行程確定後再比較住宿，不要求為增班消息立即訂房。",
+              "checks": "僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。",
+              "checkedAt": "2026-12-12T10:05:46+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "kkday",
+          "note": "搜尋未找到此次桃園—岡山新增航班的適用商品頁；不以無關日本行程替代。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "搜尋未找到此次桃園—岡山新增航班的適用商品頁；不以無關日本行程替代。",
+          "pages": []
+        }
+      ],
+      "reason": "入選；已讀官方與交叉頁，來源性質與限制見facts。"
+    },
+    {
+      "id": "illumibanta-opening-20261212",
+      "title": "沖繩海邊點燈今晚開始：餐飲利用才免入場費，雙人野餐5,000日圓",
+      "category": "季節情報／美食／活動",
+      "region": "沖繩讀谷村儀間560，Banta Cafe",
+      "announcementDate": "2026/10/27 11:00 JST品牌原公告；官網活動頁無發布時刻",
+      "eventDate": "2026/12/12～2027/2/28；點燈日落～21:30 JST，夜間餐飲18:00起",
+      "freshness": "超過7天例外：今天正式開始；不將12/3部落格更新冒充新公告",
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 4
+      },
+      "risk": "低",
+      "lifecycle": "1個月以上",
+      "publishDecision": "現在發",
+      "publishAt": "12/12 12:30 Asia/Taipei（編輯建議；赴沖繩者晚間出門前）",
+      "why": "今天開幕且有明確消費門檻與點餐截止，能直接幫讀者安排今晚；海邊夜景有視覺吸引力。",
+      "facts": "需利用Banta Cafe或Olu Grill才免另收入場費，非完全零消費。夜間營業18:00～21:30，食物最後點餐20:30、飲料21:00；日落點燈和餐飲開始不同。雙人夜間野餐5,000日圓，含兩款飯糰、湯、馬卡龍、2飲料與燈籠／地墊借用，限量、不可預約，不保證今日庫存。今日爵士19:00與20:00各約30分鐘，市集第一場12/19不是今天。荒天可能取消，尚未取得今晚現場運作觀測。品牌PR TIMES僅作原公布日期，不算第二次獨立採訪；交叉部落格為依官方整理，非現場採訪，其示意圖不能作現場照。",
+      "sources": [
+        {
+          "label": "官方活動、菜單與限制",
+          "url": "https://banta-cafe.com/illumibanta/"
+        },
+        {
+          "label": "品牌原公告日期",
+          "url": "https://prtimes.jp/main/html/rd/p/000002548.000033064.html"
+        },
+        {
+          "label": "美らトリップ獨立編輯攻略（依官方整理）",
+          "url": "https://chawanblog.net/illumi-banta-2026-2027-guide/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "活動可直接餐飲利用、不需為入場訂飯店；冬季讀谷住宿能自然延伸，但今天赴現場者可能已訂好住宿。",
+        "products": [
+          "讀谷村住宿列表"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Booking.com"
+        ],
+        "commentOpening": "如果原本就打算在讀谷住一晚，可比較這一帶的住宿與夜間回程安排。房費不包含Banta Cafe餐飲，點燈也不用以訂房換入場資格。",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "queries": [
+        "2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com",
+        "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+      ],
+      "score": 90,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 18,
+        "社群討論潛力": 13,
+        "實用性": 14,
+        "稀缺性": 8,
+        "視覺吸引力": 10,
+        "標題吸引力": 4,
+        "延伸內容價值": 3
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com",
+          "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。",
+          "pages": [
+            {
+              "title": "讀谷村住宿列表",
+              "url": "https://jp.trip.com/hotels/yomitan-hotels-list-50340/",
+              "kind": "住宿列表",
+              "reason": "供原本安排讀谷住宿者比較，非含餐飲套餐。",
+              "checks": "僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。",
+              "checkedAt": "2026-12-12T10:04:52+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "booking",
+          "note": "已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。",
+          "pages": [
+            {
+              "title": "讀谷村住宿列表",
+              "url": "https://www.booking.com/city/jp/yomitan.html",
+              "kind": "住宿列表",
+              "reason": "需輸入實際日期；不是Banta Cafe野餐預訂。",
+              "checks": "僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。",
+              "checkedAt": "2026-12-12T10:04:52+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "kkday",
+          "note": "搜尋僅找到讀谷其他餐廳，與Banta夜間野餐不符，沒有推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "讀谷目的地頁https://www.klook.com/ja/destination/c52041-yomitan/開啟失敗，不能僅憑索引列為已核。",
+          "pages": []
+        }
+      ],
+      "reason": "入選；已讀官方與交叉頁，來源性質與限制見facts。"
+    },
+    {
+      "id": "nozomi-timetable-20261211",
+      "title": "明年3/13起Nozomi增5班定期列車：「每小時13班」有適用條件",
+      "category": "交通",
+      "region": "關東／中部／關西：東京—名古屋—京都—新大阪",
+      "announcementDate": "2026/12/11官方；鐵道com同日17:09 JST",
+      "eventDate": "2027/3/13改點；臨時列車依指定運轉日",
+      "freshness": "48小時內公告；官方沒有時刻，媒體為24小時內",
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 4
+      },
+      "risk": "中",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/12 19:00 Asia/Taipei（編輯建議）",
+      "why": "旅客容易將運轉能力當成每天固定班表；定期5班與臨時增班拆開，才有助安排春季跨城。",
+      "facts": "JR東海2027/3/13改點將東京—新大阪既有臨時Nozomi下行2班、上行3班定期化。下行東京11:21與12:21；上行新大阪11:57、12:57、13:57，均日本時間。每小時可運轉13班的時段擴至上下合計18時段，包含臨時列車，並非每天每小時13班；沒有保證自由席空位。官網PDF和鐵道com交叉；不把更大改點包中的夜行、自由席調整另拆為已核題。",
+      "sources": [
+        {
+          "label": "JR東海原公告及時刻表",
+          "url": "https://jr-central.co.jp/news/release/_pdf/000046252.pdf"
+        },
+        {
+          "label": "鐵道com改點報導",
+          "url": "https://www.tetsudo.com/news/4330/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "適合接東海道新幹線路線查詢，但新班表距今仍有3個月，平台是否開賣未核；不能把查詢頁當新增班次可購證據。",
+        "products": [
+          "東海道新幹線單程車票查詢"
+        ],
+        "platforms": [
+          "Trip.com",
+          "KKday",
+          "Klook"
+        ],
+        "commentOpening": "春季有東京、名古屋、京都或大阪跨城需求，可以用實際日期比較車次。下列是路線查詢，不代表新增班次已開賣；取票與退改依所選商品確認。",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "queries": [
+        "2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com",
+        "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+      ],
+      "score": 87,
+      "scoreBreakdown": {
+        "即時性": 19,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 12,
+        "實用性": 14,
+        "稀缺性": 7,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=bg4n-CA-2fQ",
+            "label": "東海電視改點新聞影片",
+            "reason": "原頁開啟失敗；索引數字不採用，也未取得第二作者原始互動。"
+          }
+        ],
+        "queries": [
+          "2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com",
+          "2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。",
+          "pages": [
+            {
+              "title": "京都→新橫濱路線查詢",
+              "url": "https://jp.trip.com/trains/japan/route/kyoto-to-shin-yokohama/",
+              "kind": "交通查詢",
+              "reason": "東海道上行路線示例；僅適合這個方向，請改實際日期，不當新班次已售。",
+              "checks": "僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。",
+              "checkedAt": "2026-12-12T10:04:52+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "booking",
+          "note": "沒有必須綁定的住宿城市或已核對的班次商品，不硬配飯店。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已讀https://www.kkday.com/ja/transportation/japan-rail/shinkansen，頁面同時出現QR直接乘車及QR換紙票說明，未確認此次路線適用票種，暫不列可帶入推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。",
+          "pages": [
+            {
+              "title": "東海道新幹線查詢",
+              "url": "https://www.klook.com/zh-TW/japan-rail/shinkansen/tokaido-shinkansen/",
+              "kind": "交通查詢",
+              "reason": "可設定出發站、目的地和日期，不引用未核優惠碼或快取平均票價。",
+              "checks": "僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。",
+              "checkedAt": "2026-12-12T10:04:52+08:00",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "reason": "入選；已讀官方與交叉頁，來源性質與限制見facts。"
+    },
+    {
+      "id": "pending-20261212-0",
+      "title": "朝里川溫泉雪場開業",
+      "category": "季節情報",
+      "region": "北海道小樽",
+      "announcementDate": "12/12預定開業線索；原公告日未核",
+      "eventDate": "上列為候選線索日期，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始／索引來源",
+          "url": "https://snoway.jp/gelande/open/"
+        }
+      ],
+      "reason": "預定開業不能當已開放雪道；未核即時積雪、纜車與票價。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心查核未完成，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "組合搜尋未取得可計分自然討論原文。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月12 朝里川温泉 函館七飯 パンどろぼう 七北田 松山 関門 site:threads.com OR site:instagram.com OR site:x.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261212-1",
+      "title": "函館七飯雪場開業",
+      "category": "季節情報",
+      "region": "北海道七飯",
+      "announcementDate": "12/12預定開業線索；原公告日未核",
+      "eventDate": "上列為候選線索日期，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始／索引來源",
+          "url": "https://snoway.jp/gelande/open/"
+        }
+      ],
+      "reason": "同一開業索引的另一雪場，尚無今日官方運轉雙源。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心查核未完成，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "組合搜尋未取得可計分自然討論原文。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月12 朝里川温泉 函館七飯 パンどろぼう 七北田 松山 関門 site:threads.com OR site:instagram.com OR site:x.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261212-2",
+      "title": "七北田公園點燈",
+      "category": "季節情報",
+      "region": "東北仙台",
+      "announcementDate": "12/12～27官方觀光索引；原公告日未核",
+      "eventDate": "上列為候選線索日期，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始／索引來源",
+          "url": "https://www.sentabi.jp/?post_type=event"
+        }
+      ],
+      "reason": "已找到活動名稱與日期，未完整核點燈時間、入場條件與第二來源。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心查核未完成，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "組合搜尋未取得可計分自然討論原文。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261212-3",
+      "title": "パンどろぼう展橫濱場",
+      "category": "活動／IP",
+      "region": "關東橫濱赤磚倉庫",
+      "announcementDate": "12/12～1/11彙整線索；原公告日未核",
+      "eventDate": "上列為候選線索日期，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始／索引來源",
+          "url": "https://timeoffjapan.com/ja/japan/weekend"
+        }
+      ],
+      "reason": "僅日曆線索，未核票價、預約與售罄狀態，不推薦買票。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心查核未完成，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "組合搜尋未取得可計分自然討論原文。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月12 朝里川温泉 函館七飯 パンどろぼう 七北田 松山 関門 site:threads.com OR site:instagram.com OR site:x.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261212-4",
+      "title": "Train Park白山早冬活動",
+      "category": "活動",
+      "region": "北陸石川",
+      "announcementDate": "11/16活動索引；12/12線索",
+      "eventDate": "上列為候選線索日期，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始／索引來源",
+          "url": "https://railf.jp/event/2026/12/12/"
+        }
+      ],
+      "reason": "未核實際參加方式與票價；不將索引視為已交叉查證。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心查核未完成，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "組合搜尋未取得可計分自然討論原文。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月12 JR 白山 霧島 名古屋パルコ ポケモン site:facebook.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261212-5",
+      "title": "名古屋PARCO南館閉館宣傳",
+      "category": "購物",
+      "region": "中部名古屋",
+      "announcementDate": "12/11宣傳公告；閉館本身5月已報導",
+      "eventDate": "上列為候選線索日期，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始／索引來源",
+          "url": "https://prtimes.jp/main/html/rd/p/000004211.000003639.html"
+        }
+      ],
+      "reason": "閉館2027/2/28並非昨天才宣布；未核新宣傳內容，不用新稿日期包裝舊消息。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心查核未完成，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "組合搜尋未取得可計分自然討論原文。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月12 JR 白山 霧島 名古屋パルコ ポケモン site:facebook.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261212-6",
+      "title": "RESI STAY UMELIA KYOTO開業",
+      "category": "住宿",
+      "region": "關西京都梅小路",
+      "announcementDate": "11/17原稿；12/11開業線索",
+      "eventDate": "上列為候選線索日期，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始／索引來源",
+          "url": "https://hotetoku.com/columns/kansai-new-hotels-2026-2027"
+        }
+      ],
+      "reason": "找到品牌11/17PDF搜尋內容，尚未查房型與實售雙源；最大折扣僅線索、不當普遍優惠。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心查核未完成，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "組合搜尋未取得可計分自然討論原文。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月12 JR 白山 霧島 名古屋パルコ ポケモン site:facebook.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261212-7",
+      "title": "關門海峽建築祭",
+      "category": "活動／旅遊",
+      "region": "中國地方下關、九州門司港",
+      "announcementDate": "12/12～1/24日程線索；原公布日未核",
+      "eventDate": "上列為候選線索日期，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始／索引來源",
+          "url": "https://www.visitkanmon.com/architecture/schedule"
+        }
+      ],
+      "reason": "未核個別建築開放、預約與外國旅客可用票種，不能把全會期當每日全開。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心查核未完成，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "組合搜尋未取得可計分自然討論原文。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月12 朝里川温泉 函館七飯 パンどろぼう 七北田 松山 関門 site:threads.com OR site:instagram.com OR site:x.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261212-8",
+      "title": "松山站前聖誕市集",
+      "category": "活動",
+      "region": "四國愛媛松山",
+      "announcementDate": "12/12～13；原公布日未核",
+      "eventDate": "上列為候選線索日期，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始／索引來源",
+          "url": "https://www.city.matsuyama.ehime.jp/shisei/machizukuri/matsuyamaeki/machidukuri/ekimachi-project.files/0812event.pdf"
+        }
+      ],
+      "reason": "官方海報索引15～20時；社群只找到含PR的鏡像，未核原貼與雙源完整規則。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心查核未完成，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "組合搜尋未取得可計分自然討論原文。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.pixnoy.com/post/6713464063156037135667/",
+            "label": "Instagram鏡像線索",
+            "reason": "第三方鏡像且正文標PR，排除熱度計分。"
+          }
+        ],
+        "queries": [
+          "2026 12月12 朝里川温泉 函館七飯 パンどろぼう 七北田 松山 関門 site:threads.com OR site:instagram.com OR site:x.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261212-9",
+      "title": "福岡平日おトク旅",
+      "category": "政策／住宿",
+      "region": "九州福岡縣",
+      "announcementDate": "12/16實施線索；原公布日未核",
+      "eventDate": "上列為候選線索日期，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始／索引來源",
+          "url": "https://www.crossroadfukuoka.jp/feature/weekday-special"
+        }
+      ],
+      "reason": "官方索引指福岡市、北九州市住宿排除；外國旅客資格與販售庫存未核，不能推全福岡折扣。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心查核未完成，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "組合搜尋未取得可計分自然討論原文。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月12 JR 白山 霧島 名古屋パルコ ポケモン site:facebook.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261212-10",
+      "title": "霧島藝術之森木浦奈津子展",
+      "category": "活動",
+      "region": "九州鹿兒島霧島",
+      "announcementDate": "12/12～2/14彙整線索；原公告日未核",
+      "eventDate": "上列為候選線索日期，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始／索引來源",
+          "url": "https://timeoffjapan.com/ja/japan/weekend"
+        }
+      ],
+      "reason": "票價、開館日與原公告待核；不因補地區數量而入選。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心查核未完成，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。",
+        "assessedOn": "2026-12-12"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "尚未完成新聞查核，沒有已核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-12T10:06:17+08:00",
+        "summary": "組合搜尋未取得可計分自然討論原文。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月12 JR 白山 霧島 名古屋パルコ ポケモン site:facebook.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw"
+        ]
+      }
+    }
+  ],
+  "followups": [
+    {
+      "title": "北海道兩雪場實際營業",
+      "next": "未確認：未來24～72小時查朝里川與函館七飯官方雪道／纜車；預定日不能當已開放。",
+      "sources": [
+        {
+          "label": "開業線索",
+          "url": "https://snoway.jp/gelande/open/"
+        }
+      ]
+    },
+    {
+      "title": "關門海峽建築祭預約",
+      "next": "未確認：補各建築開放時段、名額及海外旅客操作，不保證明天有票。",
+      "sources": [
+        {
+          "label": "主辦日程",
+          "url": "https://www.visitkanmon.com/architecture/schedule"
+        }
+      ]
+    },
+    {
+      "title": "福岡12/16平日旅宿優惠",
+      "next": "未確認：核排除城市、外國旅客資格與實際販售開始；不把最大折扣當人人適用。",
+      "sources": [
+        {
+          "label": "官方觀光專頁",
+          "url": "https://www.crossroadfukuoka.jp/feature/weekday-special"
+        }
+      ]
+    },
+    {
+      "title": "岡山週六加班實際販售",
+      "next": "未確認：核2027/3/28之後實際星期六日期的航班與含行李總價；不使用舊促銷。",
+      "sources": [
+        {
+          "label": "岡山縣公告",
+          "url": "https://www.pref.okayama.lg.jp/site/presssystem/1070058.html"
+        }
+      ]
+    }
+  ],
+  "choice": {
+    "id": "suica-six-areas-20261211",
+    "title": "Suica六區將合併，但要等2027年3月13日才生效",
+    "score": 93,
+    "reason": "編輯推薦標籤，不預先替使用者選題。跨區誤讀影響多條自由行路線，公布翌日適合及早說清生效日期。",
+    "versusSecond": "岡山增班直接相關但受眾集中單一航線；Suica適用關東、東北、新潟，轉傳與收藏情境更廣。",
+    "publishAt": "12/12 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）",
+    "audience": "近期或明春安排關東、東北、新潟自由行的台灣旅客",
+    "angle": "先講2027/3/13才生效，再解釋六區合併的邊界",
+    "lifecycle": "1個月以上"
+  },
+  "socialResearch": {
+    "checkedAt": "2026-12-12T10:06:17+08:00",
+    "windowHours": 48,
+    "methodVersion": "public-sample-v1",
+    "searchedTopicCount": 15,
+    "qualifiedTopicCount": 0,
+    "limitation": "8平台組合搜尋，未取得可核對48小時內兩位不同作者的讚與留言原始數。Facebook與TikTok出現robots限制；YouTube原頁部分開啟失敗。舊片、冬季PTT、PR鏡像與官方宣傳不計分。checkedAt是研究截止，不假稱已觀測原貼互動。",
+    "platformAccess": {
+      "Threads": "未取得合格原貼",
+      "Facebook": "robots讀取限制",
+      "Instagram": "未取得合格原貼；松山市集僅PR鏡像",
+      "Dcard": "未取得本期合格原貼",
+      "PTT": "僅找到舊冬季班表",
+      "X": "未取得可核互動原貼",
+      "YouTube": "舊片及原頁讀取失敗",
+      "TikTok": "robots讀取限制"
+    }
+  },
+  "researchText": "日本每日內容雷達\n\n2026-12-12\n\n2026-12-12 10:06:17 Asia/Taipei（日本11:06:17 Asia/Tokyo）\n\n本期15個不同事件候選線索，4題完成核心交叉查核與12串草稿，11題尚未達發布門檻。未湊10題；未核題的八項、星等及分潤保留未評估，不能偽造分數。先核候選與評分，再按總分排序；全部熱度未確認，不能建立本期社群熱榜。搜尋檢視北海道、東北、關東、北陸、中部、關西、中國地方、四國、九州與沖繩；不表示各區都有合格題。最新歷史報告為12/1，本期不回填12/2～11或宣稱那些日期已發布。\n\n已查證：JR東日本12/11公布Suica六區整合，2027/3/13始發生效。\n\n已查證：新規不代表所有JR站或全日本IC區域都開放跨區。\n\n已查證：岡山—桃園2027/3/28起週10往返，新增週六第二班。\n\n已查證：Banta海邊點燈今天開始，餐飲利用才免另收入場費；食物最後點餐20:30 JST。\n\n已查證：JR東海明年3/13增加5班定期Nozomi；13班運轉時段包含臨時列車。\n\n編輯觀察：今天適合把明年交通變更和今晚可用的活動分開呈現，避免讀者立即套用未生效規則。\n\n社群限制：未取得符合雙作者與互動核對門檻的原貼，不能把上述題目稱為Threads熱榜。\n\n八項依序：即時性/台灣旅客相關性/社群討論潛力/實用性/稀缺性/視覺吸引力/標題吸引力/延伸內容價值；上限20/20/15/15/10/10/5/5。分數、星等、分潤為編輯判斷，非流量或收入保證。\n\nSuica六區將合併，但要等2027年3月13日才生效\n交通／政策／關東、東北、新潟：JR東日本Suica區域\n2026/12/11官方；Impress Watch同日15:06 JST\n2027/3/13始發起\n八項：19/20/15/15/9/5/5/5；總分：93\n爆紅／收藏／分享：★★★★★/★★★★★/★★★★★；風險中；時效48小時內公告；官方未列時刻，不斷言精確24小時；生命週期1個月以上\n發布：現在發 12/12 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\n首都圈、仙台、新潟、青森、盛岡、秋田六區2027/3/13合一；7條線32站新增服務，包含越後湯澤、鶴岡、氣仙沼。另有同日開業的豐岡だるま站，不混入32站。現行官方仍要求在一個可用區域內完結，跨區須事先買票。這不是全日本所有IC區域合併，也不是所有JR站都能用；新幹線定期券擴大不等於一般遊客可直接刷餘額搭全部新幹線。沒有宣稱票價打折。\n分潤低：規則解說為主，並無因六區合併而必買的新票券；不硬接JR Pass或住宿。\n[JR東日本原公告](https://www.jreast.co.jp/press/2026/20261211_ho01.pdf)\n[Impress Watch報導](https://www.watch.impress.co.jp/docs/news/2164088.html)\n[現行Suica範圍與跨區限制](https://www.jreast.co.jp/suica/area/)\n\n桃園—岡山明年夏季增至每週10往返，新增週六第二班\n交通／航空／中國地方岡山機場、台灣桃園機場\n2026/12/11岡山縣公告；KSB同日16:11 JST\n2027/3/28起夏季班表；本次未核個別班次開賣日\n八項：19/20/14/15/8/5/5/5；總分：91\n爆紅／收藏／分享：★★★★/★★★★★/★★★★★；風險低；時效48小時內；官方僅日期，媒體時間可核；生命週期1個月以上\n發布：晚上發 12/12 20:00 Asia/Taipei（編輯建議）\n岡山縣12/11宣布2027/3/28起由週9往返增至10往返，原每日1往返與週四、日加班，再增加週六。KSB報導營運者台灣虎航。官方PDF及媒體時刻交叉：每日桃園11:30→岡山15:05、岡山15:55→桃園17:40；木土日第二班桃園12:50→岡山16:30、岡山17:55→桃園20:00，皆當地時間。KSB正文現行曜日文字重複木曜日，故不照抄其現行逐日表；新班表以縣府PDF核對。機票售價、增班席位販售、庫存與行李包含尚未確認，不引用過期促銷。\n分潤中：有明確機票與住宿需求，但新增班次實售／票價未核；先確認航班再銜接訂房，不能把一般查詢頁說成增班已可買。\n[岡山縣官方公告](https://www.pref.okayama.lg.jp/site/presssystem/1070058.html)\n[官方班表PDF](https://www.pref.okayama.lg.jp/uploaded/life/1070058_10372436_misc.pdf)\n[KSB瀨戶內海放送原文](https://news.ksb.co.jp/article/17125286)\n\n沖繩海邊點燈今晚開始：餐飲利用才免入場費，雙人野餐5,000日圓\n季節情報／美食／活動／沖繩讀谷村儀間560，Banta Cafe\n2026/10/27 11:00 JST品牌原公告；官網活動頁無發布時刻\n2026/12/12～2027/2/28；點燈日落～21:30 JST，夜間餐飲18:00起\n八項：20/18/13/14/8/10/4/3；總分：90\n爆紅／收藏／分享：★★★★/★★★★★/★★★★；風險低；時效超過7天例外：今天正式開始；不將12/3部落格更新冒充新公告；生命週期1個月以上\n發布：現在發 12/12 12:30 Asia/Taipei（編輯建議；赴沖繩者晚間出門前）\n需利用Banta Cafe或Olu Grill才免另收入場費，非完全零消費。夜間營業18:00～21:30，食物最後點餐20:30、飲料21:00；日落點燈和餐飲開始不同。雙人夜間野餐5,000日圓，含兩款飯糰、湯、馬卡龍、2飲料與燈籠／地墊借用，限量、不可預約，不保證今日庫存。今日爵士19:00與20:00各約30分鐘，市集第一場12/19不是今天。荒天可能取消，尚未取得今晚現場運作觀測。品牌PR TIMES僅作原公布日期，不算第二次獨立採訪；交叉部落格為依官方整理，非現場採訪，其示意圖不能作現場照。\n分潤中：活動可直接餐飲利用、不需為入場訂飯店；冬季讀谷住宿能自然延伸，但今天赴現場者可能已訂好住宿。\n[官方活動、菜單與限制](https://banta-cafe.com/illumibanta/)\n[品牌原公告日期](https://prtimes.jp/main/html/rd/p/000002548.000033064.html)\n[美らトリップ獨立編輯攻略（依官方整理）](https://chawanblog.net/illumi-banta-2026-2027-guide/)\n\n明年3/13起Nozomi增5班定期列車：「每小時13班」有適用條件\n交通／關東／中部／關西：東京—名古屋—京都—新大阪\n2026/12/11官方；鐵道com同日17:09 JST\n2027/3/13改點；臨時列車依指定運轉日\n八項：19/20/12/14/7/5/5/5；總分：87\n爆紅／收藏／分享：★★★★/★★★★★/★★★★；風險中；時效48小時內公告；官方沒有時刻，媒體為24小時內；生命週期1個月以上\n發布：晚上發 12/12 19:00 Asia/Taipei（編輯建議）\nJR東海2027/3/13改點將東京—新大阪既有臨時Nozomi下行2班、上行3班定期化。下行東京11:21與12:21；上行新大阪11:57、12:57、13:57，均日本時間。每小時可運轉13班的時段擴至上下合計18時段，包含臨時列車，並非每天每小時13班；沒有保證自由席空位。官網PDF和鐵道com交叉；不把更大改點包中的夜行、自由席調整另拆為已核題。\n分潤中：適合接東海道新幹線路線查詢，但新班表距今仍有3個月，平台是否開賣未核；不能把查詢頁當新增班次可購證據。\n[JR東海原公告及時刻表](https://jr-central.co.jp/news/release/_pdf/000046252.pdf)\n[鐵道com改點報導](https://www.tetsudo.com/news/4330/)\n\n朝里川溫泉雪場開業\n季節情報／北海道小樽\n12/12預定開業線索；原公告日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n預定開業不能當已開放雪道；未核即時積雪、纜車與票價。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://snoway.jp/gelande/open/)\n\n函館七飯雪場開業\n季節情報／北海道七飯\n12/12預定開業線索；原公告日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n同一開業索引的另一雪場，尚無今日官方運轉雙源。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://snoway.jp/gelande/open/)\n\n七北田公園點燈\n季節情報／東北仙台\n12/12～27官方觀光索引；原公告日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n已找到活動名稱與日期，未完整核點燈時間、入場條件與第二來源。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://www.sentabi.jp/?post_type=event)\n\nパンどろぼう展橫濱場\n活動／IP／關東橫濱赤磚倉庫\n12/12～1/11彙整線索；原公告日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n僅日曆線索，未核票價、預約與售罄狀態，不推薦買票。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://timeoffjapan.com/ja/japan/weekend)\n\nTrain Park白山早冬活動\n活動／北陸石川\n11/16活動索引；12/12線索\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n未核實際參加方式與票價；不將索引視為已交叉查證。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://railf.jp/event/2026/12/12/)\n\n名古屋PARCO南館閉館宣傳\n購物／中部名古屋\n12/11宣傳公告；閉館本身5月已報導\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n閉館2027/2/28並非昨天才宣布；未核新宣傳內容，不用新稿日期包裝舊消息。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://prtimes.jp/main/html/rd/p/000004211.000003639.html)\n\nRESI STAY UMELIA KYOTO開業\n住宿／關西京都梅小路\n11/17原稿；12/11開業線索\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n找到品牌11/17PDF搜尋內容，尚未查房型與實售雙源；最大折扣僅線索、不當普遍優惠。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://hotetoku.com/columns/kansai-new-hotels-2026-2027)\n\n關門海峽建築祭\n活動／旅遊／中國地方下關、九州門司港\n12/12～1/24日程線索；原公布日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n未核個別建築開放、預約與外國旅客可用票種，不能把全會期當每日全開。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://www.visitkanmon.com/architecture/schedule)\n\n松山站前聖誕市集\n活動／四國愛媛松山\n12/12～13；原公布日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n官方海報索引15～20時；社群只找到含PR的鏡像，未核原貼與雙源完整規則。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://www.city.matsuyama.ehime.jp/shisei/machizukuri/matsuyamaeki/machidukuri/ekimachi-project.files/0812event.pdf)\n\n福岡平日おトク旅\n政策／住宿／九州福岡縣\n12/16實施線索；原公布日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n官方索引指福岡市、北九州市住宿排除；外國旅客資格與販售庫存未核，不能推全福岡折扣。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://www.crossroadfukuoka.jp/feature/weekday-special)\n\n霧島藝術之森木浦奈津子展\n活動／九州鹿兒島霧島\n12/12～2/14彙整線索；原公告日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n票價、開館日與原公告待核；不因補地區數量而入選。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://timeoffjapan.com/ja/japan/weekend)\n\n完整候選查核欄位（含來源、查詢與平台讀取限制）：\n\n{\n  \"candidates\": [\n    {\n      \"id\": \"suica-six-areas-20261211\",\n      \"title\": \"Suica六區將合併，但要等2027年3月13日才生效\",\n      \"category\": \"交通／政策\",\n      \"region\": \"關東、東北、新潟：JR東日本Suica區域\",\n      \"announcementDate\": \"2026/12/11官方；Impress Watch同日15:06 JST\",\n      \"eventDate\": \"2027/3/13始發起\",\n      \"freshness\": \"48小時內公告；官方未列時刻，不斷言精確24小時\",\n      \"stars\": {\n        \"viral\": 5,\n        \"save\": 5,\n        \"share\": 5\n      },\n      \"risk\": \"中\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"現在發\",\n      \"publishAt\": \"12/12 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\",\n      \"why\": \"台灣自由行旅客常把全國互通誤讀成可以跨區搭車；新規生效日和適用邊界很適合轉傳旅伴。\",\n      \"facts\": \"首都圈、仙台、新潟、青森、盛岡、秋田六區2027/3/13合一；7條線32站新增服務，包含越後湯澤、鶴岡、氣仙沼。另有同日開業的豐岡だるま站，不混入32站。現行官方仍要求在一個可用區域內完結，跨區須事先買票。這不是全日本所有IC區域合併，也不是所有JR站都能用；新幹線定期券擴大不等於一般遊客可直接刷餘額搭全部新幹線。沒有宣稱票價打折。\",\n      \"sources\": [\n        {\n          \"label\": \"JR東日本原公告\",\n          \"url\": \"https://www.jreast.co.jp/press/2026/20261211_ho01.pdf\"\n        },\n        {\n          \"label\": \"Impress Watch報導\",\n          \"url\": \"https://www.watch.impress.co.jp/docs/news/2164088.html\"\n        },\n        {\n          \"label\": \"現行Suica範圍與跨區限制\",\n          \"url\": \"https://www.jreast.co.jp/suica/area/\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"低\",\n        \"reason\": \"規則解說為主，並無因六區合併而必買的新票券；不硬接JR Pass或住宿。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"queries\": [\n        \"Suica 統合 2026 12月11 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com\",\n        \"Suica 統合 2026 12月11 site:ptt.cc OR site:dcard.tw OR site:threads.com OR site:x.com\",\n        \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n      ],\n      \"score\": 93,\n      \"scoreBreakdown\": {\n        \"即時性\": 19,\n        \"台灣旅客相關性\": 20,\n        \"社群討論潛力\": 15,\n        \"實用性\": 15,\n        \"稀缺性\": 9,\n        \"視覺吸引力\": 5,\n        \"標題吸引力\": 5,\n        \"延伸內容價值\": 5\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.youtube.com/watch?v=VEdSCv1azO4\",\n            \"label\": \"東京交通更新影片索引\",\n            \"reason\": \"7個月前影片，不是12/11公告的48小時內討論。\"\n          }\n        ],\n        \"queries\": [\n          \"Suica 統合 2026 12月11 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com\",\n          \"Suica 統合 2026 12月11 site:ptt.cc OR site:dcard.tw OR site:threads.com OR site:x.com\",\n          \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；已讀官方與交叉頁，來源性質與限制見facts。\"\n    },\n    {\n      \"id\": \"okayama-taipei-summer-20261211\",\n      \"title\": \"桃園—岡山明年夏季增至每週10往返，新增週六第二班\",\n      \"category\": \"交通／航空\",\n      \"region\": \"中國地方岡山機場、台灣桃園機場\",\n      \"announcementDate\": \"2026/12/11岡山縣公告；KSB同日16:11 JST\",\n      \"eventDate\": \"2027/3/28起夏季班表；本次未核個別班次開賣日\",\n      \"freshness\": \"48小時內；官方僅日期，媒體時間可核\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 5,\n        \"share\": 5\n      },\n      \"risk\": \"低\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/12 20:00 Asia/Taipei（編輯建議）\",\n      \"why\": \"直接影響台灣旅客的週末出發／返台選項；航班增加不等於特價，適合先談班表再談訂票。\",\n      \"facts\": \"岡山縣12/11宣布2027/3/28起由週9往返增至10往返，原每日1往返與週四、日加班，再增加週六。KSB報導營運者台灣虎航。官方PDF及媒體時刻交叉：每日桃園11:30→岡山15:05、岡山15:55→桃園17:40；木土日第二班桃園12:50→岡山16:30、岡山17:55→桃園20:00，皆當地時間。KSB正文現行曜日文字重複木曜日，故不照抄其現行逐日表；新班表以縣府PDF核對。機票售價、增班席位販售、庫存與行李包含尚未確認，不引用過期促銷。\",\n      \"sources\": [\n        {\n          \"label\": \"岡山縣官方公告\",\n          \"url\": \"https://www.pref.okayama.lg.jp/site/presssystem/1070058.html\"\n        },\n        {\n          \"label\": \"官方班表PDF\",\n          \"url\": \"https://www.pref.okayama.lg.jp/uploaded/life/1070058_10372436_misc.pdf\"\n        },\n        {\n          \"label\": \"KSB瀨戶內海放送原文\",\n          \"url\": \"https://news.ksb.co.jp/article/17125286\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"中\",\n        \"reason\": \"有明確機票與住宿需求，但新增班次實售／票價未核；先確認航班再銜接訂房，不能把一般查詢頁說成增班已可買。\",\n        \"products\": [\n          \"桃園—岡山機票查詢\",\n          \"岡山市住宿\"\n        ],\n        \"platforms\": [\n          \"Trip.com\",\n          \"Booking.com\"\n        ],\n        \"commentOpening\": \"如果打算用岡山進出，先確認實際飛行日與含行李總價，再比較住宿。下面的查詢頁不代表新增班次已開賣，也不含活動或交通套票。\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"queries\": [\n        \"岡山 台北 2026 12月11 site:threads.com OR site:facebook.com OR site:x.com OR site:ptt.cc\",\n        \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n      ],\n      \"score\": 91,\n      \"scoreBreakdown\": {\n        \"即時性\": 19,\n        \"台灣旅客相關性\": 20,\n        \"社群討論潛力\": 14,\n        \"實用性\": 15,\n        \"稀缺性\": 8,\n        \"視覺吸引力\": 5,\n        \"標題吸引力\": 5,\n        \"延伸內容價值\": 5\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.ptt.cc/bbs/Japan_Travel/M.1788508057.A.072.html\",\n            \"label\": \"PTT冬季航班表\",\n            \"reason\": \"3個月前文章且主題為冬季，不能套成夏季增班熱度。\"\n          }\n        ],\n        \"queries\": [\n          \"岡山 台北 2026 12月11 site:threads.com OR site:facebook.com OR site:x.com OR site:ptt.cc\",\n          \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。\",\n          \"pages\": [\n            {\n              \"title\": \"岡山航班查詢\",\n              \"url\": \"https://tw.trip.com/flights/to-okayama/airfares-okj/\",\n              \"kind\": \"交通查詢\",\n              \"reason\": \"可自行設定桃園出發與2027年實際日期，不引用頁面快取票價。\",\n              \"checks\": \"僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。\",\n              \"checkedAt\": \"2026-12-12T10:05:46+08:00\",\n              \"verified\": true\n            }\n          ]\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。\",\n          \"pages\": [\n            {\n              \"title\": \"岡山市住宿列表\",\n              \"url\": \"https://www.booking.com/city/jp/okayama.html\",\n              \"kind\": \"住宿列表\",\n              \"reason\": \"航班與行程確定後再比較住宿，不要求為增班消息立即訂房。\",\n              \"checks\": \"僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。\",\n              \"checkedAt\": \"2026-12-12T10:05:46+08:00\",\n              \"verified\": true\n            }\n          ]\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"搜尋未找到此次桃園—岡山新增航班的適用商品頁；不以無關日本行程替代。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"搜尋未找到此次桃園—岡山新增航班的適用商品頁；不以無關日本行程替代。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；已讀官方與交叉頁，來源性質與限制見facts。\"\n    },\n    {\n      \"id\": \"illumibanta-opening-20261212\",\n      \"title\": \"沖繩海邊點燈今晚開始：餐飲利用才免入場費，雙人野餐5,000日圓\",\n      \"category\": \"季節情報／美食／活動\",\n      \"region\": \"沖繩讀谷村儀間560，Banta Cafe\",\n      \"announcementDate\": \"2026/10/27 11:00 JST品牌原公告；官網活動頁無發布時刻\",\n      \"eventDate\": \"2026/12/12～2027/2/28；點燈日落～21:30 JST，夜間餐飲18:00起\",\n      \"freshness\": \"超過7天例外：今天正式開始；不將12/3部落格更新冒充新公告\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 5,\n        \"share\": 4\n      },\n      \"risk\": \"低\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"現在發\",\n      \"publishAt\": \"12/12 12:30 Asia/Taipei（編輯建議；赴沖繩者晚間出門前）\",\n      \"why\": \"今天開幕且有明確消費門檻與點餐截止，能直接幫讀者安排今晚；海邊夜景有視覺吸引力。\",\n      \"facts\": \"需利用Banta Cafe或Olu Grill才免另收入場費，非完全零消費。夜間營業18:00～21:30，食物最後點餐20:30、飲料21:00；日落點燈和餐飲開始不同。雙人夜間野餐5,000日圓，含兩款飯糰、湯、馬卡龍、2飲料與燈籠／地墊借用，限量、不可預約，不保證今日庫存。今日爵士19:00與20:00各約30分鐘，市集第一場12/19不是今天。荒天可能取消，尚未取得今晚現場運作觀測。品牌PR TIMES僅作原公布日期，不算第二次獨立採訪；交叉部落格為依官方整理，非現場採訪，其示意圖不能作現場照。\",\n      \"sources\": [\n        {\n          \"label\": \"官方活動、菜單與限制\",\n          \"url\": \"https://banta-cafe.com/illumibanta/\"\n        },\n        {\n          \"label\": \"品牌原公告日期\",\n          \"url\": \"https://prtimes.jp/main/html/rd/p/000002548.000033064.html\"\n        },\n        {\n          \"label\": \"美らトリップ獨立編輯攻略（依官方整理）\",\n          \"url\": \"https://chawanblog.net/illumi-banta-2026-2027-guide/\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"中\",\n        \"reason\": \"活動可直接餐飲利用、不需為入場訂飯店；冬季讀谷住宿能自然延伸，但今天赴現場者可能已訂好住宿。\",\n        \"products\": [\n          \"讀谷村住宿列表\"\n        ],\n        \"platforms\": [\n          \"Trip.com\",\n          \"Booking.com\"\n        ],\n        \"commentOpening\": \"如果原本就打算在讀谷住一晚，可比較這一帶的住宿與夜間回程安排。房費不包含Banta Cafe餐飲，點燈也不用以訂房換入場資格。\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"queries\": [\n        \"2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com\",\n        \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n      ],\n      \"score\": 90,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 18,\n        \"社群討論潛力\": 13,\n        \"實用性\": 14,\n        \"稀缺性\": 8,\n        \"視覺吸引力\": 10,\n        \"標題吸引力\": 4,\n        \"延伸內容價值\": 3\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com\",\n          \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。\",\n          \"pages\": [\n            {\n              \"title\": \"讀谷村住宿列表\",\n              \"url\": \"https://jp.trip.com/hotels/yomitan-hotels-list-50340/\",\n              \"kind\": \"住宿列表\",\n              \"reason\": \"供原本安排讀谷住宿者比較，非含餐飲套餐。\",\n              \"checks\": \"僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。\",\n              \"checkedAt\": \"2026-12-12T10:04:52+08:00\",\n              \"verified\": true\n            }\n          ]\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。\",\n          \"pages\": [\n            {\n              \"title\": \"讀谷村住宿列表\",\n              \"url\": \"https://www.booking.com/city/jp/yomitan.html\",\n              \"kind\": \"住宿列表\",\n              \"reason\": \"需輸入實際日期；不是Banta Cafe野餐預訂。\",\n              \"checks\": \"僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。\",\n              \"checkedAt\": \"2026-12-12T10:04:52+08:00\",\n              \"verified\": true\n            }\n          ]\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"搜尋僅找到讀谷其他餐廳，與Banta夜間野餐不符，沒有推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"讀谷目的地頁https://www.klook.com/ja/destination/c52041-yomitan/開啟失敗，不能僅憑索引列為已核。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；已讀官方與交叉頁，來源性質與限制見facts。\"\n    },\n    {\n      \"id\": \"nozomi-timetable-20261211\",\n      \"title\": \"明年3/13起Nozomi增5班定期列車：「每小時13班」有適用條件\",\n      \"category\": \"交通\",\n      \"region\": \"關東／中部／關西：東京—名古屋—京都—新大阪\",\n      \"announcementDate\": \"2026/12/11官方；鐵道com同日17:09 JST\",\n      \"eventDate\": \"2027/3/13改點；臨時列車依指定運轉日\",\n      \"freshness\": \"48小時內公告；官方沒有時刻，媒體為24小時內\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 5,\n        \"share\": 4\n      },\n      \"risk\": \"中\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/12 19:00 Asia/Taipei（編輯建議）\",\n      \"why\": \"旅客容易將運轉能力當成每天固定班表；定期5班與臨時增班拆開，才有助安排春季跨城。\",\n      \"facts\": \"JR東海2027/3/13改點將東京—新大阪既有臨時Nozomi下行2班、上行3班定期化。下行東京11:21與12:21；上行新大阪11:57、12:57、13:57，均日本時間。每小時可運轉13班的時段擴至上下合計18時段，包含臨時列車，並非每天每小時13班；沒有保證自由席空位。官網PDF和鐵道com交叉；不把更大改點包中的夜行、自由席調整另拆為已核題。\",\n      \"sources\": [\n        {\n          \"label\": \"JR東海原公告及時刻表\",\n          \"url\": \"https://jr-central.co.jp/news/release/_pdf/000046252.pdf\"\n        },\n        {\n          \"label\": \"鐵道com改點報導\",\n          \"url\": \"https://www.tetsudo.com/news/4330/\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"中\",\n        \"reason\": \"適合接東海道新幹線路線查詢，但新班表距今仍有3個月，平台是否開賣未核；不能把查詢頁當新增班次可購證據。\",\n        \"products\": [\n          \"東海道新幹線單程車票查詢\"\n        ],\n        \"platforms\": [\n          \"Trip.com\",\n          \"KKday\",\n          \"Klook\"\n        ],\n        \"commentOpening\": \"春季有東京、名古屋、京都或大阪跨城需求，可以用實際日期比較車次。下列是路線查詢，不代表新增班次已開賣；取票與退改依所選商品確認。\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"queries\": [\n        \"2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com\",\n        \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n      ],\n      \"score\": 87,\n      \"scoreBreakdown\": {\n        \"即時性\": 19,\n        \"台灣旅客相關性\": 20,\n        \"社群討論潛力\": 12,\n        \"實用性\": 14,\n        \"稀缺性\": 7,\n        \"視覺吸引力\": 5,\n        \"標題吸引力\": 5,\n        \"延伸內容價值\": 5\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.youtube.com/watch?v=bg4n-CA-2fQ\",\n            \"label\": \"東海電視改點新聞影片\",\n            \"reason\": \"原頁開啟失敗；索引數字不採用，也未取得第二作者原始互動。\"\n          }\n        ],\n        \"queries\": [\n          \"2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com\",\n          \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。\",\n          \"pages\": [\n            {\n              \"title\": \"京都→新橫濱路線查詢\",\n              \"url\": \"https://jp.trip.com/trains/japan/route/kyoto-to-shin-yokohama/\",\n              \"kind\": \"交通查詢\",\n              \"reason\": \"東海道上行路線示例；僅適合這個方向，請改實際日期，不當新班次已售。\",\n              \"checks\": \"僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。\",\n              \"checkedAt\": \"2026-12-12T10:04:52+08:00\",\n              \"verified\": true\n            }\n          ]\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"沒有必須綁定的住宿城市或已核對的班次商品，不硬配飯店。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已讀https://www.kkday.com/ja/transportation/japan-rail/shinkansen，頁面同時出現QR直接乘車及QR換紙票說明，未確認此次路線適用票種，暫不列可帶入推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。\",\n          \"pages\": [\n            {\n              \"title\": \"東海道新幹線查詢\",\n              \"url\": \"https://www.klook.com/zh-TW/japan-rail/shinkansen/tokaido-shinkansen/\",\n              \"kind\": \"交通查詢\",\n              \"reason\": \"可設定出發站、目的地和日期，不引用未核優惠碼或快取平均票價。\",\n              \"checks\": \"僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。\",\n              \"checkedAt\": \"2026-12-12T10:04:52+08:00\",\n              \"verified\": true\n            }\n          ]\n        }\n      ],\n      \"reason\": \"入選；已讀官方與交叉頁，來源性質與限制見facts。\"\n    },\n    {\n      \"id\": \"pending-20261212-0\",\n      \"title\": \"朝里川溫泉雪場開業\",\n      \"category\": \"季節情報\",\n      \"region\": \"北海道小樽\",\n      \"announcementDate\": \"12/12預定開業線索；原公告日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://snoway.jp/gelande/open/\"\n        }\n      ],\n      \"reason\": \"預定開業不能當已開放雪道；未核即時積雪、纜車與票價。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 朝里川温泉 函館七飯 パンどろぼう 七北田 松山 関門 site:threads.com OR site:instagram.com OR site:x.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-1\",\n      \"title\": \"函館七飯雪場開業\",\n      \"category\": \"季節情報\",\n      \"region\": \"北海道七飯\",\n      \"announcementDate\": \"12/12預定開業線索；原公告日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://snoway.jp/gelande/open/\"\n        }\n      ],\n      \"reason\": \"同一開業索引的另一雪場，尚無今日官方運轉雙源。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 朝里川温泉 函館七飯 パンどろぼう 七北田 松山 関門 site:threads.com OR site:instagram.com OR site:x.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-2\",\n      \"title\": \"七北田公園點燈\",\n      \"category\": \"季節情報\",\n      \"region\": \"東北仙台\",\n      \"announcementDate\": \"12/12～27官方觀光索引；原公告日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://www.sentabi.jp/?post_type=event\"\n        }\n      ],\n      \"reason\": \"已找到活動名稱與日期，未完整核點燈時間、入場條件與第二來源。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-3\",\n      \"title\": \"パンどろぼう展橫濱場\",\n      \"category\": \"活動／IP\",\n      \"region\": \"關東橫濱赤磚倉庫\",\n      \"announcementDate\": \"12/12～1/11彙整線索；原公告日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://timeoffjapan.com/ja/japan/weekend\"\n        }\n      ],\n      \"reason\": \"僅日曆線索，未核票價、預約與售罄狀態，不推薦買票。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 朝里川温泉 函館七飯 パンどろぼう 七北田 松山 関門 site:threads.com OR site:instagram.com OR site:x.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-4\",\n      \"title\": \"Train Park白山早冬活動\",\n      \"category\": \"活動\",\n      \"region\": \"北陸石川\",\n      \"announcementDate\": \"11/16活動索引；12/12線索\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://railf.jp/event/2026/12/12/\"\n        }\n      ],\n      \"reason\": \"未核實際參加方式與票價；不將索引視為已交叉查證。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 JR 白山 霧島 名古屋パルコ ポケモン site:facebook.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-5\",\n      \"title\": \"名古屋PARCO南館閉館宣傳\",\n      \"category\": \"購物\",\n      \"region\": \"中部名古屋\",\n      \"announcementDate\": \"12/11宣傳公告；閉館本身5月已報導\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://prtimes.jp/main/html/rd/p/000004211.000003639.html\"\n        }\n      ],\n      \"reason\": \"閉館2027/2/28並非昨天才宣布；未核新宣傳內容，不用新稿日期包裝舊消息。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 JR 白山 霧島 名古屋パルコ ポケモン site:facebook.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-6\",\n      \"title\": \"RESI STAY UMELIA KYOTO開業\",\n      \"category\": \"住宿\",\n      \"region\": \"關西京都梅小路\",\n      \"announcementDate\": \"11/17原稿；12/11開業線索\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://hotetoku.com/columns/kansai-new-hotels-2026-2027\"\n        }\n      ],\n      \"reason\": \"找到品牌11/17PDF搜尋內容，尚未查房型與實售雙源；最大折扣僅線索、不當普遍優惠。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 JR 白山 霧島 名古屋パルコ ポケモン site:facebook.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-7\",\n      \"title\": \"關門海峽建築祭\",\n      \"category\": \"活動／旅遊\",\n      \"region\": \"中國地方下關、九州門司港\",\n      \"announcementDate\": \"12/12～1/24日程線索；原公布日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://www.visitkanmon.com/architecture/schedule\"\n        }\n      ],\n      \"reason\": \"未核個別建築開放、預約與外國旅客可用票種，不能把全會期當每日全開。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 朝里川温泉 函館七飯 パンどろぼう 七北田 松山 関門 site:threads.com OR site:instagram.com OR site:x.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-8\",\n      \"title\": \"松山站前聖誕市集\",\n      \"category\": \"活動\",\n      \"region\": \"四國愛媛松山\",\n      \"announcementDate\": \"12/12～13；原公布日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://www.city.matsuyama.ehime.jp/shisei/machizukuri/matsuyamaeki/machidukuri/ekimachi-project.files/0812event.pdf\"\n        }\n      ],\n      \"reason\": \"官方海報索引15～20時；社群只找到含PR的鏡像，未核原貼與雙源完整規則。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.pixnoy.com/post/6713464063156037135667/\",\n            \"label\": \"Instagram鏡像線索\",\n            \"reason\": \"第三方鏡像且正文標PR，排除熱度計分。\"\n          }\n        ],\n        \"queries\": [\n          \"2026 12月12 朝里川温泉 函館七飯 パンどろぼう 七北田 松山 関門 site:threads.com OR site:instagram.com OR site:x.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-9\",\n      \"title\": \"福岡平日おトク旅\",\n      \"category\": \"政策／住宿\",\n      \"region\": \"九州福岡縣\",\n      \"announcementDate\": \"12/16實施線索；原公布日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://www.crossroadfukuoka.jp/feature/weekday-special\"\n        }\n      ],\n      \"reason\": \"官方索引指福岡市、北九州市住宿排除；外國旅客資格與販售庫存未核，不能推全福岡折扣。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 JR 白山 霧島 名古屋パルコ ポケモン site:facebook.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-10\",\n      \"title\": \"霧島藝術之森木浦奈津子展\",\n      \"category\": \"活動\",\n      \"region\": \"九州鹿兒島霧島\",\n      \"announcementDate\": \"12/12～2/14彙整線索；原公告日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://timeoffjapan.com/ja/japan/weekend\"\n        }\n      ],\n      \"reason\": \"票價、開館日與原公告待核；不因補地區數量而入選。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 JR 白山 霧島 名古屋パルコ ポケモン site:facebook.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw\"\n        ]\n      }\n    }\n  ],\n  \"choice\": {\n    \"id\": \"suica-six-areas-20261211\",\n    \"title\": \"Suica六區將合併，但要等2027年3月13日才生效\",\n    \"score\": 93,\n    \"reason\": \"編輯推薦標籤，不預先替使用者選題。跨區誤讀影響多條自由行路線，公布翌日適合及早說清生效日期。\",\n    \"versusSecond\": \"岡山增班直接相關但受眾集中單一航線；Suica適用關東、東北、新潟，轉傳與收藏情境更廣。\",\n    \"publishAt\": \"12/12 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\",\n    \"audience\": \"近期或明春安排關東、東北、新潟自由行的台灣旅客\",\n    \"angle\": \"先講2027/3/13才生效，再解釋六區合併的邊界\",\n    \"lifecycle\": \"1個月以上\"\n  },\n  \"socialResearch\": {\n    \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n    \"windowHours\": 48,\n    \"methodVersion\": \"public-sample-v1\",\n    \"searchedTopicCount\": 15,\n    \"qualifiedTopicCount\": 0,\n    \"limitation\": \"8平台組合搜尋，未取得可核對48小時內兩位不同作者的讚與留言原始數。Facebook與TikTok出現robots限制；YouTube原頁部分開啟失敗。舊片、冬季PTT、PR鏡像與官方宣傳不計分。checkedAt是研究截止，不假稱已觀測原貼互動。\",\n    \"platformAccess\": {\n      \"Threads\": \"未取得合格原貼\",\n      \"Facebook\": \"robots讀取限制\",\n      \"Instagram\": \"未取得合格原貼；松山市集僅PR鏡像\",\n      \"Dcard\": \"未取得本期合格原貼\",\n      \"PTT\": \"僅找到舊冬季班表\",\n      \"X\": \"未取得可核互動原貼\",\n      \"YouTube\": \"舊片及原頁讀取失敗\",\n      \"TikTok\": \"robots讀取限制\"\n    }\n  },\n  \"followups\": [\n    {\n      \"title\": \"北海道兩雪場實際營業\",\n      \"next\": \"未確認：未來24～72小時查朝里川與函館七飯官方雪道／纜車；預定日不能當已開放。\",\n      \"sources\": [\n        {\n          \"label\": \"開業線索\",\n          \"url\": \"https://snoway.jp/gelande/open/\"\n        }\n      ]\n    },\n    {\n      \"title\": \"關門海峽建築祭預約\",\n      \"next\": \"未確認：補各建築開放時段、名額及海外旅客操作，不保證明天有票。\",\n      \"sources\": [\n        {\n          \"label\": \"主辦日程\",\n          \"url\": \"https://www.visitkanmon.com/architecture/schedule\"\n        }\n      ]\n    },\n    {\n      \"title\": \"福岡12/16平日旅宿優惠\",\n      \"next\": \"未確認：核排除城市、外國旅客資格與實際販售開始；不把最大折扣當人人適用。\",\n      \"sources\": [\n        {\n          \"label\": \"官方觀光專頁\",\n          \"url\": \"https://www.crossroadfukuoka.jp/feature/weekday-special\"\n        }\n      ]\n    },\n    {\n      \"title\": \"岡山週六加班實際販售\",\n      \"next\": \"未確認：核2027/3/28之後實際星期六日期的航班與含行李總價；不使用舊促銷。\",\n      \"sources\": [\n        {\n          \"label\": \"岡山縣公告\",\n          \"url\": \"https://www.pref.okayama.lg.jp/site/presssystem/1070058.html\"\n        }\n      ]\n    }\n  ]\n}",
+  "fullText": "日本每日內容雷達\n\n2026-12-12\n\n2026-12-12 10:06:17 Asia/Taipei（日本11:06:17 Asia/Tokyo）\n\n本期15個不同事件候選線索，4題完成核心交叉查核與12串草稿，11題尚未達發布門檻。未湊10題；未核題的八項、星等及分潤保留未評估，不能偽造分數。先核候選與評分，再按總分排序；全部熱度未確認，不能建立本期社群熱榜。搜尋檢視北海道、東北、關東、北陸、中部、關西、中國地方、四國、九州與沖繩；不表示各區都有合格題。最新歷史報告為12/1，本期不回填12/2～11或宣稱那些日期已發布。\n\n已查證：JR東日本12/11公布Suica六區整合，2027/3/13始發生效。\n\n已查證：新規不代表所有JR站或全日本IC區域都開放跨區。\n\n已查證：岡山—桃園2027/3/28起週10往返，新增週六第二班。\n\n已查證：Banta海邊點燈今天開始，餐飲利用才免另收入場費；食物最後點餐20:30 JST。\n\n已查證：JR東海明年3/13增加5班定期Nozomi；13班運轉時段包含臨時列車。\n\n編輯觀察：今天適合把明年交通變更和今晚可用的活動分開呈現，避免讀者立即套用未生效規則。\n\n社群限制：未取得符合雙作者與互動核對門檻的原貼，不能把上述題目稱為Threads熱榜。\n\n八項依序：即時性/台灣旅客相關性/社群討論潛力/實用性/稀缺性/視覺吸引力/標題吸引力/延伸內容價值；上限20/20/15/15/10/10/5/5。分數、星等、分潤為編輯判斷，非流量或收入保證。\n\nSuica六區將合併，但要等2027年3月13日才生效\n交通／政策／關東、東北、新潟：JR東日本Suica區域\n2026/12/11官方；Impress Watch同日15:06 JST\n2027/3/13始發起\n八項：19/20/15/15/9/5/5/5；總分：93\n爆紅／收藏／分享：★★★★★/★★★★★/★★★★★；風險中；時效48小時內公告；官方未列時刻，不斷言精確24小時；生命週期1個月以上\n發布：現在發 12/12 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\n首都圈、仙台、新潟、青森、盛岡、秋田六區2027/3/13合一；7條線32站新增服務，包含越後湯澤、鶴岡、氣仙沼。另有同日開業的豐岡だるま站，不混入32站。現行官方仍要求在一個可用區域內完結，跨區須事先買票。這不是全日本所有IC區域合併，也不是所有JR站都能用；新幹線定期券擴大不等於一般遊客可直接刷餘額搭全部新幹線。沒有宣稱票價打折。\n分潤低：規則解說為主，並無因六區合併而必買的新票券；不硬接JR Pass或住宿。\n[JR東日本原公告](https://www.jreast.co.jp/press/2026/20261211_ho01.pdf)\n[Impress Watch報導](https://www.watch.impress.co.jp/docs/news/2164088.html)\n[現行Suica範圍與跨區限制](https://www.jreast.co.jp/suica/area/)\n\n桃園—岡山明年夏季增至每週10往返，新增週六第二班\n交通／航空／中國地方岡山機場、台灣桃園機場\n2026/12/11岡山縣公告；KSB同日16:11 JST\n2027/3/28起夏季班表；本次未核個別班次開賣日\n八項：19/20/14/15/8/5/5/5；總分：91\n爆紅／收藏／分享：★★★★/★★★★★/★★★★★；風險低；時效48小時內；官方僅日期，媒體時間可核；生命週期1個月以上\n發布：晚上發 12/12 20:00 Asia/Taipei（編輯建議）\n岡山縣12/11宣布2027/3/28起由週9往返增至10往返，原每日1往返與週四、日加班，再增加週六。KSB報導營運者台灣虎航。官方PDF及媒體時刻交叉：每日桃園11:30→岡山15:05、岡山15:55→桃園17:40；木土日第二班桃園12:50→岡山16:30、岡山17:55→桃園20:00，皆當地時間。KSB正文現行曜日文字重複木曜日，故不照抄其現行逐日表；新班表以縣府PDF核對。機票售價、增班席位販售、庫存與行李包含尚未確認，不引用過期促銷。\n分潤中：有明確機票與住宿需求，但新增班次實售／票價未核；先確認航班再銜接訂房，不能把一般查詢頁說成增班已可買。\n[岡山縣官方公告](https://www.pref.okayama.lg.jp/site/presssystem/1070058.html)\n[官方班表PDF](https://www.pref.okayama.lg.jp/uploaded/life/1070058_10372436_misc.pdf)\n[KSB瀨戶內海放送原文](https://news.ksb.co.jp/article/17125286)\n\n沖繩海邊點燈今晚開始：餐飲利用才免入場費，雙人野餐5,000日圓\n季節情報／美食／活動／沖繩讀谷村儀間560，Banta Cafe\n2026/10/27 11:00 JST品牌原公告；官網活動頁無發布時刻\n2026/12/12～2027/2/28；點燈日落～21:30 JST，夜間餐飲18:00起\n八項：20/18/13/14/8/10/4/3；總分：90\n爆紅／收藏／分享：★★★★/★★★★★/★★★★；風險低；時效超過7天例外：今天正式開始；不將12/3部落格更新冒充新公告；生命週期1個月以上\n發布：現在發 12/12 12:30 Asia/Taipei（編輯建議；赴沖繩者晚間出門前）\n需利用Banta Cafe或Olu Grill才免另收入場費，非完全零消費。夜間營業18:00～21:30，食物最後點餐20:30、飲料21:00；日落點燈和餐飲開始不同。雙人夜間野餐5,000日圓，含兩款飯糰、湯、馬卡龍、2飲料與燈籠／地墊借用，限量、不可預約，不保證今日庫存。今日爵士19:00與20:00各約30分鐘，市集第一場12/19不是今天。荒天可能取消，尚未取得今晚現場運作觀測。品牌PR TIMES僅作原公布日期，不算第二次獨立採訪；交叉部落格為依官方整理，非現場採訪，其示意圖不能作現場照。\n分潤中：活動可直接餐飲利用、不需為入場訂飯店；冬季讀谷住宿能自然延伸，但今天赴現場者可能已訂好住宿。\n[官方活動、菜單與限制](https://banta-cafe.com/illumibanta/)\n[品牌原公告日期](https://prtimes.jp/main/html/rd/p/000002548.000033064.html)\n[美らトリップ獨立編輯攻略（依官方整理）](https://chawanblog.net/illumi-banta-2026-2027-guide/)\n\n明年3/13起Nozomi增5班定期列車：「每小時13班」有適用條件\n交通／關東／中部／關西：東京—名古屋—京都—新大阪\n2026/12/11官方；鐵道com同日17:09 JST\n2027/3/13改點；臨時列車依指定運轉日\n八項：19/20/12/14/7/5/5/5；總分：87\n爆紅／收藏／分享：★★★★/★★★★★/★★★★；風險中；時效48小時內公告；官方沒有時刻，媒體為24小時內；生命週期1個月以上\n發布：晚上發 12/12 19:00 Asia/Taipei（編輯建議）\nJR東海2027/3/13改點將東京—新大阪既有臨時Nozomi下行2班、上行3班定期化。下行東京11:21與12:21；上行新大阪11:57、12:57、13:57，均日本時間。每小時可運轉13班的時段擴至上下合計18時段，包含臨時列車，並非每天每小時13班；沒有保證自由席空位。官網PDF和鐵道com交叉；不把更大改點包中的夜行、自由席調整另拆為已核題。\n分潤中：適合接東海道新幹線路線查詢，但新班表距今仍有3個月，平台是否開賣未核；不能把查詢頁當新增班次可購證據。\n[JR東海原公告及時刻表](https://jr-central.co.jp/news/release/_pdf/000046252.pdf)\n[鐵道com改點報導](https://www.tetsudo.com/news/4330/)\n\n朝里川溫泉雪場開業\n季節情報／北海道小樽\n12/12預定開業線索；原公告日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n預定開業不能當已開放雪道；未核即時積雪、纜車與票價。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://snoway.jp/gelande/open/)\n\n函館七飯雪場開業\n季節情報／北海道七飯\n12/12預定開業線索；原公告日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n同一開業索引的另一雪場，尚無今日官方運轉雙源。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://snoway.jp/gelande/open/)\n\n七北田公園點燈\n季節情報／東北仙台\n12/12～27官方觀光索引；原公告日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n已找到活動名稱與日期，未完整核點燈時間、入場條件與第二來源。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://www.sentabi.jp/?post_type=event)\n\nパンどろぼう展橫濱場\n活動／IP／關東橫濱赤磚倉庫\n12/12～1/11彙整線索；原公告日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n僅日曆線索，未核票價、預約與售罄狀態，不推薦買票。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://timeoffjapan.com/ja/japan/weekend)\n\nTrain Park白山早冬活動\n活動／北陸石川\n11/16活動索引；12/12線索\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n未核實際參加方式與票價；不將索引視為已交叉查證。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://railf.jp/event/2026/12/12/)\n\n名古屋PARCO南館閉館宣傳\n購物／中部名古屋\n12/11宣傳公告；閉館本身5月已報導\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n閉館2027/2/28並非昨天才宣布；未核新宣傳內容，不用新稿日期包裝舊消息。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://prtimes.jp/main/html/rd/p/000004211.000003639.html)\n\nRESI STAY UMELIA KYOTO開業\n住宿／關西京都梅小路\n11/17原稿；12/11開業線索\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n找到品牌11/17PDF搜尋內容，尚未查房型與實售雙源；最大折扣僅線索、不當普遍優惠。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://hotetoku.com/columns/kansai-new-hotels-2026-2027)\n\n關門海峽建築祭\n活動／旅遊／中國地方下關、九州門司港\n12/12～1/24日程線索；原公布日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n未核個別建築開放、預約與外國旅客可用票種，不能把全會期當每日全開。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://www.visitkanmon.com/architecture/schedule)\n\n松山站前聖誕市集\n活動／四國愛媛松山\n12/12～13；原公布日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n官方海報索引15～20時；社群只找到含PR的鏡像，未核原貼與雙源完整規則。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://www.city.matsuyama.ehime.jp/shisei/machizukuri/matsuyamaeki/machidukuri/ekimachi-project.files/0812event.pdf)\n\n福岡平日おトク旅\n政策／住宿／九州福岡縣\n12/16實施線索；原公布日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n官方索引指福岡市、北九州市住宿排除；外國旅客資格與販售庫存未核，不能推全福岡折扣。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://www.crossroadfukuoka.jp/feature/weekday-special)\n\n霧島藝術之森木浦奈津子展\n活動／九州鹿兒島霧島\n12/12～2/14彙整線索；原公告日未核\n上列為候選線索日期，尚未完全確認\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未確認；生命週期未評估\n發布：先收藏觀察 \n票價、開館日與原公告待核；不因補地區數量而入選。\n分潤未評估：核心查核未完成，不推薦商品。\n[待查原始／索引來源](https://timeoffjapan.com/ja/japan/weekend)\n\n完整候選查核欄位（含來源、查詢與平台讀取限制）：\n\n{\n  \"candidates\": [\n    {\n      \"id\": \"suica-six-areas-20261211\",\n      \"title\": \"Suica六區將合併，但要等2027年3月13日才生效\",\n      \"category\": \"交通／政策\",\n      \"region\": \"關東、東北、新潟：JR東日本Suica區域\",\n      \"announcementDate\": \"2026/12/11官方；Impress Watch同日15:06 JST\",\n      \"eventDate\": \"2027/3/13始發起\",\n      \"freshness\": \"48小時內公告；官方未列時刻，不斷言精確24小時\",\n      \"stars\": {\n        \"viral\": 5,\n        \"save\": 5,\n        \"share\": 5\n      },\n      \"risk\": \"中\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"現在發\",\n      \"publishAt\": \"12/12 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\",\n      \"why\": \"台灣自由行旅客常把全國互通誤讀成可以跨區搭車；新規生效日和適用邊界很適合轉傳旅伴。\",\n      \"facts\": \"首都圈、仙台、新潟、青森、盛岡、秋田六區2027/3/13合一；7條線32站新增服務，包含越後湯澤、鶴岡、氣仙沼。另有同日開業的豐岡だるま站，不混入32站。現行官方仍要求在一個可用區域內完結，跨區須事先買票。這不是全日本所有IC區域合併，也不是所有JR站都能用；新幹線定期券擴大不等於一般遊客可直接刷餘額搭全部新幹線。沒有宣稱票價打折。\",\n      \"sources\": [\n        {\n          \"label\": \"JR東日本原公告\",\n          \"url\": \"https://www.jreast.co.jp/press/2026/20261211_ho01.pdf\"\n        },\n        {\n          \"label\": \"Impress Watch報導\",\n          \"url\": \"https://www.watch.impress.co.jp/docs/news/2164088.html\"\n        },\n        {\n          \"label\": \"現行Suica範圍與跨區限制\",\n          \"url\": \"https://www.jreast.co.jp/suica/area/\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"低\",\n        \"reason\": \"規則解說為主，並無因六區合併而必買的新票券；不硬接JR Pass或住宿。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"queries\": [\n        \"Suica 統合 2026 12月11 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com\",\n        \"Suica 統合 2026 12月11 site:ptt.cc OR site:dcard.tw OR site:threads.com OR site:x.com\",\n        \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n      ],\n      \"score\": 93,\n      \"scoreBreakdown\": {\n        \"即時性\": 19,\n        \"台灣旅客相關性\": 20,\n        \"社群討論潛力\": 15,\n        \"實用性\": 15,\n        \"稀缺性\": 9,\n        \"視覺吸引力\": 5,\n        \"標題吸引力\": 5,\n        \"延伸內容價值\": 5\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.youtube.com/watch?v=VEdSCv1azO4\",\n            \"label\": \"東京交通更新影片索引\",\n            \"reason\": \"7個月前影片，不是12/11公告的48小時內討論。\"\n          }\n        ],\n        \"queries\": [\n          \"Suica 統合 2026 12月11 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com\",\n          \"Suica 統合 2026 12月11 site:ptt.cc OR site:dcard.tw OR site:threads.com OR site:x.com\",\n          \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已以Suica及四平台搜尋。六區合併不需要另買專用券，沒有自然對應的已核商品，不推周遊券或住宿。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；已讀官方與交叉頁，來源性質與限制見facts。\"\n    },\n    {\n      \"id\": \"okayama-taipei-summer-20261211\",\n      \"title\": \"桃園—岡山明年夏季增至每週10往返，新增週六第二班\",\n      \"category\": \"交通／航空\",\n      \"region\": \"中國地方岡山機場、台灣桃園機場\",\n      \"announcementDate\": \"2026/12/11岡山縣公告；KSB同日16:11 JST\",\n      \"eventDate\": \"2027/3/28起夏季班表；本次未核個別班次開賣日\",\n      \"freshness\": \"48小時內；官方僅日期，媒體時間可核\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 5,\n        \"share\": 5\n      },\n      \"risk\": \"低\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/12 20:00 Asia/Taipei（編輯建議）\",\n      \"why\": \"直接影響台灣旅客的週末出發／返台選項；航班增加不等於特價，適合先談班表再談訂票。\",\n      \"facts\": \"岡山縣12/11宣布2027/3/28起由週9往返增至10往返，原每日1往返與週四、日加班，再增加週六。KSB報導營運者台灣虎航。官方PDF及媒體時刻交叉：每日桃園11:30→岡山15:05、岡山15:55→桃園17:40；木土日第二班桃園12:50→岡山16:30、岡山17:55→桃園20:00，皆當地時間。KSB正文現行曜日文字重複木曜日，故不照抄其現行逐日表；新班表以縣府PDF核對。機票售價、增班席位販售、庫存與行李包含尚未確認，不引用過期促銷。\",\n      \"sources\": [\n        {\n          \"label\": \"岡山縣官方公告\",\n          \"url\": \"https://www.pref.okayama.lg.jp/site/presssystem/1070058.html\"\n        },\n        {\n          \"label\": \"官方班表PDF\",\n          \"url\": \"https://www.pref.okayama.lg.jp/uploaded/life/1070058_10372436_misc.pdf\"\n        },\n        {\n          \"label\": \"KSB瀨戶內海放送原文\",\n          \"url\": \"https://news.ksb.co.jp/article/17125286\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"中\",\n        \"reason\": \"有明確機票與住宿需求，但新增班次實售／票價未核；先確認航班再銜接訂房，不能把一般查詢頁說成增班已可買。\",\n        \"products\": [\n          \"桃園—岡山機票查詢\",\n          \"岡山市住宿\"\n        ],\n        \"platforms\": [\n          \"Trip.com\",\n          \"Booking.com\"\n        ],\n        \"commentOpening\": \"如果打算用岡山進出，先確認實際飛行日與含行李總價，再比較住宿。下面的查詢頁不代表新增班次已開賣，也不含活動或交通套票。\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"queries\": [\n        \"岡山 台北 2026 12月11 site:threads.com OR site:facebook.com OR site:x.com OR site:ptt.cc\",\n        \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n      ],\n      \"score\": 91,\n      \"scoreBreakdown\": {\n        \"即時性\": 19,\n        \"台灣旅客相關性\": 20,\n        \"社群討論潛力\": 14,\n        \"實用性\": 15,\n        \"稀缺性\": 8,\n        \"視覺吸引力\": 5,\n        \"標題吸引力\": 5,\n        \"延伸內容價值\": 5\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.ptt.cc/bbs/Japan_Travel/M.1788508057.A.072.html\",\n            \"label\": \"PTT冬季航班表\",\n            \"reason\": \"3個月前文章且主題為冬季，不能套成夏季增班熱度。\"\n          }\n        ],\n        \"queries\": [\n          \"岡山 台北 2026 12月11 site:threads.com OR site:facebook.com OR site:x.com OR site:ptt.cc\",\n          \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。\",\n          \"pages\": [\n            {\n              \"title\": \"岡山航班查詢\",\n              \"url\": \"https://tw.trip.com/flights/to-okayama/airfares-okj/\",\n              \"kind\": \"交通查詢\",\n              \"reason\": \"可自行設定桃園出發與2027年實際日期，不引用頁面快取票價。\",\n              \"checks\": \"僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。\",\n              \"checkedAt\": \"2026-12-12T10:05:46+08:00\",\n              \"verified\": true\n            }\n          ]\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。\",\n          \"pages\": [\n            {\n              \"title\": \"岡山市住宿列表\",\n              \"url\": \"https://www.booking.com/city/jp/okayama.html\",\n              \"kind\": \"住宿列表\",\n              \"reason\": \"航班與行程確定後再比較住宿，不要求為增班消息立即訂房。\",\n              \"checks\": \"僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。\",\n              \"checkedAt\": \"2026-12-12T10:05:46+08:00\",\n              \"verified\": true\n            }\n          ]\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"搜尋未找到此次桃園—岡山新增航班的適用商品頁；不以無關日本行程替代。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"搜尋未找到此次桃園—岡山新增航班的適用商品頁；不以無關日本行程替代。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；已讀官方與交叉頁，來源性質與限制見facts。\"\n    },\n    {\n      \"id\": \"illumibanta-opening-20261212\",\n      \"title\": \"沖繩海邊點燈今晚開始：餐飲利用才免入場費，雙人野餐5,000日圓\",\n      \"category\": \"季節情報／美食／活動\",\n      \"region\": \"沖繩讀谷村儀間560，Banta Cafe\",\n      \"announcementDate\": \"2026/10/27 11:00 JST品牌原公告；官網活動頁無發布時刻\",\n      \"eventDate\": \"2026/12/12～2027/2/28；點燈日落～21:30 JST，夜間餐飲18:00起\",\n      \"freshness\": \"超過7天例外：今天正式開始；不將12/3部落格更新冒充新公告\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 5,\n        \"share\": 4\n      },\n      \"risk\": \"低\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"現在發\",\n      \"publishAt\": \"12/12 12:30 Asia/Taipei（編輯建議；赴沖繩者晚間出門前）\",\n      \"why\": \"今天開幕且有明確消費門檻與點餐截止，能直接幫讀者安排今晚；海邊夜景有視覺吸引力。\",\n      \"facts\": \"需利用Banta Cafe或Olu Grill才免另收入場費，非完全零消費。夜間營業18:00～21:30，食物最後點餐20:30、飲料21:00；日落點燈和餐飲開始不同。雙人夜間野餐5,000日圓，含兩款飯糰、湯、馬卡龍、2飲料與燈籠／地墊借用，限量、不可預約，不保證今日庫存。今日爵士19:00與20:00各約30分鐘，市集第一場12/19不是今天。荒天可能取消，尚未取得今晚現場運作觀測。品牌PR TIMES僅作原公布日期，不算第二次獨立採訪；交叉部落格為依官方整理，非現場採訪，其示意圖不能作現場照。\",\n      \"sources\": [\n        {\n          \"label\": \"官方活動、菜單與限制\",\n          \"url\": \"https://banta-cafe.com/illumibanta/\"\n        },\n        {\n          \"label\": \"品牌原公告日期\",\n          \"url\": \"https://prtimes.jp/main/html/rd/p/000002548.000033064.html\"\n        },\n        {\n          \"label\": \"美らトリップ獨立編輯攻略（依官方整理）\",\n          \"url\": \"https://chawanblog.net/illumi-banta-2026-2027-guide/\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"中\",\n        \"reason\": \"活動可直接餐飲利用、不需為入場訂飯店；冬季讀谷住宿能自然延伸，但今天赴現場者可能已訂好住宿。\",\n        \"products\": [\n          \"讀谷村住宿列表\"\n        ],\n        \"platforms\": [\n          \"Trip.com\",\n          \"Booking.com\"\n        ],\n        \"commentOpening\": \"如果原本就打算在讀谷住一晚，可比較這一帶的住宿與夜間回程安排。房費不包含Banta Cafe餐飲，點燈也不用以訂房換入場資格。\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"queries\": [\n        \"2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com\",\n        \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n      ],\n      \"score\": 90,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 18,\n        \"社群討論潛力\": 13,\n        \"實用性\": 14,\n        \"稀缺性\": 8,\n        \"視覺吸引力\": 10,\n        \"標題吸引力\": 4,\n        \"延伸內容價值\": 3\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com\",\n          \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。\",\n          \"pages\": [\n            {\n              \"title\": \"讀谷村住宿列表\",\n              \"url\": \"https://jp.trip.com/hotels/yomitan-hotels-list-50340/\",\n              \"kind\": \"住宿列表\",\n              \"reason\": \"供原本安排讀谷住宿者比較，非含餐飲套餐。\",\n              \"checks\": \"僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。\",\n              \"checkedAt\": \"2026-12-12T10:04:52+08:00\",\n              \"verified\": true\n            }\n          ]\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。\",\n          \"pages\": [\n            {\n              \"title\": \"讀谷村住宿列表\",\n              \"url\": \"https://www.booking.com/city/jp/yomitan.html\",\n              \"kind\": \"住宿列表\",\n              \"reason\": \"需輸入實際日期；不是Banta Cafe野餐預訂。\",\n              \"checks\": \"僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。\",\n              \"checkedAt\": \"2026-12-12T10:04:52+08:00\",\n              \"verified\": true\n            }\n          ]\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"搜尋僅找到讀谷其他餐廳，與Banta夜間野餐不符，沒有推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"讀谷目的地頁https://www.klook.com/ja/destination/c52041-yomitan/開啟失敗，不能僅憑索引列為已核。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；已讀官方與交叉頁，來源性質與限制見facts。\"\n    },\n    {\n      \"id\": \"nozomi-timetable-20261211\",\n      \"title\": \"明年3/13起Nozomi增5班定期列車：「每小時13班」有適用條件\",\n      \"category\": \"交通\",\n      \"region\": \"關東／中部／關西：東京—名古屋—京都—新大阪\",\n      \"announcementDate\": \"2026/12/11官方；鐵道com同日17:09 JST\",\n      \"eventDate\": \"2027/3/13改點；臨時列車依指定運轉日\",\n      \"freshness\": \"48小時內公告；官方沒有時刻，媒體為24小時內\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 5,\n        \"share\": 4\n      },\n      \"risk\": \"中\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/12 19:00 Asia/Taipei（編輯建議）\",\n      \"why\": \"旅客容易將運轉能力當成每天固定班表；定期5班與臨時增班拆開，才有助安排春季跨城。\",\n      \"facts\": \"JR東海2027/3/13改點將東京—新大阪既有臨時Nozomi下行2班、上行3班定期化。下行東京11:21與12:21；上行新大阪11:57、12:57、13:57，均日本時間。每小時可運轉13班的時段擴至上下合計18時段，包含臨時列車，並非每天每小時13班；沒有保證自由席空位。官網PDF和鐵道com交叉；不把更大改點包中的夜行、自由席調整另拆為已核題。\",\n      \"sources\": [\n        {\n          \"label\": \"JR東海原公告及時刻表\",\n          \"url\": \"https://jr-central.co.jp/news/release/_pdf/000046252.pdf\"\n        },\n        {\n          \"label\": \"鐵道com改點報導\",\n          \"url\": \"https://www.tetsudo.com/news/4330/\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"中\",\n        \"reason\": \"適合接東海道新幹線路線查詢，但新班表距今仍有3個月，平台是否開賣未核；不能把查詢頁當新增班次可購證據。\",\n        \"products\": [\n          \"東海道新幹線單程車票查詢\"\n        ],\n        \"platforms\": [\n          \"Trip.com\",\n          \"KKday\",\n          \"Klook\"\n        ],\n        \"commentOpening\": \"春季有東京、名古屋、京都或大阪跨城需求，可以用實際日期比較車次。下列是路線查詢，不代表新增班次已開賣；取票與退改依所選商品確認。\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"queries\": [\n        \"2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com\",\n        \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n      ],\n      \"score\": 87,\n      \"scoreBreakdown\": {\n        \"即時性\": 19,\n        \"台灣旅客相關性\": 20,\n        \"社群討論潛力\": 12,\n        \"實用性\": 14,\n        \"稀缺性\": 7,\n        \"視覺吸引力\": 5,\n        \"標題吸引力\": 5,\n        \"延伸內容價值\": 5\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"熱度未確認：沒有48小時內至少兩位作者且讚、留言皆可核的原始自然討論；不給假低分。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.youtube.com/watch?v=bg4n-CA-2fQ\",\n            \"label\": \"東海電視改點新聞影片\",\n            \"reason\": \"原頁開啟失敗；索引數字不採用，也未取得第二作者原始互動。\"\n          }\n        ],\n        \"queries\": [\n          \"2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com\",\n          \"2026 12月12 日本 旅遊 Suica site:ptt.cc OR site:dcard.tw OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。\",\n          \"pages\": [\n            {\n              \"title\": \"京都→新橫濱路線查詢\",\n              \"url\": \"https://jp.trip.com/trains/japan/route/kyoto-to-shin-yokohama/\",\n              \"kind\": \"交通查詢\",\n              \"reason\": \"東海道上行路線示例；僅適合這個方向，請改實際日期，不當新班次已售。\",\n              \"checks\": \"僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。\",\n              \"checkedAt\": \"2026-12-12T10:04:52+08:00\",\n              \"verified\": true\n            }\n          ]\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"沒有必須綁定的住宿城市或已核對的班次商品，不硬配飯店。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已讀https://www.kkday.com/ja/transportation/japan-rail/shinkansen，頁面同時出現QR直接乘車及QR換紙票說明，未確認此次路線適用票種，暫不列可帶入推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已讀並核對用途；只提供查詢／比較，不保證庫存或新增方案販售。\",\n          \"pages\": [\n            {\n              \"title\": \"東海道新幹線查詢\",\n              \"url\": \"https://www.klook.com/zh-TW/japan-rail/shinkansen/tokaido-shinkansen/\",\n              \"kind\": \"交通查詢\",\n              \"reason\": \"可設定出發站、目的地和日期，不引用未核優惠碼或快取平均票價。\",\n              \"checks\": \"僅核對地區與頁面用途，未確認出發／入住日庫存、總價、行李、退改或分潤資格。住宿不含活動餐飲；交通查詢不代表新增班次已開賣。\",\n              \"checkedAt\": \"2026-12-12T10:04:52+08:00\",\n              \"verified\": true\n            }\n          ]\n        }\n      ],\n      \"reason\": \"入選；已讀官方與交叉頁，來源性質與限制見facts。\"\n    },\n    {\n      \"id\": \"pending-20261212-0\",\n      \"title\": \"朝里川溫泉雪場開業\",\n      \"category\": \"季節情報\",\n      \"region\": \"北海道小樽\",\n      \"announcementDate\": \"12/12預定開業線索；原公告日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://snoway.jp/gelande/open/\"\n        }\n      ],\n      \"reason\": \"預定開業不能當已開放雪道；未核即時積雪、纜車與票價。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 朝里川温泉 函館七飯 パンどろぼう 七北田 松山 関門 site:threads.com OR site:instagram.com OR site:x.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-1\",\n      \"title\": \"函館七飯雪場開業\",\n      \"category\": \"季節情報\",\n      \"region\": \"北海道七飯\",\n      \"announcementDate\": \"12/12預定開業線索；原公告日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://snoway.jp/gelande/open/\"\n        }\n      ],\n      \"reason\": \"同一開業索引的另一雪場，尚無今日官方運轉雙源。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 朝里川温泉 函館七飯 パンどろぼう 七北田 松山 関門 site:threads.com OR site:instagram.com OR site:x.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-2\",\n      \"title\": \"七北田公園點燈\",\n      \"category\": \"季節情報\",\n      \"region\": \"東北仙台\",\n      \"announcementDate\": \"12/12～27官方觀光索引；原公告日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://www.sentabi.jp/?post_type=event\"\n        }\n      ],\n      \"reason\": \"已找到活動名稱與日期，未完整核點燈時間、入場條件與第二來源。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 日本 イルミーバンタ のぞみ 七北田 パンどろぼう site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-3\",\n      \"title\": \"パンどろぼう展橫濱場\",\n      \"category\": \"活動／IP\",\n      \"region\": \"關東橫濱赤磚倉庫\",\n      \"announcementDate\": \"12/12～1/11彙整線索；原公告日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://timeoffjapan.com/ja/japan/weekend\"\n        }\n      ],\n      \"reason\": \"僅日曆線索，未核票價、預約與售罄狀態，不推薦買票。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 朝里川温泉 函館七飯 パンどろぼう 七北田 松山 関門 site:threads.com OR site:instagram.com OR site:x.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-4\",\n      \"title\": \"Train Park白山早冬活動\",\n      \"category\": \"活動\",\n      \"region\": \"北陸石川\",\n      \"announcementDate\": \"11/16活動索引；12/12線索\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://railf.jp/event/2026/12/12/\"\n        }\n      ],\n      \"reason\": \"未核實際參加方式與票價；不將索引視為已交叉查證。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 JR 白山 霧島 名古屋パルコ ポケモン site:facebook.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-5\",\n      \"title\": \"名古屋PARCO南館閉館宣傳\",\n      \"category\": \"購物\",\n      \"region\": \"中部名古屋\",\n      \"announcementDate\": \"12/11宣傳公告；閉館本身5月已報導\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://prtimes.jp/main/html/rd/p/000004211.000003639.html\"\n        }\n      ],\n      \"reason\": \"閉館2027/2/28並非昨天才宣布；未核新宣傳內容，不用新稿日期包裝舊消息。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 JR 白山 霧島 名古屋パルコ ポケモン site:facebook.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-6\",\n      \"title\": \"RESI STAY UMELIA KYOTO開業\",\n      \"category\": \"住宿\",\n      \"region\": \"關西京都梅小路\",\n      \"announcementDate\": \"11/17原稿；12/11開業線索\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://hotetoku.com/columns/kansai-new-hotels-2026-2027\"\n        }\n      ],\n      \"reason\": \"找到品牌11/17PDF搜尋內容，尚未查房型與實售雙源；最大折扣僅線索、不當普遍優惠。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 JR 白山 霧島 名古屋パルコ ポケモン site:facebook.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-7\",\n      \"title\": \"關門海峽建築祭\",\n      \"category\": \"活動／旅遊\",\n      \"region\": \"中國地方下關、九州門司港\",\n      \"announcementDate\": \"12/12～1/24日程線索；原公布日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://www.visitkanmon.com/architecture/schedule\"\n        }\n      ],\n      \"reason\": \"未核個別建築開放、預約與外國旅客可用票種，不能把全會期當每日全開。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 朝里川温泉 函館七飯 パンどろぼう 七北田 松山 関門 site:threads.com OR site:instagram.com OR site:x.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-8\",\n      \"title\": \"松山站前聖誕市集\",\n      \"category\": \"活動\",\n      \"region\": \"四國愛媛松山\",\n      \"announcementDate\": \"12/12～13；原公布日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://www.city.matsuyama.ehime.jp/shisei/machizukuri/matsuyamaeki/machidukuri/ekimachi-project.files/0812event.pdf\"\n        }\n      ],\n      \"reason\": \"官方海報索引15～20時；社群只找到含PR的鏡像，未核原貼與雙源完整規則。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.pixnoy.com/post/6713464063156037135667/\",\n            \"label\": \"Instagram鏡像線索\",\n            \"reason\": \"第三方鏡像且正文標PR，排除熱度計分。\"\n          }\n        ],\n        \"queries\": [\n          \"2026 12月12 朝里川温泉 函館七飯 パンどろぼう 七北田 松山 関門 site:threads.com OR site:instagram.com OR site:x.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-9\",\n      \"title\": \"福岡平日おトク旅\",\n      \"category\": \"政策／住宿\",\n      \"region\": \"九州福岡縣\",\n      \"announcementDate\": \"12/16實施線索；原公布日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://www.crossroadfukuoka.jp/feature/weekday-special\"\n        }\n      ],\n      \"reason\": \"官方索引指福岡市、北九州市住宿排除；外國旅客資格與販售庫存未核，不能推全福岡折扣。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 JR 白山 霧島 名古屋パルコ ポケモン site:facebook.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261212-10\",\n      \"title\": \"霧島藝術之森木浦奈津子展\",\n      \"category\": \"活動\",\n      \"region\": \"九州鹿兒島霧島\",\n      \"announcementDate\": \"12/12～2/14彙整線索；原公告日未核\",\n      \"eventDate\": \"上列為候選線索日期，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始／索引來源\",\n          \"url\": \"https://timeoffjapan.com/ja/japan/weekend\"\n        }\n      ],\n      \"reason\": \"票價、開館日與原公告待核；不因補地區數量而入選。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未確認\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"核心查核未完成，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須核實際使用日期、包含內容、庫存、退改與自己的分潤資格；不保證最低價或佣金。\",\n        \"assessedOn\": \"2026-12-12\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"尚未完成新聞查核，沒有已核推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n        \"summary\": \"組合搜尋未取得可計分自然討論原文。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月12 JR 白山 霧島 名古屋パルコ ポケモン site:facebook.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw\"\n        ]\n      }\n    }\n  ],\n  \"choice\": {\n    \"id\": \"suica-six-areas-20261211\",\n    \"title\": \"Suica六區將合併，但要等2027年3月13日才生效\",\n    \"score\": 93,\n    \"reason\": \"編輯推薦標籤，不預先替使用者選題。跨區誤讀影響多條自由行路線，公布翌日適合及早說清生效日期。\",\n    \"versusSecond\": \"岡山增班直接相關但受眾集中單一航線；Suica適用關東、東北、新潟，轉傳與收藏情境更廣。\",\n    \"publishAt\": \"12/12 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\",\n    \"audience\": \"近期或明春安排關東、東北、新潟自由行的台灣旅客\",\n    \"angle\": \"先講2027/3/13才生效，再解釋六區合併的邊界\",\n    \"lifecycle\": \"1個月以上\"\n  },\n  \"socialResearch\": {\n    \"checkedAt\": \"2026-12-12T10:06:17+08:00\",\n    \"windowHours\": 48,\n    \"methodVersion\": \"public-sample-v1\",\n    \"searchedTopicCount\": 15,\n    \"qualifiedTopicCount\": 0,\n    \"limitation\": \"8平台組合搜尋，未取得可核對48小時內兩位不同作者的讚與留言原始數。Facebook與TikTok出現robots限制；YouTube原頁部分開啟失敗。舊片、冬季PTT、PR鏡像與官方宣傳不計分。checkedAt是研究截止，不假稱已觀測原貼互動。\",\n    \"platformAccess\": {\n      \"Threads\": \"未取得合格原貼\",\n      \"Facebook\": \"robots讀取限制\",\n      \"Instagram\": \"未取得合格原貼；松山市集僅PR鏡像\",\n      \"Dcard\": \"未取得本期合格原貼\",\n      \"PTT\": \"僅找到舊冬季班表\",\n      \"X\": \"未取得可核互動原貼\",\n      \"YouTube\": \"舊片及原頁讀取失敗\",\n      \"TikTok\": \"robots讀取限制\"\n    }\n  },\n  \"followups\": [\n    {\n      \"title\": \"北海道兩雪場實際營業\",\n      \"next\": \"未確認：未來24～72小時查朝里川與函館七飯官方雪道／纜車；預定日不能當已開放。\",\n      \"sources\": [\n        {\n          \"label\": \"開業線索\",\n          \"url\": \"https://snoway.jp/gelande/open/\"\n        }\n      ]\n    },\n    {\n      \"title\": \"關門海峽建築祭預約\",\n      \"next\": \"未確認：補各建築開放時段、名額及海外旅客操作，不保證明天有票。\",\n      \"sources\": [\n        {\n          \"label\": \"主辦日程\",\n          \"url\": \"https://www.visitkanmon.com/architecture/schedule\"\n        }\n      ]\n    },\n    {\n      \"title\": \"福岡12/16平日旅宿優惠\",\n      \"next\": \"未確認：核排除城市、外國旅客資格與實際販售開始；不把最大折扣當人人適用。\",\n      \"sources\": [\n        {\n          \"label\": \"官方觀光專頁\",\n          \"url\": \"https://www.crossroadfukuoka.jp/feature/weekday-special\"\n        }\n      ]\n    },\n    {\n      \"title\": \"岡山週六加班實際販售\",\n      \"next\": \"未確認：核2027/3/28之後實際星期六日期的航班與含行李總價；不使用舊促銷。\",\n      \"sources\": [\n        {\n          \"label\": \"岡山縣公告\",\n          \"url\": \"https://www.pref.okayama.lg.jp/site/presssystem/1070058.html\"\n        }\n      ]\n    }\n  ]\n}\n【逐題串文、切角、配圖與延伸】\n[\n  {\n    \"id\": \"suica-six-areas-20261211\",\n    \"title\": \"Suica六區將合併，但要等2027年3月13日才生效\",\n    \"threads\": [\n      \"Suica要能跨越JR東日本原本的六個區域了，但日期是2027年3月13日，不是現在。\\n\\nJR東日本12/11公告：首都圈、仙台、新潟、青森、盛岡、秋田六區將合併。近期去日本的人先別照新規刷卡跨區；春天以後出發，才把這項變更納入交通安排。\",\n      \"這次還有32個車站新增Suica服務，包含越後湯澤、鶴岡、氣仙沼等站。對安排新潟或東北行程的人，比「西瓜卡升級」這句話更實用的是：你的出發站和到達站，是否都在可用範圍。\\n\\n六區合併不等於全日本IC區域合併，也不代表JR東日本所有車站都同步開放。請依官方站名表逐站核對。\",\n      \"如果你在2027年3月13日前搭車，仍按目前規則處理：Suica作為在來線乘車券，要在同一可用區域內完成旅程；跨不同區域，先買適用車票。\\n\\n公告也談到新幹線「定期券」，那是另一套使用條件，不能推論成觀光客拿普通Suica就能直接刷所有新幹線。\\n\\n行前先核對日期與兩端車站，再決定購票方式。官方公告及新增站名表：https://www.jreast.co.jp/press/2026/20261211_ho01.pdf\"\n    ],\n    \"angles\": [\n      {\n        \"name\": \"生效日期\",\n        \"opening\": \"Suica六區合併是真的，但今年冬天去日本還不能照新規跨區。\"\n      },\n      {\n        \"name\": \"跨區避錯\",\n        \"opening\": \"全國互通和跨區乘車是兩回事，Suica這次改的是JR東日本六區。\"\n      },\n      {\n        \"name\": \"新潟行程\",\n        \"opening\": \"越後湯澤也列入新增Suica站，開始日是2027年3月13日。\"\n      },\n      {\n        \"name\": \"東北自由行\",\n        \"opening\": \"東北行程先看兩端車站，六區合併仍不等於所有站都可刷。\"\n      },\n      {\n        \"name\": \"新幹線誤讀\",\n        \"opening\": \"公告寫到新幹線定期券，不代表普通Suica能直接刷全部新幹線。\"\n      }\n    ],\n    \"images\": [\n      {\n        \"description\": \"可查找官方公告圖表／主視覺；商用及轉貼授權未確認。建議自行重畫日期／條件資訊圖，不將官宣或示意圖當成今日現場。\",\n        \"url\": \"https://www.jreast.co.jp/press/2026/20261211_ho01.pdf\"\n      }\n    ],\n    \"extensions\": [\n      \"延伸跨區搭車與生效日期解說，不硬接分潤。\"\n    ]\n  },\n  {\n    \"id\": \"okayama-taipei-summer-20261211\",\n    \"title\": \"桃園—岡山明年夏季增至每週10往返，新增週六第二班\",\n    \"threads\": [\n      \"明年春天想飛岡山，週六會多一個航班選項。\\n\\n岡山縣12/11宣布，桃園—岡山從2027年3月28日起，由每週9往返增為10往返。台灣虎航原本每天一班，週四、週日有第二班；夏季班表再加入週六第二班。這次是既有航線增班，不是新航點。\",\n      \"先把夏季班表存成行程筆記，以下都是各地當地時間，日本比台灣快1小時：\\n\\n每日班次：\\n• 桃園11:30 → 岡山15:05\\n• 岡山15:55 → 桃園17:40\\n\\n週四、六、日第二班：\\n• 桃園12:50 → 岡山16:30\\n• 岡山17:55 → 桃園20:00\\n\\n想週六出發或回台的人，可以比較兩組時間。冬季班表不同，別直接套用。\",\n      \"增班消息不等於優惠機票公告。本次尚未確認新增班次的開賣、空位及含行李總價，也不能把先前的促銷價當成現在售價。\\n\\n下一步先用實際日期查航班，再核對機場代碼TPE／OKJ、行李與退改條件，確認後才接住宿。若已有訂位，仍以航空公司通知和訂位紀錄為準。\\n\\n岡山縣公告與班表下載：https://www.pref.okayama.lg.jp/site/presssystem/1070058.html\"\n    ],\n    \"angles\": [\n      {\n        \"name\": \"週末規劃\",\n        \"opening\": \"明年3/28起飛岡山，週六多一班可以比較。\"\n      },\n      {\n        \"name\": \"班表收藏\",\n        \"opening\": \"桃園—岡山夏季班表增加週六第二班，時間要看各地當地時間。\"\n      },\n      {\n        \"name\": \"增班非促銷\",\n        \"opening\": \"岡山航班增加了，但這不是一則已確認特價的消息。\"\n      },\n      {\n        \"name\": \"回程選擇\",\n        \"opening\": \"週六從岡山回台灣，明年夏季多一個傍晚選項。\"\n      },\n      {\n        \"name\": \"冬夏別混用\",\n        \"opening\": \"現在的岡山冬季班表，不能直接拿來排明年3月底以後的行程。\"\n      }\n    ],\n    \"images\": [\n      {\n        \"description\": \"可查找官方公告圖表／主視覺；商用及轉貼授權未確認。建議自行重畫日期／條件資訊圖，不將官宣或示意圖當成今日現場。\",\n        \"url\": \"https://www.pref.okayama.lg.jp/site/presssystem/1070058.html\"\n      }\n    ],\n    \"extensions\": [\n      \"可延伸商業內容：依實際旅行日期補交通、住宿比較；不聲稱已確認票房、庫存、最低價或佣金。\"\n    ]\n  },\n  {\n    \"id\": \"illumibanta-opening-20261212\",\n    \"title\": \"沖繩海邊點燈今晚開始：餐飲利用才免入場費，雙人野餐5,000日圓\",\n    \"threads\": [\n      \"沖繩讀谷的海邊點燈，今晚12/12開始，一路到2027年2月28日。\\n\\n「イルミーバンタ」不另收入場費，但要利用Banta Cafe或Olu Grill，不能解讀成完全不用消費。想把沖繩的晚上留給海景，可以先看這個餐飲加散步的安排。\",\n      \"兩個人想在海邊吃點東西，夜間野餐套餐是5,000日圓／2人份，不是單人價。\\n\\n內容有兩款飯糰、蛤蜊濃湯、馬卡龍、兩杯飲料，並借用燈籠與地墊。套餐數量有限、不接受預約，要當天現場點；目前沒有確認今晚剩餘數量，不保證抵達就買得到。\\n\\n也別把套餐價格當成每個人都必須買的入場票。\",\n      \"時間請分開記，日本時間：\\n• 點燈：日落至21:30\\n• 夜間餐飲：18:00起\\n• 食物最後點餐：20:30\\n• 飲料最後點餐：21:00\\n\\n今天另有19:00、20:00的爵士演出，各約30分鐘；手作市集則從12/19才有，別以為今晚也開。地點在讀谷村儀間560。出門前再看官方天候通知，荒天可能取消。\\n\\n活動、菜單與日程：https://banta-cafe.com/illumibanta/\"\n    ],\n    \"angles\": [\n      {\n        \"name\": \"今晚行程\",\n        \"opening\": \"沖繩今晚開始海邊點燈，免入場費的條件要先看。\"\n      },\n      {\n        \"name\": \"雙人野餐\",\n        \"opening\": \"5,000日圓是兩人份夜間野餐，還能借燈籠和地墊。\"\n      },\n      {\n        \"name\": \"點餐避錯\",\n        \"opening\": \"21:30熄燈，不代表食物能點到21:30。\"\n      },\n      {\n        \"name\": \"活動日曆\",\n        \"opening\": \"今晚有爵士，市集要等12/19，別把兩張日程混在一起。\"\n      },\n      {\n        \"name\": \"冬季沖繩\",\n        \"opening\": \"冬天的沖繩夜晚，也能安排一場海邊餐飲與點燈散步。\"\n      }\n    ],\n    \"images\": [\n      {\n        \"description\": \"可查找官方公告圖表／主視覺；商用及轉貼授權未確認。建議自行重畫日期／條件資訊圖，不將官宣或示意圖當成今日現場。\",\n        \"url\": \"https://banta-cafe.com/illumibanta/\"\n      }\n    ],\n    \"extensions\": [\n      \"可延伸商業內容：依實際旅行日期補交通、住宿比較；不聲稱已確認票房、庫存、最低價或佣金。\"\n    ]\n  },\n  {\n    \"id\": \"nozomi-timetable-20261211\",\n    \"title\": \"明年3/13起Nozomi增5班定期列車：「每小時13班」有適用條件\",\n    \"threads\": [\n      \"看到「Nozomi每小時13班」，先別把它當成每天都能照搭的班表。\\n\\nJR東海12/11公布2027年3月13日改點：東京—新大阪有5班既有臨時列車改成定期列車；另外擴大能安排每小時13班Nozomi的時段。這兩件事要分開看，而且都不是今年冬天立即生效。\",\n      \"新增定期列車分成東京出發2班、新大阪出發3班。日本時間如下：\\n\\n• 東京出發：11:21、12:21\\n• 新大阪出發：11:57、12:57、13:57\\n\\n如果春季打算午前後換城市，這些班次值得放進備選。所謂13班運轉時段，則包含需求較高日期才安排的臨時列車；實際旅行日仍要查當日班表。\",\n      \"班次增加不等於一定有座位，也不等於票價打折。本次沒有核到這些新班次在各平台的實售狀況，不會推薦你現在直接買某一班。\\n\\n排好日期與方向後，再查列車、座位種類、取票方式和退改條件。若旅程在3/13之前，仍照目前時刻安排，不套用春季公告。\\n\\nJR東海完整改點資料：https://jr-central.co.jp/news/release/_pdf/000046252.pdf\"\n    ],\n    \"angles\": [\n      {\n        \"name\": \"13班誤讀\",\n        \"opening\": \"Nozomi每小時13班，是可運轉的時段與能力，不是每天固定13班。\"\n      },\n      {\n        \"name\": \"午間跨城\",\n        \"opening\": \"明年3/13起，東京—新大阪有5班臨時Nozomi改成定期。\"\n      },\n      {\n        \"name\": \"日期\",\n        \"opening\": \"今年冬天的日本行，別直接套用剛公布的春季新幹線班表。\"\n      },\n      {\n        \"name\": \"車次收藏\",\n        \"opening\": \"東京11:21、12:21，是此次新增定期Nozomi的兩個出發時刻。\"\n      },\n      {\n        \"name\": \"座位提醒\",\n        \"opening\": \"增班不等於保證有位，春季行程仍要查實際乘車日。\"\n      }\n    ],\n    \"images\": [\n      {\n        \"description\": \"可查找官方公告圖表／主視覺；商用及轉貼授權未確認。建議自行重畫日期／條件資訊圖，不將官宣或示意圖當成今日現場。\",\n        \"url\": \"https://jr-central.co.jp/news/release/_pdf/000046252.pdf\"\n      }\n    ],\n    \"extensions\": [\n      \"可延伸商業內容：依實際旅行日期補交通、住宿比較；不聲稱已確認票房、庫存、最低價或佣金。\"\n    ]\n  }\n]"
+}
