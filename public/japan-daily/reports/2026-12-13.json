@@ -1,0 +1,1705 @@
+{
+  "date": "2026-12-13",
+  "cutoff": "2026-12-13 10:01:49 Asia/Taipei（日本11:01:49 Asia/Tokyo）；商品頁另查至10:02:18台灣時間，不改寫新聞截止",
+  "scopeNote": "本期15個不同事件的候選線索，3題達到發布門檻、備妥10串主文；12題未入選，不湊TOP10。其餘候選的八項與星等保留未評估，這是查核限制，不是完整15題皆已評分。排名按3題的內容總分，全部社群熱度未確認，無法建立本期熱榜。地域搜尋涵蓋北海道至沖繩，包括東北、關東、北陸、中部、關西、中國地方與四國；不表示每區皆有合格新題。比較12/12報告後排除Suica、岡山增班、Banta與Nozomi無新進展重複題。",
+  "trends": [
+    "已查證：12/13富士山馬拉松影響河口湖、西湖巴士，停駛與迂迴必須逐班區分。",
+    "已查證：飯店接駁也有調整，不能把周遊巴士公告當成每家飯店班表。",
+    "已查證：福岡12/16開始的平日補助，外國旅客可用，福岡市、北九州市住宿排除。",
+    "已查證：補助限指定日期與登錄管道，並非所有訂房平台可事後申請。",
+    "已查證的預測：雙子座流星雨極大約12/14 23時JST；天文條件不代表當地一定晴天。",
+    "編輯觀察：當日交通避錯的立即效益高於新開幕彙整，適合先發。",
+    "查核限制：未取得2位作者的近期原始社群互動，不能稱作Threads熱門排行。"
+  ],
+  "top10": [
+    {
+      "id": "fuji-marathon-bus-20261213",
+      "title": "今天河口湖周遊巴士部分停駛、改道：別照平日班表等車",
+      "category": "交通",
+      "region": "中部山梨：河口湖、西湖",
+      "announcementDate": "巴士PDF未標原公布日；富士View Hotel相關提醒2026/10/23；共同PR稿2026/12/4（非獨立採訪）",
+      "eventDate": "2026/12/13交通管制8:15～15:15 JST，分區與各班次不同",
+      "freshness": "今天實施；舊公告例外：當日交通管制直接影響自由行，非今天新宣布",
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "lifecycle": "1天",
+      "publishDecision": "現在發",
+      "publishAt": "12/13 10:15 Asia/Taipei（編輯建議；越早越有用）",
+      "why": "正在河口湖的旅客能立即調整移動；把停駛與改道分開，比泛泛提醒人潮更可操作。",
+      "facts": "富士急原始PDF第2頁核對12/13日文班次：河口湖周遊／芦川線，河口湖站9:00～11:15發停駛、11:30～15:00發改道；西湖周遊河口湖站9:10～13:40發停駛、14:10發改道。公告並非全日全線停駛；不保證實際準點或解除時間。賽會規制頁確認分區道路封閉、行人可通行但須依指揮。富士View Hotel有獨立接駁班次變更提醒；Glos Travel為編輯整理，非現場查核。",
+      "sources": [
+        {
+          "label": "富士急巴士原始班次表",
+          "url": "https://www.fujikyubus.co.jp/pdf/fuji_marathon_20261212-13.pdf"
+        },
+        {
+          "label": "賽會官方交通管制",
+          "url": "https://mtfujimarathon.com/traffic-regulation/"
+        },
+        {
+          "label": "富士View Hotel獨立旅客通知",
+          "url": "https://www.fujiview.jp/news/fujisanmarason.html"
+        },
+        {
+          "label": "Glos Travel交通交叉整理",
+          "url": "https://glostravel.com/ja/article/mt-fuji-marathon"
+        },
+        {
+          "label": "12/4原PR公告，勿當獨立新聞",
+          "url": "https://www.kyodo.co.jp/pr/2026-12-04_4054223/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "當日避開停駛的提醒，讀者多已安排交通與住宿；臨時推票不會解決管制，不搭售。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "queries": [
+        "富士山マラソン 2026 12月13日 site:threads.com OR site:x.com OR site:instagram.com OR site:ptt.cc OR site:dcard.tw"
+      ],
+      "score": 90,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 13,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 4
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者、讚與留言均可核對的原貼。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "富士山マラソン 2026 12月13日 site:threads.com OR site:x.com OR site:instagram.com OR site:ptt.cc OR site:dcard.tw"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "今天在河口湖，先別照平日班表等周遊巴士。\n\n12/13（日）富士山馬拉松有交通管制：河口湖、西湖部分周遊班次停駛，另一些改道。富士急公告列出的管制時段為日本時間8:15～15:15，但各路段、班次受影響的時間不同，不是整天所有巴士都停開。",
+          "從河口湖站出發，先核對這兩組（全部日本時間）：\n\n• 河口湖周遊／芦川線：9:00～11:15發停駛；11:30～15:00發改道。\n• 西湖周遊：9:10～13:40發停駛；14:10發改道。\n\n「有發車」仍不代表會停你要的站。改道班次有不停靠站，回程從自然生活館等地出發也有另外的受影響時間，請照官方表逐站核對。",
+          "今天先把「出發站、發車時間、下車站」一起給站務人員確認，再安排下一站。住宿接駁也可能調整，直接向自己的飯店確認；不要把其他飯店的接駁時刻套用到自己的訂房。\n\n步行穿越賽道請依現場人員指揮；公告時間不是實際準點或解除保證。這則提醒只適用12/13。\n\n官方巴士表（第2頁是12/13）：https://www.fujikyubus.co.jp/pdf/fuji_marathon_20261212-13.pdf"
+        ],
+        "angles": [
+          {
+            "name": "立即避雷",
+            "opening": "今天河口湖部分周遊巴士停駛，先核對你要搭的那一班。"
+          },
+          {
+            "name": "時段比較",
+            "opening": "河口湖站11:30後部分班次改道，有車不代表會停原本的站。"
+          },
+          {
+            "name": "西湖行程",
+            "opening": "今天要去西湖，河口湖站9:10～13:40發的周遊班次停駛。"
+          },
+          {
+            "name": "回程提醒",
+            "opening": "只查去程還不夠，自然生活館回程也有受影響班次。"
+          },
+          {
+            "name": "飯店接駁",
+            "opening": "今天河口湖飯店接駁也可能改時刻，出門前先問自己的飯店。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方時刻／條件／觀測示意可作查找素材；並未確認轉貼或商用授權。可自行繪製重點圖表並標來源，不假稱現場照片。",
+            "url": "https://www.fujikyubus.co.jp/pdf/fuji_marathon_20261212-13.pdf"
+          }
+        ],
+        "extensions": [
+          "延伸實用日期與行前核對清單；本期不硬接商業商品。"
+        ]
+      }
+    },
+    {
+      "id": "fukuoka-weekday-20261216",
+      "title": "福岡12/16起住宿補助，外國旅客可用，但福岡市、北九州市不適用",
+      "category": "政策／住宿",
+      "region": "九州福岡縣：排除福岡市、北九州市",
+      "announcementDate": "2026/11/13 11:00 JST；FAQ未標更新時刻",
+      "eventDate": "2026/12/16～25及2027/1/4～2/26指定住宿日；11/13起預訂，各業者開始日不同",
+      "freshness": "超過7天例外：3天後開始；今天補齊外國旅客資格與操作查核，非新公告",
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/13 19:30 Asia/Taipei（編輯建議）",
+      "why": "直接回答台灣旅客能否使用及容易踩錯的城市、星期、付款方式；需要近期預訂者可依官方名單詢問。",
+      "facts": "縣府、觀光局活動頁及FAQ確認：20%折扣，每人每晚上限3,000日圓；外國旅客適用，代表人在申請書填居住國名。福岡市、北九州市排除。土曜、12/26～1/3及1/10住宿排除；其餘依官方日曆，不能把所有週日都排除。11/13以前預約不適用。直接訂房限登錄旅宿，預約時告知使用補助並選現地付款；或用登錄旅行社／指定OTA商品，三種管道不可重複使用。預算可能提前用罄，並非任何平台一般訂房都能事後申請。第三方九州おトクナビ為依官方FAQ編輯的交叉整理，不稱獨立採訪；資格以FAQ23為準。",
+      "sources": [
+        {
+          "label": "福岡縣原始公告",
+          "url": "https://www.pref.fukuoka.lg.jp/press-release/heijitsuotokutabi1216.html"
+        },
+        {
+          "label": "官方活動與對象日曆",
+          "url": "https://www.crossroadfukuoka.jp/feature/weekday-special"
+        },
+        {
+          "label": "官方利用者FAQ，外國人見第23題",
+          "url": "https://www.crossroadfukuoka.jp/downloads/media/61534.pdf"
+        },
+        {
+          "label": "九州おトクナビ交叉整理",
+          "url": "https://kyushutabiotoku.com/ふくおか平日おトク旅-2026/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "有訂房需求，但補助限指定管道／方案；一般分潤訂房未必適用，須先比補助後總價。",
+        "products": [
+          "福岡縣排除兩市以外的住宿比較"
+        ],
+        "platforms": [
+          "Booking.com",
+          "Trip.com"
+        ],
+        "commentOpening": "若原本就打算住朝倉等地，可先比較住宿，再問旅宿官方補助方案是否還有名額。一般平台訂房不代表能用補助，請比較同日期、同房型的最後總價。",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "queries": [
+        "パンどろぼう展 福岡 おトク旅 2026 12月 site:x.com OR site:tiktok.com OR site:youtube.com"
+      ],
+      "score": 88,
+      "scoreBreakdown": {
+        "即時性": 17,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 13,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者、讚與留言均可核對的原貼。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=2b9yJMpj6KM",
+            "label": "同名福岡補助影片",
+            "reason": "6個月前索引，超出48小時且不能對應本次冬季規則。"
+          }
+        ],
+        "queries": [
+          "パンどろぼう展 福岡 おトク旅 2026 12月 site:x.com OR site:tiktok.com OR site:youtube.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "2026-12-13T10:02:18+08:00讀取 https://jp.trip.com/sale/w/3dcskhfy90ul2ffm/kyushu-fukkou.html ：這是另一個九州復興活動，頁面標額度用罄，且福岡住宿至12/15；不能套成12/16平日補助。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "僅供朝倉住宿比較，不代表補助管道或指定方案。頁面有舊快取日曆，未引用價格／庫存。",
+          "pages": [
+            {
+              "title": "朝倉住宿列表（不代表補助適用）",
+              "url": "https://www.booking.com/city/jp/asakura.zh-tw.html",
+              "kind": "住宿列表",
+              "reason": "原本計畫住朝倉者可比房型，再與旅宿官方補助價比較。",
+              "checks": "未確認任何房型享補助、日期庫存、最後含稅價或分潤資格；不得稱為補助商品。",
+              "checkedAt": "2026-12-13T10:02:18+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "kkday",
+          "note": "2026-12-13T10:02:18+08:00已讀 https://www.kkday.com/ja/destination/jp-fukuoka-city ，為福岡市與日遊等列表，非本次指定住宿補助，無推薦、不產生cid連結。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "2026-12-13T10:02:18+08:00已讀 https://www.klook.com/ja/destination/c5209-fukuoka/ ，未找到本次補助住宿商品；日遊不適用，不硬配。",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "12/16起去福岡，外國旅客也能用這個住宿補助；但住博多、天神所在的福岡市，不能套用。\n\n「ふくおか平日おトク旅」提供住宿／含住宿旅行代金20%折扣，每人每晚上限3,000日圓。福岡市、北九州市住宿都排除，還要是登錄業者的指定方案，不是隨便訂一間就有。",
+          "先看「入住日」，不是只看出發日：\n\n• 2026/12/16～12/25\n• 2027/1/4～2/26\n• 土曜日及1/10不適用，12/26～1/3也排除。\n\n活動的「平日」請照官方日曆判斷，不要自行理解成所有週日都不能用。預訂須在11/13起且符合業者販售條件，舊預訂不會自動補貼；預算用完也可能提前結束。",
+          "最容易操作的方式，是先從官方名單找登錄旅宿，再打電話或用旅宿官網直接預約。預約時明確告知要用這個活動，並選「現地付款」。\n\n另外也有登錄旅行社與指定訂房網站商品，三種管道不能疊用。官方FAQ第23題確認外國旅客適用，由代表人在申請書填居住國名；出發前仍要向承辦旅宿確認方案、名額與手續。",
+          "如果你看到其他網站的「九州復興優惠」，先核對活動名稱與住宿日期，那不一定是這次12/16開始的平日補助。也別為了折扣先取消原訂房，取消費與新方案總價要一起算。\n\n本次沒有確認各旅宿剩餘額度，不保證現在訂得到；一般平台房價也不等於已含補助。先選好真正想住的地點，再比同條件價格。\n\n官方活動、日曆與申請資訊：https://www.crossroadfukuoka.jp/feature/weekday-special"
+        ],
+        "angles": [
+          {
+            "name": "台灣旅客資格",
+            "opening": "外國旅客可用福岡平日住宿補助，但有兩個城市被排除。"
+          },
+          {
+            "name": "城市避錯",
+            "opening": "住博多或天神，不適用這次福岡縣12/16開始的住宿補助。"
+          },
+          {
+            "name": "金額",
+            "opening": "20%折扣、每人每晚上限3,000日圓，先看指定日期與方案。"
+          },
+          {
+            "name": "預訂步驟",
+            "opening": "想用福岡補助直接訂旅宿，記得先告知活動、選現地付款。"
+          },
+          {
+            "name": "週日條件",
+            "opening": "活動叫「平日」，卻不能直接把每個週日都排除，請照官方日曆。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方時刻／條件／觀測示意可作查找素材；並未確認轉貼或商用授權。可自行繪製重點圖表並標來源，不假稱現場照片。",
+            "url": "https://www.pref.fukuoka.lg.jp/press-release/heijitsuotokutabi1216.html"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：朝倉、原鶴等地住宿比較，但平台一般訂房不代表補助適用；先核同房型總價、指定管道和額度。"
+        ]
+      }
+    },
+    {
+      "id": "geminids-japan-20261214",
+      "title": "雙子座流星雨明晚極大：日本12/14深夜至15日凌晨是重點",
+      "category": "季節情報",
+      "region": "日本各地；東京時段為官方示例，天候因地而異",
+      "announcementDate": "國立天文台詳細資料2026/12/3；月度頁初刊日未標、仙台頁未標精確公布日",
+      "eventDate": "預測極大2026/12/14 23:00左右JST；13日晚至14日清晨也是建議觀察窗口",
+      "freshness": "超過7天例外：極大預測明晚到來，適合今天排夜間行程；不是今天新預測",
+      "stars": {
+        "viral": 4,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "中",
+      "lifecycle": "3天",
+      "publishDecision": "晚上發",
+      "publishAt": "12/13 18:30 Asia/Taipei（編輯建議）",
+      "why": "提前一天釐清日期、時區與觀測條件，適合分享給正在日本的旅伴；不把天文條件當晴天天氣預報。",
+      "facts": "NAOJ12/3資料預測12/14 23時JST極大，東京示例15日0～3時、暗空可望每小時約60顆；皆為預測非保證。仙台市天文台也推薦13日晚～14日清晨、14日晚～15日清晨，核對日期與觀看方法。無月光不等於無雲，各地天氣、觀測地開放與交通未核，不能推薦某地一定看見。無需為肉眼看流星購專用門票；私人場地或活動另依規定。",
+      "sources": [
+        {
+          "label": "國立天文台月度說明",
+          "url": "https://www.nao.ac.jp/astro/sky/2026/12-topics02.html"
+        },
+        {
+          "label": "12/3原始詳細資料",
+          "url": "https://www.nao.ac.jp/contents/astro/sky/2026/12/2026geminids-factsheet.pdf"
+        },
+        {
+          "label": "仙台市天文台觀察建議",
+          "url": "https://www.sendai-astro.jp/observation/blog/2026/12/20261214.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "明晚即到，讀者多已在日本；天候未核，不以流星保證推臨時住宿或觀星團。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "queries": [
+        "ふたご座 2026 12月13 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc"
+      ],
+      "score": 88,
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 17,
+        "社群討論潛力": 13,
+        "實用性": 13,
+        "稀缺性": 9,
+        "視覺吸引力": 10,
+        "標題吸引力": 4,
+        "延伸內容價值": 4
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者、讚與留言均可核對的原貼。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=loCydrUKFbE",
+            "label": "12/12星之村天文台直播索引",
+            "reason": "原頁讀取失敗；沒有原始讚與留言可核對，不採搜尋指標。"
+          }
+        ],
+        "queries": [
+          "ふたご座 2026 12月13 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀 https://jp.trip.com/events/1863877-miyakojima-collection/ ，屬活動彙整非已核觀星商品，日期／營運未交叉確認，不能保證可見流星。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "正在日本，想看雙子座流星雨，日期先記成「12/14深夜到12/15凌晨」。\n\n國立天文台預測，今年極大在日本時間12/14約23:00，換成台灣時間是同日22:00。今晚12/13也有觀察機會，但不是預測極大的那一晚；別把兩晚的時間混在一起。",
+          "官方以東京為例，較多流星可期待在12/15的0:00～3:00；暗空條件下，預測每小時約60顆。這是理想地點與時段的估計，不是站在市中心一定能看到的數量。\n\n仙台市天文台也把13日晚至14日清晨、14日晚至15日清晨列為推薦窗口。找視野開闊、街燈較少且允許停留的位置，放眼整片天空，不必只盯著一個方向。",
+          "今年月光干擾較小，但「天文條件好」不代表「日本各地都晴天」。本次沒有核到各觀測地當晚雲量或開放情況，出門前請再查所在地天氣、場地規定與回程交通，準備防寒衣物。\n\n不需要為了肉眼看流星先買專用票；若參加有管理的夜間活動，則另外確認收費與取消辦法。已在日本的人，可以先把這個時段留在行程備選。\n\n國立天文台：https://www.nao.ac.jp/astro/sky/2026/12-topics02.html"
+        ],
+        "angles": [
+          {
+            "name": "日期釐清",
+            "opening": "日本看雙子座流星雨，重點是12/14深夜到15日凌晨。"
+          },
+          {
+            "name": "時間換算",
+            "opening": "預測極大在日本12/14約23時，換成台灣是同日22時。"
+          },
+          {
+            "name": "數字條件",
+            "opening": "每小時約60顆是暗空條件下的預測，不是市區保證值。"
+          },
+          {
+            "name": "今晚安排",
+            "opening": "今晚12/13也有觀察機會，但預測極大還在明晚。"
+          },
+          {
+            "name": "天候提醒",
+            "opening": "月光少不等於一定晴朗，觀星前還要查所在地的雲況。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方時刻／條件／觀測示意可作查找素材；並未確認轉貼或商用授權。可自行繪製重點圖表並標來源，不假稱現場照片。",
+            "url": "https://www.nao.ac.jp/astro/sky/2026/12-topics02.html"
+          }
+        ],
+        "extensions": [
+          "延伸實用日期與行前核對清單；本期不硬接商業商品。"
+        ]
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "fuji-marathon-bus-20261213",
+      "title": "今天河口湖周遊巴士部分停駛、改道：別照平日班表等車",
+      "category": "交通",
+      "region": "中部山梨：河口湖、西湖",
+      "announcementDate": "巴士PDF未標原公布日；富士View Hotel相關提醒2026/10/23；共同PR稿2026/12/4（非獨立採訪）",
+      "eventDate": "2026/12/13交通管制8:15～15:15 JST，分區與各班次不同",
+      "freshness": "今天實施；舊公告例外：當日交通管制直接影響自由行，非今天新宣布",
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "lifecycle": "1天",
+      "publishDecision": "現在發",
+      "publishAt": "12/13 10:15 Asia/Taipei（編輯建議；越早越有用）",
+      "why": "正在河口湖的旅客能立即調整移動；把停駛與改道分開，比泛泛提醒人潮更可操作。",
+      "facts": "富士急原始PDF第2頁核對12/13日文班次：河口湖周遊／芦川線，河口湖站9:00～11:15發停駛、11:30～15:00發改道；西湖周遊河口湖站9:10～13:40發停駛、14:10發改道。公告並非全日全線停駛；不保證實際準點或解除時間。賽會規制頁確認分區道路封閉、行人可通行但須依指揮。富士View Hotel有獨立接駁班次變更提醒；Glos Travel為編輯整理，非現場查核。",
+      "sources": [
+        {
+          "label": "富士急巴士原始班次表",
+          "url": "https://www.fujikyubus.co.jp/pdf/fuji_marathon_20261212-13.pdf"
+        },
+        {
+          "label": "賽會官方交通管制",
+          "url": "https://mtfujimarathon.com/traffic-regulation/"
+        },
+        {
+          "label": "富士View Hotel獨立旅客通知",
+          "url": "https://www.fujiview.jp/news/fujisanmarason.html"
+        },
+        {
+          "label": "Glos Travel交通交叉整理",
+          "url": "https://glostravel.com/ja/article/mt-fuji-marathon"
+        },
+        {
+          "label": "12/4原PR公告，勿當獨立新聞",
+          "url": "https://www.kyodo.co.jp/pr/2026-12-04_4054223/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "當日避開停駛的提醒，讀者多已安排交通與住宿；臨時推票不會解決管制，不搭售。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "queries": [
+        "富士山マラソン 2026 12月13日 site:threads.com OR site:x.com OR site:instagram.com OR site:ptt.cc OR site:dcard.tw"
+      ],
+      "score": 90,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 13,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 4
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者、讚與留言均可核對的原貼。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "富士山マラソン 2026 12月13日 site:threads.com OR site:x.com OR site:instagram.com OR site:ptt.cc OR site:dcard.tw"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。",
+          "pages": []
+        }
+      ],
+      "reason": "入選；已核核心事實，限制與來源性質見facts。"
+    },
+    {
+      "id": "fukuoka-weekday-20261216",
+      "title": "福岡12/16起住宿補助，外國旅客可用，但福岡市、北九州市不適用",
+      "category": "政策／住宿",
+      "region": "九州福岡縣：排除福岡市、北九州市",
+      "announcementDate": "2026/11/13 11:00 JST；FAQ未標更新時刻",
+      "eventDate": "2026/12/16～25及2027/1/4～2/26指定住宿日；11/13起預訂，各業者開始日不同",
+      "freshness": "超過7天例外：3天後開始；今天補齊外國旅客資格與操作查核，非新公告",
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/13 19:30 Asia/Taipei（編輯建議）",
+      "why": "直接回答台灣旅客能否使用及容易踩錯的城市、星期、付款方式；需要近期預訂者可依官方名單詢問。",
+      "facts": "縣府、觀光局活動頁及FAQ確認：20%折扣，每人每晚上限3,000日圓；外國旅客適用，代表人在申請書填居住國名。福岡市、北九州市排除。土曜、12/26～1/3及1/10住宿排除；其餘依官方日曆，不能把所有週日都排除。11/13以前預約不適用。直接訂房限登錄旅宿，預約時告知使用補助並選現地付款；或用登錄旅行社／指定OTA商品，三種管道不可重複使用。預算可能提前用罄，並非任何平台一般訂房都能事後申請。第三方九州おトクナビ為依官方FAQ編輯的交叉整理，不稱獨立採訪；資格以FAQ23為準。",
+      "sources": [
+        {
+          "label": "福岡縣原始公告",
+          "url": "https://www.pref.fukuoka.lg.jp/press-release/heijitsuotokutabi1216.html"
+        },
+        {
+          "label": "官方活動與對象日曆",
+          "url": "https://www.crossroadfukuoka.jp/feature/weekday-special"
+        },
+        {
+          "label": "官方利用者FAQ，外國人見第23題",
+          "url": "https://www.crossroadfukuoka.jp/downloads/media/61534.pdf"
+        },
+        {
+          "label": "九州おトクナビ交叉整理",
+          "url": "https://kyushutabiotoku.com/ふくおか平日おトク旅-2026/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "有訂房需求，但補助限指定管道／方案；一般分潤訂房未必適用，須先比補助後總價。",
+        "products": [
+          "福岡縣排除兩市以外的住宿比較"
+        ],
+        "platforms": [
+          "Booking.com",
+          "Trip.com"
+        ],
+        "commentOpening": "若原本就打算住朝倉等地，可先比較住宿，再問旅宿官方補助方案是否還有名額。一般平台訂房不代表能用補助，請比較同日期、同房型的最後總價。",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "queries": [
+        "パンどろぼう展 福岡 おトク旅 2026 12月 site:x.com OR site:tiktok.com OR site:youtube.com"
+      ],
+      "score": 88,
+      "scoreBreakdown": {
+        "即時性": 17,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 13,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者、讚與留言均可核對的原貼。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=2b9yJMpj6KM",
+            "label": "同名福岡補助影片",
+            "reason": "6個月前索引，超出48小時且不能對應本次冬季規則。"
+          }
+        ],
+        "queries": [
+          "パンどろぼう展 福岡 おトク旅 2026 12月 site:x.com OR site:tiktok.com OR site:youtube.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "2026-12-13T10:02:18+08:00讀取 https://jp.trip.com/sale/w/3dcskhfy90ul2ffm/kyushu-fukkou.html ：這是另一個九州復興活動，頁面標額度用罄，且福岡住宿至12/15；不能套成12/16平日補助。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "僅供朝倉住宿比較，不代表補助管道或指定方案。頁面有舊快取日曆，未引用價格／庫存。",
+          "pages": [
+            {
+              "title": "朝倉住宿列表（不代表補助適用）",
+              "url": "https://www.booking.com/city/jp/asakura.zh-tw.html",
+              "kind": "住宿列表",
+              "reason": "原本計畫住朝倉者可比房型，再與旅宿官方補助價比較。",
+              "checks": "未確認任何房型享補助、日期庫存、最後含稅價或分潤資格；不得稱為補助商品。",
+              "checkedAt": "2026-12-13T10:02:18+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "kkday",
+          "note": "2026-12-13T10:02:18+08:00已讀 https://www.kkday.com/ja/destination/jp-fukuoka-city ，為福岡市與日遊等列表，非本次指定住宿補助，無推薦、不產生cid連結。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "2026-12-13T10:02:18+08:00已讀 https://www.klook.com/ja/destination/c5209-fukuoka/ ，未找到本次補助住宿商品；日遊不適用，不硬配。",
+          "pages": []
+        }
+      ],
+      "reason": "入選；已核核心事實，限制與來源性質見facts。"
+    },
+    {
+      "id": "geminids-japan-20261214",
+      "title": "雙子座流星雨明晚極大：日本12/14深夜至15日凌晨是重點",
+      "category": "季節情報",
+      "region": "日本各地；東京時段為官方示例，天候因地而異",
+      "announcementDate": "國立天文台詳細資料2026/12/3；月度頁初刊日未標、仙台頁未標精確公布日",
+      "eventDate": "預測極大2026/12/14 23:00左右JST；13日晚至14日清晨也是建議觀察窗口",
+      "freshness": "超過7天例外：極大預測明晚到來，適合今天排夜間行程；不是今天新預測",
+      "stars": {
+        "viral": 4,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "中",
+      "lifecycle": "3天",
+      "publishDecision": "晚上發",
+      "publishAt": "12/13 18:30 Asia/Taipei（編輯建議）",
+      "why": "提前一天釐清日期、時區與觀測條件，適合分享給正在日本的旅伴；不把天文條件當晴天天氣預報。",
+      "facts": "NAOJ12/3資料預測12/14 23時JST極大，東京示例15日0～3時、暗空可望每小時約60顆；皆為預測非保證。仙台市天文台也推薦13日晚～14日清晨、14日晚～15日清晨，核對日期與觀看方法。無月光不等於無雲，各地天氣、觀測地開放與交通未核，不能推薦某地一定看見。無需為肉眼看流星購專用門票；私人場地或活動另依規定。",
+      "sources": [
+        {
+          "label": "國立天文台月度說明",
+          "url": "https://www.nao.ac.jp/astro/sky/2026/12-topics02.html"
+        },
+        {
+          "label": "12/3原始詳細資料",
+          "url": "https://www.nao.ac.jp/contents/astro/sky/2026/12/2026geminids-factsheet.pdf"
+        },
+        {
+          "label": "仙台市天文台觀察建議",
+          "url": "https://www.sendai-astro.jp/observation/blog/2026/12/20261214.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "明晚即到，讀者多已在日本；天候未核，不以流星保證推臨時住宿或觀星團。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "queries": [
+        "ふたご座 2026 12月13 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc"
+      ],
+      "score": 88,
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 17,
+        "社群討論潛力": 13,
+        "實用性": 13,
+        "稀缺性": 9,
+        "視覺吸引力": 10,
+        "標題吸引力": 4,
+        "延伸內容價值": 4
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者、讚與留言均可核對的原貼。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=loCydrUKFbE",
+            "label": "12/12星之村天文台直播索引",
+            "reason": "原頁讀取失敗；沒有原始讚與留言可核對，不採搜尋指標。"
+          }
+        ],
+        "queries": [
+          "ふたご座 2026 12月13 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀 https://jp.trip.com/events/1863877-miyakojima-collection/ ，屬活動彙整非已核觀星商品，日期／營運未交叉確認，不能保證可見流星。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。",
+          "pages": []
+        }
+      ],
+      "reason": "入選；已核核心事實，限制與來源性質見facts。"
+    },
+    {
+      "id": "pending-20261213-0",
+      "title": "パンどろぼう展橫濱場",
+      "category": "活動／IP",
+      "region": "關東橫濱",
+      "announcementDate": "2026/9/18原公告；12/12～1/11展期",
+      "eventDate": "見日期欄；候選線索未全部核實",
+      "sources": [
+        {
+          "label": "原始或待查索引",
+          "url": "https://ehon.kadokawa.co.jp/pandorobo/news/entry-16681.html"
+        }
+      ],
+      "reason": "已讀官方及展覽規則：當日一般1,600日圓，當日券限現場且額滿不售；1/1～2休。雖補齊昨天待核事項，但今天沒有新公告或合格熱度；不把昨天開幕再包裝成今日新訊。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達本期發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "尚未完成發布門檻查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "未取得本事件合格原始社群互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "パンどろぼう展 福岡 おトク旅 2026 12月 site:x.com OR site:tiktok.com OR site:youtube.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261213-1",
+      "title": "Harry Potter × JR九州記念入場券",
+      "category": "購物／票券",
+      "region": "九州長崎",
+      "announcementDate": "12/10公告；12/12～13現場販售線索",
+      "eventDate": "見日期欄；候選線索未全部核實",
+      "sources": [
+        {
+          "label": "原始或待查索引",
+          "url": "https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/12/09/20261210_Original_Commemorative_Ticket_Set_1.pdf"
+        }
+      ],
+      "reason": "目前主要是官方及同稿轉載；未核今日庫存與獨立完整交叉，不把入場券當乘車券。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達本期發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "尚未完成發布門檻查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "未取得本事件合格原始社群互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月13 ハリー ポッター 長崎 塩屋埼 天浜 くしろ 藍熊 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261213-2",
+      "title": "Out of KidZania in なは",
+      "category": "活動",
+      "region": "沖繩那霸",
+      "announcementDate": "6/9原公告；12/12～13",
+      "eventDate": "見日期欄；候選線索未全部核實",
+      "sources": [
+        {
+          "label": "原始或待查索引",
+          "url": "https://www.kidzania.jp/corporate/common/pdf/260609_okz-in-naha.pdf"
+        }
+      ],
+      "reason": "已讀官方：對象為那霸市內在住小學生，不適合一般台灣訪日親子，排除。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達本期發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "尚未完成發布門檻查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "未取得本事件合格原始社群互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261213-3",
+      "title": "美ら島エアフェスタ",
+      "category": "活動",
+      "region": "沖繩那霸基地",
+      "announcementDate": "12/13日曆線索；原公布日未核",
+      "eventDate": "見日期欄；候選線索未全部核實",
+      "sources": [
+        {
+          "label": "原始或待查索引",
+          "url": "https://machievent.com/kyushu/"
+        }
+      ],
+      "reason": "尚未核外國旅客入場證件、資格與現場異動，不能推薦直接前往。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達本期發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "尚未完成發布門檻查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "未取得本事件合格原始社群互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261213-4",
+      "title": "青島太平洋馬拉松巴士迂迴",
+      "category": "交通",
+      "region": "九州宮崎",
+      "announcementDate": "12/13；原公告日未核",
+      "eventDate": "見日期欄；候選線索未全部核實",
+      "sources": [
+        {
+          "label": "原始或待查索引",
+          "url": "https://www.miyakoh.co.jp/bypass/mediafile/cb42db21e0bd781603535615a088842e42ddd05c.pdf"
+        }
+      ],
+      "reason": "取得官方班次PDF索引，未逐線讀完及完成第二來源，保留查核線索不編班表。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達本期發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "尚未完成發布門檻查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "未取得本事件合格原始社群互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261213-5",
+      "title": "塩屋埼燈塔特別公開",
+      "category": "活動",
+      "region": "東北福島磐城",
+      "announcementDate": "12/13；原公告日未核",
+      "eventDate": "見日期欄；候選線索未全部核實",
+      "sources": [
+        {
+          "label": "原始或待查索引",
+          "url": "https://kankou-iwaki.or.jp/event/52492"
+        }
+      ],
+      "reason": "未核參觀時段、天候停開與費用；只找到當日活動線索。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達本期發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "尚未完成發布門檻查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "未取得本事件合格原始社群互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月13 ハリー ポッター 長崎 塩屋埼 天浜 くしろ 藍熊 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261213-6",
+      "title": "天濱線祭與天濱咖啡開幕",
+      "category": "活動／美食",
+      "region": "中部靜岡",
+      "announcementDate": "12/13；原公告日未核",
+      "eventDate": "見日期欄；候選線索未全部核實",
+      "sources": [
+        {
+          "label": "原始或待查索引",
+          "url": "https://www.tenhama.co.jp/wp-content/uploads/0795998370e021edb9c0cd9dc472a158.pdf"
+        }
+      ],
+      "reason": "官方海報索引，未完成參加方式與營業細節交叉。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達本期發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "尚未完成發布門檻查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "未取得本事件合格原始社群互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月13 ハリー ポッター 長崎 塩屋埼 天浜 くしろ 藍熊 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261213-7",
+      "title": "第55回釧路物產祭",
+      "category": "美食／活動",
+      "region": "北海道釧路",
+      "announcementDate": "12/11～13日曆線索；原公告日未核",
+      "eventDate": "見日期欄；候選線索未全部核實",
+      "sources": [
+        {
+          "label": "原始或待查索引",
+          "url": "https://matsurigoto.jp/date/2026-12-13/北海道"
+        }
+      ],
+      "reason": "當天截止但現場時段與原公告仍待核，不能把索引當已核。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達本期發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "尚未完成發布門檻查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "未取得本事件合格原始社群互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月13 ハリー ポッター 長崎 塩屋埼 天浜 くしろ 藍熊 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261213-8",
+      "title": "ZINE PROJECT 2026",
+      "category": "活動",
+      "region": "北陸石川金澤",
+      "announcementDate": "12/11～13日曆線索；原公告日未核",
+      "eventDate": "見日期欄；候選線索未全部核實",
+      "sources": [
+        {
+          "label": "原始或待查索引",
+          "url": "https://machievent.com/calendar/"
+        }
+      ],
+      "reason": "僅彙整線索，未讀原主辦公告及參與限制。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達本期發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "尚未完成發布門檻查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "未取得本事件合格原始社群互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261213-9",
+      "title": "あいちロボフェス2026",
+      "category": "活動",
+      "region": "中部愛知常滑",
+      "announcementDate": "12/12～13日曆線索；原公告日未核",
+      "eventDate": "見日期欄；候選線索未全部核實",
+      "sources": [
+        {
+          "label": "原始或待查索引",
+          "url": "https://machievent.com/calendar/"
+        }
+      ],
+      "reason": "未核入場／預約、剩餘名額，不推薦臨時遠途前往。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達本期發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "尚未完成發布門檻查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "未取得本事件合格原始社群互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261213-10",
+      "title": "松山站前聖誕市集",
+      "category": "活動",
+      "region": "四國愛媛松山",
+      "announcementDate": "12/12～13；原公告日未核",
+      "eventDate": "見日期欄；候選線索未全部核實",
+      "sources": [
+        {
+          "label": "原始或待查索引",
+          "url": "https://www.city.matsuyama.ehime.jp/shisei/machizukuri/matsuyamaeki/machidukuri/ekimachi-project.files/0812event.pdf"
+        }
+      ],
+      "reason": "昨日待核，今日仍沒有完整第二來源及有效社群原貼，不重新包成已核。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達本期發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "尚未完成發布門檻查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "未取得本事件合格原始社群互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261213-11",
+      "title": "藍熊駄菓子屋開幕",
+      "category": "美食／購物",
+      "region": "關東埼玉志木",
+      "announcementDate": "頁面12/3；12/12～13開幕活動",
+      "eventDate": "見日期欄；候選線索未全部核實",
+      "sources": [
+        {
+          "label": "原始或待查索引",
+          "url": "https://machinoba.jp/events/shiki-aikuma-opening-2026/"
+        }
+      ],
+      "reason": "在地社區活動，對一般赴日旅客關聯較低，且第二來源未核。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達本期發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "尚未完成發布門檻查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-13"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，沒有已核商品推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-13T10:01:49+08:00",
+        "summary": "未取得本事件合格原始社群互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "2026 12月13 ハリー ポッター 長崎 塩屋埼 天浜 くしろ 藍熊 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com"
+        ]
+      }
+    }
+  ],
+  "followups": [
+    {
+      "title": "雙子座流星雨所在地天氣",
+      "next": "12/14白天補查各觀測地雲量、開放與回程交通；屬待查，不保證晴朗或看到數量。",
+      "sources": [
+        {
+          "label": "國立天文台",
+          "url": "https://www.nao.ac.jp/astro/sky/2026/12-topics02.html"
+        }
+      ]
+    },
+    {
+      "title": "福岡平日補助實售額度",
+      "next": "12/14～16補查登錄旅宿是否開始受理、外國旅客手續及額度，未核前不貼確定可用商品。",
+      "sources": [
+        {
+          "label": "官方名單與日曆",
+          "url": "https://www.crossroadfukuoka.jp/feature/weekday-special"
+        }
+      ]
+    },
+    {
+      "title": "麵包小偷展當日券",
+      "next": "下週出發前查各日當日券有無販售及排隊公告，不能把1,600日圓票價當有票證據。",
+      "sources": [
+        {
+          "label": "官方展覽規則",
+          "url": "https://www.pandorobou-ten.com/outline"
+        }
+      ]
+    }
+  ],
+  "choice": {
+    "id": "fuji-marathon-bus-20261213",
+    "title": "今天河口湖周遊巴士部分停駛、改道：別照平日班表等車",
+    "score": 90,
+    "reason": "編輯推薦標籤，不預選。旅客今天可能白等車，資訊能立刻改變行動。",
+    "versusSecond": "福岡補助仍有3天準備；河口湖巴士變更正在影響當日行程，時間敏感性更高。",
+    "publishAt": "12/13 10:15 Asia/Taipei（編輯建議；越早越有用）",
+    "audience": "今天在河口湖、西湖自由行或入住附近飯店的台灣旅客",
+    "angle": "先指出停駛發車時段，再交代改道不一定停原站",
+    "lifecycle": "1天"
+  },
+  "socialResearch": {
+    "checkedAt": "2026-12-13T10:01:49+08:00",
+    "windowHours": 48,
+    "methodVersion": "public-sample-v1",
+    "searchedTopicCount": 15,
+    "qualifiedTopicCount": 0,
+    "limitation": "本次組合查詢涵蓋8平台與15題。僅找到舊文、不同活動、官方宣傳或無法讀取原頁的影片；未核到48小時內至少2作者的讚與留言。Facebook、TikTok顯示robots限制；YouTube觀星直播原頁讀取失敗。checkedAt為查核截止，沒有虛構互動觀測時刻或數字。",
+    "platformAccess": {
+      "Threads": "未取得合格原貼",
+      "Facebook": "robots限制",
+      "Instagram": "未取得合格原貼",
+      "Dcard": "結果多為無關舊文",
+      "PTT": "結果多為星座與其他賽事舊文",
+      "X": "主要舊宣傳或摘要，無本期可比互動",
+      "TikTok": "robots限制",
+      "YouTube": "直播原頁讀取失敗；另有過期同名補助影片"
+    }
+  },
+  "researchText": "日本每日內容雷達\n\n2026-12-13\n\n2026-12-13 10:01:49 Asia/Taipei（日本11:01:49 Asia/Tokyo）；商品頁另查至10:02:18台灣時間，不改寫新聞截止\n\n本期15個不同事件的候選線索，3題達到發布門檻、備妥10串主文；12題未入選，不湊TOP10。其餘候選的八項與星等保留未評估，這是查核限制，不是完整15題皆已評分。排名按3題的內容總分，全部社群熱度未確認，無法建立本期熱榜。地域搜尋涵蓋北海道至沖繩，包括東北、關東、北陸、中部、關西、中國地方與四國；不表示每區皆有合格新題。比較12/12報告後排除Suica、岡山增班、Banta與Nozomi無新進展重複題。\n\n已查證：12/13富士山馬拉松影響河口湖、西湖巴士，停駛與迂迴必須逐班區分。\n\n已查證：飯店接駁也有調整，不能把周遊巴士公告當成每家飯店班表。\n\n已查證：福岡12/16開始的平日補助，外國旅客可用，福岡市、北九州市住宿排除。\n\n已查證：補助限指定日期與登錄管道，並非所有訂房平台可事後申請。\n\n已查證的預測：雙子座流星雨極大約12/14 23時JST；天文條件不代表當地一定晴天。\n\n編輯觀察：當日交通避錯的立即效益高於新開幕彙整，適合先發。\n\n查核限制：未取得2位作者的近期原始社群互動，不能稱作Threads熱門排行。\n\n八項依序：即時性/台灣旅客相關性/社群討論潛力/實用性/稀缺性/視覺吸引力/標題吸引力/延伸內容價值；上限20/20/15/15/10/10/5/5。分數、星等及分潤為編輯判斷，非流量或收入保證。\n\n今天河口湖周遊巴士部分停駛、改道：別照平日班表等車\n交通／中部山梨：河口湖、西湖\n巴士PDF未標原公布日；富士View Hotel相關提醒2026/10/23；共同PR稿2026/12/4（非獨立採訪）\n2026/12/13交通管制8:15～15:15 JST，分區與各班次不同\n八項：20/20/13/15/8/5/5/4；總分：90\n爆紅／收藏／分享：★★★★/★★★★★/★★★★★；風險中；時效今天實施；舊公告例外：當日交通管制直接影響自由行，非今天新宣布；生命週期1天\n發布：現在發 12/13 10:15 Asia/Taipei（編輯建議；越早越有用）\n富士急原始PDF第2頁核對12/13日文班次：河口湖周遊／芦川線，河口湖站9:00～11:15發停駛、11:30～15:00發改道；西湖周遊河口湖站9:10～13:40發停駛、14:10發改道。公告並非全日全線停駛；不保證實際準點或解除時間。賽會規制頁確認分區道路封閉、行人可通行但須依指揮。富士View Hotel有獨立接駁班次變更提醒；Glos Travel為編輯整理，非現場查核。\n分潤低：當日避開停駛的提醒，讀者多已安排交通與住宿；臨時推票不會解決管制，不搭售。\n[富士急巴士原始班次表](https://www.fujikyubus.co.jp/pdf/fuji_marathon_20261212-13.pdf)\n[賽會官方交通管制](https://mtfujimarathon.com/traffic-regulation/)\n[富士View Hotel獨立旅客通知](https://www.fujiview.jp/news/fujisanmarason.html)\n[Glos Travel交通交叉整理](https://glostravel.com/ja/article/mt-fuji-marathon)\n[12/4原PR公告，勿當獨立新聞](https://www.kyodo.co.jp/pr/2026-12-04_4054223/)\n\n福岡12/16起住宿補助，外國旅客可用，但福岡市、北九州市不適用\n政策／住宿／九州福岡縣：排除福岡市、北九州市\n2026/11/13 11:00 JST；FAQ未標更新時刻\n2026/12/16～25及2027/1/4～2/26指定住宿日；11/13起預訂，各業者開始日不同\n八項：17/20/13/15/8/5/5/5；總分：88\n爆紅／收藏／分享：★★★★/★★★★★/★★★★★；風險中；時效超過7天例外：3天後開始；今天補齊外國旅客資格與操作查核，非新公告；生命週期1個月以上\n發布：晚上發 12/13 19:30 Asia/Taipei（編輯建議）\n縣府、觀光局活動頁及FAQ確認：20%折扣，每人每晚上限3,000日圓；外國旅客適用，代表人在申請書填居住國名。福岡市、北九州市排除。土曜、12/26～1/3及1/10住宿排除；其餘依官方日曆，不能把所有週日都排除。11/13以前預約不適用。直接訂房限登錄旅宿，預約時告知使用補助並選現地付款；或用登錄旅行社／指定OTA商品，三種管道不可重複使用。預算可能提前用罄，並非任何平台一般訂房都能事後申請。第三方九州おトクナビ為依官方FAQ編輯的交叉整理，不稱獨立採訪；資格以FAQ23為準。\n分潤中：有訂房需求，但補助限指定管道／方案；一般分潤訂房未必適用，須先比補助後總價。\n[福岡縣原始公告](https://www.pref.fukuoka.lg.jp/press-release/heijitsuotokutabi1216.html)\n[官方活動與對象日曆](https://www.crossroadfukuoka.jp/feature/weekday-special)\n[官方利用者FAQ，外國人見第23題](https://www.crossroadfukuoka.jp/downloads/media/61534.pdf)\n[九州おトクナビ交叉整理](https://kyushutabiotoku.com/ふくおか平日おトク旅-2026/)\n\n雙子座流星雨明晚極大：日本12/14深夜至15日凌晨是重點\n季節情報／日本各地；東京時段為官方示例，天候因地而異\n國立天文台詳細資料2026/12/3；月度頁初刊日未標、仙台頁未標精確公布日\n預測極大2026/12/14 23:00左右JST；13日晚至14日清晨也是建議觀察窗口\n八項：18/17/13/13/9/10/4/4；總分：88\n爆紅／收藏／分享：★★★★/★★★★/★★★★；風險中；時效超過7天例外：極大預測明晚到來，適合今天排夜間行程；不是今天新預測；生命週期3天\n發布：晚上發 12/13 18:30 Asia/Taipei（編輯建議）\nNAOJ12/3資料預測12/14 23時JST極大，東京示例15日0～3時、暗空可望每小時約60顆；皆為預測非保證。仙台市天文台也推薦13日晚～14日清晨、14日晚～15日清晨，核對日期與觀看方法。無月光不等於無雲，各地天氣、觀測地開放與交通未核，不能推薦某地一定看見。無需為肉眼看流星購專用門票；私人場地或活動另依規定。\n分潤低：明晚即到，讀者多已在日本；天候未核，不以流星保證推臨時住宿或觀星團。\n[國立天文台月度說明](https://www.nao.ac.jp/astro/sky/2026/12-topics02.html)\n[12/3原始詳細資料](https://www.nao.ac.jp/contents/astro/sky/2026/12/2026geminids-factsheet.pdf)\n[仙台市天文台觀察建議](https://www.sendai-astro.jp/observation/blog/2026/12/20261214.html)\n\nパンどろぼう展橫濱場\n活動／IP／關東橫濱\n2026/9/18原公告；12/12～1/11展期\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n已讀官方及展覽規則：當日一般1,600日圓，當日券限現場且額滿不售；1/1～2休。雖補齊昨天待核事項，但今天沒有新公告或合格熱度；不把昨天開幕再包裝成今日新訊。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://ehon.kadokawa.co.jp/pandorobo/news/entry-16681.html)\n\nHarry Potter × JR九州記念入場券\n購物／票券／九州長崎\n12/10公告；12/12～13現場販售線索\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n目前主要是官方及同稿轉載；未核今日庫存與獨立完整交叉，不把入場券當乘車券。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/12/09/20261210_Original_Commemorative_Ticket_Set_1.pdf)\n\nOut of KidZania in なは\n活動／沖繩那霸\n6/9原公告；12/12～13\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n已讀官方：對象為那霸市內在住小學生，不適合一般台灣訪日親子，排除。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://www.kidzania.jp/corporate/common/pdf/260609_okz-in-naha.pdf)\n\n美ら島エアフェスタ\n活動／沖繩那霸基地\n12/13日曆線索；原公布日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n尚未核外國旅客入場證件、資格與現場異動，不能推薦直接前往。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://machievent.com/kyushu/)\n\n青島太平洋馬拉松巴士迂迴\n交通／九州宮崎\n12/13；原公告日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n取得官方班次PDF索引，未逐線讀完及完成第二來源，保留查核線索不編班表。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://www.miyakoh.co.jp/bypass/mediafile/cb42db21e0bd781603535615a088842e42ddd05c.pdf)\n\n塩屋埼燈塔特別公開\n活動／東北福島磐城\n12/13；原公告日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n未核參觀時段、天候停開與費用；只找到當日活動線索。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://kankou-iwaki.or.jp/event/52492)\n\n天濱線祭與天濱咖啡開幕\n活動／美食／中部靜岡\n12/13；原公告日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n官方海報索引，未完成參加方式與營業細節交叉。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://www.tenhama.co.jp/wp-content/uploads/0795998370e021edb9c0cd9dc472a158.pdf)\n\n第55回釧路物產祭\n美食／活動／北海道釧路\n12/11～13日曆線索；原公告日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n當天截止但現場時段與原公告仍待核，不能把索引當已核。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://matsurigoto.jp/date/2026-12-13/北海道)\n\nZINE PROJECT 2026\n活動／北陸石川金澤\n12/11～13日曆線索；原公告日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n僅彙整線索，未讀原主辦公告及參與限制。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://machievent.com/calendar/)\n\nあいちロボフェス2026\n活動／中部愛知常滑\n12/12～13日曆線索；原公告日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n未核入場／預約、剩餘名額，不推薦臨時遠途前往。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://machievent.com/calendar/)\n\n松山站前聖誕市集\n活動／四國愛媛松山\n12/12～13；原公告日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n昨日待核，今日仍沒有完整第二來源及有效社群原貼，不重新包成已核。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://www.city.matsuyama.ehime.jp/shisei/machizukuri/matsuyamaeki/machidukuri/ekimachi-project.files/0812event.pdf)\n\n藍熊駄菓子屋開幕\n美食／購物／關東埼玉志木\n頁面12/3；12/12～13開幕活動\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n在地社區活動，對一般赴日旅客關聯較低，且第二來源未核。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://machinoba.jp/events/shiki-aikuma-opening-2026/)\n\n完整候選、平台查閱與社群限制：\n\n{\n  \"candidates\": [\n    {\n      \"id\": \"fuji-marathon-bus-20261213\",\n      \"title\": \"今天河口湖周遊巴士部分停駛、改道：別照平日班表等車\",\n      \"category\": \"交通\",\n      \"region\": \"中部山梨：河口湖、西湖\",\n      \"announcementDate\": \"巴士PDF未標原公布日；富士View Hotel相關提醒2026/10/23；共同PR稿2026/12/4（非獨立採訪）\",\n      \"eventDate\": \"2026/12/13交通管制8:15～15:15 JST，分區與各班次不同\",\n      \"freshness\": \"今天實施；舊公告例外：當日交通管制直接影響自由行，非今天新宣布\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 5,\n        \"share\": 5\n      },\n      \"risk\": \"中\",\n      \"lifecycle\": \"1天\",\n      \"publishDecision\": \"現在發\",\n      \"publishAt\": \"12/13 10:15 Asia/Taipei（編輯建議；越早越有用）\",\n      \"why\": \"正在河口湖的旅客能立即調整移動；把停駛與改道分開，比泛泛提醒人潮更可操作。\",\n      \"facts\": \"富士急原始PDF第2頁核對12/13日文班次：河口湖周遊／芦川線，河口湖站9:00～11:15發停駛、11:30～15:00發改道；西湖周遊河口湖站9:10～13:40發停駛、14:10發改道。公告並非全日全線停駛；不保證實際準點或解除時間。賽會規制頁確認分區道路封閉、行人可通行但須依指揮。富士View Hotel有獨立接駁班次變更提醒；Glos Travel為編輯整理，非現場查核。\",\n      \"sources\": [\n        {\n          \"label\": \"富士急巴士原始班次表\",\n          \"url\": \"https://www.fujikyubus.co.jp/pdf/fuji_marathon_20261212-13.pdf\"\n        },\n        {\n          \"label\": \"賽會官方交通管制\",\n          \"url\": \"https://mtfujimarathon.com/traffic-regulation/\"\n        },\n        {\n          \"label\": \"富士View Hotel獨立旅客通知\",\n          \"url\": \"https://www.fujiview.jp/news/fujisanmarason.html\"\n        },\n        {\n          \"label\": \"Glos Travel交通交叉整理\",\n          \"url\": \"https://glostravel.com/ja/article/mt-fuji-marathon\"\n        },\n        {\n          \"label\": \"12/4原PR公告，勿當獨立新聞\",\n          \"url\": \"https://www.kyodo.co.jp/pr/2026-12-04_4054223/\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"低\",\n        \"reason\": \"當日避開停駛的提醒，讀者多已安排交通與住宿；臨時推票不會解決管制，不搭售。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"queries\": [\n        \"富士山マラソン 2026 12月13日 site:threads.com OR site:x.com OR site:instagram.com OR site:ptt.cc OR site:dcard.tw\"\n      ],\n      \"score\": 90,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 20,\n        \"社群討論潛力\": 13,\n        \"實用性\": 15,\n        \"稀缺性\": 8,\n        \"視覺吸引力\": 5,\n        \"標題吸引力\": 5,\n        \"延伸內容價值\": 4\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"熱度未確認；未取得48小時內兩位不同作者、讚與留言均可核對的原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"富士山マラソン 2026 12月13日 site:threads.com OR site:x.com OR site:instagram.com OR site:ptt.cc OR site:dcard.tw\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；已核核心事實，限制與來源性質見facts。\"\n    },\n    {\n      \"id\": \"fukuoka-weekday-20261216\",\n      \"title\": \"福岡12/16起住宿補助，外國旅客可用，但福岡市、北九州市不適用\",\n      \"category\": \"政策／住宿\",\n      \"region\": \"九州福岡縣：排除福岡市、北九州市\",\n      \"announcementDate\": \"2026/11/13 11:00 JST；FAQ未標更新時刻\",\n      \"eventDate\": \"2026/12/16～25及2027/1/4～2/26指定住宿日；11/13起預訂，各業者開始日不同\",\n      \"freshness\": \"超過7天例外：3天後開始；今天補齊外國旅客資格與操作查核，非新公告\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 5,\n        \"share\": 5\n      },\n      \"risk\": \"中\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/13 19:30 Asia/Taipei（編輯建議）\",\n      \"why\": \"直接回答台灣旅客能否使用及容易踩錯的城市、星期、付款方式；需要近期預訂者可依官方名單詢問。\",\n      \"facts\": \"縣府、觀光局活動頁及FAQ確認：20%折扣，每人每晚上限3,000日圓；外國旅客適用，代表人在申請書填居住國名。福岡市、北九州市排除。土曜、12/26～1/3及1/10住宿排除；其餘依官方日曆，不能把所有週日都排除。11/13以前預約不適用。直接訂房限登錄旅宿，預約時告知使用補助並選現地付款；或用登錄旅行社／指定OTA商品，三種管道不可重複使用。預算可能提前用罄，並非任何平台一般訂房都能事後申請。第三方九州おトクナビ為依官方FAQ編輯的交叉整理，不稱獨立採訪；資格以FAQ23為準。\",\n      \"sources\": [\n        {\n          \"label\": \"福岡縣原始公告\",\n          \"url\": \"https://www.pref.fukuoka.lg.jp/press-release/heijitsuotokutabi1216.html\"\n        },\n        {\n          \"label\": \"官方活動與對象日曆\",\n          \"url\": \"https://www.crossroadfukuoka.jp/feature/weekday-special\"\n        },\n        {\n          \"label\": \"官方利用者FAQ，外國人見第23題\",\n          \"url\": \"https://www.crossroadfukuoka.jp/downloads/media/61534.pdf\"\n        },\n        {\n          \"label\": \"九州おトクナビ交叉整理\",\n          \"url\": \"https://kyushutabiotoku.com/ふくおか平日おトク旅-2026/\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"中\",\n        \"reason\": \"有訂房需求，但補助限指定管道／方案；一般分潤訂房未必適用，須先比補助後總價。\",\n        \"products\": [\n          \"福岡縣排除兩市以外的住宿比較\"\n        ],\n        \"platforms\": [\n          \"Booking.com\",\n          \"Trip.com\"\n        ],\n        \"commentOpening\": \"若原本就打算住朝倉等地，可先比較住宿，再問旅宿官方補助方案是否還有名額。一般平台訂房不代表能用補助，請比較同日期、同房型的最後總價。\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"queries\": [\n        \"パンどろぼう展 福岡 おトク旅 2026 12月 site:x.com OR site:tiktok.com OR site:youtube.com\"\n      ],\n      \"score\": 88,\n      \"scoreBreakdown\": {\n        \"即時性\": 17,\n        \"台灣旅客相關性\": 20,\n        \"社群討論潛力\": 13,\n        \"實用性\": 15,\n        \"稀缺性\": 8,\n        \"視覺吸引力\": 5,\n        \"標題吸引力\": 5,\n        \"延伸內容價值\": 5\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"熱度未確認；未取得48小時內兩位不同作者、讚與留言均可核對的原貼。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.youtube.com/watch?v=2b9yJMpj6KM\",\n            \"label\": \"同名福岡補助影片\",\n            \"reason\": \"6個月前索引，超出48小時且不能對應本次冬季規則。\"\n          }\n        ],\n        \"queries\": [\n          \"パンどろぼう展 福岡 おトク旅 2026 12月 site:x.com OR site:tiktok.com OR site:youtube.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"2026-12-13T10:02:18+08:00讀取 https://jp.trip.com/sale/w/3dcskhfy90ul2ffm/kyushu-fukkou.html ：這是另一個九州復興活動，頁面標額度用罄，且福岡住宿至12/15；不能套成12/16平日補助。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"僅供朝倉住宿比較，不代表補助管道或指定方案。頁面有舊快取日曆，未引用價格／庫存。\",\n          \"pages\": [\n            {\n              \"title\": \"朝倉住宿列表（不代表補助適用）\",\n              \"url\": \"https://www.booking.com/city/jp/asakura.zh-tw.html\",\n              \"kind\": \"住宿列表\",\n              \"reason\": \"原本計畫住朝倉者可比房型，再與旅宿官方補助價比較。\",\n              \"checks\": \"未確認任何房型享補助、日期庫存、最後含稅價或分潤資格；不得稱為補助商品。\",\n              \"checkedAt\": \"2026-12-13T10:02:18+08:00\",\n              \"verified\": true\n            }\n          ]\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"2026-12-13T10:02:18+08:00已讀 https://www.kkday.com/ja/destination/jp-fukuoka-city ，為福岡市與日遊等列表，非本次指定住宿補助，無推薦、不產生cid連結。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"2026-12-13T10:02:18+08:00已讀 https://www.klook.com/ja/destination/c5209-fukuoka/ ，未找到本次補助住宿商品；日遊不適用，不硬配。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；已核核心事實，限制與來源性質見facts。\"\n    },\n    {\n      \"id\": \"geminids-japan-20261214\",\n      \"title\": \"雙子座流星雨明晚極大：日本12/14深夜至15日凌晨是重點\",\n      \"category\": \"季節情報\",\n      \"region\": \"日本各地；東京時段為官方示例，天候因地而異\",\n      \"announcementDate\": \"國立天文台詳細資料2026/12/3；月度頁初刊日未標、仙台頁未標精確公布日\",\n      \"eventDate\": \"預測極大2026/12/14 23:00左右JST；13日晚至14日清晨也是建議觀察窗口\",\n      \"freshness\": \"超過7天例外：極大預測明晚到來，適合今天排夜間行程；不是今天新預測\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 4,\n        \"share\": 4\n      },\n      \"risk\": \"中\",\n      \"lifecycle\": \"3天\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/13 18:30 Asia/Taipei（編輯建議）\",\n      \"why\": \"提前一天釐清日期、時區與觀測條件，適合分享給正在日本的旅伴；不把天文條件當晴天天氣預報。\",\n      \"facts\": \"NAOJ12/3資料預測12/14 23時JST極大，東京示例15日0～3時、暗空可望每小時約60顆；皆為預測非保證。仙台市天文台也推薦13日晚～14日清晨、14日晚～15日清晨，核對日期與觀看方法。無月光不等於無雲，各地天氣、觀測地開放與交通未核，不能推薦某地一定看見。無需為肉眼看流星購專用門票；私人場地或活動另依規定。\",\n      \"sources\": [\n        {\n          \"label\": \"國立天文台月度說明\",\n          \"url\": \"https://www.nao.ac.jp/astro/sky/2026/12-topics02.html\"\n        },\n        {\n          \"label\": \"12/3原始詳細資料\",\n          \"url\": \"https://www.nao.ac.jp/contents/astro/sky/2026/12/2026geminids-factsheet.pdf\"\n        },\n        {\n          \"label\": \"仙台市天文台觀察建議\",\n          \"url\": \"https://www.sendai-astro.jp/observation/blog/2026/12/20261214.html\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"低\",\n        \"reason\": \"明晚即到，讀者多已在日本；天候未核，不以流星保證推臨時住宿或觀星團。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"queries\": [\n        \"ふたご座 2026 12月13 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc\"\n      ],\n      \"score\": 88,\n      \"scoreBreakdown\": {\n        \"即時性\": 18,\n        \"台灣旅客相關性\": 17,\n        \"社群討論潛力\": 13,\n        \"實用性\": 13,\n        \"稀缺性\": 9,\n        \"視覺吸引力\": 10,\n        \"標題吸引力\": 4,\n        \"延伸內容價值\": 4\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"熱度未確認；未取得48小時內兩位不同作者、讚與留言均可核對的原貼。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.youtube.com/watch?v=loCydrUKFbE\",\n            \"label\": \"12/12星之村天文台直播索引\",\n            \"reason\": \"原頁讀取失敗；沒有原始讚與留言可核對，不採搜尋指標。\"\n          }\n        ],\n        \"queries\": [\n          \"ふたご座 2026 12月13 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已讀 https://jp.trip.com/events/1863877-miyakojima-collection/ ，屬活動彙整非已核觀星商品，日期／營運未交叉確認，不能保證可見流星。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；已核核心事實，限制與來源性質見facts。\"\n    },\n    {\n      \"id\": \"pending-20261213-0\",\n      \"title\": \"パンどろぼう展橫濱場\",\n      \"category\": \"活動／IP\",\n      \"region\": \"關東橫濱\",\n      \"announcementDate\": \"2026/9/18原公告；12/12～1/11展期\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://ehon.kadokawa.co.jp/pandorobo/news/entry-16681.html\"\n        }\n      ],\n      \"reason\": \"已讀官方及展覽規則：當日一般1,600日圓，當日券限現場且額滿不售；1/1～2休。雖補齊昨天待核事項，但今天沒有新公告或合格熱度；不把昨天開幕再包裝成今日新訊。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"パンどろぼう展 福岡 おトク旅 2026 12月 site:x.com OR site:tiktok.com OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-1\",\n      \"title\": \"Harry Potter × JR九州記念入場券\",\n      \"category\": \"購物／票券\",\n      \"region\": \"九州長崎\",\n      \"announcementDate\": \"12/10公告；12/12～13現場販售線索\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/12/09/20261210_Original_Commemorative_Ticket_Set_1.pdf\"\n        }\n      ],\n      \"reason\": \"目前主要是官方及同稿轉載；未核今日庫存與獨立完整交叉，不把入場券當乘車券。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 ハリー ポッター 長崎 塩屋埼 天浜 くしろ 藍熊 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-2\",\n      \"title\": \"Out of KidZania in なは\",\n      \"category\": \"活動\",\n      \"region\": \"沖繩那霸\",\n      \"announcementDate\": \"6/9原公告；12/12～13\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://www.kidzania.jp/corporate/common/pdf/260609_okz-in-naha.pdf\"\n        }\n      ],\n      \"reason\": \"已讀官方：對象為那霸市內在住小學生，不適合一般台灣訪日親子，排除。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-3\",\n      \"title\": \"美ら島エアフェスタ\",\n      \"category\": \"活動\",\n      \"region\": \"沖繩那霸基地\",\n      \"announcementDate\": \"12/13日曆線索；原公布日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://machievent.com/kyushu/\"\n        }\n      ],\n      \"reason\": \"尚未核外國旅客入場證件、資格與現場異動，不能推薦直接前往。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-4\",\n      \"title\": \"青島太平洋馬拉松巴士迂迴\",\n      \"category\": \"交通\",\n      \"region\": \"九州宮崎\",\n      \"announcementDate\": \"12/13；原公告日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://www.miyakoh.co.jp/bypass/mediafile/cb42db21e0bd781603535615a088842e42ddd05c.pdf\"\n        }\n      ],\n      \"reason\": \"取得官方班次PDF索引，未逐線讀完及完成第二來源，保留查核線索不編班表。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-5\",\n      \"title\": \"塩屋埼燈塔特別公開\",\n      \"category\": \"活動\",\n      \"region\": \"東北福島磐城\",\n      \"announcementDate\": \"12/13；原公告日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://kankou-iwaki.or.jp/event/52492\"\n        }\n      ],\n      \"reason\": \"未核參觀時段、天候停開與費用；只找到當日活動線索。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 ハリー ポッター 長崎 塩屋埼 天浜 くしろ 藍熊 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-6\",\n      \"title\": \"天濱線祭與天濱咖啡開幕\",\n      \"category\": \"活動／美食\",\n      \"region\": \"中部靜岡\",\n      \"announcementDate\": \"12/13；原公告日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://www.tenhama.co.jp/wp-content/uploads/0795998370e021edb9c0cd9dc472a158.pdf\"\n        }\n      ],\n      \"reason\": \"官方海報索引，未完成參加方式與營業細節交叉。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 ハリー ポッター 長崎 塩屋埼 天浜 くしろ 藍熊 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-7\",\n      \"title\": \"第55回釧路物產祭\",\n      \"category\": \"美食／活動\",\n      \"region\": \"北海道釧路\",\n      \"announcementDate\": \"12/11～13日曆線索；原公告日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://matsurigoto.jp/date/2026-12-13/北海道\"\n        }\n      ],\n      \"reason\": \"當天截止但現場時段與原公告仍待核，不能把索引當已核。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 ハリー ポッター 長崎 塩屋埼 天浜 くしろ 藍熊 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-8\",\n      \"title\": \"ZINE PROJECT 2026\",\n      \"category\": \"活動\",\n      \"region\": \"北陸石川金澤\",\n      \"announcementDate\": \"12/11～13日曆線索；原公告日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://machievent.com/calendar/\"\n        }\n      ],\n      \"reason\": \"僅彙整線索，未讀原主辦公告及參與限制。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-9\",\n      \"title\": \"あいちロボフェス2026\",\n      \"category\": \"活動\",\n      \"region\": \"中部愛知常滑\",\n      \"announcementDate\": \"12/12～13日曆線索；原公告日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://machievent.com/calendar/\"\n        }\n      ],\n      \"reason\": \"未核入場／預約、剩餘名額，不推薦臨時遠途前往。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-10\",\n      \"title\": \"松山站前聖誕市集\",\n      \"category\": \"活動\",\n      \"region\": \"四國愛媛松山\",\n      \"announcementDate\": \"12/12～13；原公告日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://www.city.matsuyama.ehime.jp/shisei/machizukuri/matsuyamaeki/machidukuri/ekimachi-project.files/0812event.pdf\"\n        }\n      ],\n      \"reason\": \"昨日待核，今日仍沒有完整第二來源及有效社群原貼，不重新包成已核。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-11\",\n      \"title\": \"藍熊駄菓子屋開幕\",\n      \"category\": \"美食／購物\",\n      \"region\": \"關東埼玉志木\",\n      \"announcementDate\": \"頁面12/3；12/12～13開幕活動\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://machinoba.jp/events/shiki-aikuma-opening-2026/\"\n        }\n      ],\n      \"reason\": \"在地社區活動，對一般赴日旅客關聯較低，且第二來源未核。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 ハリー ポッター 長崎 塩屋埼 天浜 くしろ 藍熊 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com\"\n        ]\n      }\n    }\n  ],\n  \"choice\": {\n    \"id\": \"fuji-marathon-bus-20261213\",\n    \"title\": \"今天河口湖周遊巴士部分停駛、改道：別照平日班表等車\",\n    \"score\": 90,\n    \"reason\": \"編輯推薦標籤，不預選。旅客今天可能白等車，資訊能立刻改變行動。\",\n    \"versusSecond\": \"福岡補助仍有3天準備；河口湖巴士變更正在影響當日行程，時間敏感性更高。\",\n    \"publishAt\": \"12/13 10:15 Asia/Taipei（編輯建議；越早越有用）\",\n    \"audience\": \"今天在河口湖、西湖自由行或入住附近飯店的台灣旅客\",\n    \"angle\": \"先指出停駛發車時段，再交代改道不一定停原站\",\n    \"lifecycle\": \"1天\"\n  },\n  \"socialResearch\": {\n    \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n    \"windowHours\": 48,\n    \"methodVersion\": \"public-sample-v1\",\n    \"searchedTopicCount\": 15,\n    \"qualifiedTopicCount\": 0,\n    \"limitation\": \"本次組合查詢涵蓋8平台與15題。僅找到舊文、不同活動、官方宣傳或無法讀取原頁的影片；未核到48小時內至少2作者的讚與留言。Facebook、TikTok顯示robots限制；YouTube觀星直播原頁讀取失敗。checkedAt為查核截止，沒有虛構互動觀測時刻或數字。\",\n    \"platformAccess\": {\n      \"Threads\": \"未取得合格原貼\",\n      \"Facebook\": \"robots限制\",\n      \"Instagram\": \"未取得合格原貼\",\n      \"Dcard\": \"結果多為無關舊文\",\n      \"PTT\": \"結果多為星座與其他賽事舊文\",\n      \"X\": \"主要舊宣傳或摘要，無本期可比互動\",\n      \"TikTok\": \"robots限制\",\n      \"YouTube\": \"直播原頁讀取失敗；另有過期同名補助影片\"\n    }\n  },\n  \"followups\": [\n    {\n      \"title\": \"雙子座流星雨所在地天氣\",\n      \"next\": \"12/14白天補查各觀測地雲量、開放與回程交通；屬待查，不保證晴朗或看到數量。\",\n      \"sources\": [\n        {\n          \"label\": \"國立天文台\",\n          \"url\": \"https://www.nao.ac.jp/astro/sky/2026/12-topics02.html\"\n        }\n      ]\n    },\n    {\n      \"title\": \"福岡平日補助實售額度\",\n      \"next\": \"12/14～16補查登錄旅宿是否開始受理、外國旅客手續及額度，未核前不貼確定可用商品。\",\n      \"sources\": [\n        {\n          \"label\": \"官方名單與日曆\",\n          \"url\": \"https://www.crossroadfukuoka.jp/feature/weekday-special\"\n        }\n      ]\n    },\n    {\n      \"title\": \"麵包小偷展當日券\",\n      \"next\": \"下週出發前查各日當日券有無販售及排隊公告，不能把1,600日圓票價當有票證據。\",\n      \"sources\": [\n        {\n          \"label\": \"官方展覽規則\",\n          \"url\": \"https://www.pandorobou-ten.com/outline\"\n        }\n      ]\n    }\n  ]\n}",
+  "fullText": "日本每日內容雷達\n\n2026-12-13\n\n2026-12-13 10:01:49 Asia/Taipei（日本11:01:49 Asia/Tokyo）；商品頁另查至10:02:18台灣時間，不改寫新聞截止\n\n本期15個不同事件的候選線索，3題達到發布門檻、備妥10串主文；12題未入選，不湊TOP10。其餘候選的八項與星等保留未評估，這是查核限制，不是完整15題皆已評分。排名按3題的內容總分，全部社群熱度未確認，無法建立本期熱榜。地域搜尋涵蓋北海道至沖繩，包括東北、關東、北陸、中部、關西、中國地方與四國；不表示每區皆有合格新題。比較12/12報告後排除Suica、岡山增班、Banta與Nozomi無新進展重複題。\n\n已查證：12/13富士山馬拉松影響河口湖、西湖巴士，停駛與迂迴必須逐班區分。\n\n已查證：飯店接駁也有調整，不能把周遊巴士公告當成每家飯店班表。\n\n已查證：福岡12/16開始的平日補助，外國旅客可用，福岡市、北九州市住宿排除。\n\n已查證：補助限指定日期與登錄管道，並非所有訂房平台可事後申請。\n\n已查證的預測：雙子座流星雨極大約12/14 23時JST；天文條件不代表當地一定晴天。\n\n編輯觀察：當日交通避錯的立即效益高於新開幕彙整，適合先發。\n\n查核限制：未取得2位作者的近期原始社群互動，不能稱作Threads熱門排行。\n\n八項依序：即時性/台灣旅客相關性/社群討論潛力/實用性/稀缺性/視覺吸引力/標題吸引力/延伸內容價值；上限20/20/15/15/10/10/5/5。分數、星等及分潤為編輯判斷，非流量或收入保證。\n\n今天河口湖周遊巴士部分停駛、改道：別照平日班表等車\n交通／中部山梨：河口湖、西湖\n巴士PDF未標原公布日；富士View Hotel相關提醒2026/10/23；共同PR稿2026/12/4（非獨立採訪）\n2026/12/13交通管制8:15～15:15 JST，分區與各班次不同\n八項：20/20/13/15/8/5/5/4；總分：90\n爆紅／收藏／分享：★★★★/★★★★★/★★★★★；風險中；時效今天實施；舊公告例外：當日交通管制直接影響自由行，非今天新宣布；生命週期1天\n發布：現在發 12/13 10:15 Asia/Taipei（編輯建議；越早越有用）\n富士急原始PDF第2頁核對12/13日文班次：河口湖周遊／芦川線，河口湖站9:00～11:15發停駛、11:30～15:00發改道；西湖周遊河口湖站9:10～13:40發停駛、14:10發改道。公告並非全日全線停駛；不保證實際準點或解除時間。賽會規制頁確認分區道路封閉、行人可通行但須依指揮。富士View Hotel有獨立接駁班次變更提醒；Glos Travel為編輯整理，非現場查核。\n分潤低：當日避開停駛的提醒，讀者多已安排交通與住宿；臨時推票不會解決管制，不搭售。\n[富士急巴士原始班次表](https://www.fujikyubus.co.jp/pdf/fuji_marathon_20261212-13.pdf)\n[賽會官方交通管制](https://mtfujimarathon.com/traffic-regulation/)\n[富士View Hotel獨立旅客通知](https://www.fujiview.jp/news/fujisanmarason.html)\n[Glos Travel交通交叉整理](https://glostravel.com/ja/article/mt-fuji-marathon)\n[12/4原PR公告，勿當獨立新聞](https://www.kyodo.co.jp/pr/2026-12-04_4054223/)\n\n福岡12/16起住宿補助，外國旅客可用，但福岡市、北九州市不適用\n政策／住宿／九州福岡縣：排除福岡市、北九州市\n2026/11/13 11:00 JST；FAQ未標更新時刻\n2026/12/16～25及2027/1/4～2/26指定住宿日；11/13起預訂，各業者開始日不同\n八項：17/20/13/15/8/5/5/5；總分：88\n爆紅／收藏／分享：★★★★/★★★★★/★★★★★；風險中；時效超過7天例外：3天後開始；今天補齊外國旅客資格與操作查核，非新公告；生命週期1個月以上\n發布：晚上發 12/13 19:30 Asia/Taipei（編輯建議）\n縣府、觀光局活動頁及FAQ確認：20%折扣，每人每晚上限3,000日圓；外國旅客適用，代表人在申請書填居住國名。福岡市、北九州市排除。土曜、12/26～1/3及1/10住宿排除；其餘依官方日曆，不能把所有週日都排除。11/13以前預約不適用。直接訂房限登錄旅宿，預約時告知使用補助並選現地付款；或用登錄旅行社／指定OTA商品，三種管道不可重複使用。預算可能提前用罄，並非任何平台一般訂房都能事後申請。第三方九州おトクナビ為依官方FAQ編輯的交叉整理，不稱獨立採訪；資格以FAQ23為準。\n分潤中：有訂房需求，但補助限指定管道／方案；一般分潤訂房未必適用，須先比補助後總價。\n[福岡縣原始公告](https://www.pref.fukuoka.lg.jp/press-release/heijitsuotokutabi1216.html)\n[官方活動與對象日曆](https://www.crossroadfukuoka.jp/feature/weekday-special)\n[官方利用者FAQ，外國人見第23題](https://www.crossroadfukuoka.jp/downloads/media/61534.pdf)\n[九州おトクナビ交叉整理](https://kyushutabiotoku.com/ふくおか平日おトク旅-2026/)\n\n雙子座流星雨明晚極大：日本12/14深夜至15日凌晨是重點\n季節情報／日本各地；東京時段為官方示例，天候因地而異\n國立天文台詳細資料2026/12/3；月度頁初刊日未標、仙台頁未標精確公布日\n預測極大2026/12/14 23:00左右JST；13日晚至14日清晨也是建議觀察窗口\n八項：18/17/13/13/9/10/4/4；總分：88\n爆紅／收藏／分享：★★★★/★★★★/★★★★；風險中；時效超過7天例外：極大預測明晚到來，適合今天排夜間行程；不是今天新預測；生命週期3天\n發布：晚上發 12/13 18:30 Asia/Taipei（編輯建議）\nNAOJ12/3資料預測12/14 23時JST極大，東京示例15日0～3時、暗空可望每小時約60顆；皆為預測非保證。仙台市天文台也推薦13日晚～14日清晨、14日晚～15日清晨，核對日期與觀看方法。無月光不等於無雲，各地天氣、觀測地開放與交通未核，不能推薦某地一定看見。無需為肉眼看流星購專用門票；私人場地或活動另依規定。\n分潤低：明晚即到，讀者多已在日本；天候未核，不以流星保證推臨時住宿或觀星團。\n[國立天文台月度說明](https://www.nao.ac.jp/astro/sky/2026/12-topics02.html)\n[12/3原始詳細資料](https://www.nao.ac.jp/contents/astro/sky/2026/12/2026geminids-factsheet.pdf)\n[仙台市天文台觀察建議](https://www.sendai-astro.jp/observation/blog/2026/12/20261214.html)\n\nパンどろぼう展橫濱場\n活動／IP／關東橫濱\n2026/9/18原公告；12/12～1/11展期\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n已讀官方及展覽規則：當日一般1,600日圓，當日券限現場且額滿不售；1/1～2休。雖補齊昨天待核事項，但今天沒有新公告或合格熱度；不把昨天開幕再包裝成今日新訊。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://ehon.kadokawa.co.jp/pandorobo/news/entry-16681.html)\n\nHarry Potter × JR九州記念入場券\n購物／票券／九州長崎\n12/10公告；12/12～13現場販售線索\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n目前主要是官方及同稿轉載；未核今日庫存與獨立完整交叉，不把入場券當乘車券。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/12/09/20261210_Original_Commemorative_Ticket_Set_1.pdf)\n\nOut of KidZania in なは\n活動／沖繩那霸\n6/9原公告；12/12～13\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n已讀官方：對象為那霸市內在住小學生，不適合一般台灣訪日親子，排除。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://www.kidzania.jp/corporate/common/pdf/260609_okz-in-naha.pdf)\n\n美ら島エアフェスタ\n活動／沖繩那霸基地\n12/13日曆線索；原公布日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n尚未核外國旅客入場證件、資格與現場異動，不能推薦直接前往。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://machievent.com/kyushu/)\n\n青島太平洋馬拉松巴士迂迴\n交通／九州宮崎\n12/13；原公告日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n取得官方班次PDF索引，未逐線讀完及完成第二來源，保留查核線索不編班表。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://www.miyakoh.co.jp/bypass/mediafile/cb42db21e0bd781603535615a088842e42ddd05c.pdf)\n\n塩屋埼燈塔特別公開\n活動／東北福島磐城\n12/13；原公告日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n未核參觀時段、天候停開與費用；只找到當日活動線索。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://kankou-iwaki.or.jp/event/52492)\n\n天濱線祭與天濱咖啡開幕\n活動／美食／中部靜岡\n12/13；原公告日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n官方海報索引，未完成參加方式與營業細節交叉。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://www.tenhama.co.jp/wp-content/uploads/0795998370e021edb9c0cd9dc472a158.pdf)\n\n第55回釧路物產祭\n美食／活動／北海道釧路\n12/11～13日曆線索；原公告日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n當天截止但現場時段與原公告仍待核，不能把索引當已核。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://matsurigoto.jp/date/2026-12-13/北海道)\n\nZINE PROJECT 2026\n活動／北陸石川金澤\n12/11～13日曆線索；原公告日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n僅彙整線索，未讀原主辦公告及參與限制。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://machievent.com/calendar/)\n\nあいちロボフェス2026\n活動／中部愛知常滑\n12/12～13日曆線索；原公告日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n未核入場／預約、剩餘名額，不推薦臨時遠途前往。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://machievent.com/calendar/)\n\n松山站前聖誕市集\n活動／四國愛媛松山\n12/12～13；原公告日未核\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n昨日待核，今日仍沒有完整第二來源及有效社群原貼，不重新包成已核。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://www.city.matsuyama.ehime.jp/shisei/machizukuri/matsuyamaeki/machidukuri/ekimachi-project.files/0812event.pdf)\n\n藍熊駄菓子屋開幕\n美食／購物／關東埼玉志木\n頁面12/3；12/12～13開幕活動\n見日期欄；候選線索未全部核實\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效未達本期發布門檻；生命週期未評估\n發布：先收藏觀察 \n在地社區活動，對一般赴日旅客關聯較低，且第二來源未核。\n分潤未評估：尚未完成發布門檻查核，不推薦商品。\n[原始或待查索引](https://machinoba.jp/events/shiki-aikuma-opening-2026/)\n\n完整候選、平台查閱與社群限制：\n\n{\n  \"candidates\": [\n    {\n      \"id\": \"fuji-marathon-bus-20261213\",\n      \"title\": \"今天河口湖周遊巴士部分停駛、改道：別照平日班表等車\",\n      \"category\": \"交通\",\n      \"region\": \"中部山梨：河口湖、西湖\",\n      \"announcementDate\": \"巴士PDF未標原公布日；富士View Hotel相關提醒2026/10/23；共同PR稿2026/12/4（非獨立採訪）\",\n      \"eventDate\": \"2026/12/13交通管制8:15～15:15 JST，分區與各班次不同\",\n      \"freshness\": \"今天實施；舊公告例外：當日交通管制直接影響自由行，非今天新宣布\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 5,\n        \"share\": 5\n      },\n      \"risk\": \"中\",\n      \"lifecycle\": \"1天\",\n      \"publishDecision\": \"現在發\",\n      \"publishAt\": \"12/13 10:15 Asia/Taipei（編輯建議；越早越有用）\",\n      \"why\": \"正在河口湖的旅客能立即調整移動；把停駛與改道分開，比泛泛提醒人潮更可操作。\",\n      \"facts\": \"富士急原始PDF第2頁核對12/13日文班次：河口湖周遊／芦川線，河口湖站9:00～11:15發停駛、11:30～15:00發改道；西湖周遊河口湖站9:10～13:40發停駛、14:10發改道。公告並非全日全線停駛；不保證實際準點或解除時間。賽會規制頁確認分區道路封閉、行人可通行但須依指揮。富士View Hotel有獨立接駁班次變更提醒；Glos Travel為編輯整理，非現場查核。\",\n      \"sources\": [\n        {\n          \"label\": \"富士急巴士原始班次表\",\n          \"url\": \"https://www.fujikyubus.co.jp/pdf/fuji_marathon_20261212-13.pdf\"\n        },\n        {\n          \"label\": \"賽會官方交通管制\",\n          \"url\": \"https://mtfujimarathon.com/traffic-regulation/\"\n        },\n        {\n          \"label\": \"富士View Hotel獨立旅客通知\",\n          \"url\": \"https://www.fujiview.jp/news/fujisanmarason.html\"\n        },\n        {\n          \"label\": \"Glos Travel交通交叉整理\",\n          \"url\": \"https://glostravel.com/ja/article/mt-fuji-marathon\"\n        },\n        {\n          \"label\": \"12/4原PR公告，勿當獨立新聞\",\n          \"url\": \"https://www.kyodo.co.jp/pr/2026-12-04_4054223/\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"低\",\n        \"reason\": \"當日避開停駛的提醒，讀者多已安排交通與住宿；臨時推票不會解決管制，不搭售。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"queries\": [\n        \"富士山マラソン 2026 12月13日 site:threads.com OR site:x.com OR site:instagram.com OR site:ptt.cc OR site:dcard.tw\"\n      ],\n      \"score\": 90,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 20,\n        \"社群討論潛力\": 13,\n        \"實用性\": 15,\n        \"稀缺性\": 8,\n        \"視覺吸引力\": 5,\n        \"標題吸引力\": 5,\n        \"延伸內容價值\": 4\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"熱度未確認；未取得48小時內兩位不同作者、讚與留言均可核對的原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"富士山マラソン 2026 12月13日 site:threads.com OR site:x.com OR site:instagram.com OR site:ptt.cc OR site:dcard.tw\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；已核核心事實，限制與來源性質見facts。\"\n    },\n    {\n      \"id\": \"fukuoka-weekday-20261216\",\n      \"title\": \"福岡12/16起住宿補助，外國旅客可用，但福岡市、北九州市不適用\",\n      \"category\": \"政策／住宿\",\n      \"region\": \"九州福岡縣：排除福岡市、北九州市\",\n      \"announcementDate\": \"2026/11/13 11:00 JST；FAQ未標更新時刻\",\n      \"eventDate\": \"2026/12/16～25及2027/1/4～2/26指定住宿日；11/13起預訂，各業者開始日不同\",\n      \"freshness\": \"超過7天例外：3天後開始；今天補齊外國旅客資格與操作查核，非新公告\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 5,\n        \"share\": 5\n      },\n      \"risk\": \"中\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/13 19:30 Asia/Taipei（編輯建議）\",\n      \"why\": \"直接回答台灣旅客能否使用及容易踩錯的城市、星期、付款方式；需要近期預訂者可依官方名單詢問。\",\n      \"facts\": \"縣府、觀光局活動頁及FAQ確認：20%折扣，每人每晚上限3,000日圓；外國旅客適用，代表人在申請書填居住國名。福岡市、北九州市排除。土曜、12/26～1/3及1/10住宿排除；其餘依官方日曆，不能把所有週日都排除。11/13以前預約不適用。直接訂房限登錄旅宿，預約時告知使用補助並選現地付款；或用登錄旅行社／指定OTA商品，三種管道不可重複使用。預算可能提前用罄，並非任何平台一般訂房都能事後申請。第三方九州おトクナビ為依官方FAQ編輯的交叉整理，不稱獨立採訪；資格以FAQ23為準。\",\n      \"sources\": [\n        {\n          \"label\": \"福岡縣原始公告\",\n          \"url\": \"https://www.pref.fukuoka.lg.jp/press-release/heijitsuotokutabi1216.html\"\n        },\n        {\n          \"label\": \"官方活動與對象日曆\",\n          \"url\": \"https://www.crossroadfukuoka.jp/feature/weekday-special\"\n        },\n        {\n          \"label\": \"官方利用者FAQ，外國人見第23題\",\n          \"url\": \"https://www.crossroadfukuoka.jp/downloads/media/61534.pdf\"\n        },\n        {\n          \"label\": \"九州おトクナビ交叉整理\",\n          \"url\": \"https://kyushutabiotoku.com/ふくおか平日おトク旅-2026/\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"中\",\n        \"reason\": \"有訂房需求，但補助限指定管道／方案；一般分潤訂房未必適用，須先比補助後總價。\",\n        \"products\": [\n          \"福岡縣排除兩市以外的住宿比較\"\n        ],\n        \"platforms\": [\n          \"Booking.com\",\n          \"Trip.com\"\n        ],\n        \"commentOpening\": \"若原本就打算住朝倉等地，可先比較住宿，再問旅宿官方補助方案是否還有名額。一般平台訂房不代表能用補助，請比較同日期、同房型的最後總價。\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"queries\": [\n        \"パンどろぼう展 福岡 おトク旅 2026 12月 site:x.com OR site:tiktok.com OR site:youtube.com\"\n      ],\n      \"score\": 88,\n      \"scoreBreakdown\": {\n        \"即時性\": 17,\n        \"台灣旅客相關性\": 20,\n        \"社群討論潛力\": 13,\n        \"實用性\": 15,\n        \"稀缺性\": 8,\n        \"視覺吸引力\": 5,\n        \"標題吸引力\": 5,\n        \"延伸內容價值\": 5\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"熱度未確認；未取得48小時內兩位不同作者、讚與留言均可核對的原貼。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.youtube.com/watch?v=2b9yJMpj6KM\",\n            \"label\": \"同名福岡補助影片\",\n            \"reason\": \"6個月前索引，超出48小時且不能對應本次冬季規則。\"\n          }\n        ],\n        \"queries\": [\n          \"パンどろぼう展 福岡 おトク旅 2026 12月 site:x.com OR site:tiktok.com OR site:youtube.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"2026-12-13T10:02:18+08:00讀取 https://jp.trip.com/sale/w/3dcskhfy90ul2ffm/kyushu-fukkou.html ：這是另一個九州復興活動，頁面標額度用罄，且福岡住宿至12/15；不能套成12/16平日補助。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"僅供朝倉住宿比較，不代表補助管道或指定方案。頁面有舊快取日曆，未引用價格／庫存。\",\n          \"pages\": [\n            {\n              \"title\": \"朝倉住宿列表（不代表補助適用）\",\n              \"url\": \"https://www.booking.com/city/jp/asakura.zh-tw.html\",\n              \"kind\": \"住宿列表\",\n              \"reason\": \"原本計畫住朝倉者可比房型，再與旅宿官方補助價比較。\",\n              \"checks\": \"未確認任何房型享補助、日期庫存、最後含稅價或分潤資格；不得稱為補助商品。\",\n              \"checkedAt\": \"2026-12-13T10:02:18+08:00\",\n              \"verified\": true\n            }\n          ]\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"2026-12-13T10:02:18+08:00已讀 https://www.kkday.com/ja/destination/jp-fukuoka-city ，為福岡市與日遊等列表，非本次指定住宿補助，無推薦、不產生cid連結。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"2026-12-13T10:02:18+08:00已讀 https://www.klook.com/ja/destination/c5209-fukuoka/ ，未找到本次補助住宿商品；日遊不適用，不硬配。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；已核核心事實，限制與來源性質見facts。\"\n    },\n    {\n      \"id\": \"geminids-japan-20261214\",\n      \"title\": \"雙子座流星雨明晚極大：日本12/14深夜至15日凌晨是重點\",\n      \"category\": \"季節情報\",\n      \"region\": \"日本各地；東京時段為官方示例，天候因地而異\",\n      \"announcementDate\": \"國立天文台詳細資料2026/12/3；月度頁初刊日未標、仙台頁未標精確公布日\",\n      \"eventDate\": \"預測極大2026/12/14 23:00左右JST；13日晚至14日清晨也是建議觀察窗口\",\n      \"freshness\": \"超過7天例外：極大預測明晚到來，適合今天排夜間行程；不是今天新預測\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 4,\n        \"share\": 4\n      },\n      \"risk\": \"中\",\n      \"lifecycle\": \"3天\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/13 18:30 Asia/Taipei（編輯建議）\",\n      \"why\": \"提前一天釐清日期、時區與觀測條件，適合分享給正在日本的旅伴；不把天文條件當晴天天氣預報。\",\n      \"facts\": \"NAOJ12/3資料預測12/14 23時JST極大，東京示例15日0～3時、暗空可望每小時約60顆；皆為預測非保證。仙台市天文台也推薦13日晚～14日清晨、14日晚～15日清晨，核對日期與觀看方法。無月光不等於無雲，各地天氣、觀測地開放與交通未核，不能推薦某地一定看見。無需為肉眼看流星購專用門票；私人場地或活動另依規定。\",\n      \"sources\": [\n        {\n          \"label\": \"國立天文台月度說明\",\n          \"url\": \"https://www.nao.ac.jp/astro/sky/2026/12-topics02.html\"\n        },\n        {\n          \"label\": \"12/3原始詳細資料\",\n          \"url\": \"https://www.nao.ac.jp/contents/astro/sky/2026/12/2026geminids-factsheet.pdf\"\n        },\n        {\n          \"label\": \"仙台市天文台觀察建議\",\n          \"url\": \"https://www.sendai-astro.jp/observation/blog/2026/12/20261214.html\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"低\",\n        \"reason\": \"明晚即到，讀者多已在日本；天候未核，不以流星保證推臨時住宿或觀星團。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"queries\": [\n        \"ふたご座 2026 12月13 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc\"\n      ],\n      \"score\": 88,\n      \"scoreBreakdown\": {\n        \"即時性\": 18,\n        \"台灣旅客相關性\": 17,\n        \"社群討論潛力\": 13,\n        \"實用性\": 13,\n        \"稀缺性\": 9,\n        \"視覺吸引力\": 10,\n        \"標題吸引力\": 4,\n        \"延伸內容價值\": 4\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"熱度未確認；未取得48小時內兩位不同作者、讚與留言均可核對的原貼。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.youtube.com/watch?v=loCydrUKFbE\",\n            \"label\": \"12/12星之村天文台直播索引\",\n            \"reason\": \"原頁讀取失敗；沒有原始讚與留言可核對，不採搜尋指標。\"\n          }\n        ],\n        \"queries\": [\n          \"ふたご座 2026 12月13 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已讀 https://jp.trip.com/events/1863877-miyakojima-collection/ ，屬活動彙整非已核觀星商品，日期／營運未交叉確認，不能保證可見流星。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已組合主題與四平台搜尋；沒有已核對適用商品。此題不硬推預訂，空白不代表平台沒有商品。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；已核核心事實，限制與來源性質見facts。\"\n    },\n    {\n      \"id\": \"pending-20261213-0\",\n      \"title\": \"パンどろぼう展橫濱場\",\n      \"category\": \"活動／IP\",\n      \"region\": \"關東橫濱\",\n      \"announcementDate\": \"2026/9/18原公告；12/12～1/11展期\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://ehon.kadokawa.co.jp/pandorobo/news/entry-16681.html\"\n        }\n      ],\n      \"reason\": \"已讀官方及展覽規則：當日一般1,600日圓，當日券限現場且額滿不售；1/1～2休。雖補齊昨天待核事項，但今天沒有新公告或合格熱度；不把昨天開幕再包裝成今日新訊。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"パンどろぼう展 福岡 おトク旅 2026 12月 site:x.com OR site:tiktok.com OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-1\",\n      \"title\": \"Harry Potter × JR九州記念入場券\",\n      \"category\": \"購物／票券\",\n      \"region\": \"九州長崎\",\n      \"announcementDate\": \"12/10公告；12/12～13現場販售線索\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/12/09/20261210_Original_Commemorative_Ticket_Set_1.pdf\"\n        }\n      ],\n      \"reason\": \"目前主要是官方及同稿轉載；未核今日庫存與獨立完整交叉，不把入場券當乘車券。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 ハリー ポッター 長崎 塩屋埼 天浜 くしろ 藍熊 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-2\",\n      \"title\": \"Out of KidZania in なは\",\n      \"category\": \"活動\",\n      \"region\": \"沖繩那霸\",\n      \"announcementDate\": \"6/9原公告；12/12～13\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://www.kidzania.jp/corporate/common/pdf/260609_okz-in-naha.pdf\"\n        }\n      ],\n      \"reason\": \"已讀官方：對象為那霸市內在住小學生，不適合一般台灣訪日親子，排除。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-3\",\n      \"title\": \"美ら島エアフェスタ\",\n      \"category\": \"活動\",\n      \"region\": \"沖繩那霸基地\",\n      \"announcementDate\": \"12/13日曆線索；原公布日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://machievent.com/kyushu/\"\n        }\n      ],\n      \"reason\": \"尚未核外國旅客入場證件、資格與現場異動，不能推薦直接前往。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-4\",\n      \"title\": \"青島太平洋馬拉松巴士迂迴\",\n      \"category\": \"交通\",\n      \"region\": \"九州宮崎\",\n      \"announcementDate\": \"12/13；原公告日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://www.miyakoh.co.jp/bypass/mediafile/cb42db21e0bd781603535615a088842e42ddd05c.pdf\"\n        }\n      ],\n      \"reason\": \"取得官方班次PDF索引，未逐線讀完及完成第二來源，保留查核線索不編班表。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-5\",\n      \"title\": \"塩屋埼燈塔特別公開\",\n      \"category\": \"活動\",\n      \"region\": \"東北福島磐城\",\n      \"announcementDate\": \"12/13；原公告日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://kankou-iwaki.or.jp/event/52492\"\n        }\n      ],\n      \"reason\": \"未核參觀時段、天候停開與費用；只找到當日活動線索。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 ハリー ポッター 長崎 塩屋埼 天浜 くしろ 藍熊 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-6\",\n      \"title\": \"天濱線祭與天濱咖啡開幕\",\n      \"category\": \"活動／美食\",\n      \"region\": \"中部靜岡\",\n      \"announcementDate\": \"12/13；原公告日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://www.tenhama.co.jp/wp-content/uploads/0795998370e021edb9c0cd9dc472a158.pdf\"\n        }\n      ],\n      \"reason\": \"官方海報索引，未完成參加方式與營業細節交叉。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 ハリー ポッター 長崎 塩屋埼 天浜 くしろ 藍熊 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-7\",\n      \"title\": \"第55回釧路物產祭\",\n      \"category\": \"美食／活動\",\n      \"region\": \"北海道釧路\",\n      \"announcementDate\": \"12/11～13日曆線索；原公告日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://matsurigoto.jp/date/2026-12-13/北海道\"\n        }\n      ],\n      \"reason\": \"當天截止但現場時段與原公告仍待核，不能把索引當已核。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 ハリー ポッター 長崎 塩屋埼 天浜 くしろ 藍熊 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-8\",\n      \"title\": \"ZINE PROJECT 2026\",\n      \"category\": \"活動\",\n      \"region\": \"北陸石川金澤\",\n      \"announcementDate\": \"12/11～13日曆線索；原公告日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://machievent.com/calendar/\"\n        }\n      ],\n      \"reason\": \"僅彙整線索，未讀原主辦公告及參與限制。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-9\",\n      \"title\": \"あいちロボフェス2026\",\n      \"category\": \"活動\",\n      \"region\": \"中部愛知常滑\",\n      \"announcementDate\": \"12/12～13日曆線索；原公告日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://machievent.com/calendar/\"\n        }\n      ],\n      \"reason\": \"未核入場／預約、剩餘名額，不推薦臨時遠途前往。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-10\",\n      \"title\": \"松山站前聖誕市集\",\n      \"category\": \"活動\",\n      \"region\": \"四國愛媛松山\",\n      \"announcementDate\": \"12/12～13；原公告日未核\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://www.city.matsuyama.ehime.jp/shisei/machizukuri/matsuyamaeki/machidukuri/ekimachi-project.files/0812event.pdf\"\n        }\n      ],\n      \"reason\": \"昨日待核，今日仍沒有完整第二來源及有效社群原貼，不重新包成已核。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 松山 青島 マラソン 那覇 エアフェスタ ロボフェス 金沢 site:facebook.com OR site:ptt.cc OR site:dcard.tw OR site:tiktok.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261213-11\",\n      \"title\": \"藍熊駄菓子屋開幕\",\n      \"category\": \"美食／購物\",\n      \"region\": \"關東埼玉志木\",\n      \"announcementDate\": \"頁面12/3；12/12～13開幕活動\",\n      \"eventDate\": \"見日期欄；候選線索未全部核實\",\n      \"sources\": [\n        {\n          \"label\": \"原始或待查索引\",\n          \"url\": \"https://machinoba.jp/events/shiki-aikuma-opening-2026/\"\n        }\n      ],\n      \"reason\": \"在地社區活動，對一般赴日旅客關聯較低，且第二來源未核。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達本期發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"尚未完成發布門檻查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"預訂前核實日期、適用方案、包含內容、庫存、退改及自己的分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-13\"\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"未入選，沒有已核商品推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n        \"summary\": \"未取得本事件合格原始社群互動樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"2026 12月13 ハリー ポッター 長崎 塩屋埼 天浜 くしろ 藍熊 site:threads.com OR site:x.com OR site:instagram.com OR site:youtube.com\"\n        ]\n      }\n    }\n  ],\n  \"choice\": {\n    \"id\": \"fuji-marathon-bus-20261213\",\n    \"title\": \"今天河口湖周遊巴士部分停駛、改道：別照平日班表等車\",\n    \"score\": 90,\n    \"reason\": \"編輯推薦標籤，不預選。旅客今天可能白等車，資訊能立刻改變行動。\",\n    \"versusSecond\": \"福岡補助仍有3天準備；河口湖巴士變更正在影響當日行程，時間敏感性更高。\",\n    \"publishAt\": \"12/13 10:15 Asia/Taipei（編輯建議；越早越有用）\",\n    \"audience\": \"今天在河口湖、西湖自由行或入住附近飯店的台灣旅客\",\n    \"angle\": \"先指出停駛發車時段，再交代改道不一定停原站\",\n    \"lifecycle\": \"1天\"\n  },\n  \"socialResearch\": {\n    \"checkedAt\": \"2026-12-13T10:01:49+08:00\",\n    \"windowHours\": 48,\n    \"methodVersion\": \"public-sample-v1\",\n    \"searchedTopicCount\": 15,\n    \"qualifiedTopicCount\": 0,\n    \"limitation\": \"本次組合查詢涵蓋8平台與15題。僅找到舊文、不同活動、官方宣傳或無法讀取原頁的影片；未核到48小時內至少2作者的讚與留言。Facebook、TikTok顯示robots限制；YouTube觀星直播原頁讀取失敗。checkedAt為查核截止，沒有虛構互動觀測時刻或數字。\",\n    \"platformAccess\": {\n      \"Threads\": \"未取得合格原貼\",\n      \"Facebook\": \"robots限制\",\n      \"Instagram\": \"未取得合格原貼\",\n      \"Dcard\": \"結果多為無關舊文\",\n      \"PTT\": \"結果多為星座與其他賽事舊文\",\n      \"X\": \"主要舊宣傳或摘要，無本期可比互動\",\n      \"TikTok\": \"robots限制\",\n      \"YouTube\": \"直播原頁讀取失敗；另有過期同名補助影片\"\n    }\n  },\n  \"followups\": [\n    {\n      \"title\": \"雙子座流星雨所在地天氣\",\n      \"next\": \"12/14白天補查各觀測地雲量、開放與回程交通；屬待查，不保證晴朗或看到數量。\",\n      \"sources\": [\n        {\n          \"label\": \"國立天文台\",\n          \"url\": \"https://www.nao.ac.jp/astro/sky/2026/12-topics02.html\"\n        }\n      ]\n    },\n    {\n      \"title\": \"福岡平日補助實售額度\",\n      \"next\": \"12/14～16補查登錄旅宿是否開始受理、外國旅客手續及額度，未核前不貼確定可用商品。\",\n      \"sources\": [\n        {\n          \"label\": \"官方名單與日曆\",\n          \"url\": \"https://www.crossroadfukuoka.jp/feature/weekday-special\"\n        }\n      ]\n    },\n    {\n      \"title\": \"麵包小偷展當日券\",\n      \"next\": \"下週出發前查各日當日券有無販售及排隊公告，不能把1,600日圓票價當有票證據。\",\n      \"sources\": [\n        {\n          \"label\": \"官方展覽規則\",\n          \"url\": \"https://www.pandorobou-ten.com/outline\"\n        }\n      ]\n    }\n  ]\n}\n逐題主文串文、切角、配圖與延伸：\n[\n  {\n    \"id\": \"fuji-marathon-bus-20261213\",\n    \"title\": \"今天河口湖周遊巴士部分停駛、改道：別照平日班表等車\",\n    \"threads\": [\n      \"今天在河口湖，先別照平日班表等周遊巴士。\\n\\n12/13（日）富士山馬拉松有交通管制：河口湖、西湖部分周遊班次停駛，另一些改道。富士急公告列出的管制時段為日本時間8:15～15:15，但各路段、班次受影響的時間不同，不是整天所有巴士都停開。\",\n      \"從河口湖站出發，先核對這兩組（全部日本時間）：\\n\\n• 河口湖周遊／芦川線：9:00～11:15發停駛；11:30～15:00發改道。\\n• 西湖周遊：9:10～13:40發停駛；14:10發改道。\\n\\n「有發車」仍不代表會停你要的站。改道班次有不停靠站，回程從自然生活館等地出發也有另外的受影響時間，請照官方表逐站核對。\",\n      \"今天先把「出發站、發車時間、下車站」一起給站務人員確認，再安排下一站。住宿接駁也可能調整，直接向自己的飯店確認；不要把其他飯店的接駁時刻套用到自己的訂房。\\n\\n步行穿越賽道請依現場人員指揮；公告時間不是實際準點或解除保證。這則提醒只適用12/13。\\n\\n官方巴士表（第2頁是12/13）：https://www.fujikyubus.co.jp/pdf/fuji_marathon_20261212-13.pdf\"\n    ],\n    \"angles\": [\n      {\n        \"name\": \"立即避雷\",\n        \"opening\": \"今天河口湖部分周遊巴士停駛，先核對你要搭的那一班。\"\n      },\n      {\n        \"name\": \"時段比較\",\n        \"opening\": \"河口湖站11:30後部分班次改道，有車不代表會停原本的站。\"\n      },\n      {\n        \"name\": \"西湖行程\",\n        \"opening\": \"今天要去西湖，河口湖站9:10～13:40發的周遊班次停駛。\"\n      },\n      {\n        \"name\": \"回程提醒\",\n        \"opening\": \"只查去程還不夠，自然生活館回程也有受影響班次。\"\n      },\n      {\n        \"name\": \"飯店接駁\",\n        \"opening\": \"今天河口湖飯店接駁也可能改時刻，出門前先問自己的飯店。\"\n      }\n    ],\n    \"images\": [\n      {\n        \"description\": \"官方時刻／條件／觀測示意可作查找素材；並未確認轉貼或商用授權。可自行繪製重點圖表並標來源，不假稱現場照片。\",\n        \"url\": \"https://www.fujikyubus.co.jp/pdf/fuji_marathon_20261212-13.pdf\"\n      }\n    ],\n    \"extensions\": [\n      \"延伸實用日期與行前核對清單；本期不硬接商業商品。\"\n    ]\n  },\n  {\n    \"id\": \"fukuoka-weekday-20261216\",\n    \"title\": \"福岡12/16起住宿補助，外國旅客可用，但福岡市、北九州市不適用\",\n    \"threads\": [\n      \"12/16起去福岡，外國旅客也能用這個住宿補助；但住博多、天神所在的福岡市，不能套用。\\n\\n「ふくおか平日おトク旅」提供住宿／含住宿旅行代金20%折扣，每人每晚上限3,000日圓。福岡市、北九州市住宿都排除，還要是登錄業者的指定方案，不是隨便訂一間就有。\",\n      \"先看「入住日」，不是只看出發日：\\n\\n• 2026/12/16～12/25\\n• 2027/1/4～2/26\\n• 土曜日及1/10不適用，12/26～1/3也排除。\\n\\n活動的「平日」請照官方日曆判斷，不要自行理解成所有週日都不能用。預訂須在11/13起且符合業者販售條件，舊預訂不會自動補貼；預算用完也可能提前結束。\",\n      \"最容易操作的方式，是先從官方名單找登錄旅宿，再打電話或用旅宿官網直接預約。預約時明確告知要用這個活動，並選「現地付款」。\\n\\n另外也有登錄旅行社與指定訂房網站商品，三種管道不能疊用。官方FAQ第23題確認外國旅客適用，由代表人在申請書填居住國名；出發前仍要向承辦旅宿確認方案、名額與手續。\",\n      \"如果你看到其他網站的「九州復興優惠」，先核對活動名稱與住宿日期，那不一定是這次12/16開始的平日補助。也別為了折扣先取消原訂房，取消費與新方案總價要一起算。\\n\\n本次沒有確認各旅宿剩餘額度，不保證現在訂得到；一般平台房價也不等於已含補助。先選好真正想住的地點，再比同條件價格。\\n\\n官方活動、日曆與申請資訊：https://www.crossroadfukuoka.jp/feature/weekday-special\"\n    ],\n    \"angles\": [\n      {\n        \"name\": \"台灣旅客資格\",\n        \"opening\": \"外國旅客可用福岡平日住宿補助，但有兩個城市被排除。\"\n      },\n      {\n        \"name\": \"城市避錯\",\n        \"opening\": \"住博多或天神，不適用這次福岡縣12/16開始的住宿補助。\"\n      },\n      {\n        \"name\": \"金額\",\n        \"opening\": \"20%折扣、每人每晚上限3,000日圓，先看指定日期與方案。\"\n      },\n      {\n        \"name\": \"預訂步驟\",\n        \"opening\": \"想用福岡補助直接訂旅宿，記得先告知活動、選現地付款。\"\n      },\n      {\n        \"name\": \"週日條件\",\n        \"opening\": \"活動叫「平日」，卻不能直接把每個週日都排除，請照官方日曆。\"\n      }\n    ],\n    \"images\": [\n      {\n        \"description\": \"官方時刻／條件／觀測示意可作查找素材；並未確認轉貼或商用授權。可自行繪製重點圖表並標來源，不假稱現場照片。\",\n        \"url\": \"https://www.pref.fukuoka.lg.jp/press-release/heijitsuotokutabi1216.html\"\n      }\n    ],\n    \"extensions\": [\n      \"可延伸商業內容：朝倉、原鶴等地住宿比較，但平台一般訂房不代表補助適用；先核同房型總價、指定管道和額度。\"\n    ]\n  },\n  {\n    \"id\": \"geminids-japan-20261214\",\n    \"title\": \"雙子座流星雨明晚極大：日本12/14深夜至15日凌晨是重點\",\n    \"threads\": [\n      \"正在日本，想看雙子座流星雨，日期先記成「12/14深夜到12/15凌晨」。\\n\\n國立天文台預測，今年極大在日本時間12/14約23:00，換成台灣時間是同日22:00。今晚12/13也有觀察機會，但不是預測極大的那一晚；別把兩晚的時間混在一起。\",\n      \"官方以東京為例，較多流星可期待在12/15的0:00～3:00；暗空條件下，預測每小時約60顆。這是理想地點與時段的估計，不是站在市中心一定能看到的數量。\\n\\n仙台市天文台也把13日晚至14日清晨、14日晚至15日清晨列為推薦窗口。找視野開闊、街燈較少且允許停留的位置，放眼整片天空，不必只盯著一個方向。\",\n      \"今年月光干擾較小，但「天文條件好」不代表「日本各地都晴天」。本次沒有核到各觀測地當晚雲量或開放情況，出門前請再查所在地天氣、場地規定與回程交通，準備防寒衣物。\\n\\n不需要為了肉眼看流星先買專用票；若參加有管理的夜間活動，則另外確認收費與取消辦法。已在日本的人，可以先把這個時段留在行程備選。\\n\\n國立天文台：https://www.nao.ac.jp/astro/sky/2026/12-topics02.html\"\n    ],\n    \"angles\": [\n      {\n        \"name\": \"日期釐清\",\n        \"opening\": \"日本看雙子座流星雨，重點是12/14深夜到15日凌晨。\"\n      },\n      {\n        \"name\": \"時間換算\",\n        \"opening\": \"預測極大在日本12/14約23時，換成台灣是同日22時。\"\n      },\n      {\n        \"name\": \"數字條件\",\n        \"opening\": \"每小時約60顆是暗空條件下的預測，不是市區保證值。\"\n      },\n      {\n        \"name\": \"今晚安排\",\n        \"opening\": \"今晚12/13也有觀察機會，但預測極大還在明晚。\"\n      },\n      {\n        \"name\": \"天候提醒\",\n        \"opening\": \"月光少不等於一定晴朗，觀星前還要查所在地的雲況。\"\n      }\n    ],\n    \"images\": [\n      {\n        \"description\": \"官方時刻／條件／觀測示意可作查找素材；並未確認轉貼或商用授權。可自行繪製重點圖表並標來源，不假稱現場照片。\",\n        \"url\": \"https://www.nao.ac.jp/astro/sky/2026/12-topics02.html\"\n      }\n    ],\n    \"extensions\": [\n      \"延伸實用日期與行前核對清單；本期不硬接商業商品。\"\n    ]\n  }\n]"
+}
