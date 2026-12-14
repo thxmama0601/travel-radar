@@ -2,6 +2,902 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNeGJGdjNLbVlPSjZ1cjlfQzhkWnZzSXV1SUhUckFndk1XMXVfek9lNkkzejJ5LTd1dnNwQ3dYZndVNFNWdkRQa0psS1hHTWlPUndkVUpwYkVqTFZEMThjY0xzV2kwV25DZmhHY2tWMkFicmZxVmJVNXJPR0ZVck5OSnNaNExiMWJmLWNEMlltSHBiTDlvNk8xMTJ3Sy1aU2JoUkpVLVlJeVpybzBYQ1BvaEt4cXlQYnFkYUU5LWxmcElfWGZDXzFhVFRXUDZxMFYwZDFOMjE2Qnk2LUJMbUZkMFJreUV1OG0xMzg3STFiX20wNTRhQ0J3VDB3bmREa3MwV3BLNC15dkVCdU1BaDAxVkhaYlhzeXM2R2htbHhpcDVqdmdUdlQ4ZXpLQVQ5Y1U1T0NkeFV3aDJOaGVHTWI5NXZpbWwtSGg4emNmNHhjSTVWaEhQeEk1Wng1cEtwalJNZ2Z5WE4tUTgxNFo5UVBBcUZYdnFhZWV1aVpKRE82YWRiSE43Y3dYcDFvdw?oc=5",
+      "title": "日本入境｜小紅書女帶Chanel袋遊大阪 做錯1事被海關截停罰近8萬",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNeGJGdjNLbVlPSjZ1cjlfQzhkWnZzSXV1SUhUckFndk1XMXVfek9lNkkzejJ5LTd1dnNwQ3dYZndVNFNWdkRQa0psS1hHTWlPUndkVUpwYkVqTFZEMThjY0xzV2kwV25DZmhHY2tWMkFicmZxVmJVNXJPR0ZVck5OSnNaNExiMWJmLWNEMlltSHBiTDlvNk8xMTJ3Sy1aU2JoUkpVLVlJeVpybzBYQ1BvaEt4cXlQYnFkYUU5LWxmcElfWGZDXzFhVFRXUDZxMFYwZDFOMjE2Qnk2LUJMbUZkMFJreUV1OG0xMzg3STFiX20wNTRhQ0J3VDB3bmREa3MwV3BLNC15dkVCdU1BaDAxVkhaYlhzeXM2R2htbHhpcDVqdmdUdlQ4ZXpLQVQ5Y1U1T0NkeFV3aDJOaGVHTWI5NXZpbWwtSGg4emNmNHhjSTVWaEhQeEk1Wng1cEtwalJNZ2Z5WE4tUTgxNFo5UVBBcUZYdnFhZWV1aVpKRE82YWRiSE43Y3dYcDFvdw?oc=5",
+      "publisher": "香港01",
+      "publishedAt": "2026-12-14T10:17:41.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "政策",
+      "sourceIds": [
+        "jp-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwcy03Y1lTTGVDaV9SVDdodVItQ1pOSWFyQndSUk1fYlhteUdPMUFrbFVwWm1SWElRYXhZY0VjQTZyLVdabXRLaW1kbHJFU3lYbkRvb3Jn?oc=5",
+      "title": "日本退稅新制上路 麗星夢郵輪提供船上查驗禮遇 「探索星號」聖誕、跨年航次開跑！ | 姊妹淘",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwcy03Y1lTTGVDaV9SVDdodVItQ1pOSWFyQndSUk1fYlhteUdPMUFrbFVwWm1SWElRYXhZY0VjQTZyLVdabXRLaW1kbHJFU3lYbkRvb3Jn?oc=5",
+      "publisher": "LINE TODAY",
+      "publishedAt": "2026-12-14T10:04:50.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "政策",
+      "sourceIds": [
+        "jp-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://travel.ettoday.net/article/3288645.htm",
+      "title": "NAGOMI中山店12/29回歸　開放1月底前訂位",
+      "url": "https://travel.ettoday.net/article/3288645.htm",
+      "publisher": "ETtoday 旅遊雲",
+      "publishedAt": "2026-12-14T09:46:00.000Z",
+      "regions": [
+        "其他／未判定"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "ettoday-travel"
+      ],
+      "sourceKind": "direct"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi0wZBVV95cUxOZWQ1Z29CZEFaY1plaWtjNVlUcTc0a0E4WTN2QmRod0ZHbm5LZ0xibENyUGZpUVNRODhnWFJFNFlKd1pjMWNhaDVycUNpWjE4QmpFZmpYVktETVl4clpOS0VlWnlNZ1pmMlRxWGgwSUNCUzdpbnc3N1ZpQlpBMjJWX3FTcVRBYlhZZTdMWTlaVUhHbDFEU3pqR0RLM0hlWmRieTBlZk5mMHB1SDNNZUhnZjlNRF9YUjJ3RlRyRDZ3NkxzaGNrbjNBMlFRRV9ONzA0LWpLMTZtS3kySTZWdXo4OWNGMEFOQ3NtWjRrT2J4aEVEelNlalNHYkhRWFNjNERyOTNMYVBUVHAxS1FpNi0zc1BleEw0b2VISFJ6T2hOTHdnQmJEQldCcEt0Y0pBMTB1WnhBT1hjQ2JUeUpYOWQxVnplS3Ayb2hLdjNRSGZQMXAwbWFXWFV1SklxaW01eXA1YTg1THlBX3ZvZjUxLThUQlBsMTd6OUV2c2tXY3BmTHo4SGNBOUg1eHotaGtzZGZtWXRXTlp3Y1RYRmVJS3pCNGpvclpTdTFnMU1ZWmctcnRtWnJxYmpxQjhqUkRBNnNWZTByYzBSMGk2RmdrUUpZZi1ZekJrcWJSVlBjS3dVb0xGel96ZUhjbWxQMFBPWXRpOEpnR3ZGU1RjOEtXVk9EN2F5Zjk1bVhMMmpXTW1QVGNpM3NENG4yNDl2YWpMRzR2RkhtakdJZ2kzQThNNkxmb0phNW0zN0p0ZHdvUEtqeGxIbjJhelE1c3VQSEpid3p2anFZalY1bFRrdjB5cHlXaTlWUXRDVFhENUtMVUJPbmZCMGRmLWJuRThvTG54N2ExVklsWHJnZWY2YS1zSzBLWGlCWEFmdXZGN3Q3YUFvMnRQT3pwbGpqa1hPSkZHUXZKVWljb1NFdzFqQXpGUzdHbjNqMTdnMTlocVNyV1lQUVByWmgwOFFpZUhIZW1GZEQtZUJBQ0NlWEpuNVlmUXk3Y1JCYmlUek9STEhaRGl2S2ZObkRZWW1aNWFBTkNoOFFMOTFkajIzWFVXMV9tM2t2Uk83UlU4WXB0b3hQdGszRW9tb0I3ZG5Fal9ndnZFb0w2dHBUWkRuS2x0RE5LOFB5aDZtNA?oc=5",
+      "title": "2026-2027國內外藝文展覽懶人包：奇美「法老展」最後倒數、「皮克斯世界展」終於來台、東京三麗鷗夢幻飯店登場…優惠票／順遊景點／機酒行程一次看",
+      "url": "https://news.google.com/rss/articles/CBMi0wZBVV95cUxOZWQ1Z29CZEFaY1plaWtjNVlUcTc0a0E4WTN2QmRod0ZHbm5LZ0xibENyUGZpUVNRODhnWFJFNFlKd1pjMWNhaDVycUNpWjE4QmpFZmpYVktETVl4clpOS0VlWnlNZ1pmMlRxWGgwSUNCUzdpbnc3N1ZpQlpBMjJWX3FTcVRBYlhZZTdMWTlaVUhHbDFEU3pqR0RLM0hlWmRieTBlZk5mMHB1SDNNZUhnZjlNRF9YUjJ3RlRyRDZ3NkxzaGNrbjNBMlFRRV9ONzA0LWpLMTZtS3kySTZWdXo4OWNGMEFOQ3NtWjRrT2J4aEVEelNlalNHYkhRWFNjNERyOTNMYVBUVHAxS1FpNi0zc1BleEw0b2VISFJ6T2hOTHdnQmJEQldCcEt0Y0pBMTB1WnhBT1hjQ2JUeUpYOWQxVnplS3Ayb2hLdjNRSGZQMXAwbWFXWFV1SklxaW01eXA1YTg1THlBX3ZvZjUxLThUQlBsMTd6OUV2c2tXY3BmTHo4SGNBOUg1eHotaGtzZGZtWXRXTlp3Y1RYRmVJS3pCNGpvclpTdTFnMU1ZWmctcnRtWnJxYmpxQjhqUkRBNnNWZTByYzBSMGk2RmdrUUpZZi1ZekJrcWJSVlBjS3dVb0xGel96ZUhjbWxQMFBPWXRpOEpnR3ZGU1RjOEtXVk9EN2F5Zjk1bVhMMmpXTW1QVGNpM3NENG4yNDl2YWpMRzR2RkhtakdJZ2kzQThNNkxmb0phNW0zN0p0ZHdvUEtqeGxIbjJhelE1c3VQSEpid3p2anFZalY1bFRrdjB5cHlXaTlWUXRDVFhENUtMVUJPbmZCMGRmLWJuRThvTG54N2ExVklsWHJnZWY2YS1zSzBLWGlCWEFmdXZGN3Q3YUFvMnRQT3pwbGpqa1hPSkZHUXZKVWljb1NFdzFqQXpGUzdHbjNqMTdnMTlocVNyV1lQUVByWmgwOFFpZUhIZW1GZEQtZUJBQ0NlWEpuNVlmUXk3Y1JCYmlUek9STEhaRGl2S2ZObkRZWW1aNWFBTkNoOFFMOTFkajIzWFVXMV9tM2t2Uk83UlU4WXB0b3hQdGszRW9tb0I3ZG5Fal9ndnZFb0w2dHBUWkRuS2x0RE5LOFB5aDZtNA?oc=5",
+      "publisher": "Yahoo新聞",
+      "publishedAt": "2026-12-14T09:18:13.000Z",
+      "regions": [
+        "日本",
+        "台灣"
+      ],
+      "category": "優惠",
+      "sourceIds": [
+        "jp-deals",
+        "tw-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNWGNib1lQVnVmSl9ST2FHeW5XbjJrbUF3WmRXNXpnOU1GMVItbEt4VHlFS1E5dWgzbmdxb0RoeVNob3NYUDUwZExWTlV0WlFWc090ZHhzNTZlM05jal9Fak9nMm1PQkl1N0ZiYlZ5bXYxTGJpX0hhS3REV1RVVkxfVUV5c012dGtRaWhmdERPdG5NVm1tNHRCbHhaY1p1cVdIVEdjdDExUkFycDFxUTRTZExFUjkxSnJMVDBGb2cxbHlUbHp2LVY2WFhSd1VDTHRuWmRCc3R3TnFITjVib1VmOXFzUGIybE5qVGFsaVlLbVkwa04wdUJneDVWRGFyZ2Nyd3ZTRGpETFR3QUZQWmU5eWJyN292WnVjRE8td0gzRjdVeWhQaGZ4b2ZrZlF6MDQ0bldfRw?oc=5",
+      "title": "從外送到旅遊預訂！foodpanda攜Agoda推這服務 優惠來了",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNWGNib1lQVnVmSl9ST2FHeW5XbjJrbUF3WmRXNXpnOU1GMVItbEt4VHlFS1E5dWgzbmdxb0RoeVNob3NYUDUwZExWTlV0WlFWc090ZHhzNTZlM05jal9Fak9nMm1PQkl1N0ZiYlZ5bXYxTGJpX0hhS3REV1RVVkxfVUV5c012dGtRaWhmdERPdG5NVm1tNHRCbHhaY1p1cVdIVEdjdDExUkFycDFxUTRTZExFUjkxSnJMVDBGb2cxbHlUbHp2LVY2WFhSd1VDTHRuWmRCc3R3TnFITjVib1VmOXFzUGIybE5qVGFsaVlLbVkwa04wdUJneDVWRGFyZ2Nyd3ZTRGpETFR3QUZQWmU5eWJyN292WnVjRE8td0gzRjdVeWhQaGZ4b2ZrZlF6MDQ0bldfRw?oc=5",
+      "publisher": "Yahoo新聞",
+      "publishedAt": "2026-12-14T09:12:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "優惠",
+      "sourceIds": [
+        "tw-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://travel.ettoday.net/article/3288616.htm",
+      "title": "台南「月之美術館」搶先看！老街出現會發光的鹿　12/18登場",
+      "url": "https://travel.ettoday.net/article/3288616.htm",
+      "publisher": "ETtoday 旅遊雲",
+      "publishedAt": "2026-12-14T09:11:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "ettoday-travel"
+      ],
+      "sourceKind": "direct"
+    },
+    {
+      "id": "https://travel.ettoday.net/article/3286889.htm",
+      "title": "苗栗苑裡隱藏版閩式古厝餐廳！開放寵物友善、秘境海灘看風車",
+      "url": "https://travel.ettoday.net/article/3286889.htm",
+      "publisher": "ETtoday 旅遊雲",
+      "publishedAt": "2026-12-14T09:00:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "ettoday-travel"
+      ],
+      "sourceKind": "direct"
+    },
+    {
+      "id": "https://travel.ettoday.net/article/3288461.htm",
+      "title": "UG推「紅心朱槿系列」2飲品　會員可抽聖誕版UU吊飾",
+      "url": "https://travel.ettoday.net/article/3288461.htm",
+      "publisher": "ETtoday 旅遊雲",
+      "publishedAt": "2026-12-14T08:42:00.000Z",
+      "regions": [
+        "其他／未判定"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "ettoday-travel"
+      ],
+      "sourceKind": "direct"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAZBVV95cUxOYkxHV1R6Wk5XdXJyVjVuOHRHX2F0S3FqOWRKMEM4NnhrMldYZnZZNkJuTjZpNmlrbGoybzFrdDF5RVptSXpXejZrd1RPU0gxbWlfYzBzTVlHUVZUREw2VFVSRUJIR3BBTlpJWWpVWXhSREhXdG9taTNWMFlFbm90SS1BOXdXdHNDQ3JsSHlxWHRxb3Q1UFRQbUdTNWJlQTdYRWkwTFNOTS15VTByNHJIY0l3c0xMaHpVdFQtdWxhSzcta0NLTmFwNndzZmpMb1BYUHVsUGZ0LUJWaWg5VGF0bXlSenFPNzYybXptMG02ck1TNHg5dW5qQ1FUaHBVVS0zcmtGdjR6d2FIOVBOT2JyQ0N4OFJyYl83Z2o2RmJDbkhCYjAwNDByTHliTHJfWDRPRlB5MTdvWl9vVVhoMUV1UVZPdUJQLUNacUUtWXk1YWtKZ1pZY3FsTG15bXhTNFk0dmZJUHdZektpVktjVmZndUY0T0hjbE1vWEhiOTh2ZWhYWHYwbmxaN0pxSzJMLUdfVUU4Um1fVzM2SzlyaVcwelhWUFhscTRIdjdySWFOcjlsd3Q0TDYzV2ZzbFByOW9sUHZXeEFuQ3NsR1VXcjNUMmZYV09mRW5sNFhOTWgzcGllTFZXNWw0ZHdOMmVNWjlhdzk1emwtblJablo5TzE0MXV0ck41VDBzQmtpQ0wxemtKWWxTdi1oSm80VC1lRW5ERzg3WTFuaVFmTXltZzFQZHJUYUZkamR2UWUwWVgwb3FoTEI4X1hweEJqU1UzS0NhMC1QWTk2S1pNbUl3VFIwODQ1WjE1ZDFsLXpGMmNndkI2WjN5YlBkQkJqbDZ4NjFDY2tNV2RXU3o2Mmw0WU4xNFhvWk5rT29fUFoxcVNJQnIzWGwzN1VocF9vaEoybGdNRGs0VGp3RUNia2V4Qm5EUG1IWWVWWlFtTG1HVW1JQ3lTM0NTcG9OOENQeVctTk1KclVtZkV3aXNkRi1MUlVYa09kZHRwVXVnR0hmelVubGtvakFuUHhkUXZzcHQ?oc=5",
+      "title": "2026日本滑雪懶人包｜5間夢幻滑雪飯店推薦：雪場直通、泡雪見溫泉、賞夢幻冰城、滑雪教學、租車自駕...所有心願一次滿足｜問Yahoo就對了",
+      "url": "https://news.google.com/rss/articles/CBMijAZBVV95cUxOYkxHV1R6Wk5XdXJyVjVuOHRHX2F0S3FqOWRKMEM4NnhrMldYZnZZNkJuTjZpNmlrbGoybzFrdDF5RVptSXpXejZrd1RPU0gxbWlfYzBzTVlHUVZUREw2VFVSRUJIR3BBTlpJWWpVWXhSREhXdG9taTNWMFlFbm90SS1BOXdXdHNDQ3JsSHlxWHRxb3Q1UFRQbUdTNWJlQTdYRWkwTFNOTS15VTByNHJIY0l3c0xMaHpVdFQtdWxhSzcta0NLTmFwNndzZmpMb1BYUHVsUGZ0LUJWaWg5VGF0bXlSenFPNzYybXptMG02ck1TNHg5dW5qQ1FUaHBVVS0zcmtGdjR6d2FIOVBOT2JyQ0N4OFJyYl83Z2o2RmJDbkhCYjAwNDByTHliTHJfWDRPRlB5MTdvWl9vVVhoMUV1UVZPdUJQLUNacUUtWXk1YWtKZ1pZY3FsTG15bXhTNFk0dmZJUHdZektpVktjVmZndUY0T0hjbE1vWEhiOTh2ZWhYWHYwbmxaN0pxSzJMLUdfVUU4Um1fVzM2SzlyaVcwelhWUFhscTRIdjdySWFOcjlsd3Q0TDYzV2ZzbFByOW9sUHZXeEFuQ3NsR1VXcjNUMmZYV09mRW5sNFhOTWgzcGllTFZXNWw0ZHdOMmVNWjlhdzk1emwtblJablo5TzE0MXV0ck41VDBzQmtpQ0wxemtKWWxTdi1oSm80VC1lRW5ERzg3WTFuaVFmTXltZzFQZHJUYUZkamR2UWUwWVgwb3FoTEI4X1hweEJqU1UzS0NhMC1QWTk2S1pNbUl3VFIwODQ1WjE1ZDFsLXpGMmNndkI2WjN5YlBkQkJqbDZ4NjFDY2tNV2RXU3o2Mmw0WU4xNFhvWk5rT29fUFoxcVNJQnIzWGwzN1VocF9vaEoybGdNRGs0VGp3RUNia2V4Qm5EUG1IWWVWWlFtTG1HVW1JQ3lTM0NTcG9OOENQeVctTk1KclVtZkV3aXNkRi1MUlVYa09kZHRwVXVnR0hmelVubGtvakFuUHhkUXZzcHQ?oc=5",
+      "publisher": "Yahoo新聞",
+      "publishedAt": "2026-12-14T08:27:33.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "jp-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OT1lwdjRmZ1UxWENMaWxxNWxKZ1RFT3I5ajJnU2VhTUVNeWxsQlpRMElXcWc4X0Z0VzNwQXdCcUZwcThKNVFLRlR5T2NuX3hx?oc=5",
+      "title": "高鐵「1實用福利」沒了！10家銀行宣布取消優惠，買票新制2027 就上路",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OT1lwdjRmZ1UxWENMaWxxNWxKZ1RFT3I5ajJnU2VhTUVNeWxsQlpRMElXcWc4X0Z0VzNwQXdCcUZwcThKNVFLRlR5T2NuX3hx?oc=5",
+      "publisher": "風傳媒",
+      "publishedAt": "2026-12-14T08:17:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "政策",
+      "sourceIds": [
+        "tw-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hQWJIODl1YlpoOHZyTi1OWGdrMGFRbFM5VVNJRHZSa1Ezb253aFY3Q2tIT1NCVEFucVljTEFBMlZHTmhfMlIzVUNsR0I1UHhN?oc=5",
+      "title": "日本旅遊注意！去程能帶、回程被攔？跨年搭日航先檢查：2027行動電源新規1月1日上路，常見mAh換算一次看",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hQWJIODl1YlpoOHZyTi1OWGdrMGFRbFM5VVNJRHZSa1Ezb253aFY3Q2tIT1NCVEFucVljTEFBMlZHTmhfMlIzVUNsR0I1UHhN?oc=5",
+      "publisher": "XINMEDIA欣傳媒",
+      "publishedAt": "2026-12-14T08:10:00.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "政策",
+      "sourceIds": [
+        "jp-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tNTVIZWdnUHAtUEFXTVVpcG1UV3ZfNkNFU212NHBfTDlDTWJqQnZXWG9kZXhjMjlUQThnNUJ0RGRPbzBDQ1F5ZTJGZw?oc=5",
+      "title": "1萬8刷完變成18萬！赴日旅遊結帳藏陷阱 粉專教「2招」自保",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tNTVIZWdnUHAtUEFXTVVpcG1UV3ZfNkNFU212NHBfTDlDTWJqQnZXWG9kZXhjMjlUQThnNUJ0RGRPbzBDQ1F5ZTJGZw?oc=5",
+      "publisher": "FTNN 新聞網",
+      "publishedAt": "2026-12-14T08:10:00.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "jp-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZjFVcTJGZVpxUlFGQnZ4aGNkbXhPSVdsbGk0Ni01SFhCSEtsbndDbUtzZ0pQQnoxVGExc3ZIRUdCZDBFV2RURWNFQ0JZbzBTX3dHUHN4a3lyRXUtNE1FUGN6THVSMGFZUi0wSW9sTG1zdGxRU0FkVFo3Q1NPNnFjUFZZeXNtZ1dXVzhF?oc=5",
+      "title": "「台灣好行」深耕低碳旅遊三蟬聯ESG交通運輸永續獎- 生活新聞",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZjFVcTJGZVpxUlFGQnZ4aGNkbXhPSVdsbGk0Ni01SFhCSEtsbndDbUtzZ0pQQnoxVGExc3ZIRUdCZDBFV2RURWNFQ0JZbzBTX3dHUHN4a3lyRXUtNE1FUGN6THVSMGFZUi0wSW9sTG1zdGxRU0FkVFo3Q1NPNnFjUFZZeXNtZ1dXVzhF?oc=5",
+      "publisher": "PChome Online 新聞",
+      "publishedAt": "2026-12-14T07:59:37.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "交通",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93SlVmamZZLTBkR2JMMXZXVlZNXzFmdS1CamNENUdiZVR5a0hvU1hIMXlrcjhfZzVURy1GbEJwVmJiVXFyMmV1NGNYMTdEUFNkbDlZ?oc=5",
+      "title": "日本購物被多刷「1.8萬變18萬」 旅遊達人急勸：收據一定要拿",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93SlVmamZZLTBkR2JMMXZXVlZNXzFmdS1CamNENUdiZVR5a0hvU1hIMXlrcjhfZzVURy1GbEJwVmJiVXFyMmV1NGNYMTdEUFNkbDlZ?oc=5",
+      "publisher": "中天新聞網",
+      "publishedAt": "2026-12-14T07:47:32.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "jp-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxOQVBSQlhuNXJ5Y0diaThfY2ZmMDRqSHE4cHpEOXBYRkhKdHZlUFdiSHF1Z1kycUl2OFZleENudmdBdVpJMmJoVjdmMWNWQTN6RDYwekNVUlpWTnBVZHIxSnQxX3hIMFVKWE41N0w2LUFnem4xNmpRd29CMnhVcndPcmkyTklVNFRsVG1NbkpwYlBlSFFLTTVBQUlfck5MOHVNN0VsN19WdlI0S3BhZE1EYzBLZWo5UHZQVmNNLXJUZ2N5VHEwMm1oMV94SkRGQW4wYXpQTWxEbkl3aU12Vy1IU3pmdG9TTy1rdFdQU1BBOGllaUd0RXhPenczQkVmWXpMczFxVVNEVGZnaFVwNDk2V3FfazliOEc2aGZHRlUxSkRucmxUMGdRN09ocHBGbUNoRzJ1cjZHX0dmNkNfRWhzdmtDNGhLckoya0dkc0hqM2tmeC1yMFlaN2otbUo5bnQ4NW5ucnNTRjI1XzY2QjNXZzFjeTZqMzd6MFQwc2NMWFl2a1JFaVZhcVFTVk9jaWdpSl91bEJ0d1JIYXBUaUR1MWdkaGhuSHRHTWsxa3lDLXBZckJ2MWJPVE05aFVReUg2LTNKMEJfQVhhU3dhcjVJRllFa2hxVUUyQVVxX0VmelV4UQ?oc=5",
+      "title": "國旅補助遭批飯店趁機漲價 觀光署研議改直接發給旅客 避免優惠被業者吃掉",
+      "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxOQVBSQlhuNXJ5Y0diaThfY2ZmMDRqSHE4cHpEOXBYRkhKdHZlUFdiSHF1Z1kycUl2OFZleENudmdBdVpJMmJoVjdmMWNWQTN6RDYwekNVUlpWTnBVZHIxSnQxX3hIMFVKWE41N0w2LUFnem4xNmpRd29CMnhVcndPcmkyTklVNFRsVG1NbkpwYlBlSFFLTTVBQUlfck5MOHVNN0VsN19WdlI0S3BhZE1EYzBLZWo5UHZQVmNNLXJUZ2N5VHEwMm1oMV94SkRGQW4wYXpQTWxEbkl3aU12Vy1IU3pmdG9TTy1rdFdQU1BBOGllaUd0RXhPenczQkVmWXpMczFxVVNEVGZnaFVwNDk2V3FfazliOEc2aGZHRlUxSkRucmxUMGdRN09ocHBGbUNoRzJ1cjZHX0dmNkNfRWhzdmtDNGhLckoya0dkc0hqM2tmeC1yMFlaN2otbUo5bnQ4NW5ucnNTRjI1XzY2QjNXZzFjeTZqMzd6MFQwc2NMWFl2a1JFaVZhcVFTVk9jaWdpSl91bEJ0d1JIYXBUaUR1MWdkaGhuSHRHTWsxa3lDLXBZckJ2MWJPVE05aFVReUg2LTNKMEJfQVhhU3dhcjVJRllFa2hxVUUyQVVxX0VmelV4UQ?oc=5",
+      "publisher": "Yahoo新聞",
+      "publishedAt": "2026-12-14T07:32:47.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "優惠",
+      "sourceIds": [
+        "tw-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wNkhvaG05TlF6cHJxeGVrSFY5Qk1wa0JGTmJ2MDgxZmpvTTNWRnNwREx5Wld5Y3lRQjFjeWtrcmxyOTRDVWtnQWJYS0drOWt6dEpmS9IBVEFVX3lxTE0wNkhvaG05TlF6cHJxeGVrSFY5Qk1wa0JGTmJ2MDgxZmpvTTNWRnNwREx5Wld5Y3lRQjFjeWtrcmxyOTRDVWtnQWJYS0drOWt6dEpmSw?oc=5",
+      "title": "國旅補助遭批飯店趁機漲價　觀光署研議改直接發給旅客　避免優惠被業者吃掉 | 政治 | CTWANT",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wNkhvaG05TlF6cHJxeGVrSFY5Qk1wa0JGTmJ2MDgxZmpvTTNWRnNwREx5Wld5Y3lRQjFjeWtrcmxyOTRDVWtnQWJYS0drOWt6dEpmS9IBVEFVX3lxTE0wNkhvaG05TlF6cHJxeGVrSFY5Qk1wa0JGTmJ2MDgxZmpvTTNWRnNwREx5Wld5Y3lRQjFjeWtrcmxyOTRDVWtnQWJYS0drOWt6dEpmSw?oc=5",
+      "publisher": "CTWANT",
+      "publishedAt": "2026-12-14T07:32:47.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "優惠",
+      "sourceIds": [
+        "tw-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://travel.ettoday.net/article/3288544.htm",
+      "title": "台中「養機場一中店」明年1/10停業　網哭：我們的青春",
+      "url": "https://travel.ettoday.net/article/3288544.htm",
+      "publisher": "ETtoday 旅遊雲",
+      "publishedAt": "2026-12-14T07:24:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "交通",
+      "sourceIds": [
+        "ettoday-travel"
+      ],
+      "sourceKind": "direct"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kTWNMdFFJVWpwdGNaeEhVNkVINllvRm5HWVRCbjJfbXFmdkJNa01rS0paOXhfeUM0U1pKaVljMEpOb2RBa1d3NXNzMWUzcE5Q0gFWQVVfeXFMTU9saW1TLXZNeHJzenc4Mm9HTTRJQUcyUFFDbTdqUTRDQ3paYzlRMzJtcmNHVFlteXVvY0VqSXY2UGpKVFBHM1JQeFc2U3V3QkRxaUZNWXc?oc=5",
+      "title": "兩岸觀光未恢復先編3000萬元推廣經費立委質疑 觀光署揭原因",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kTWNMdFFJVWpwdGNaeEhVNkVINllvRm5HWVRCbjJfbXFmdkJNa01rS0paOXhfeUM0U1pKaVljMEpOb2RBa1d3NXNzMWUzcE5Q0gFWQVVfeXFMTU9saW1TLXZNeHJzenc4Mm9HTTRJQUcyUFFDbTdqUTRDQ3paYzlRMzJtcmNHVFlteXVvY0VqSXY2UGpKVFBHM1JQeFc2U3V3QkRxaUZNWXc?oc=5",
+      "publisher": "UDN",
+      "publishedAt": "2026-12-14T07:21:51.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://travel.ettoday.net/article/3288502.htm",
+      "title": "京都嵐山小火車月底退役！看溪谷夜間點燈　新車明年3月接棒",
+      "url": "https://travel.ettoday.net/article/3288502.htm",
+      "publisher": "ETtoday 旅遊雲",
+      "publishedAt": "2026-12-14T07:08:00.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "ettoday-travel"
+      ],
+      "sourceKind": "direct"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oZ0dLck1ZdnhiR0F4aHZHeDhiRlNRSGo4bkFkMkNkSGpvOVpPTWRxN3FuXzAzb0dqZ19qbkZ3bkF4VVFPVWNZeGRLYnJrZw?oc=5",
+      "title": "礁溪不只溫泉、抹茶山！劉克襄帶你走Google盲區，66年在地人都驚呼",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oZ0dLck1ZdnhiR0F4aHZHeDhiRlNRSGo4bkFkMkNkSGpvOVpPTWRxN3FuXzAzb0dqZ19qbkZ3bkF4VVFPVWNZeGRLYnJrZw?oc=5",
+      "publisher": "天下雜誌",
+      "publishedAt": "2026-12-14T07:08:00.000Z",
+      "regions": [
+        "其他／未判定"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "cw-search"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxOSmVoWFhWZEhiaGdaY2ZEOERBVUpaaWtaY0tpZlBTWjY3cjdBWXcyamF1TE9MUjBfQTFIWFRuUDlYTmNEX0x4Vl9vcnpnS1IyM0dJWVBTZUJBQzFKeE8yMGFNcFN4c2dtWE5uVlhhc29UUzZUVVF5eUUtM3U2X1lQUFFEYmJac3NLazFXb0hMOWlQNzI0WlFZSVdMLVl1bXVTVXowMy1hc1g0Z0pJaFlTTlBycmx5TVV1Y1o2TXRKTnI3Z255dl9oUFY4Y3N2UktIenVhczkyNUJjRVEzdFZKbGUzRGtMNWtJcTJPb3RqWVUxQzlfeHVCcVVUWDE0bFhib2lZM2NYbFVRYzYwYzl6VDZUbnd5em5oQlA0V0xzWGRvY3hSWEdzVGZHcHZ0OVFvMFR6SXhEelVwS0pYSXBsQUV4WElwQzlUOHVCUk9SeTZKa3R1VDhyZVM1SmE4SFBqSk5mUF80OTZqRFFMQ1BJanpNSVRvWmM2VU40bEQ2UkJNV1FxWE9DLVVXd0hiLS12ejVZRlpiUWY3dHN1YWRzVlYyUlR3UnNwU21wV0E0Y3Nic1VTc1hkdjczNTctMVpIVjF5LUY0X3YwcTVvTXBORjJ1Z0xIcEJKSkU1NFlHM3ZPQmR5ZFE?oc=5",
+      "title": "兩岸觀光未開放仍編3千萬推廣 觀光署：大陸旅客經第三方來台近60萬 保持微溫",
+      "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxOSmVoWFhWZEhiaGdaY2ZEOERBVUpaaWtaY0tpZlBTWjY3cjdBWXcyamF1TE9MUjBfQTFIWFRuUDlYTmNEX0x4Vl9vcnpnS1IyM0dJWVBTZUJBQzFKeE8yMGFNcFN4c2dtWE5uVlhhc29UUzZUVVF5eUUtM3U2X1lQUFFEYmJac3NLazFXb0hMOWlQNzI0WlFZSVdMLVl1bXVTVXowMy1hc1g0Z0pJaFlTTlBycmx5TVV1Y1o2TXRKTnI3Z255dl9oUFY4Y3N2UktIenVhczkyNUJjRVEzdFZKbGUzRGtMNWtJcTJPb3RqWVUxQzlfeHVCcVVUWDE0bFhib2lZM2NYbFVRYzYwYzl6VDZUbnd5em5oQlA0V0xzWGRvY3hSWEdzVGZHcHZ0OVFvMFR6SXhEelVwS0pYSXBsQUV4WElwQzlUOHVCUk9SeTZKa3R1VDhyZVM1SmE4SFBqSk5mUF80OTZqRFFMQ1BJanpNSVRvWmM2VU40bEQ2UkJNV1FxWE9DLVVXd0hiLS12ejVZRlpiUWY3dHN1YWRzVlYyUlR3UnNwU21wV0E0Y3Nic1VTc1hkdjczNTctMVpIVjF5LUY0X3YwcTVvTXBORjJ1Z0xIcEJKSkU1NFlHM3ZPQmR5ZFE?oc=5",
+      "publisher": "Yahoo新聞",
+      "publishedAt": "2026-12-14T07:06:43.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sMDU0OERVbU5FXzNHRUgtaHRZeVFyeFQ2dElqWDRHV0docnRNRWJzZF92akdSMU9TRHVSaTJyc3Q5aU5oU09SOGpLRmVtaXR2QjV0QnJCQU1rQUp6RlE?oc=5",
+      "title": "易遊網x JCB卡 月月抽機票50%OFF",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sMDU0OERVbU5FXzNHRUgtaHRZeVFyeFQ2dElqWDRHV0docnRNRWJzZF92akdSMU9TRHVSaTJyc3Q5aU5oU09SOGpLRmVtaXR2QjV0QnJCQU1rQUp6RlE?oc=5",
+      "publisher": "卡優新聞網",
+      "publishedAt": "2026-12-14T07:06:38.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "交通",
+      "sourceIds": [
+        "jp-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimANBVV95cUxOeGtNZFBQQmVXSjhBQnF2dkZsNEJLUFdyRTZmYzhfVmJhNl83cTE3Z2xYbnJyNkkxUVFYcVlOcW51VHlBakZTQVlfaUtDdGdKenNVaENtaWh2V3dkUzdjckNDNlctT01PQjJaN19ibllqUVZTOHl2dVZCcEVsbVliYjNhOVFNa2VLbnpSREphY0VPMUxZVXlNbmlvNTduLUxCMWNtY3pVUDlrRGRkSTBTdzZISnJtbEFJYmpQRFhJN1pXOHlZaHdUTWhFcFBSNGktSVV1QThsWUNwRVFpbDhRV3cxbWtLWC1FdmkzeXI5RlZUNzI5cE1HX01OS0NnME5uT1k5dzU1QzBWLTRxUW50TXBmWVllZG9OTXphbzJkNDlyaUgwcEhBTVFNMDQ3a2pDZDBaMXE2alVRX3dtSlNaeW1pMDBrcTczT0JQY2hBOHJHWkE1ejZ5THNjdWx3MTlvREl1TkRjSUpVNkJwdmFPQjdrX0xpamhaZWJ4cWRWM3BRUHFSZ0xPRFNrbGttbXBxRHNKYy0weHY?oc=5",
+      "title": "旅遊補助推出飯店就漲回原價 觀光署：未來改採直接補助旅客",
+      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOeGtNZFBQQmVXSjhBQnF2dkZsNEJLUFdyRTZmYzhfVmJhNl83cTE3Z2xYbnJyNkkxUVFYcVlOcW51VHlBakZTQVlfaUtDdGdKenNVaENtaWh2V3dkUzdjckNDNlctT01PQjJaN19ibllqUVZTOHl2dVZCcEVsbVliYjNhOVFNa2VLbnpSREphY0VPMUxZVXlNbmlvNTduLUxCMWNtY3pVUDlrRGRkSTBTdzZISnJtbEFJYmpQRFhJN1pXOHlZaHdUTWhFcFBSNGktSVV1QThsWUNwRVFpbDhRV3cxbWtLWC1FdmkzeXI5RlZUNzI5cE1HX01OS0NnME5uT1k5dzU1QzBWLTRxUW50TXBmWVllZG9OTXphbzJkNDlyaUgwcEhBTVFNMDQ3a2pDZDBaMXE2alVRX3dtSlNaeW1pMDBrcTczT0JQY2hBOHJHWkE1ejZ5THNjdWx3MTlvREl1TkRjSUpVNkJwdmFPQjdrX0xpamhaZWJ4cWRWM3BRUHFSZ0xPRFNrbGttbXBxRHNKYy0weHY?oc=5",
+      "publisher": "Yahoo新聞",
+      "publishedAt": "2026-12-14T07:03:56.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "優惠",
+      "sourceIds": [
+        "tw-news",
+        "tw-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://travel.ettoday.net/article/3273051.htm",
+      "title": "穿越森林溪谷挑戰60度陡坡！台中大坑登山木棧道綿延不見盡頭",
+      "url": "https://travel.ettoday.net/article/3273051.htm",
+      "publisher": "ETtoday 旅遊雲",
+      "publishedAt": "2026-12-14T07:00:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "ettoday-travel"
+      ],
+      "sourceKind": "direct"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMldKMkh3LXBteW5vV3FCQm5IRmcta01ZQXRpbHJ1cmxwV1lkbDNwZF96NHNmUWFOLVlOZzJlcW9iYkNYNGFUczZWc1Q4UFpLR293SDEtSFZDS2IyRU5teWNJeFZ5WUdhbEl5em9pTS10ZWlJNzdDN2hlSi1uUEIwOVcySS1qd2lKRzJLYjhBNzJBZzVGWmdNS1VMeWtZNWZhdDFGa0Z5eU83eVpLSklhaExmWWpJQjJrLXJzZUlmSnR3a2NYbVY4ZzlDb0NKdVlwTW54dUdn?oc=5",
+      "title": "台灣旅遊｜到屏東體驗輕航機3天2夜深度遊| U Community 社群平台",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMldKMkh3LXBteW5vV3FCQm5IRmcta01ZQXRpbHJ1cmxwV1lkbDNwZF96NHNmUWFOLVlOZzJlcW9iYkNYNGFUczZWc1Q4UFpLR293SDEtSFZDS2IyRU5teWNJeFZ5WUdhbEl5em9pTS10ZWlJNzdDN2hlSi1uUEIwOVcySS1qd2lKRzJLYjhBNzJBZzVGWmdNS1VMeWtZNWZhdDFGa0Z5eU83eVpLSklhaExmWWpJQjJrLXJzZUlmSnR3a2NYbVY4ZzlDb0NKdVlwTW54dUdn?oc=5",
+      "publisher": "U Lifestyle",
+      "publishedAt": "2026-12-14T06:50:44.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mMGRJTGh5UzJibVVmejlseWxzMTFHdHNMcHVqdEYxRlZXN3FWQm9tOHVra2FnamxESFRfT20wdHBWQy1ETTVVUTVPMzZZRW1WT1hlbk9CR1lkcUpqWnMw?oc=5",
+      "title": "兩岸觀光沒開放仍編預算推廣觀光署：需保持微溫| 政治",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mMGRJTGh5UzJibVVmejlseWxzMTFHdHNMcHVqdEYxRlZXN3FWQm9tOHVra2FnamxESFRfT20wdHBWQy1ETTVVUTVPMzZZRW1WT1hlbk9CR1lkcUpqWnMw?oc=5",
+      "publisher": "中央社 CNA",
+      "publishedAt": "2026-12-14T06:47:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQdWM5UUlSQkxYeXZqb3RIazk3NU9rU0xwcXdWckp0N1hPak9kenBfX1drWHVWajB5ZzY4XzlrbW41cmZ0RVo3VUdYZXdRWUxHX2NJWnRRWVMtT255dE5JbVZjVHl5RmpHZTh3V0pYQ1pYZzkxVEt5WVVWUFhCRjBmZkdhRl9aaEE0MlRBRkM3MW9wSGxMN1VGZG5WUTdVMUZ0NFR1eGV3eS1xVFpJdTZNOTNURl9PUGwwY3hueHNKczdYcmxIa3hneVVUVDVOR19WT0JZbE92Rm9MelJON0NhS0ZmbVFCbm0wd0U3TV95My1vZjNxcnc0UlpJTVEwcUFwa0Z3Vy13QmdaX0t3NkptY3JvcmhnN2JrTjBjZFBpdzBEV0FVYmFnRFlaYjNPNkhLMUp3aHVaVS11YkpvQTNzRTdadDVLbWxFOTlMeGx6MG5ZaXBSS3A0R0tYbVlSU0JRb1dlQVotMDYza2JTRllvcHdseDJtbTdhSTJHSG1mc3lkQQ?oc=5",
+      "title": "中國客一年少花2400億日圓 觀光總額仍成長！台人單季花3818億居冠",
+      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQdWM5UUlSQkxYeXZqb3RIazk3NU9rU0xwcXdWckp0N1hPak9kenBfX1drWHVWajB5ZzY4XzlrbW41cmZ0RVo3VUdYZXdRWUxHX2NJWnRRWVMtT255dE5JbVZjVHl5RmpHZTh3V0pYQ1pYZzkxVEt5WVVWUFhCRjBmZkdhRl9aaEE0MlRBRkM3MW9wSGxMN1VGZG5WUTdVMUZ0NFR1eGV3eS1xVFpJdTZNOTNURl9PUGwwY3hueHNKczdYcmxIa3hneVVUVDVOR19WT0JZbE92Rm9MelJON0NhS0ZmbVFCbm0wd0U3TV95My1vZjNxcnc0UlpJTVEwcUFwa0Z3Vy13QmdaX0t3NkptY3JvcmhnN2JrTjBjZFBpdzBEV0FVYmFnRFlaYjNPNkhLMUp3aHVaVS11YkpvQTNzRTdadDVLbWxFOTlMeGx6MG5ZaXBSS3A0R0tYbVlSU0JRb1dlQVotMDYza2JTRllvcHdseDJtbTdhSTJHSG1mc3lkQQ?oc=5",
+      "publisher": "Yahoo新聞",
+      "publishedAt": "2026-12-14T06:39:42.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNSVFVM29RbzAyalNlYVUteHBFTXVXOTlQSWFmUWFVQnBDVmNuNzBheUNLN2RwcThxYXVwMnV2NWw4dDlyMk0tYnJHWm1SRHlLa09aaTAtWHRtTzB5aUZOaTFMcm5FZFl2VTRpTWNlWnNyUlA0amN1SlNqSWJzbzJUWU5qQks4WDR2SVVRNkN5NWpYaU1mU3Fhc0Q5TGtrM2ktbUprNjZ2bXZPbjQxbFBGalhSMWdFcFJ2bk5WZXlIczgtbUROVWZRMFJzU2tTTEZEa2NNeDY1cjhjRDFZWk9pQWpMMmJWVndLZUJFaHNEamswemJDS0prai1kaHd5SGY3TWRFUDhNMmdjU3YtRElMYV9KSmZYTmFyNFBUREFNeFBnTzAyTHBPRjZrN1lmOEgyZUhPTmd1am1QTWY4YkUtTDlDNkJXTW5ydThqX2N6aFRCSkhpSktjUmphQkpfQzB4LS10T1hXcnFFUFoxLXlQc25OUlRMMnBhMmtCaldid1RnbF9vQzdwRkV6MkUyMU9tN0ZORWtFNS1mbVE3UzU1QW9GODl0VWhZMGc?oc=5",
+      "title": "日本購物結帳別急！台灣客走到門口竟遭攔下 旅遊達人揭「1件事」必做",
+      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNSVFVM29RbzAyalNlYVUteHBFTXVXOTlQSWFmUWFVQnBDVmNuNzBheUNLN2RwcThxYXVwMnV2NWw4dDlyMk0tYnJHWm1SRHlLa09aaTAtWHRtTzB5aUZOaTFMcm5FZFl2VTRpTWNlWnNyUlA0amN1SlNqSWJzbzJUWU5qQks4WDR2SVVRNkN5NWpYaU1mU3Fhc0Q5TGtrM2ktbUprNjZ2bXZPbjQxbFBGalhSMWdFcFJ2bk5WZXlIczgtbUROVWZRMFJzU2tTTEZEa2NNeDY1cjhjRDFZWk9pQWpMMmJWVndLZUJFaHNEamswemJDS0prai1kaHd5SGY3TWRFUDhNMmdjU3YtRElMYV9KSmZYTmFyNFBUREFNeFBnTzAyTHBPRjZrN1lmOEgyZUhPTmd1am1QTWY4YkUtTDlDNkJXTW5ydThqX2N6aFRCSkhpSktjUmphQkpfQzB4LS10T1hXcnFFUFoxLXlQc25OUlRMMnBhMmtCaldid1RnbF9vQzdwRkV6MkUyMU9tN0ZORWtFNS1mbVE3UzU1QW9GODl0VWhZMGc?oc=5",
+      "publisher": "Yahoo新聞",
+      "publishedAt": "2026-12-14T06:28:44.000Z",
+      "regions": [
+        "日本",
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "jp-news",
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uU0dnXzl3TnEtRE1CWGtkMDlhN2NGSVBpVUw1NVpiZ1k4OWpNTXZhRnljTnRyaVZ1cGV1bWZiTktYQi1FSFJFUUpGRVowenpq0gFWQVVfeXFMTl9lU1M4LWRFR0R3WXQxUFVKU1VtbWNlM3pPVk1qbTF1YUNVOE9fREdnd1J0RFI5M1JOeUs2QkRLMTVqXzZYemlOMVpwRUxxbW5qSEY2bmc?oc=5",
+      "title": "剝奪感大！每推住宿補助房價調漲 觀光署改規則：未來直接補給旅客",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uU0dnXzl3TnEtRE1CWGtkMDlhN2NGSVBpVUw1NVpiZ1k4OWpNTXZhRnljTnRyaVZ1cGV1bWZiTktYQi1FSFJFUUpGRVowenpq0gFWQVVfeXFMTl9lU1M4LWRFR0R3WXQxUFVKU1VtbWNlM3pPVk1qbTF1YUNVOE9fREdnd1J0RFI5M1JOeUs2QkRLMTVqXzZYemlOMVpwRUxxbW5qSEY2bmc?oc=5",
+      "publisher": "UDN",
+      "publishedAt": "2026-12-14T06:12:47.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "優惠",
+      "sourceIds": [
+        "tw-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://travel.ettoday.net/article/3288273.htm",
+      "title": "名代宇奈とと台灣首店12/18開幕　鰻魚丼限量特價99元",
+      "url": "https://travel.ettoday.net/article/3288273.htm",
+      "publisher": "ETtoday 旅遊雲",
+      "publishedAt": "2026-12-14T06:11:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "優惠",
+      "sourceIds": [
+        "ettoday-travel"
+      ],
+      "sourceKind": "direct"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EWnNsNWF5X09JT1hLY1ZGUFhsanFTMEUxdkhFSU80dTdDMGFUQTZpWV9hSVloMHlYTTVLS0t3RW1pVVk0RExkdFlpUEptdw?oc=5",
+      "title": "日本購物結帳1動作別忘！旅遊達人曝：台灣旅客遭攔「要求重新付錢」",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EWnNsNWF5X09JT1hLY1ZGUFhsanFTMEUxdkhFSU80dTdDMGFUQTZpWV9hSVloMHlYTTVLS0t3RW1pVVk0RExkdFlpUEptdw?oc=5",
+      "publisher": "TVBS新聞",
+      "publishedAt": "2026-12-14T05:55:00.000Z",
+      "regions": [
+        "日本",
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "jp-news",
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOElIT2dpdS1qTnBRWDZhd0ROdEQyYnNvV0pWb0RSeWZlS0ZubXY0S2FXbWlFNTFyODFma3hIT3l3eF9qelNPbVRtSFNjWXBYbjJxc0hoUEFzM2J0S0NjNkt1cmlZMzB5UzNXODdtVTVQblhjcEZpRU1SWWRjTzRPeUJZdUFkdnc5?oc=5",
+      "title": "台北凱撒取得銀級環保旅館認證！百年大春煉皂進駐住房3399元起- 旅遊新聞",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOElIT2dpdS1qTnBRWDZhd0ROdEQyYnNvV0pWb0RSeWZlS0ZubXY0S2FXbWlFNTFyODFma3hIT3l3eF9qelNPbVRtSFNjWXBYbjJxc0hoUEFzM2J0S0NjNkt1cmlZMzB5UzNXODdtVTVQblhjcEZpRU1SWWRjTzRPeUJZdUFkdnc5?oc=5",
+      "publisher": "PChome Online 新聞",
+      "publishedAt": "2026-12-14T05:46:21.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NOUxFUndzOTAyaDFHRnFSUlNMZW05NkYtUVBWbEJMQTZfcFd0bmVKQ2hBN1NJdzJFeC10dmo2d3Q3VWNvcU1pUW94OC02SmFMUkE?oc=5",
+      "title": "免飛日本！綠舞飯店冬季旅展開跑 泡湯390元起、住宿券37折再送好禮",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NOUxFUndzOTAyaDFHRnFSUlNMZW05NkYtUVBWbEJMQTZfcFd0bmVKQ2hBN1NJdzJFeC10dmo2d3Q3VWNvcU1pUW94OC02SmFMUkE?oc=5",
+      "publisher": "蕃新聞",
+      "publishedAt": "2026-12-14T05:21:27.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "jp-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://travel.ettoday.net/article/3288426.htm",
+      "title": "信義區400盆向日葵滿開　「金黃花海」同框台北101超好拍",
+      "url": "https://travel.ettoday.net/article/3288426.htm",
+      "publisher": "ETtoday 旅遊雲",
+      "publishedAt": "2026-12-14T04:58:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "ettoday-travel"
+      ],
+      "sourceKind": "direct"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOU0I5dVBBX2V6X0xweEUtTy1jYnJnUTR4d0wxVm1CTXJDRy1WTm1XdnlaNzZHX0lKTHdZcmJDSXJ2N25NcUlSMHZDUzcxUjlRWjNHeWptOG9qMnVVVjU5bFprUkVJTnhnRGxIRTdpYTVEY2ZXOVg2R0h2NDN1TzZCMUtuR3ZyczV2X3VPdzhIcTFZeFZCM1JYNmFhOXE2Z0dQZ0szeXduMmt3MHp0eE9qRjZnYXlzc3N1Vnl6d3d0YjFIZW9GRmJkTmlyY3p6OVY5YnVGWXp3SDJyTm9FNklxUnhBRWxpZFoyckxvb1lOZURXbFItem0xRFRFOWJDYm5NR3BkV0EzX2RzZm9xWjVNbkhxVHJPX1dIbnMyVVFzeVRqTng5SDdKaW9TN2o1Z0gyU0N4dkdzZkYwSlpPb3RSSFRFTzd3UmY4WGdCeVJPYlU1NVdWV2IxcDdNSTlpc2NCYmFQTkptQmlCRFV6SWVkSVBwSVdIZEpCb0Y0d1ZxeU1JdFZXMlVGXzQwR183SEZxcXJJSW1CS0RYeDY2RW9NN012VHFJYjZ2TGc?oc=5",
+      "title": "Chiikawa×韓國愛寶樂園冬季限定溫泉！6大可愛打卡位/美食及限定精品一覽",
+      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOU0I5dVBBX2V6X0xweEUtTy1jYnJnUTR4d0wxVm1CTXJDRy1WTm1XdnlaNzZHX0lKTHdZcmJDSXJ2N25NcUlSMHZDUzcxUjlRWjNHeWptOG9qMnVVVjU5bFprUkVJTnhnRGxIRTdpYTVEY2ZXOVg2R0h2NDN1TzZCMUtuR3ZyczV2X3VPdzhIcTFZeFZCM1JYNmFhOXE2Z0dQZ0szeXduMmt3MHp0eE9qRjZnYXlzc3N1Vnl6d3d0YjFIZW9GRmJkTmlyY3p6OVY5YnVGWXp3SDJyTm9FNklxUnhBRWxpZFoyckxvb1lOZURXbFItem0xRFRFOWJDYm5NR3BkV0EzX2RzZm9xWjVNbkhxVHJPX1dIbnMyVVFzeVRqTng5SDdKaW9TN2o1Z0gyU0N4dkdzZkYwSlpPb3RSSFRFTzd3UmY4WGdCeVJPYlU1NVdWV2IxcDdNSTlpc2NCYmFQTkptQmlCRFV6SWVkSVBwSVdIZEpCb0Y0d1ZxeU1JdFZXMlVGXzQwR183SEZxcXJJSW1CS0RYeDY2RW9NN012VHFJYjZ2TGc?oc=5",
+      "publisher": "U Travel",
+      "publishedAt": "2026-12-14T04:58:00.000Z",
+      "regions": [
+        "韓國"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "kr-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XY21idU1BNEYtQUYzc05PR05ob3JTdDZvTE5jZVlESUNFYlVEVHVXd0JiR1ZlS1dLWl85VUU1VDExYjYtVFpDRm1RUmZ5dEJJ?oc=5",
+      "title": "日本人最愛是這款唐吉訶德美妝排行榜日本人與觀光客喜好大不同",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XY21idU1BNEYtQUYzc05PR05ob3JTdDZvTE5jZVlESUNFYlVEVHVXd0JiR1ZlS1dLWl85VUU1VDExYjYtVFpDRm1RUmZ5dEJJ?oc=5",
+      "publisher": "風傳媒",
+      "publishedAt": "2026-12-14T04:47:00.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "jp-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tNHVyVjlmYjlvQ1dsOGZZMjNEbmN4YVdMVTJPZVM1am9nZDlaQjJFOTFieVNPUV9iTDJIcEl2eDFkNnE3bmlDb2lR?oc=5",
+      "title": "觀光新焦點: 去日本摘山菜",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tNHVyVjlmYjlvQ1dsOGZZMjNEbmN4YVdMVTJPZVM1am9nZDlaQjJFOTFieVNPUV9iTDJIcEl2eDFkNnE3bmlDb2lR?oc=5",
+      "publisher": "草根影響力新視野",
+      "publishedAt": "2026-12-14T04:46:06.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "jp-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92WkhPd2RSUXJRTnFGdE1HY2c5bDYzdEt4dDh1bGR4MTNqLVZpUWxseXBiYmN4VVBBRnpMZjMxRDdNSnJibnZFVXNfUkh3d294Ykt1R1hvcHkwQVdT?oc=5",
+      "title": "樂天旅遊優惠碼》日本訂房省錢必看，折扣碼、信用卡刷卡回饋整理",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92WkhPd2RSUXJRTnFGdE1HY2c5bDYzdEt4dDh1bGR4MTNqLVZpUWxseXBiYmN4VVBBRnpMZjMxRDdNSnJibnZFVXNfUkh3d294Ykt1R1hvcHkwQVdT?oc=5",
+      "publisher": "卡優新聞網",
+      "publishedAt": "2026-12-14T04:40:17.000Z",
+      "regions": [
+        "日本",
+        "台灣"
+      ],
+      "category": "優惠",
+      "sourceIds": [
+        "jp-deals",
+        "tw-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwWS1DeFliU08xc01sY00xZnNUR19yU0JnYlZnWEtHQkJHWGkwbFVQTXRQN2tiVy1MaV9nUjdHYW1OYzNCQ0VnZHZWZTFodw?oc=5",
+      "title": "中國客一年少花2400億日圓 觀光總額仍成長！台人單季花3818億居冠 | 溫芳瑜 | 新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwWS1DeFliU08xc01sY00xZnNUR19yU0JnYlZnWEtHQkJHWGkwbFVQTXRQN2tiVy1MaV9nUjdHYW1OYzNCQ0VnZHZWZTFodw?oc=5",
+      "publisher": "風傳媒",
+      "publishedAt": "2026-12-14T04:39:00.000Z",
+      "regions": [
+        "日本",
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "jp-news",
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://travel.ettoday.net/article/3288344.htm",
+      "title": "羅馬競技場新景點　1900年「神鬼戰士訓練所」遺址開放參觀",
+      "url": "https://travel.ettoday.net/article/3288344.htm",
+      "publisher": "ETtoday 旅遊雲",
+      "publishedAt": "2026-12-14T04:28:00.000Z",
+      "regions": [
+        "其他／未判定"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "ettoday-travel"
+      ],
+      "sourceKind": "direct"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjMwTFpLdXN3OHJKVVlxcUZMX1dGR2JNZ1F5T3dtOVI2TGFCbjg5YUFkOFJCaERUZnY1U08xNU94M1ZQOVNQTTNKcWZDcE9DZllWWExHdlVuUUxJSnVFUUVLNG0wRTcwcTJ2ZlJLaUNwODNHaDJFbVRVdWNOaUh6dXR0MXRSRWxUYUNCeVpCb1dhQQ?oc=5",
+      "title": "《政治》兩岸觀光沒開放先編3千萬宣傳費?立委喊全刪 觀光署長揭原因",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjMwTFpLdXN3OHJKVVlxcUZMX1dGR2JNZ1F5T3dtOVI2TGFCbjg5YUFkOFJCaERUZnY1U08xNU94M1ZQOVNQTTNKcWZDcE9DZllWWExHdlVuUUxJSnVFUUVLNG0wRTcwcTJ2ZlJLaUNwODNHaDJFbVRVdWNOaUh6dXR0MXRSRWxUYUNCeVpCb1dhQQ?oc=5",
+      "publisher": "富聯網",
+      "publishedAt": "2026-12-14T04:22:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YcWlsXzNpMTYxbmc1dHJWU213aHU0WWh1T1ptUGwxbXYxSzUyLURzUE5Ta0pnWTZUaWEwaGhycDB3cXRreGhwZFZLcmlTckpmRF9EamdqUTVpejl1U3l0RzY1TjFITm5SdENvY2NB?oc=5",
+      "title": "兩岸觀光沒開放先編3千萬宣傳費？立委喊全刪 觀光署長揭原因",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YcWlsXzNpMTYxbmc1dHJWU213aHU0WWh1T1ptUGwxbXYxSzUyLURzUE5Ta0pnWTZUaWEwaGhycDB3cXRreGhwZFZLcmlTckpmRF9EamdqUTVpejl1U3l0RzY1TjFITm5SdENvY2NB?oc=5",
+      "publisher": "中時新聞網",
+      "publishedAt": "2026-12-14T04:16:27.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wc1BrNHRsVUhlb1haSEtUcmZmRUl3UVhqdDdsNHBXUU5hRW5IQ0poT25JMnpodkhfTlVqSjFJWVl0ZE1uTGQ3UVlsNGxDV0p0ZmtvY05OWmVGNHJQV29DazNaS2lmNzFrc1BadEJmeDByZjlBRVZF?oc=5",
+      "title": "聖誕禮物升級之選| ASUS Expert Series 電腦優惠勁減$7,500，送 Klook $500 券，桌上電腦加碼送24\" 螢幕",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wc1BrNHRsVUhlb1haSEtUcmZmRUl3UVhqdDdsNHBXUU5hRW5IQ0poT25JMnpodkhfTlVqSjFJWVl0ZE1uTGQ3UVlsNGxDV0p0ZmtvY05OWmVGNHJQV29DazNaS2lmNzFrc1BadEJmeDByZjlBRVZF?oc=5",
+      "publisher": "Qooah",
+      "publishedAt": "2026-12-14T04:06:43.000Z",
+      "regions": [
+        "其他／未判定"
+      ],
+      "category": "優惠",
+      "sourceIds": [
+        "klook-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://travel.ettoday.net/article/3282015.htm",
+      "title": "高雄岡山羊肉爐必吃8家！米其林推薦71年老店也在名單裡",
+      "url": "https://travel.ettoday.net/article/3282015.htm",
+      "publisher": "ETtoday 旅遊雲",
+      "publishedAt": "2026-12-14T04:00:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "ettoday-travel"
+      ],
+      "sourceKind": "direct"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96NkJfWE5wdGtreXl2NjU2NHdsQjlOVC1CS1ljM21SU2ZwR25SR1ZDanlwcGRKUzJzM1poZkFvb1NxaERORms5NzJxc0NidnVxX0FBdmN1T1BuTDJiQU5MQVFveGZud3VPSTJlOE45SVJvajlyaFFlby1wb1EwQQ?oc=5",
+      "title": "1151214《今日觀光旅遊重點新聞》",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96NkJfWE5wdGtreXl2NjU2NHdsQjlOVC1CS1ljM21SU2ZwR25SR1ZDanlwcGRKUzJzM1poZkFvb1NxaERORms5NzJxc0NidnVxX0FBdmN1T1BuTDJiQU5MQVFveGZud3VPSTJlOE45SVJvajlyaFFlby1wb1EwQQ?oc=5",
+      "publisher": "台灣華報",
+      "publishedAt": "2026-12-14T03:57:23.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQRlBSdm1YenNUbUFITDhQd2pjUDRtSldvdjlpbHVuVTdvOEJsMW5fUDdHVGE1cUJiTi1DOGtIZU1yX0hnYU5xeFdtQ1MzUDhQMzd0V0R4Y2JORU9VOWpIWXB5a2dNWkdCdTF4RmR0RXRXek5CcExZMEJIbnVQUHM4SXgwMzV5OHhST1V5OFZRakpaQWJyYjl6YmdlUG1uZ211US0yRThrSVlaU2JBUHdmWXJENjZxc2x5V1lsRXVWTnZxUGItalJwQklHSnZEOHJBU1A0T1BBT0hzN2tkRVV5YUNmdjktSEREWjREbnNVSUhzTzd0NkNHRWdiNmU2d1F0MVBTeHBzY2ZCR2U1Wld2Z1pRNEp6b0loRWRnN0FZaG5vVEpkVjZqbVJ1VzBXQWhZbGdiZkJSb08?oc=5",
+      "title": "2027台灣燈會睽違16年重返苗栗 23公尺主燈「昂首飛揚」帶動地方觀光商機",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQRlBSdm1YenNUbUFITDhQd2pjUDRtSldvdjlpbHVuVTdvOEJsMW5fUDdHVGE1cUJiTi1DOGtIZU1yX0hnYU5xeFdtQ1MzUDhQMzd0V0R4Y2JORU9VOWpIWXB5a2dNWkdCdTF4RmR0RXRXek5CcExZMEJIbnVQUHM4SXgwMzV5OHhST1V5OFZRakpaQWJyYjl6YmdlUG1uZ211US0yRThrSVlaU2JBUHdmWXJENjZxc2x5V1lsRXVWTnZxUGItalJwQklHSnZEOHJBU1A0T1BBT0hzN2tkRVV5YUNmdjktSEREWjREbnNVSUhzTzd0NkNHRWdiNmU2d1F0MVBTeHBzY2ZCR2U1Wld2Z1pRNEp6b0loRWRnN0FZaG5vVEpkVjZqbVJ1VzBXQWhZbGdiZkJSb08?oc=5",
+      "publisher": "LIFE 生活網",
+      "publishedAt": "2026-12-14T03:56:03.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNRExKWUF2TWZKd0d2cjFLemo2Ui1jTXVlakJlTldBWnJ4ek9ma1NlVGpnT1BFOGdhT1VsZThMRm05Y19idkZkX0VXVnhJc3l5c3c?oc=5",
+      "title": "「2026鳥取縣短影音創作比賽」頒獎典禮暨觀光推廣會圓滿落幕",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNRExKWUF2TWZKd0d2cjFLemo2Ui1jTXVlakJlTldBWnJ4ek9ma1NlVGpnT1BFOGdhT1VsZThMRm05Y19idkZkX0VXVnhJc3l5c3c?oc=5",
+      "publisher": "蕃新聞",
+      "publishedAt": "2026-12-14T03:54:23.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QNlZqLUtBZGNHTXQ4QXRMUGh0WUh0NWhvS3NDVkFUeEVLNUFZU0J5N0NHVDFCZVhrR0xwMXh6ZGdVdlhCNU8zalZkOW9lRDB5Qm1sd3FpNA?oc=5",
+      "title": "越南富國島拚觀光 航空公司擴大長程機隊",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QNlZqLUtBZGNHTXQ4QXRMUGh0WUh0NWhvS3NDVkFUeEVLNUFZU0J5N0NHVDFCZVhrR0xwMXh6ZGdVdlhCNU8zalZkOW9lRDB5Qm1sd3FpNA?oc=5",
+      "publisher": "台灣醒報 Awakening News Network",
+      "publishedAt": "2026-12-14T03:53:25.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "交通",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnTFZfVFNGRlcyOTVTU1M4NC1GelM1UTJiQ2o5Tzc0bC1hcWZyY05JTUhSYUIxeTJPNVFmcTgyZkl4VjJGck96cmJKcXBBcUFlSENsYmxZNGllbjBQRmfSAUtBVV95cUxPTFNMcndSbkxzUDVscTZJQVVHUThyTERwNkY1dGgxOVJsVFFPaFl3T0liVDlXTHJselgyODVuRTh4WGlJaEJaNEZINTA?oc=5",
+      "title": "日本超商結完帳「又被要求付錢」！旅遊達人曝1關鍵：一定要拿",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnTFZfVFNGRlcyOTVTU1M4NC1GelM1UTJiQ2o5Tzc0bC1hcWZyY05JTUhSYUIxeTJPNVFmcTgyZkl4VjJGck96cmJKcXBBcUFlSENsYmxZNGllbjBQRmfSAUtBVV95cUxPTFNMcndSbkxzUDVscTZJQVVHUThyTERwNkY1dGgxOVJsVFFPaFl3T0liVDlXTHJselgyODVuRTh4WGlJaEJaNEZINTA?oc=5",
+      "publisher": "ETtoday新聞雲",
+      "publishedAt": "2026-12-14T03:18:00.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "jp-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdC1iVDlaLUlkXzlYdkZqUDhhMWtqd2pLLVlOa0NlYkJuWjR5RnVSaHRsM1BNVlVSSC0xT2hJRUNDRGUyTklLUlltVUt5MW8xNFpkWlBOVThqM3Y3OEI5WFNoS1pwdVFTNkdoYXIxbkdkb2RDbmgtUUF1UzhhdnF1UEt2dERyWHBYVFE?oc=5",
+      "title": "觀光新焦點: 去日本摘山菜- 旅遊新聞",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdC1iVDlaLUlkXzlYdkZqUDhhMWtqd2pLLVlOa0NlYkJuWjR5RnVSaHRsM1BNVlVSSC0xT2hJRUNDRGUyTklLUlltVUt5MW8xNFpkWlBOVThqM3Y3OEI5WFNoS1pwdVFTNkdoYXIxbkdkb2RDbmgtUUF1UzhhdnF1UEt2dERyWHBYVFE?oc=5",
+      "publisher": "PChome Online 新聞",
+      "publishedAt": "2026-12-14T03:02:30.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "jp-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5INVVUVFpnUHZnc1BMb08xX2daNGdpMGttYWl3YjVJZ3hlcS1leWJLdGR6aE9lVVB2ZXNxOTE1VVUzQVhjWDlwc2tCdGgwbFlLTmc?oc=5",
+      "title": "北海道苫小牧新苫小牧王子飯店和推12月特價方案 大浴場12月換洞爺湖溫泉",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5INVVUVFpnUHZnc1BMb08xX2daNGdpMGttYWl3YjVJZ3hlcS1leWJLdGR6aE9lVVB2ZXNxOTE1VVUzQVhjWDlwc2tCdGgwbFlLTmc?oc=5",
+      "publisher": "蕃新聞",
+      "publishedAt": "2026-12-14T03:02:05.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "優惠",
+      "sourceIds": [
+        "jp-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPUFZObF9JeGFESHB0ZmZTdWpXdGN5NlJ4VUFOT3hPSTdFRmdDdGt5aGkzazRrV2kza2NqYU1BQ2dtZktud3RWZmRoZi1BNG1FelhYVFc4bGtMUmh2T096Uk1DQ19RaExTUVdaSGlKNi1rZE9IOHRORlVsakJfUG5uUHk0NkplVlNEVjBnSHMxalRfVlBXQ2dIOUprVHk0RGtnZWJ6NHRaLXlsS2tSclg5d0ViT2tFLU9CQ2xxcmJ6Nm5xM0ZTd0NrZkZmUzRSamhTNE9ONlNpYVBGQ3lWbGhXTVdOVFdWUUVwaDhhTXhVeUZ4a09kY0JGZGUtRVBjbGlJaUFkY3hKMkRhLU8zNlNERl94QmtETF9laHNDSHpibHBVbnN5a09HQkxCUmFzMUlodUk5N3pzcWhwUU94SF9oS0hOeEFnbGdOMVBZWjFJZXFMUHRlMDFXaExfWnZTV05vTVpFVmg5dXUyZw?oc=5",
+      "title": "新潟車站南口試辦AI虛擬導覽員 離線回答觀光問題、免費體驗",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPUFZObF9JeGFESHB0ZmZTdWpXdGN5NlJ4VUFOT3hPSTdFRmdDdGt5aGkzazRrV2kza2NqYU1BQ2dtZktud3RWZmRoZi1BNG1FelhYVFc4bGtMUmh2T096Uk1DQ19RaExTUVdaSGlKNi1rZE9IOHRORlVsakJfUG5uUHk0NkplVlNEVjBnSHMxalRfVlBXQ2dIOUprVHk0RGtnZWJ6NHRaLXlsS2tSclg5d0ViT2tFLU9CQ2xxcmJ6Nm5xM0ZTd0NrZkZmUzRSamhTNE9ONlNpYVBGQ3lWbGhXTVdOVFdWUUVwaDhhTXhVeUZ4a09kY0JGZGUtRVBjbGlJaUFkY3hKMkRhLU8zNlNERl94QmtETF9laHNDSHpibHBVbnN5a09HQkxCUmFzMUlodUk5N3pzcWhwUU94SF9oS0hOeEFnbGdOMVBZWjFJZXFMUHRlMDFXaExfWnZTV05vTVpFVmg5dXUyZw?oc=5",
+      "publisher": "報新聞 Mega News",
+      "publishedAt": "2026-12-14T03:01:29.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "優惠",
+      "sourceIds": [
+        "jp-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://travel.ettoday.net/article/3288317.htm",
+      "title": "台南梅嶺洋紅風鈴木開了！步道賞花看雲海　再大啖梅子雞",
+      "url": "https://travel.ettoday.net/article/3288317.htm",
+      "publisher": "ETtoday 旅遊雲",
+      "publishedAt": "2026-12-14T02:55:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "ettoday-travel"
+      ],
+      "sourceKind": "direct"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCMENlVXpKOV93QW4wWWZmemd2SkE2M0VodXBtRkROXzZ3eEVOUUxuVnhLZlFiMDZ4amZ1Z0FWNll3MExyT0d3OURNTy1zZnluWWlmZk83MWo?oc=5",
+      "title": "「台灣好行」深耕低碳旅遊，連三屆榮獲ESG交通運輸永續獎肯定！ > 交通部觀光署",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCMENlVXpKOV93QW4wWWZmemd2SkE2M0VodXBtRkROXzZ3eEVOUUxuVnhLZlFiMDZ4amZ1Z0FWNll3MExyT0d3OURNTy1zZnluWWlmZk83MWo?oc=5",
+      "publisher": "觀光資訊網",
+      "publishedAt": "2026-12-14T02:48:11.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "交通",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://travel.ettoday.net/article/3288310.htm",
+      "title": "藏壽司聯名超人力霸王　21款扭蛋與布斯卡公仔12/18登場",
+      "url": "https://travel.ettoday.net/article/3288310.htm",
+      "publisher": "ETtoday 旅遊雲",
+      "publishedAt": "2026-12-14T02:48:00.000Z",
+      "regions": [
+        "其他／未判定"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "ettoday-travel"
+      ],
+      "sourceKind": "direct"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY1RRaHJSMVBTT1M3VVlIRk5rcVNUTnRaNU11eXlFd0xCemdrdXZ4QkpyN3VybTg5RER6VXhySW53bUhGc0R3aG55d0lXYzlMNGxhakVqc2oxcUY0RnVrVW1zTmlOT1g3TE0xSzdBUWRzVGxDY2FFVFg2M09sNkJuSEc0VFAtNl9za1ktNEdoZ1lFeDYtSGZERFlYOFJFTkNmLTl4bGtB?oc=5",
+      "title": "網傳「500位逃難伊朗女性入境台灣」是AI生成的虛構敘事",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY1RRaHJSMVBTT1M3VVlIRk5rcVNUTnRaNU11eXlFd0xCemdrdXZ4QkpyN3VybTg5RER6VXhySW53bUhGc0R3aG55d0lXYzlMNGxhakVqc2oxcUY0RnVrVW1zTmlOT1g3TE0xSzdBUWRzVGxDY2FFVFg2M09sNkJuSEc0VFAtNl9za1ktNEdoZ1lFeDYtSGZERFlYOFJFTkNmLTl4bGtB?oc=5",
+      "publisher": "台灣事實查核中心",
+      "publishedAt": "2026-12-14T02:29:56.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "政策",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BckdxZUM4MWEyVFNjbEdrSDEzSWZrWjJsV1F4bGhmTzdWMm1xUUY0Q25sTExGaXN2cXZ5VGV0aGhtcHNSUTd4aHlGVzBBZXpTVE5vdXJVc0tXZw?oc=5",
+      "title": "鳥取縣短影音創作比賽頒獎 台灣虎航米子航線2027年4月增班 | 熱門亮點 | 商情",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BckdxZUM4MWEyVFNjbEdrSDEzSWZrWjJsV1F4bGhmTzdWMm1xUUY0Q25sTExGaXN2cXZ5VGV0aGhtcHNSUTd4aHlGVzBBZXpTVE5vdXJVc0tXZw?oc=5",
+      "publisher": "經濟日報",
+      "publishedAt": "2026-12-14T02:03:06.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "交通",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://travel.ettoday.net/article/3286693.htm",
+      "title": "高雄在地人激推6間手搖飲　「蒙古鮮奶茶」現剝普洱茶餅醒茶",
+      "url": "https://travel.ettoday.net/article/3286693.htm",
+      "publisher": "ETtoday 旅遊雲",
+      "publishedAt": "2026-12-14T02:00:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "ettoday-travel"
+      ],
+      "sourceKind": "direct"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVcmFYWXUxTDRvQjg4U1BwUDZjdmNzUS0yNzljNElYMzNrQmxjRENxeVA1d1NnUTAxbGsyekM0UnFZNGpxTU16S0ctS0xGVTM0?oc=5",
+      "title": "士林饒河輸了！台灣最強夜市吸1649萬人，遊客讚：攤位豐富美食平價、 交通方便動線好",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVcmFYWXUxTDRvQjg4U1BwUDZjdmNzUS0yNzljNElYMzNrQmxjRENxeVA1d1NnUTAxbGsyekM0UnFZNGpxTU16S0ctS0xGVTM0?oc=5",
+      "publisher": "風傳媒",
+      "publishedAt": "2026-12-14T01:45:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "交通",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qS2V5OUR0YWVyNUxLdEpTd1VhVlJXandQc3BrSFo5TVN0RS1OaVhfMmc2TWRIVFgybVVOYzdTb1FaZjBxemVKT1JKV09idw?oc=5",
       "title": "翻過鳥取砂丘遇見日本海泡三朝溫泉探訪鬼太郎的故鄉台灣虎航明春直飛日本米子增至每週3班 | 張上耕 | 地方新聞",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qS2V5OUR0YWVyNUxLdEpTd1VhVlJXandQc3BrSFo5TVN0RS1OaVhfMmc2TWRIVFgybVVOYzdTb1FaZjBxemVKT1JKV09idw?oc=5",
@@ -17,11 +913,11 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9maVRGT1ZYYUhuZUg3RUdac0ZUbm5ObTdjMnVDTlEtaDZEZU1ibFVYZFRERVI0aGFtRUhObDBSVlNmSjlwX0ZYZlYybUZucDNpNk95WTNuRkV5T0RlV09kMkZmc0dwYzdDLTN1M3A0aw?oc=5",
-      "title": "2027台灣燈會睽違16年重返苗栗 23公尺主燈「昂首飛揚」帶動地方觀光商機",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9maVRGT1ZYYUhuZUg3RUdac0ZUbm5ObTdjMnVDTlEtaDZEZU1ibFVYZFRERVI0aGFtRUhObDBSVlNmSjlwX0ZYZlYybUZucDNpNk95WTNuRkV5T0RlV09kMkZmc0dwYzdDLTN1M3A0aw?oc=5",
-      "publisher": "理財周刊",
-      "publishedAt": "2026-12-14T01:28:53.000Z",
+      "id": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPQ0p2akQ5bW9WNUF4WW1ZVXdyaEY1QXZuUWtDMVRucEUyb056QlllRE1XUXJkck5BR0p5REk1TUJMbi1McGVQbmdhQy0yd0dyZzlFamRoVEpseXlXbXdRQndzY0lhckJ1SjBKdlhmSk9RUzRRWC15dUppZExZWURoVzZQWmtnaVRmdS1xZTduXy1QNFZrZHRyM3NHakpDTFA1SDRkOUF5TC1CZ2xhTXFsU254UlJEVW53NmNwc0tsSDRWZTdaWm9SbHUteGhLcGV3VGpza055LXlCRWE1QWV0N1YxbDkyWjQ4RlpUbVNEYXVScU81WU9UV2xzZ3p2OXkwRHAzNmtOQ3F6SUtCREZfVHpWQy1SbmR1Qjk0WUtvaGtwUnFfeEgtdkRjcjhmZVhrS1JhVFBIZUxVSy1fOUFlOEo3cEd5czVqaDFyZ296cVZmXzNWcHVNWUszeGhfZVRrTmRCT0RlMnZSOGRXZlB0ZFVTNFoxR3RNd2V4MnpwYUFScEx6MnM3WnZacWNIOVhiQzM3eWVySnp3UQ?oc=5",
+      "title": "跟團也能好好吃素！東南旅遊主題行程獲國際金旅獎 三大品牌轉型展現創新實力",
+      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPQ0p2akQ5bW9WNUF4WW1ZVXdyaEY1QXZuUWtDMVRucEUyb056QlllRE1XUXJkck5BR0p5REk1TUJMbi1McGVQbmdhQy0yd0dyZzlFamRoVEpseXlXbXdRQndzY0lhckJ1SjBKdlhmSk9RUzRRWC15dUppZExZWURoVzZQWmtnaVRmdS1xZTduXy1QNFZrZHRyM3NHakpDTFA1SDRkOUF5TC1CZ2xhTXFsU254UlJEVW53NmNwc0tsSDRWZTdaWm9SbHUteGhLcGV3VGpza055LXlCRWE1QWV0N1YxbDkyWjQ4RlpUbVNEYXVScU81WU9UV2xzZ3p2OXkwRHAzNmtOQ3F6SUtCREZfVHpWQy1SbmR1Qjk0WUtvaGtwUnFfeEgtdkRjcjhmZVhrS1JhVFBIZUxVSy1fOUFlOEo3cEd5czVqaDFyZ296cVZmXzNWcHVNWUszeGhfZVRrTmRCT0RlMnZSOGRXZlB0ZFVTNFoxR3RNd2V4MnpwYUFScEx6MnM3WnZacWNIOVhiQzM3eWVySnp3UQ?oc=5",
+      "publisher": "LIFE 生活網",
+      "publishedAt": "2026-12-14T01:30:00.000Z",
       "regions": [
         "台灣"
       ],
@@ -32,26 +928,11 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94TkQwTWVWUTBnQTFRZVVwbnlsNS1VVW50TGI1Z0s0aUF1ZzBJSFpOc1Y1dFljakREMlQxelM3dDEwV2E0MTVhdm4tUkZ1Z2g4MlAxeE9B?oc=5",
-      "title": "「2026鳥取縣短影音創作比賽」頒獎典禮暨觀光推廣會圓滿落幕 | 勁報",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94TkQwTWVWUTBnQTFRZVVwbnlsNS1VVW50TGI1Z0s0aUF1ZzBJSFpOc1Y1dFljakREMlQxelM3dDEwV2E0MTVhdm4tUkZ1Z2g4MlAxeE9B?oc=5",
-      "publisher": "LINE TODAY",
-      "publishedAt": "2026-12-14T01:15:04.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BQ21oZjIySGwzam51YnA5UU1MWUE5Nno5VDREZ3UyWU8xeUJrek5RV0dxUElhdWN3NFZ1cFp5cjdmRTQ5UjhoTUkxY3JuazFYbVdOQ1NUSGpRLXhQRXIweEl6QWx5c3Z1RUZn?oc=5",
-      "title": "1151214《今日觀光旅遊重點新聞》",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BQ21oZjIySGwzam51YnA5UU1MWUE5Nno5VDREZ3UyWU8xeUJrek5RV0dxUElhdWN3NFZ1cFp5cjdmRTQ5UjhoTUkxY3JuazFYbVdOQ1NUSGpRLXhQRXIweEl6QWx5c3Z1RUZn?oc=5",
-      "publisher": "台灣華報",
-      "publishedAt": "2026-12-14T00:45:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRHJxNkh5MHZWUmJQdHV4U05hQnd2dVpTQkpiVmpDOHktTUotVGd5RENsRFVJUlJ1Wmo4SVAwa2d5WmduSEltbEJmdmRUYnNiSmhXaS0tWU0yQ2VlTVVzam9fZG1PRlNwQ0hzS2NIT1VNSEFuVkNwalpxb1NjVUFDMEpQLXpIdw?oc=5",
+      "title": "基隆港郵輪旅客 首破百萬人次",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRHJxNkh5MHZWUmJQdHV4U05hQnd2dVpTQkpiVmpDOHktTUotVGd5RENsRFVJUlJ1Wmo4SVAwa2d5WmduSEltbEJmdmRUYnNiSmhXaS0tWU0yQ2VlTVVzam9fZG1PRlNwQ0hzS2NIT1VNSEFuVkNwalpxb1NjVUFDMEpQLXpIdw?oc=5",
+      "publisher": "中國時報- 翻爆",
+      "publishedAt": "2026-12-14T00:08:48.000Z",
       "regions": [
         "台灣"
       ],
@@ -88,6 +969,36 @@
       "category": "交通",
       "sourceIds": [
         "jp-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QWXNWclRJcXVncUhIcTQ3R09WYmdvSkh3NUtHZHdpLXVvdnNpTV92VmZERllJeGdUQWhFQk5ZWlZiaGRvUDZoU3ZoUVVDTGRCbk5LZjFvSk95NWdxLXd3?oc=5",
+      "title": "台灣高鐵三大面向緊抓青春商機- 日報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QWXNWclRJcXVncUhIcTQ3R09WYmdvSkh3NUtHZHdpLXVvdnNpTV92VmZERllJeGdUQWhFQk5ZWlZiaGRvUDZoU3ZoUVVDTGRCbk5LZjFvSk95NWdxLXd3?oc=5",
+      "publisher": "工商時報",
+      "publishedAt": "2026-12-13T19:00:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "交通",
+      "sourceIds": [
+        "tw-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYZDlhemFfMmxxMVJRbjg3UmNXYU53WDg1bE1LWVNwRkZDeWFpNmx6S3pHS3hrM0J3a0xqZWh6WjM1eVFHcjF2YV83UUJLQ0hi?oc=5",
+      "title": "杜紫宸／撒錢無法徹底振興國旅",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYZDlhemFfMmxxMVJRbjg3UmNXYU53WDg1bE1LWVNwRkZDeWFpNmx6S3pHS3hrM0J3a0xqZWh6WjM1eVFHcjF2YV83UUJLQ0hi?oc=5",
+      "publisher": "UDN",
+      "publishedAt": "2026-12-13T16:05:09.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
       ],
       "sourceKind": "search"
     },
@@ -182,6 +1093,21 @@
       "sourceKind": "search"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFUmtCOXZ6eDJoT3ZOSVoxVFJDN1owMmdWam5XUnVsbWJJdTQzbDI2QWs2cUdlYmVldmdXelBEM3hWOGhiSEN6QTJmZlZZNXdh?oc=5",
+      "title": "赴日旅遊別忘戴口罩！她染A流全身痠痛 過來人曝：咳了整整2周",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFUmtCOXZ6eDJoT3ZOSVoxVFJDN1owMmdWam5XUnVsbWJJdTQzbDI2QWs2cUdlYmVldmdXelBEM3hWOGhiSEN6QTJmZlZZNXdh?oc=5",
+      "publisher": "UDN",
+      "publishedAt": "2026-12-13T09:07:43.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "jp-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
       "id": "https://travel.ettoday.net/article/3288063.htm",
       "title": "台北40年「龍口米苔目米粉湯」已熄燈　網友驚：前兩天才去",
       "url": "https://travel.ettoday.net/article/3288063.htm",
@@ -227,6 +1153,36 @@
       "sourceKind": "search"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xQWxKbjB3ems5QXBSR3MyWm9pZkJJUFZ0WEtyZXVqUEQyeVdCZEZoLW1KNmxVWTIySllhSWo3NnJMaXE2M2h4RmpvMWE3Y3ZDSWh2anlQdjJfWkJYdS1nbUxwX0liUE9Lc1RV?oc=5",
+      "title": "1151213《今日觀光旅遊重點新聞》",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xQWxKbjB3ems5QXBSR3MyWm9pZkJJUFZ0WEtyZXVqUEQyeVdCZEZoLW1KNmxVWTIySllhSWo3NnJMaXE2M2h4RmpvMWE3Y3ZDSWh2anlQdjJfWkJYdS1nbUxwX0liUE9Lc1RV?oc=5",
+      "publisher": "台灣華報",
+      "publishedAt": "2026-12-13T08:13:12.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YN29RV3NNaFNuY3pocDJsc3NCYXpGc0x1MGV4Q3lZOXVfUWYycWRVQWFuQXcxeHBEcnBlQmxFeThUbXcxZGxHRXJYTnNhWHlQ?oc=5",
+      "title": "出國申請到「4種證件」慘了！陸委會證實：直接註銷台灣身份， 後悔也來不及",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YN29RV3NNaFNuY3pocDJsc3NCYXpGc0x1MGV4Q3lZOXVfUWYycWRVQWFuQXcxeHBEcnBlQmxFeThUbXcxZGxHRXJYTnNhWHlQ?oc=5",
+      "publisher": "風傳媒",
+      "publishedAt": "2026-12-13T07:15:00.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
       "id": "https://travel.ettoday.net/article/3288008.htm",
       "title": "平價吃到飽「我家牛排」插旗誠品生活台南　架圍板施工中",
       "url": "https://travel.ettoday.net/article/3288008.htm",
@@ -257,6 +1213,21 @@
       "sourceKind": "direct"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQLW1PN1o0VDZFRDdYZTBvLUx1M1lNOFdBb1VkeU9MUXV5YVZ5dmtQN0tvVkNyOWdaQmJFMmRTV01JR2Z5NmdxTlZ0cEtkQjRnYjV0MGVRYURCUjJEOWIxd0paeVc3ZkhLanVxUFJlbURESk9qSFRoN0JXQjQ3eU1TX0ZBaWRuaXA0M3dTWXp4MUtvVGZpU0x3Y3E2NHNCWlhHc3ZCOHMxSmJfRzNEVnhhQTlONE1yMUp2aU1jRXdGbkV0ZDNDUEwxUWVVNHdlbTlOTWdFUVpSNWkzNGVHaGp5dW51YUM2ZEg3Nm16bGN5N2JBNWR3ZUxyUVU1U091S00wTFF2b1VfTmNqekVzMlNHTVBPVkpQUzhGT3pmN3BIdUs1U2lWUUNzSzkzSHJTdGR2cEtWQ0t1VGhzZVJCSmtwVTFYczZ0WTVmR1dBdjRYVGxuN2h5QXRmdktRNGJrR0M3a1JfYkZYR1hNb2l5OXJlYnRqNnctRFdGbU56WWhLSkhfektKQl9uVWxDUQ?oc=5",
+      "title": "赴日旅遊注意！2027年1月起入境卡增「守法意願」 網怨不便民、眾人嘆：畢竟有過老鼠屎",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQLW1PN1o0VDZFRDdYZTBvLUx1M1lNOFdBb1VkeU9MUXV5YVZ5dmtQN0tvVkNyOWdaQmJFMmRTV01JR2Z5NmdxTlZ0cEtkQjRnYjV0MGVRYURCUjJEOWIxd0paeVc3ZkhLanVxUFJlbURESk9qSFRoN0JXQjQ3eU1TX0ZBaWRuaXA0M3dTWXp4MUtvVGZpU0x3Y3E2NHNCWlhHc3ZCOHMxSmJfRzNEVnhhQTlONE1yMUp2aU1jRXdGbkV0ZDNDUEwxUWVVNHdlbTlOTWdFUVpSNWkzNGVHaGp5dW51YUM2ZEg3Nm16bGN5N2JBNWR3ZUxyUVU1U091S00wTFF2b1VfTmNqekVzMlNHTVBPVkpQUzhGT3pmN3BIdUs1U2lWUUNzSzkzSHJTdGR2cEtWQ0t1VGhzZVJCSmtwVTFYczZ0WTVmR1dBdjRYVGxuN2h5QXRmdktRNGJrR0M3a1JfYkZYR1hNb2l5OXJlYnRqNnctRFdGbU56WWhLSkhfektKQl9uVWxDUQ?oc=5",
+      "publisher": "Yahoo新聞",
+      "publishedAt": "2026-12-13T06:58:16.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "政策",
+      "sourceIds": [
+        "jp-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
       "id": "https://travel.ettoday.net/article/3288024.htm",
       "title": "雙子座流星雨明晚迎極大期！每小時150顆　10點後觀賞最佳",
       "url": "https://travel.ettoday.net/article/3288024.htm",
@@ -270,21 +1241,6 @@
         "ettoday-travel"
       ],
       "sourceKind": "direct"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQLW1PN1o0VDZFRDdYZTBvLUx1M1lNOFdBb1VkeU9MUXV5YVZ5dmtQN0tvVkNyOWdaQmJFMmRTV01JR2Z5NmdxTlZ0cEtkQjRnYjV0MGVRYURCUjJEOWIxd0paeVc3ZkhLanVxUFJlbURESk9qSFRoN0JXQjQ3eU1TX0ZBaWRuaXA0M3dTWXp4MUtvVGZpU0x3Y3E2NHNCWlhHc3ZCOHMxSmJfRzNEVnhhQTlONE1yMUp2aU1jRXdGbkV0ZDNDUEwxUWVVNHdlbTlOTWdFUVpSNWkzNGVHaGp5dW51YUM2ZEg3Nm16bGN5N2JBNWR3ZUxyUVU1U091S00wTFF2b1VfTmNqekVzMlNHTVBPVkpQUzhGT3pmN3BIdUs1U2lWUUNzSzkzSHJTdGR2cEtWQ0t1VGhzZVJCSmtwVTFYczZ0WTVmR1dBdjRYVGxuN2h5QXRmdktRNGJrR0M3a1JfYkZYR1hNb2l5OXJlYnRqNnctRFdGbU56WWhLSkhfektKQl9uVWxDUQ?oc=5",
-      "title": "赴日旅遊注意！2027年1月起入境卡增「守法意願」 網怨不便民、眾人嘆：畢竟有過老鼠屎",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQLW1PN1o0VDZFRDdYZTBvLUx1M1lNOFdBb1VkeU9MUXV5YVZ5dmtQN0tvVkNyOWdaQmJFMmRTV01JR2Z5NmdxTlZ0cEtkQjRnYjV0MGVRYURCUjJEOWIxd0paeVc3ZkhLanVxUFJlbURESk9qSFRoN0JXQjQ3eU1TX0ZBaWRuaXA0M3dTWXp4MUtvVGZpU0x3Y3E2NHNCWlhHc3ZCOHMxSmJfRzNEVnhhQTlONE1yMUp2aU1jRXdGbkV0ZDNDUEwxUWVVNHdlbTlOTWdFUVpSNWkzNGVHaGp5dW51YUM2ZEg3Nm16bGN5N2JBNWR3ZUxyUVU1U091S00wTFF2b1VfTmNqekVzMlNHTVBPVkpQUzhGT3pmN3BIdUs1U2lWUUNzSzkzSHJTdGR2cEtWQ0t1VGhzZVJCSmtwVTFYczZ0WTVmR1dBdjRYVGxuN2h5QXRmdktRNGJrR0M3a1JfYkZYR1hNb2l5OXJlYnRqNnctRFdGbU56WWhLSkhfektKQl9uVWxDUQ?oc=5",
-      "publisher": "Yahoo新聞",
-      "publishedAt": "2026-12-13T06:51:00.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "政策",
-      "sourceIds": [
-        "jp-news"
-      ],
-      "sourceKind": "search"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hVUhRMXU0ZUtUeDFCaWphbkFBRnN3R2loelF1T2RQT2loNWtrbWJRVmQ2NG1vby00MlYyT1RyZ0UyNnFvN25DUHE2NXRSZ2Q0eGN3aWxGakhCekh3dC1OLUZzLWE?oc=5",
@@ -352,21 +1308,6 @@
       "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNWUsxeTBJMGVWVE1hNmU4ZDNkZmZJUjdyX0JOR0piUVlaeWJGS2x1eTlRRUlTRlNINzYydVd2M3VwR2RMZ2xFREtzVEE4OVY3VHF1S0EtT0ZhakViQzEwdjVoQmJDcHBiTUdEY3J1bG96NUtqWkFEbEx6Zk1UeWN4WndGaTVWV3FJNzV2QXcxa2FON3NWZi1WcXJhMDVnQ2hjOEhnaUZNM0w2Zkg1SzNkS0tRMlV5LUJwR29aTF9uaUxnMVdFSHdPT2o3WUZSRWhnUy02WTZUYnhzWXdubHFzNklpMDhNMF9TVXJ1QS1RdlBVdmlESFl1a2EtckRhTm5nQTE4VjBubm9yN1k1Y01WTmxQYWxfU21tUEtaQVpNRFhmMDBUQlc1aWY5YmlZdGMzR2JhT29zbXZEdHl0MUZ4NmQ2S3c3dWVjWmZZNGtpa3BqQS16bTg3R0VHVQ?oc=5",
       "publisher": "Yahoo新聞",
       "publishedAt": "2026-12-13T04:09:18.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ENHJ1YWxGSTdEZGdMQ211cTBzX1FNUGZsLW4wMnhpR25DdENyOUlOdVk2WUtiS0xsanNrTlJjS3VxWnZXcDE5TnVBU1NJREk4WTRFR3RBLVpCaFNjWGhDWFJIQ2tjSzg2OGE3Q2tTM3J0endEQzJ0M0szT1hMQQ?oc=5",
-      "title": "1151213《今日觀光旅遊重點新聞》",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ENHJ1YWxGSTdEZGdMQ211cTBzX1FNUGZsLW4wMnhpR25DdENyOUlOdVk2WUtiS0xsanNrTlJjS3VxWnZXcDE5TnVBU1NJREk4WTRFR3RBLVpCaFNjWGhDWFJIQ2tjSzg2OGE3Q2tTM3J0endEQzJ0M0szT1hMQQ?oc=5",
-      "publisher": "台灣華報",
-      "publishedAt": "2026-12-13T04:00:01.000Z",
       "regions": [
         "台灣"
       ],
@@ -529,21 +1470,6 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFJ4LVhfZGRueTJQeXBEUHZERGgyLW02NFlRV21OaVU2TFVQMUlUalhyVnZtR1ZXaGZ4OVBkbjlsb3VpUFFHSWo4WjdaRmp3aFMyeDc5N21RTkdzREpLZTBmNnlXbVJQVnhoeWp1TzJ5NXRjd2hOSzJCbHlKMWJXVHhJSFRUOFYy?oc=5",
-      "title": "《交通》基隆港郵輪旅客 首破百萬人次",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFJ4LVhfZGRueTJQeXBEUHZERGgyLW02NFlRV21OaVU2TFVQMUlUalhyVnZtR1ZXaGZ4OVBkbjlsb3VpUFFHSWo4WjdaRmp3aFMyeDc5N21RTkdzREpLZTBmNnlXbVJQVnhoeWp1TzJ5NXRjd2hOSzJCbHlKMWJXVHhJSFRUOFYy?oc=5",
-      "publisher": "富聯網",
-      "publishedAt": "2026-12-13T01:23:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "交通",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZTZTWWR5OTkwR2kyendzbkpOTTBmY052bnhxQVNHbHNES09DbFFsVzBfWkZnVjB4czNxVXQ3NHVvYkIwaDZKZGh0bmlUWWxmMGJXYUV6amZ0QVBvdnhjNUgyTGdfRkxqdTRZaUxvc1dvRTkwX3N1QTVqaWVlSy1EUEVyeE5HMExxampfN0JCQ0xiRWFvd3JnQXo4Zm12UU83endxaFU5RlpaQU80RVBQVkFZM2RUTldUcnhSbXFRTHpldXlUSnVicGt4V0s2dVc0eDlJMjFxaXIwUzg?oc=5",
       "title": "福岡酒店2026推介23間｜人均$436起/近博多站/免費溫泉",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZTZTWWR5OTkwR2kyendzbkpOTTBmY052bnhxQVNHbHNES09DbFFsVzBfWkZnVjB4czNxVXQ3NHVvYkIwaDZKZGh0bmlUWWxmMGJXYUV6amZ0QVBvdnhjNUgyTGdfRkxqdTRZaUxvc1dvRTkwX3N1QTVqaWVlSy1EUEVyeE5HMExxampfN0JCQ0xiRWFvd3JnQXo4Zm12UU83endxaFU5RlpaQU80RVBQVkFZM2RUTldUcnhSbXFRTHpldXlUSnVicGt4V0s2dVc0eDlJMjFxaXIwUzg?oc=5",
@@ -600,21 +1526,6 @@
       "category": "政策",
       "sourceIds": [
         "kr-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkV3NaTWx1a2JnVHlVZDRyQWVmMmNBZkx1ZmZ5bnlDbHctVk9wOHZvaU9FRklEZHZqS3IwNEF1eDNvbjhUNldfTnBoN1UtUVVEeHhQZlZuc3JQYXlwdTFLXzlwUXlUM1hyR3NwakNR?oc=5",
-      "title": "退休女教師 日本旅遊看到東洋師生戶外教學 寫下的若干看法",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkV3NaTWx1a2JnVHlVZDRyQWVmMmNBZkx1ZmZ5bnlDbHctVk9wOHZvaU9FRklEZHZqS3IwNEF1eDNvbjhUNldfTnBoN1UtUVVEeHhQZlZuc3JQYXlwdTFLXzlwUXlUM1hyR3NwakNR?oc=5",
-      "publisher": "南蓮社區發展協會",
-      "publishedAt": "2026-12-12T20:04:24.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "jp-news"
       ],
       "sourceKind": "search"
     },
@@ -923,6 +1834,21 @@
       "sourceKind": "direct"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPOVA4N0NDeFJPdFlrLW9HZDRaVkdKc3M4Tm8yb2syVXRfMF91ZEQzdksyUXdLWVY2bVFPS0RuUW9uQXJGdjFreGVmYXF5VklpaVFnbUloQVR4UHVBWGVKRmtIUjdUenRDcU9CcDRIYTIyeXpZa3dUZVJtMTJUbUpjMFVWWEJBMThkcjhDMGp3Ym9TMF90ZUV4WkJlWkNva3JvZi10OTAyRlVWU05semM0bkp0RG56QldzTFF4bzllcVhTMHQwQmVfWUVkM0cxREY4RjM4RFRtbTdMRG84b3JLMDhfSXRZTGdrZlUzdDBWS2pfWUQwazVBUXJVWnhSZm1KY0U3WUNwQUV6ZFVvbTJGRjctQXRMSEFUX1BZSC1BVWdPOTctc0FQTld6a05sUkMyZ2h5Q2ZaQjdvNDl3elFJR1BVWlByaVFRRHRaS0ZIZEJQMnRXTVk1N3VNMllxbDNEQmtBb1RJRGE0TmFWWUhUZkZ3WVQ3a0lRck5aLXB0LUI2R0c3U1A4TUUtVnhJT3lvTlNJWDY1ZFFaUEotYlJkakN1bmRKbFBYeGcwbVAwQlBfRGxlSmdfQnNsY1JJUQ?oc=5",
+      "title": "彰化市與日本小松市深化姊妹市交流 雙方盼拓展產業、觀光及教育合作",
+      "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPOVA4N0NDeFJPdFlrLW9HZDRaVkdKc3M4Tm8yb2syVXRfMF91ZEQzdksyUXdLWVY2bVFPS0RuUW9uQXJGdjFreGVmYXF5VklpaVFnbUloQVR4UHVBWGVKRmtIUjdUenRDcU9CcDRIYTIyeXpZa3dUZVJtMTJUbUpjMFVWWEJBMThkcjhDMGp3Ym9TMF90ZUV4WkJlWkNva3JvZi10OTAyRlVWU05semM0bkp0RG56QldzTFF4bzllcVhTMHQwQmVfWUVkM0cxREY4RjM4RFRtbTdMRG84b3JLMDhfSXRZTGdrZlUzdDBWS2pfWUQwazVBUXJVWnhSZm1KY0U3WUNwQUV6ZFVvbTJGRjctQXRMSEFUX1BZSC1BVWdPOTctc0FQTld6a05sUkMyZ2h5Q2ZaQjdvNDl3elFJR1BVWlByaVFRRHRaS0ZIZEJQMnRXTVk1N3VNMllxbDNEQmtBb1RJRGE0TmFWWUhUZkZ3WVQ3a0lRck5aLXB0LUI2R0c3U1A4TUUtVnhJT3lvTlNJWDY1ZFFaUEotYlJkakN1bmRKbFBYeGcwbVAwQlBfRGxlSmdfQnNsY1JJUQ?oc=5",
+      "publisher": "Yahoo新聞",
+      "publishedAt": "2026-12-12T06:23:52.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "jp-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16V3ljRzIzWlRQODRuMGV1WTdMLUU0SmRqOUFiU0ZrS3hEcW1mUTZPMTcyY2pLUnZGWmFsaUM4V3h1enQwOGR6OWRYMjVETkxNX0xKLU5TU3JWYTFWckZucldsaGczV1RHU0I0aUFKR3U2bkQ1OGc?oc=5",
       "title": "chuchu最佳推薦資訊、熱門討論及評價都在",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16V3ljRzIzWlRQODRuMGV1WTdMLUU0SmRqOUFiU0ZrS3hEcW1mUTZPMTcyY2pLUnZGWmFsaUM4V3h1enQwOGR6OWRYMjVETkxNX0xKLU5TU3JWYTFWckZucldsaGczV1RHU0I0aUFKR3U2bkQ1OGc?oc=5",
@@ -1037,21 +1963,6 @@
         "日本"
       ],
       "category": "旅遊",
-      "sourceIds": [
-        "jp-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wUlZtSVZVYnpZcVM4RVJJU3RSeWpYcXMya1ZKdS01WmdrZENzWmZmYXhxb3FEOXYtT1ExcUpvc3NBLW1oVlBrazRueXh4amlMWm5iSUJIdDd4ckw0ZnhIZHU0WlJrVWFZWkNXSEdmeDFXcVVqZTRLQjhB?oc=5",
-      "title": "日本自駕要帶什麼？駕照日文譯本100元「入境章」別漏蓋",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wUlZtSVZVYnpZcVM4RVJJU3RSeWpYcXMya1ZKdS01WmdrZENzWmZmYXhxb3FEOXYtT1ExcUpvc3NBLW1oVlBrazRueXh4amlMWm5iSUJIdDd4ckw0ZnhIZHU0WlJrVWFZWkNXSEdmeDFXcVVqZTRLQjhB?oc=5",
-      "publisher": "TEEPR 亮新聞",
-      "publishedAt": "2026-12-12T05:07:15.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "政策",
       "sourceIds": [
         "jp-news"
       ],
@@ -1871,21 +2782,6 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDQUxIRDhLSFJlSmt1ZmJ1VllzSlgyN1ZDMUpTczU5Y2ZRUE52dVUwa0xVY1VGS05tcWlKTTRtQWtGcVowVEM4?oc=5",
-      "title": "南投旅遊護照免費送！21家景點集章 最高兌換3,000元福袋",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDQUxIRDhLSFJlSmt1ZmJ1VllzSlgyN1ZDMUpTczU5Y2ZRUE52dVUwa0xVY1VGS05tcWlKTTRtQWtGcVowVEM4?oc=5",
-      "publisher": "台灣新聞雲",
-      "publishedAt": "2026-12-11T17:05:03.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "優惠",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WWGxzSDBwZ0JHcF9IRzZWRGNxd2xWc0FFWW1tNHEwS1g2ZWRDRndmbFNwTGRNcXZ4ZEdoMTMtZ3o5NUFNZ3JuejNScnZZbHI0a0E?oc=5",
       "title": "敢想就敢出發！KKday首波登上Meta個人AI代理Muse 一句話讓「下次再說」變「現在出發」",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WWGxzSDBwZ0JHcF9IRzZWRGNxd2xWc0FFWW1tNHEwS1g2ZWRDRndmbFNwTGRNcXZ4ZEdoMTMtZ3o5NUFNZ3JuejNScnZZbHI0a0E?oc=5",
@@ -2036,21 +2932,6 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nTzlkMVJhVjZLb3BfT1J2T1pBY1Y4WU1ZcWVHMnlLT2xrWkEyR1dCLUdsazJGeVZiOWNBZjIzUUFFWE0tT3JXa05NSUlSQldKWWc?oc=5",
-      "title": "日本三重縣攜WIRED CHAYA推出期間限定餐點！12/12起開吃再抽日本雙人住宿",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nTzlkMVJhVjZLb3BfT1J2T1pBY1Y4WU1ZcWVHMnlLT2xrWkEyR1dCLUdsazJGeVZiOWNBZjIzUUFFWE0tT3JXa05NSUlSQldKWWc?oc=5",
-      "publisher": "Zeek玩家誌",
-      "publishedAt": "2026-12-11T15:21:45.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "jp-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmt5SEoyZmt3VEFBYUhQYlJOSng5Y3pJcTFvcGN6czFFWjlob2hmNHhaSXBET1JuNjRfbkg1S0NpajN3eFdSYndCMW4yVkNPdnNxczk3MFVUT3hNMERaYkFmamRhSnVzZGhwMnlOaTRMbF9GSXY5YWFKeE1oZmZLeUw0bVcwS0JRUEZ6aWx6Zw?oc=5",
       "title": "麵店最佳推薦資訊、熱門討論及評價都在",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmt5SEoyZmt3VEFBYUhQYlJOSng5Y3pJcTFvcGN6czFFWjlob2hmNHhaSXBET1JuNjRfbkg1S0NpajN3eFdSYndCMW4yVkNPdnNxczk3MFVUT3hNMERaYkFmamRhSnVzZGhwMnlOaTRMbF9GSXY5YWFKeE1oZmZLeUw0bVcwS0JRUEZ6aWx6Zw?oc=5",
@@ -2197,21 +3078,6 @@
       "category": "旅遊",
       "sourceIds": [
         "supertaste-search"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01MC1YT285NEJJUTloaUI0Rkw5YzAyWlZjNFRvR0dMZ0piY1o3eW9tMElUa3NSZnZ1ZnltRGN4ZGtydWFvS20tTjd3ZzZibjBtT3c?oc=5",
-      "title": "黃偉哲日本行拓展城市外交！台南、福島白河市深化觀光教育合作",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01MC1YT285NEJJUTloaUI0Rkw5YzAyWlZjNFRvR0dMZ0piY1o3eW9tMElUa3NSZnZ1ZnltRGN4ZGtydWFvS20tTjd3ZzZibjBtT3c?oc=5",
-      "publisher": "蕃新聞",
-      "publishedAt": "2026-12-11T13:44:07.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "jp-news"
       ],
       "sourceKind": "search"
     },
@@ -2592,7 +3458,7 @@
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNX2xxbFVZT1BNbklSUUlHeUNhYjhaNVgyRmR1Ujdvb19kZWxSdlZDdVZLbVBtdWxZOEVpeDJiUi1kZW5VcU9wVUJVWE5ZOTV6UmVLZEFQdmFJbXpBUDdmU3YwRWFtdlBtQkNtVUl6MWJEVGpHdnNHSGVnaF80a2xEdzliLTg1RGFQNjNhblFkMlA2YnFNMVE0dXFrdURSbGZVd212NnczM3hIM3hjUGFzSFhLdTlXeHgtbkdla3VvTHhGZFdZTWd3UXhzVkFHckx5Slp2SnY2b2NsLVhabzg2S0Y1NlRIMUhzeERDRlZyWUNhaHQwdDJLeTBrM2Z4X1dTay02Zy1ZclJjNVptZHVmN3RJMzNGbll1dUEyVFpXZGEtWXFmbk5QbG13TEEyN2VScE53czJ4X3g0VHJVUS1ndUdaNzQ5RFBFUjlsbmh3RFhRbFQtWHJN?oc=5",
-      "title": "Trip.com優惠碼2026｜12月獨家5%折扣+任何酒店可用｜附教學",
+      "title": "Trip.com優惠碼2026｜12月獨家無門檻5%折扣+任何酒店可用｜附教學",
       "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNX2xxbFVZT1BNbklSUUlHeUNhYjhaNVgyRmR1Ujdvb19kZWxSdlZDdVZLbVBtdWxZOEVpeDJiUi1kZW5VcU9wVUJVWE5ZOTV6UmVLZEFQdmFJbXpBUDdmU3YwRWFtdlBtQkNtVUl6MWJEVGpHdnNHSGVnaF80a2xEdzliLTg1RGFQNjNhblFkMlA2YnFNMVE0dXFrdURSbGZVd212NnczM3hIM3hjUGFzSFhLdTlXeHgtbkdla3VvTHhGZFdZTWd3UXhzVkFHckx5Slp2SnY2b2NsLVhabzg2S0Y1NlRIMUhzeERDRlZyWUNhaHQwdDJLeTBrM2Z4X1dTay02Zy1ZclJjNVptZHVmN3RJMzNGbll1dUEyVFpXZGEtWXFmbk5QbG13TEEyN2VScE53czJ4X3g0VHJVUS1ndUdaNzQ5RFBFUjlsbmh3RFhRbFQtWHJN?oc=5",
       "publisher": "香港01",
       "publishedAt": "2026-12-11T10:47:39.000Z",
@@ -2993,15 +3859,15 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByY2VzcjJsaW9nbmtwYm1ySURBWXBNV3BNOS05b0FqMHY4Y3NwZ1gyRzN4WmZLS01ZbnFfeUZ3WG5JY21PWXJaT0FXaVA4LVNJM1p2WUI0S2Yyd2s?oc=5",
-      "title": "台北直飛鳥取米子航線！明年4/7起增班虎航：機票預計1月上旬開賣| 旅遊",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByY2VzcjJsaW9nbmtwYm1ySURBWXBNV3BNOS05b0FqMHY4Y3NwZ1gyRzN4WmZLS01ZbnFfeUZ3WG5JY21PWXJaT0FXaVA4LVNJM1p2WUI0S2Yyd2s?oc=5",
-      "publisher": "Newtalk新聞",
-      "publishedAt": "2026-12-11T08:07:25.000Z",
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xakh3UjcxSlpYNm9MQjIxYWZCSjJRUkJpRTQycVBQalptSTJzcjdMYVhuNW1CdS1hc1FocXFTMU9XOVBZNUJkcXRseDVVM0tQdWpubm5NTEZRRy0xc21VOXE2QS1fVmdoNDdvX0hn?oc=5",
+      "title": "日本議員憂核武入境例外招批“新軍國主義”",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xakh3UjcxSlpYNm9MQjIxYWZCSjJRUkJpRTQycVBQalptSTJzcjdMYVhuNW1CdS1hc1FocXFTMU9XOVBZNUJkcXRseDVVM0tQdWpubm5NTEZRRy0xc21VOXE2QS1fVmdoNDdvX0hn?oc=5",
+      "publisher": "中國評論新聞",
+      "publishedAt": "2026-12-11T08:24:50.000Z",
       "regions": [
         "日本"
       ],
-      "category": "交通",
+      "category": "政策",
       "sourceIds": [
         "jp-news"
       ],
@@ -3082,23 +3948,6 @@
         "jp-deals",
         "tw-deals",
         "kr-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92WkhPd2RSUXJRTnFGdE1HY2c5bDYzdEt4dDh1bGR4MTNqLVZpUWxseXBiYmN4VVBBRnpMZjMxRDdNSnJibnZFVXNfUkh3d294Ykt1R1hvcHkwQVdT?oc=5",
-      "title": "樂天旅遊優惠碼》日本訂房省錢必看，折扣碼、信用卡刷卡回饋整理",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92WkhPd2RSUXJRTnFGdE1HY2c5bDYzdEt4dDh1bGR4MTNqLVZpUWxseXBiYmN4VVBBRnpMZjMxRDdNSnJibnZFVXNfUkh3d294Ykt1R1hvcHkwQVdT?oc=5",
-      "publisher": "卡優新聞網",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "regions": [
-        "日本",
-        "台灣"
-      ],
-      "category": "優惠",
-      "sourceIds": [
-        "jp-deals",
-        "tw-deals"
       ],
       "sourceKind": "search"
     },
@@ -3421,9 +4270,9 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uaGNfQ0ZJaW44T3NXdUM2eUFWZEFqN2doenpZUy1QNmVtVEJVSGVnV3h5THhwUHM2Y2lNODhycldVWkt1TXNERHBTdGVWUnRUNUcydEM3X2xrLV9oWjM2OGVZU1lVekpNcWhINW14bUpETFA4anU2WWxDNNIBVkFVX3lxTFBfXzI3SnpVZjVZSzcxS01LRmJvUHRQZGRYZ242VVFaSWZsQTR6Nms1aWlDbE5JVkpUajlBVkhvNnRXNXFEa3lXOUNFRDFjZ203MHMtZHNn?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42ZVF1a0NYN0djdkVxSnR2X3N1VkhqUlZVdHcySXVGZ2d4S2NuMmwyZ2cwZ1YtTkplU1ZQMkowTEtEVUpMUUtTZ3pPZW5EMG5hZXJQSmF3SlAyQnRkS2JEMHI2bTdWaE9BdDNya25uTzYtbW4zcUdYajRxNkZkdw?oc=5",
       "title": "明年赴日本注意 入境可能詢問「守法意願」 他提醒填VJW一定要看清楚",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uaGNfQ0ZJaW44T3NXdUM2eUFWZEFqN2doenpZUy1QNmVtVEJVSGVnV3h5THhwUHM2Y2lNODhycldVWkt1TXNERHBTdGVWUnRUNUcydEM3X2xrLV9oWjM2OGVZU1lVekpNcWhINW14bUpETFA4anU2WWxDNNIBVkFVX3lxTFBfXzI3SnpVZjVZSzcxS01LRmJvUHRQZGRYZ242VVFaSWZsQTR6Nms1aWlDbE5JVkpUajlBVkhvNnRXNXFEa3lXOUNFRDFjZ203MHMtZHNn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42ZVF1a0NYN0djdkVxSnR2X3N1VkhqUlZVdHcySXVGZ2d4S2NuMmwyZ2cwZ1YtTkplU1ZQMkowTEtEVUpMUUtTZ3pPZW5EMG5hZXJQSmF3SlAyQnRkS2JEMHI2bTdWaE9BdDNya25uTzYtbW4zcUdYajRxNkZkdw?oc=5",
       "publisher": "UDN",
       "publishedAt": "2026-12-11T05:41:37.000Z",
       "regions": [
@@ -3526,21 +4375,6 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5IbG5vMmxqWXMzcHBBUU1QTFdhaHBOeG80MjFyZkRMTGFla3F3eXRON2JmbDBDRk1ibE9XZ3NaaWZrMWxkeWZQLTdZQlQ3dw?oc=5",
-      "title": "中國赴日旅客大減，前9月消費仍創新高，台灣客成為消費主力 | 溫芳瑜 | 新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5IbG5vMmxqWXMzcHBBUU1QTFdhaHBOeG80MjFyZkRMTGFla3F3eXRON2JmbDBDRk1ibE9XZ3NaaWZrMWxkeWZQLTdZQlQ3dw?oc=5",
-      "publisher": "風傳媒",
-      "publishedAt": "2026-12-11T04:15:00.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "jp-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPZmF4a2UzWTNxOGd6MExXUkIwOHpiUzVJdzk2NjJJb3o4TU1MV3RlYVJFQnV0Y0gwM3RDLTNBNWNPTEZSRlM0b2cyUzV3d0UxUUU4R1ZNLXUzZkV3VE5hZVVodWQwbDNvR1ZTdDhnaG5pVEo5dno1Zl9FSDFqR0pGWEZPNFF3empaTjJseU0tY2RyTGdrS3dfZHJsckZ2bTlRQU5hMzBGUTVWdFA0WkE5N3E1SThWQjhnblJDNXA5dEM5amJjZnpKbzBick5FbHl4aWVncjR5ck0xSEg5Q3gwRXhLOUZjZmhVWDVIR3IwVHExcjg4V2JXR2JoRHBLZ3lPMWZzN2xERDQ4VWdibm4tV1lJYk1JczBWZTJqZEx4RXlGM0dCMXJGTFp6MnFESnZxdTZHcFpSeXUxdkJUNkRnS3MtbHNxSHZSR2MzbS13UW9wN1VMNTJGaTFja0lZSWRVM2RZcHZfYmdEbWFMcXkyUi1adUd5NHhLSjlMOGg5dUVQaEUzZUZmZ0pWWWdiTDlTdlktRXF4VmNZdU9vY29hTWhDSjNfY2xUV0s4TUpVblFmTklrM2xWLVlKTkxvYjVnTE5VaG9DWGNHZWVVR055RDY4MElnaS1fVU01ekdDSlNXSUlGNEgxLVdIT29qOHB3YmJHY2tlVHp6cU5vc1YyZElOdlYtTHFxelRBMlMwLUYwb2hmemM1Rk5qMzhtTWl6Yl9ybm0wZw?oc=5",
       "title": "HK Express快閃機票優惠！指定滙豐信用卡可享高達半價優惠涵蓋釜山/名古屋9大熱門航點附優惠碼",
       "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxPZmF4a2UzWTNxOGd6MExXUkIwOHpiUzVJdzk2NjJJb3o4TU1MV3RlYVJFQnV0Y0gwM3RDLTNBNWNPTEZSRlM0b2cyUzV3d0UxUUU4R1ZNLXUzZkV3VE5hZVVodWQwbDNvR1ZTdDhnaG5pVEo5dno1Zl9FSDFqR0pGWEZPNFF3empaTjJseU0tY2RyTGdrS3dfZHJsckZ2bTlRQU5hMzBGUTVWdFA0WkE5N3E1SThWQjhnblJDNXA5dEM5amJjZnpKbzBick5FbHl4aWVncjR5ck0xSEg5Q3gwRXhLOUZjZmhVWDVIR3IwVHExcjg4V2JXR2JoRHBLZ3lPMWZzN2xERDQ4VWdibm4tV1lJYk1JczBWZTJqZEx4RXlGM0dCMXJGTFp6MnFESnZxdTZHcFpSeXUxdkJUNkRnS3MtbHNxSHZSR2MzbS13UW9wN1VMNTJGaTFja0lZSWRVM2RZcHZfYmdEbWFMcXkyUi1adUd5NHhLSjlMOGg5dUVQaEUzZUZmZ0pWWWdiTDlTdlktRXF4VmNZdU9vY29hTWhDSjNfY2xUV0s4TUpVblFmTklrM2xWLVlKTkxvYjVnTE5VaG9DWGNHZWVVR055RDY4MElnaS1fVU01ekdDSlNXSUlGNEgxLVdIT29qOHB3YmJHY2tlVHp6cU5vc1YyZElOdlYtTHFxelRBMlMwLUYwb2hmemM1Rk5qMzhtTWl6Yl9ybm0wZw?oc=5",
@@ -3548,13 +4382,11 @@
       "publishedAt": "2026-12-11T04:13:35.000Z",
       "regions": [
         "日本",
-        "台灣",
         "韓國"
       ],
       "category": "優惠",
       "sourceIds": [
         "jp-deals",
-        "tw-deals",
         "kr-deals"
       ],
       "sourceKind": "search"
@@ -3685,36 +4517,6 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93RExKU1NqbUthbTN4SlBPQlNIOG1QVWpyZHB0MUZVTkFMXzZoOFJvY0t2ZnQ1b0ZqSkZ2Y0ZjejUxRTZFMmFrQS1HWEQzbHVnWVhuM2FDcEp6akVuaEU0OUhWUTY2SHlrNlY4a29hR0hxS1U?oc=5",
-      "title": "2026年12.12 Klook × PayMe 旅行瘋賞祭全日時間表與行程規劃指南",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93RExKU1NqbUthbTN4SlBPQlNIOG1QVWpyZHB0MUZVTkFMXzZoOFJvY0t2ZnQ1b0ZqSkZ2Y0ZjejUxRTZFMmFrQS1HWEQzbHVnWVhuM2FDcEp6akVuaEU0OUhWUTY2SHlrNlY4a29hR0hxS1U?oc=5",
-      "publisher": "www.5news.com.hk",
-      "publishedAt": "2026-12-11T02:43:43.000Z",
-      "regions": [
-        "其他／未判定"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "klook-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYjJnOUVRSHFRZXdPZXB0M0tsSk5ycVU2NmVnSzVuWXA2emxKaTdvN1EwSkFCTzdRQ21NN3VGbHZhMGtPcGt4Q2EtT2hDX1lhT3UxS09SS0laSnFIUVFxVVV6b3VXSkZJb2RnZG54d01PV09QQ2Z2TVZJRlhxLUhJVw?oc=5",
-      "title": "Klook 12.12｜第6篇（10PM開搶）：$122長隆飛船及清遠長頸鹿酒店、廣州熱雪奇蹟買一送一、北九州JR Pass半價與泰國SPA優惠",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYjJnOUVRSHFRZXdPZXB0M0tsSk5ycVU2NmVnSzVuWXA2emxKaTdvN1EwSkFCTzdRQ21NN3VGbHZhMGtPcGt4Q2EtT2hDX1lhT3UxS09SS0laSnFIUVFxVVV6b3VXSkZJb2RnZG54d01PV09QQ2Z2TVZJRlhxLUhJVw?oc=5",
-      "publisher": "www.5news.com.hk",
-      "publishedAt": "2026-12-11T02:43:41.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "優惠",
-      "sourceIds": [
-        "klook-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HamhJSU12bFd6UTBjUE9uYXlnZk1sdmtqM0RSNzdrLXJpT2w0VVVHZERGZ3BxR0VSM204YTl2UjEwRXVUZ0NTemtFa29VQWVtY3c?oc=5",
       "title": "旅行界奧斯卡2026國際金旅獎頒獎 參賽創新高102條優質行程獲金獎肯定",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HamhJSU12bFd6UTBjUE9uYXlnZk1sdmtqM0RSNzdrLXJpT2w0VVVHZERGZ3BxR0VSM204YTl2UjEwRXVUZ0NTemtFa29VQWVtY3c?oc=5",
@@ -3775,9 +4577,9 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EWnUtVFRfMjM0TFlyUm1CajBhRWszejRoUElXbzZzeUFaRWxBUFJmcE5NN3QxbjZPUVEwYVZEVFZFUkdsb2pwZ1I2ZVFJa2pCRV81ZTRjcElOZHhGRTd5UUllZVNnZXZqOTBId0otNkpsTGlOY0ZpdFI2X0Iwdw?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdHZUbk5kYkJWeTVKMUFSSWZtd3ZsT3ZGNGpodzVYVThCa2JtS0FDMTlZNFlYemd3Nkc4Q3FVQnFTd0RpTGFxYnEwZi1OTm9JNVp0NzJiZlJMNTBOUzZTM2gtZk4yd3hCb3ZfX093T25kaEdVZTFVTWNSZUJpWGFMb2lsQQ?oc=5",
       "title": "台灣年末最平價旅遊目的地！高雄奪冠從演唱會熱潮到在地探索多元旅遊有亮點| 美食旅遊",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EWnUtVFRfMjM0TFlyUm1CajBhRWszejRoUElXbzZzeUFaRWxBUFJmcE5NN3QxbjZPUVEwYVZEVFZFUkdsb2pwZ1I2ZVFJa2pCRV81ZTRjcElOZHhGRTd5UUllZVNnZXZqOTBId0otNkpsTGlOY0ZpdFI2X0Iwdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdHZUbk5kYkJWeTVKMUFSSWZtd3ZsT3ZGNGpodzVYVThCa2JtS0FDMTlZNFlYemd3Nkc4Q3FVQnFTd0RpTGFxYnEwZi1OTm9JNVp0NzJiZlJMNTBOUzZTM2gtZk4yd3hCb3ZfX093T25kaEdVZTFVTWNSZUJpWGFMb2lsQQ?oc=5",
       "publisher": "udn 女子漾",
       "publishedAt": "2026-12-11T02:02:49.000Z",
       "regions": [
@@ -3852,6 +4654,21 @@
       "sourceKind": "search"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05My1IN29CUlJwVUtkTFBMRUtGeEpNRmdMU28xTk9SVjZJMEt2Q3VWNHNzdnFxMDVrZzRZcGdMMGgyVzBxV08zb0ppRy1oSXlhcFRQQjU4UF9JcXpEeW9Dd1BNV2R5WVpkbElFS2VpSnBWQ0FxU1E?oc=5",
+      "title": "日韓旅遊熱度不減！釜山訂單暴增97.5% 高雄入榜年度熱門城市",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05My1IN29CUlJwVUtkTFBMRUtGeEpNRmdMU28xTk9SVjZJMEt2Q3VWNHNzdnFxMDVrZzRZcGdMMGgyVzBxV08zb0ppRy1oSXlhcFRQQjU4UF9JcXpEeW9Dd1BNV2R5WVpkbElFS2VpSnBWQ0FxU1E?oc=5",
+      "publisher": "警政時報",
+      "publishedAt": "2026-12-11T00:51:28.000Z",
+      "regions": [
+        "韓國"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "kr-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPRV9vNmd6UXFtV25XdkZiZXRibE5DN3BGczM1dlE4aVVDTWpMMm5jTGRSMklRdG1kMDRuUVlZa0VPRng1dVVzLWJOOW1VWWt5M2tMdW1uQ09XaG1QbUxaamluNDRtY1RyU0FNNE9qUVZ2cGtZcDFjMjR1S21oQzBGMTNWRk5TblliYWVXY1oyUWp6ek8tdURqODNQQndxQlVWMkUzVmhVYTNSMW53c3U3MUpRYjVFakxqT0RwYnl4RllzRktBcXNHcnpjRmdRdnlWRWlXOGM5dW9SOFM0dXdBbTlmSkdmZTlfMEREVGJPc0JFcUdLR1lzdnJudXRyT2dKZmNVbWZnQXdrX3Z3TzZ0M05uRGZnSEdXeEhwd1VCNmRLYkdjUHJwZ2ZCMjBDdGZZZjhrZklDNkExWEMwdnlmZTRhdzRITldGQk5Ld1hqRlhsX0V4UmRLdlBxV01HZXlzWEVlZzFGQUhvMHRSMV80QS1VRVliZDhJUXZTSzNYRW4xZkhWOXhLZmVFRElUb04xUUVZZzJzUWVLR1d4el92M1VQMS1VRDYxVkZZNGFn?oc=5",
       "title": "抵達成田機場立刻「空手觀光」！SAGAWA全新行李服務讓您的日本之旅更輕鬆",
       "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPRV9vNmd6UXFtV25XdkZiZXRibE5DN3BGczM1dlE4aVVDTWpMMm5jTGRSMklRdG1kMDRuUVlZa0VPRng1dVVzLWJOOW1VWWt5M2tMdW1uQ09XaG1QbUxaamluNDRtY1RyU0FNNE9qUVZ2cGtZcDFjMjR1S21oQzBGMTNWRk5TblliYWVXY1oyUWp6ek8tdURqODNQQndxQlVWMkUzVmhVYTNSMW53c3U3MUpRYjVFakxqT0RwYnl4RllzRktBcXNHcnpjRmdRdnlWRWlXOGM5dW9SOFM0dXdBbTlmSkdmZTlfMEREVGJPc0JFcUdLR1lzdnJudXRyT2dKZmNVbWZnQXdrX3Z3TzZ0M05uRGZnSEdXeEhwd1VCNmRLYkdjUHJwZ2ZCMjBDdGZZZjhrZklDNkExWEMwdnlmZTRhdzRITldGQk5Ld1hqRlhsX0V4UmRLdlBxV01HZXlzWEVlZzFGQUhvMHRSMV80QS1VRVliZDhJUXZTSzNYRW4xZkhWOXhLZmVFRElUb04xUUVZZzJzUWVLR1d4el92M1VQMS1VRDYxVkZZNGFn?oc=5",
@@ -3885,7 +4702,7 @@
       "id": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOMmNrYjZMSGxpTk9FMDl3MjVoTUZuNlZ1LU9MR1d2ZmNCU1BPNmtuRGFJMkJKb3FqVmoxOGdsZktjSnA1S3NYRndBTG9uNHlsdDZqT09nY2NaOXVWTURtSXRVSVJpSldsQzkzNmlLeFlDdHBRR3QxUFBVWlJOUldiblgzYXpIOEw5d0Y3MUowWjhnOGpiSHhsY1BIUEhYTk1EM20wMHp4Ti1Kd0JSSDNkTG1HRlVpckhwMXBGNzRoenMxV19SX1FOTUR4QldZVDdYVDhsYmtjX1RMbnI2ZHRwaXlBdlpnM3NJcjc2dzlzZUExTnFTbDdhMWx4RU8tUWNxMlNPRXlzMjRpdzRHNlQ2VlR5cEdiOUtBNWpNYThRVlFnTG1hTHdjN2dMbXlGcTdDODN1dmZSVGgzS01MMnpIVGI4MGJwZDhtQkZyc3pTTXlCUEtxelFlZDczZ3NLMURMM0tQUnRKWlRLVHdRbVZGRA?oc=5",
       "title": "韓國拍板鐵路發展計畫 砸資源催生時速400公里高鐵網",
       "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOMmNrYjZMSGxpTk9FMDl3MjVoTUZuNlZ1LU9MR1d2ZmNCU1BPNmtuRGFJMkJKb3FqVmoxOGdsZktjSnA1S3NYRndBTG9uNHlsdDZqT09nY2NaOXVWTURtSXRVSVJpSldsQzkzNmlLeFlDdHBRR3QxUFBVWlJOUldiblgzYXpIOEw5d0Y3MUowWjhnOGpiSHhsY1BIUEhYTk1EM20wMHp4Ti1Kd0JSSDNkTG1HRlVpckhwMXBGNzRoenMxV19SX1FOTUR4QldZVDdYVDhsYmtjX1RMbnI2ZHRwaXlBdlpnM3NJcjc2dzlzZUExTnFTbDdhMWx4RU8tUWNxMlNPRXlzMjRpdzRHNlQ2VlR5cEdiOUtBNWpNYThRVlFnTG1hTHdjN2dMbXlGcTdDODN1dmZSVGgzS01MMnpIVGI4MGJwZDhtQkZyc3pTTXlCUEtxelFlZDczZ3NLMURMM0tQUnRKWlRLVHdRbVZGRA?oc=5",
-      "publisher": "商傳媒",
+      "publisher": "商傳媒 - SUN MEDIA",
       "publishedAt": "2026-12-11T00:26:07.000Z",
       "regions": [
         "韓國"
@@ -3987,25 +4804,10 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQVzY4QVN6NXFFTkFBWm9zWFRtcG90REtIVjhneVdwa1JtanBrOVByUERSSHUwdTFLX3VYbHNiWU1RSkR5Y2JpTzVtTTFYQ2FpT05KWWJHd0Q5Rkt0Y01FWkJNV2FNQWgycGpmOWhpVTJtV0FwMW5hM0VPMWpVdFA2QlJBWmwyWFJqaFM2dE1GT0lTTXZWN1VHR0dJMWhQbmtwemVMdEdKeU42TGdQeENJbnhfNnJ6bDZUeFE3NlZLZ2VZeGlSdmFuZGRZUkVUVHQ5Y0t1VFpZaXRIR1V1S2FrNHVOcVY2OFQ3UVZ4SkNIUGFndVBIdHZpcU9NZmpvYUNScXpUOGdhN2xfSzROaDhtRTI3UV9na1dxSng4WEZUTnY2NjVTM2RXalp4WHRrZnVvaml5T01oSEZVajk4eE1MWGdUZGtGTkxwcElsR3VyVWdJVjNpT2ZOQ05YZ3h3aHBLYzFj?oc=5",
-      "title": "日本經營簽證門檻拉高6倍至3000萬日圓 在日台灣持證者1416人 過渡期到2028年",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQVzY4QVN6NXFFTkFBWm9zWFRtcG90REtIVjhneVdwa1JtanBrOVByUERSSHUwdTFLX3VYbHNiWU1RSkR5Y2JpTzVtTTFYQ2FpT05KWWJHd0Q5Rkt0Y01FWkJNV2FNQWgycGpmOWhpVTJtV0FwMW5hM0VPMWpVdFA2QlJBWmwyWFJqaFM2dE1GT0lTTXZWN1VHR0dJMWhQbmtwemVMdEdKeU42TGdQeENJbnhfNnJ6bDZUeFE3NlZLZ2VZeGlSdmFuZGRZUkVUVHQ5Y0t1VFpZaXRIR1V1S2FrNHVOcVY2OFQ3UVZ4SkNIUGFndVBIdHZpcU9NZmpvYUNScXpUOGdhN2xfSzROaDhtRTI3UV9na1dxSng4WEZUTnY2NjVTM2RXalp4WHRrZnVvaml5T01oSEZVajk4eE1MWGdUZGtGTkxwcElsR3VyVWdJVjNpT2ZOQ05YZ3h3aHBLYzFj?oc=5",
-      "publisher": "報新聞 Mega News",
-      "publishedAt": "2026-12-10T16:08:33.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "政策",
-      "sourceIds": [
-        "jp-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3B4d3JieURKa0hlRTFEUzFnR3ZGVnduSmczX0ZoNmdUUHJpdVk5ejRweE53NDBYeXJIYXhGX3ZtV0NaNUQxekFzeF9CbjVtLVJZelVTbExnMzVBejZ4WDEtMW5QTXNiTE1tQlFacjE5alJ1V1V0S00wRUJyV0tzUVc3UVhzcm9KMmc?oc=5",
-      "title": "日月潭最貴酒店跨年夜滿房 台觀光業M型化",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3B4d3JieURKa0hlRTFEUzFnR3ZGVnduSmczX0ZoNmdUUHJpdVk5ejRweE53NDBYeXJIYXhGX3ZtV0NaNUQxekFzeF9CbjVtLVJZelVTbExnMzVBejZ4WDEtMW5QTXNiTE1tQlFacjE5alJ1V1V0S00wRUJyV0tzUVc3UVhzcm9KMmc?oc=5",
-      "publisher": "中國評論新聞",
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HV0dJc3kweFBTZ0o1TEZGTnFGX2lUUzJLUUJ4T1FTTGVQdXk4ZlpoNDVXcnhsaWFLT0VQOXhlZ0J0amZ1eTJNbEhFbXVtZnV6a3hQb3g3SEdpeno1UHpxMDA1TnJkZV8yLVo4QVJuRm5Qd1Z2QzZ4YkY5dVdTWG8?oc=5",
+      "title": "日月潭最貴酒店跨年夜滿房 台觀光業M 型化",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HV0dJc3kweFBTZ0o1TEZGTnFGX2lUUzJLUUJ4T1FTTGVQdXk4ZlpoNDVXcnhsaWFLT0VQOXhlZ0J0amZ1eTJNbEhFbXVtZnV6a3hQb3g3SEdpeno1UHpxMDA1TnJkZV8yLVo4QVJuRm5Qd1Z2QzZ4YkY5dVdTWG8?oc=5",
+      "publisher": "台灣中評網",
       "publishedAt": "2026-12-10T16:04:24.000Z",
       "regions": [
         "台灣"
@@ -4049,21 +4851,6 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOVFNlRmlDekNUazRJVEVJb1lwV002VC13MGhjU1poWlR2SWJPTkRqeUJoYm5hUHljWkFKT3FQS2h2RVVCQ24tNlBOTW4zN256QlBEYjNLVjU2QTJmaUItRDFLWlhMaDZoMDhNODFzTWdNMDZoUWp3ckk5NUdPRi1XM1ltRUlPLVV1VGRrVF96WjFBTFd6MTE0OVA1ODhyNlV3Uk11WDZlbm1sUjUydEEtbFV1QThnT1pLVS1zdmFjVElnT3djOExfdVFseV8xTktKUC1JMnNkazJTcXNLc0k4SkJvdktieWJuLWkyMWxDcFhrcG9iYmRBY0lXQ1ZCR2REN2VZNWM4VE16LXFsM1k3bFJZakFvX0VxOVhIMEFqNTc1ZE0wUUVUMFpqcW5GZjVwdWdYN2otalZGTUpPQmNHTFpDVHhDdEs2Z3Fzd2pjRzRPRmZyUXp3Y1NyVVhydnVNRDJiVUlZN1d4c0Ywd0JPQjRwNjNRSVBoS1JheFo4dzhrQjJHWUZ0Tm9LQkxBc2MyVTZ2eTJWWDE3Nll4a1pKQTdtUW5KVTIzLV9hbDhQT3hNUC00c0xMNHVORXlBTm80bzlrV2J4VWY5NHJ2Wl82UVppdml1N3ctUnVUaHVPcDZxZldGTkgtOWd1TWxrZw?oc=5",
-      "title": "日本擬未來五年投入超80萬億日元強化安保，考慮緊急情況下允許核武器入境",
-      "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOVFNlRmlDekNUazRJVEVJb1lwV002VC13MGhjU1poWlR2SWJPTkRqeUJoYm5hUHljWkFKT3FQS2h2RVVCQ24tNlBOTW4zN256QlBEYjNLVjU2QTJmaUItRDFLWlhMaDZoMDhNODFzTWdNMDZoUWp3ckk5NUdPRi1XM1ltRUlPLVV1VGRrVF96WjFBTFd6MTE0OVA1ODhyNlV3Uk11WDZlbm1sUjUydEEtbFV1QThnT1pLVS1zdmFjVElnT3djOExfdVFseV8xTktKUC1JMnNkazJTcXNLc0k4SkJvdktieWJuLWkyMWxDcFhrcG9iYmRBY0lXQ1ZCR2REN2VZNWM4VE16LXFsM1k3bFJZakFvX0VxOVhIMEFqNTc1ZE0wUUVUMFpqcW5GZjVwdWdYN2otalZGTUpPQmNHTFpDVHhDdEs2Z3Fzd2pjRzRPRmZyUXp3Y1NyVVhydnVNRDJiVUlZN1d4c0Ywd0JPQjRwNjNRSVBoS1JheFo4dzhrQjJHWUZ0Tm9LQkxBc2MyVTZ2eTJWWDE3Nll4a1pKQTdtUW5KVTIzLV9hbDhQT3hNUC00c0xMNHVORXlBTm80bzlrV2J4VWY5NHJ2Wl82UVppdml1N3ctUnVUaHVPcDZxZldGTkgtOWd1TWxrZw?oc=5",
-      "publisher": "RFI",
-      "publishedAt": "2026-12-10T15:59:10.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "政策",
-      "sourceIds": [
-        "jp-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PQ3l4S2JISFJUbkxUYXJjbkg3NXJ1bTF0NUZab0swRGhWME9wdExVQ1lsVTgya1VFRjVCVDdDX1NRMTRuSEJNUHNZXzhUT0dfd2stcDR5dU92WlJ2YjAxNXhSeWI4QUsweTFUUmg3dDk0NmZCYnc?oc=5",
       "title": "漢來日月行館開幕兩週年 許淑華盼帶動日月潭觀光服務升級 | 台灣好新聞",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PQ3l4S2JISFJUbkxUYXJjbkg3NXJ1bTF0NUZab0swRGhWME9wdExVQ1lsVTgya1VFRjVCVDdDX1NRMTRuSEJNUHNZXzhUT0dfd2stcDR5dU92WlJ2YjAxNXhSeWI4QUsweTFUUmg3dDk0NmZCYnc?oc=5",
@@ -4075,21 +4862,6 @@
       "category": "旅遊",
       "sourceIds": [
         "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95bk1fM2FxakFudkMwcmpTX3lVZTNpOFFTSW9ZQUgzU2dXMEg3SFFMd2h6N3IyV1N6b1o2eHU2cjRYZnM1eWRwanZGV0xUZw?oc=5",
-      "title": "日韓旅遊熱度不減！釜山訂單暴增97.5% 高雄入榜年度熱門城市",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95bk1fM2FxakFudkMwcmpTX3lVZTNpOFFTSW9ZQUgzU2dXMEg3SFFMd2h6N3IyV1N6b1o2eHU2cjRYZnM1eWRwanZGV0xUZw?oc=5",
-      "publisher": "記者爆料網",
-      "publishedAt": "2026-12-10T15:04:00.000Z",
-      "regions": [
-        "韓國"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "kr-news"
       ],
       "sourceKind": "search"
     },
@@ -4114,6 +4886,21 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnTHFoS3dZbFJwN0ZTanhHTWFzNFdXejdNdjhUSHFHTkN6OEhWUXlfZUtseng5NFl5eDRnSDhWRzZtTi1rMHZXc2tkVVUzWTNXUXBZ?oc=5",
       "publisher": "台灣好報",
       "publishedAt": "2026-12-10T12:45:13.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84ekdlVFJra01qNG5BQ25keVRsaXJyN2ZOZl9OVTRRaS11UWFpQXJRbXVtWGJIRkx6T0tfVEkyV3BIVmp5U3ZTRXFTdjlaT1lYR3Q2ZHJB?oc=5",
+      "title": "差點逃命！台灣女星中東旅遊遇飛彈警報 沙國首都遭炸驚險逃命返台 | 三立新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84ekdlVFJra01qNG5BQ25keVRsaXJyN2ZOZl9OVTRRaS11UWFpQXJRbXVtWGJIRkx6T0tfVEkyV3BIVmp5U3ZTRXFTdjlaT1lYR3Q2ZHJB?oc=5",
+      "publisher": "LINE TODAY",
+      "publishedAt": "2026-12-10T12:40:41.000Z",
       "regions": [
         "台灣"
       ],
@@ -4169,6 +4956,21 @@
       "sourceKind": "search"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DMVlSTFUxU1k1RVFrQXU3bHlZbDd5LWRwMDhHbFZjMFp2bkloYVU4SnRFY0hLVm1Mbm1oS0RrcHpwdXJMeDRVRHp6WUt3bl9FZEFIRUcwcG82SE9KYkhkc3V2Y2dIZjgyNWVyQVBDQWpyVzgyVlB3?oc=5",
+      "title": "屏東北野祭榮獲台灣活動卓越獎 奠定屏北觀光品牌地位 | 中華日報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DMVlSTFUxU1k1RVFrQXU3bHlZbDd5LWRwMDhHbFZjMFp2bkloYVU4SnRFY0hLVm1Mbm1oS0RrcHpwdXJMeDRVRHp6WUt3bl9FZEFIRUcwcG82SE9KYkhkc3V2Y2dIZjgyNWVyQVBDQWpyVzgyVlB3?oc=5",
+      "publisher": "LINE TODAY",
+      "publishedAt": "2026-12-10T12:05:40.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HS0lmZzZnZ3NlTDBJS280VVFRZ1RPLVFac1dpM0tzSjBMUHRQbnlqT3R5VzNyenI5bzNjU1ZjMzd1NFMwYTNKRWZ3X3NnMDE2UV9XM21zSl9zZ9IBX0FVX3lxTE5PVzFPQkp1cWhVcUpsSGZDTG1BcmxRcTB6VXRoUldJd004UFdYc2lnRkU0SWhkMWdFekFpeHhBanlzcy1nZDZjUURZZm1lVVhfSFFDVTFpNDJnUHZiVFcw?oc=5",
       "title": "鳳凰旅遊集團締造金獎14連霸傳奇！榮獲品保金旅獎五大行程肯定",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HS0lmZzZnZ3NlTDBJS280VVFRZ1RPLVFac1dpM0tzSjBMUHRQbnlqT3R5VzNyenI5bzNjU1ZjMzd1NFMwYTNKRWZ3X3NnMDE2UV9XM21zSl9zZ9IBX0FVX3lxTE5PVzFPQkp1cWhVcUpsSGZDTG1BcmxRcTB6VXRoUldJd004UFdYc2lnRkU0SWhkMWdFekFpeHhBanlzcy1nZDZjUURZZm1lVVhfSFFDVTFpNDJnUHZiVFcw?oc=5",
@@ -4214,21 +5016,6 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMihANBVV95cUxPVnp5b09oRVp1OGRNblRXN2dJbGxZV1ZlaXc3a2xrWTMxaTcyN0xuVXgza2NCRmR6RFVILUc1Vk9vUVlsd0lJSWFMeXlXa09nUDRqZ0xaN0YzU2tfdTNfTDdnS2xncjIxWGtKdF9WdFJUN3JZNEptakhSelhobkcxRWxKWlVsTjRBcVNrZUdDaGx6RWU3ckZ2cWRkNDNkZkthN1dHQmFHbllNWjFXZVNOVnBBTWZuR1E2azItUE5TSEQtRjJwQUQwNzI0cC12ODJ1WHpYU3FSczJRQk1BcnBaaGpKZjVta0lSaWJadndkTlpiTWpZcWwycHduekd1ZkwzMTRuQ3JDV2pyTEV6MWkwNmJpU1FGQk9ObUpkR0VTaWl6eGRmMDFTX0tlYm5oWGR1Rml5NHBGRE11NXJXTkJ5WU5XT3JiZWQ5bGJUNzZZV0FOV0hSb3dFYS1Bb3JmRmRKN0twRXdJZ042cWhtYmRtR18wU2R3X2l6blNXVFFCejFzekJE?oc=5",
-      "title": "上海台辦正副主任禁入境！國台辦氣炸喊9字 梁文傑一句神回擊",
-      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPVnp5b09oRVp1OGRNblRXN2dJbGxZV1ZlaXc3a2xrWTMxaTcyN0xuVXgza2NCRmR6RFVILUc1Vk9vUVlsd0lJSWFMeXlXa09nUDRqZ0xaN0YzU2tfdTNfTDdnS2xncjIxWGtKdF9WdFJUN3JZNEptakhSelhobkcxRWxKWlVsTjRBcVNrZUdDaGx6RWU3ckZ2cWRkNDNkZkthN1dHQmFHbllNWjFXZVNOVnBBTWZuR1E2azItUE5TSEQtRjJwQUQwNzI0cC12ODJ1WHpYU3FSczJRQk1BcnBaaGpKZjVta0lSaWJadndkTlpiTWpZcWwycHduekd1ZkwzMTRuQ3JDV2pyTEV6MWkwNmJpU1FGQk9ObUpkR0VTaWl6eGRmMDFTX0tlYm5oWGR1Rml5NHBGRE11NXJXTkJ5WU5XT3JiZWQ5bGJUNzZZV0FOV0hSb3dFYS1Bb3JmRmRKN0twRXdJZ042cWhtYmRtR18wU2R3X2l6blNXVFFCejFzekJE?oc=5",
-      "publisher": "Yahoo新聞",
-      "publishedAt": "2026-12-10T10:16:03.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "政策",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQZFdwcDFjMC03NEMzQlRqUTlPdnJUR0xGOHlldVlqWlZXNm0tYk1takNDeFJCdi14bGdUZEl1YVhHbHhHOHJCOFNKYm5MTTJZaVpWVHZXclVuQVpqdjhuZW8zdzlKUzJJZTBMZ052RVVVenZ3ZDVIS044azd2T2l2Uk1zd3lLYjhUdUFRSVZVVms4dHl5TkRQTk1CYm4zY3dOZExHQUFrUS1jRVAxT2JneUM0T0JyUGpVYUxIM2dOVXMtT1BoODc0dDFxSjZucnZmOGRQS2JpcldfcFdFaHBsQ3V3Qk9tQXVhRG1mRENBcE1YZndDN3VnQ3BCYVdQc1JlUi1SVzhkT0RyQ1lZMHpJbVJ1YWwyWmp1VXdaVkEyeXA3SUxCNWc?oc=5",
       "title": "華航11月營收創同期新高 下週機票優惠88折",
       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQZFdwcDFjMC03NEMzQlRqUTlPdnJUR0xGOHlldVlqWlZXNm0tYk1takNDeFJCdi14bGdUZEl1YVhHbHhHOHJCOFNKYm5MTTJZaVpWVHZXclVuQVpqdjhuZW8zdzlKUzJJZTBMZ052RVVVenZ3ZDVIS044azd2T2l2Uk1zd3lLYjhUdUFRSVZVVms4dHl5TkRQTk1CYm4zY3dOZExHQUFrUS1jRVAxT2JneUM0T0JyUGpVYUxIM2dOVXMtT1BoODc0dDFxSjZucnZmOGRQS2JpcldfcFdFaHBsQ3V3Qk9tQXVhRG1mRENBcE1YZndDN3VnQ3BCYVdQc1JlUi1SVzhkT0RyQ1lZMHpJbVJ1YWwyWmp1VXdaVkEyeXA3SUxCNWc?oc=5",
@@ -4259,21 +5046,6 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://travel.ettoday.net/article/3286766.htm",
-      "title": "王品牛排台南店營業到明年2月　3月搬進國泰置地廣場",
-      "url": "https://travel.ettoday.net/article/3286766.htm",
-      "publisher": "ETtoday 旅遊雲",
-      "publishedAt": "2026-12-10T09:53:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "ettoday-travel"
-      ],
-      "sourceKind": "direct"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNa0NtZ09qSm1COU4tYVgyZVE5UldPRklTN21DRTdyV05vZVViX0JfQnVYUkNHN1hQNXNieURsY0xtejZxMWIxLWlOQ3dNLWJnVE1Ba0dnZzB5dFU3eDRzci1reklScmxWa3RwMXdPTDVkbzhIRFNBXzNBaEhsdGwzSndPejU5SHRrZkJsUThZWndQV3c4cy1sMGpqa21Obk5EbUxyZmhmQ2ZFS2ZtUG1YNHduVThLSmNWekkxTmExWlhhRWdmb3Rsay04Nm9EZ194NjNZOHJJempHSEtDTnRUVHJnejdCOVRvLW12a2hZTng4eEVIbEFfY2N2cjlYTVhfVTZuT2JJLXVzZzdnWlV2WUNTWEdVbm94bWVFcU9IcmZEWS1sQzdiZVg4SkxING5Ud2lFZTN3cE14YURuVEhQZnFxNmE3X2pHenhJdEk1TDZ2ZzRQZnppU1FtRmh6QXJpRmxISDQxYmRFYkI5emxuQTZLT1RhUFAwc2lZNTFTZ1I4OXBzby1ibnB0bFRDc2dDUkJQOXB3UUV0UUpLbGRKWDY1bDZRT0pPeVNLWWdMY1lqTjQ?oc=5",
       "title": "不想請假？雄獅推薦春節8必旅遊行程攻略 韓國首爾高級汗蒸幕免兩萬",
       "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNa0NtZ09qSm1COU4tYVgyZVE5UldPRklTN21DRTdyV05vZVViX0JfQnVYUkNHN1hQNXNieURsY0xtejZxMWIxLWlOQ3dNLWJnVE1Ba0dnZzB5dFU3eDRzci1reklScmxWa3RwMXdPTDVkbzhIRFNBXzNBaEhsdGwzSndPejU5SHRrZkJsUThZWndQV3c4cy1sMGpqa21Obk5EbUxyZmhmQ2ZFS2ZtUG1YNHduVThLSmNWekkxTmExWlhhRWdmb3Rsay04Nm9EZ194NjNZOHJJempHSEtDTnRUVHJnejdCOVRvLW12a2hZTng4eEVIbEFfY2N2cjlYTVhfVTZuT2JJLXVzZzdnWlV2WUNTWEdVbm94bWVFcU9IcmZEWS1sQzdiZVg4SkxING5Ud2lFZTN3cE14YURuVEhQZnFxNmE3X2pHenhJdEk1TDZ2ZzRQZnppU1FtRmh6QXJpRmxISDQxYmRFYkI5emxuQTZLT1RhUFAwc2lZNTFTZ1I4OXBzby1ibnB0bFRDc2dDUkJQOXB3UUV0UUpLbGRKWDY1bDZRT0pPeVNLWWdMY1lqTjQ?oc=5",
@@ -4285,21 +5057,6 @@
       "category": "旅遊",
       "sourceIds": [
         "kr-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOWkx2LWpmV3NrTEt0M1VZT3U0UThydjZOQm1HcjE5bi11RkkydmIwMDBwaEV1X1BrTGpSN1ZJOC1ZWEVCcXhndnBHNFdsRVJtN1NXQmtkby1ieUtfWXdacnd2dmFTWGdtNmVMX3BGbnNqVFlhaFVKRmNMY3VCcEFXVFBLOTZzcDBBU193czdtMktFdFBVLUlQZFZYTEpXNmZNWE52V2NWQktqLV9TQ0psb1pJU3NZVjVpQ1ZjZmRpV09ZOXB4NUpQRzM3bXhzOUZRU2psTXl2UHlFZXdHT2V1VHlJY2g1bEFtSGl1cVJxbTFpLVpoZzFMczRFZ2dXNWZEeE1FdUJIMmpEVFVhdHp0Z2szRnRKLWFIczYxc0RzZ1hiWkdiTjhNVU8ybTN6QkV4OXczRlRTYkItNGVwdE8wQ1paeTlTMEVBVFdWT3Y2dmxEaVJ4cmJSUjVmTFRJUUhmRTN4Y3QxRUw?oc=5",
-      "title": "屏東北野祭奪得台灣活動卓越獎 屏北觀光品牌獲肯定",
-      "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOWkx2LWpmV3NrTEt0M1VZT3U0UThydjZOQm1HcjE5bi11RkkydmIwMDBwaEV1X1BrTGpSN1ZJOC1ZWEVCcXhndnBHNFdsRVJtN1NXQmtkby1ieUtfWXdacnd2dmFTWGdtNmVMX3BGbnNqVFlhaFVKRmNMY3VCcEFXVFBLOTZzcDBBU193czdtMktFdFBVLUlQZFZYTEpXNmZNWE52V2NWQktqLV9TQ0psb1pJU3NZVjVpQ1ZjZmRpV09ZOXB4NUpQRzM3bXhzOUZRU2psTXl2UHlFZXdHT2V1VHlJY2g1bEFtSGl1cVJxbTFpLVpoZzFMczRFZ2dXNWZEeE1FdUJIMmpEVFVhdHp0Z2szRnRKLWFIczYxc0RzZ1hiWkdiTjhNVU8ybTN6QkV4OXczRlRTYkItNGVwdE8wQ1paeTlTMEVBVFdWT3Y2dmxEaVJ4cmJSUjVmTFRJUUhmRTN4Y3QxRUw?oc=5",
-      "publisher": "Yahoo新聞",
-      "publishedAt": "2026-12-10T09:21:34.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
       ],
       "sourceKind": "search"
     },
@@ -4320,21 +5077,6 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://travel.ettoday.net/article/3285634.htm",
-      "title": "倫敦自由行必看「白金漢宮衛兵交接」　周邊推薦景點一次收",
-      "url": "https://travel.ettoday.net/article/3285634.htm",
-      "publisher": "ETtoday 旅遊雲",
-      "publishedAt": "2026-12-10T09:00:00.000Z",
-      "regions": [
-        "其他／未判定"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "ettoday-travel"
-      ],
-      "sourceKind": "direct"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01UHBoUld5Y2RrNGdrMDhjWlJGbHBqU08xOGlzTVFtS2NveHhlNU1aeDc5YkdXWDZ1bWkxbFJSVnJkbW1MbHpGdmd4dGloSTdsa1F3UHVYRU9wUnc1ZTNrREstZ2paM2hHcGdzdC04MA?oc=5",
       "title": "春節「請2休11」出國攻略！韓國首爾釜山免2萬、日本折萬元 晚鳥優惠開搶",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01UHBoUld5Y2RrNGdrMDhjWlJGbHBqU08xOGlzTVFtS2NveHhlNU1aeDc5YkdXWDZ1bWkxbFJSVnJkbW1MbHpGdmd4dGloSTdsa1F3UHVYRU9wUnc1ZTNrREstZ2paM2hHcGdzdC04MA?oc=5",
@@ -4346,51 +5088,6 @@
       "category": "優惠",
       "sourceIds": [
         "kr-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://travel.ettoday.net/article/3286714.htm",
-      "title": "奧萬大Long Stay長住專案！連住3晚送好禮...滿4晚免費升等房型",
-      "url": "https://travel.ettoday.net/article/3286714.htm",
-      "publisher": "ETtoday 旅遊雲",
-      "publishedAt": "2026-12-10T08:53:00.000Z",
-      "regions": [
-        "其他／未判定"
-      ],
-      "category": "優惠",
-      "sourceIds": [
-        "ettoday-travel"
-      ],
-      "sourceKind": "direct"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPbjBPVTlYVEgyTDllMy1HWkNIWjVsZHlpZGNnM3pDbVNmX2k1SGE1OFpHZzNBRGVyUmZXbkEzSWpKTTE5emhLM2wzeDFGSmZ4d0hOal9sUzNoMjh0WEtXVjZvR1BtbU5oTDdVblFjelVuUThUb1dORlQ5N1Y4T3hqZ2JFVlZPYW16OU15WHoxcjROcHFVR0lwTTM1dl8tS04tSTZ1OU9kTEV0T1lQQjdBODEzbTVtcXlaMUhqSGpFc0YzdENMUE1BQmlZUTA0TEVLMW5XaWdhakhSTmt0dURaVjVBZmRZVkFHY2Y4UHFqZzJidVhvT19BWjFPMEhmbF9qYlRINHd5WXVOcXkzZXVIMXNSRWNINXg0YzRSdlk5NWlka2RNWWtZdDVMcjQxN01jcnJJeFllSTRteE9ERkNqazVKTmNWSDZzcmdxU3g4Q1ZlRmtUenNyVXk3aWJuQk9JMDFIcnpYSENRZGlYdEN4ZGtFdmRSODVFQWR0QVBqU3JBdw?oc=5",
-      "title": "Agoda 成為台灣第一個與 Meta 旗下 AI 代理「Muse」無縫串接的旅遊平台",
-      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPbjBPVTlYVEgyTDllMy1HWkNIWjVsZHlpZGNnM3pDbVNmX2k1SGE1OFpHZzNBRGVyUmZXbkEzSWpKTTE5emhLM2wzeDFGSmZ4d0hOal9sUzNoMjh0WEtXVjZvR1BtbU5oTDdVblFjelVuUThUb1dORlQ5N1Y4T3hqZ2JFVlZPYW16OU15WHoxcjROcHFVR0lwTTM1dl8tS04tSTZ1OU9kTEV0T1lQQjdBODEzbTVtcXlaMUhqSGpFc0YzdENMUE1BQmlZUTA0TEVLMW5XaWdhakhSTmt0dURaVjVBZmRZVkFHY2Y4UHFqZzJidVhvT19BWjFPMEhmbF9qYlRINHd5WXVOcXkzZXVIMXNSRWNINXg0YzRSdlk5NWlka2RNWWtZdDVMcjQxN01jcnJJeFllSTRteE9ERkNqazVKTmNWSDZzcmdxU3g4Q1ZlRmtUenNyVXk3aWJuQk9JMDFIcnpYSENRZGlYdEN4ZGtFdmRSODVFQWR0QVBqU3JBdw?oc=5",
-      "publisher": "Yahoo新聞",
-      "publishedAt": "2026-12-10T08:52:29.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQRGxTY2lqb1gxOFc1cmNucEVjNmFSZEVJQjVCc0c1ejFLNDVWajhjcUxQbF8yUHZpVnlCRWt1bU8wUEJndWkyczZ1NGhpN25vc2h1bGRtVWFHck1tVFI2aTBudHlob1JiQjlaaTlqMVE0c0RhUld0bDVkbVlpU1ZJb2tOWmNPLTF6c2phMEgybjA4YTdiRHJkSXBtcWFYQ1lTcDR0ZVJicHRCcy14SEo1UzVkYU1wZWxOSlpxOWs5YWJHOVR4WU9YSDhlc1RRbW94V05lZnBiUWYxaVNSc1JvMzlhZmZZTmQ4QXNlUGw1V0dCSlBrQjRrUlhBT0FlQ2MzN0FjUkgwREtXWVRuQ2Jtc0lPV1ZIYlNfYzZjUGhyZ3FQVXRSV0JFMHp5OXhiVXNRM205WUNmVXBvS05VSU9hVlgteUpueGpKZlFVMlpLYzJZbnZHTFc1SzNDb2NqOF9aYkFjb0dFaEEyamlHLXR4OG1rWTNaZkcw?oc=5",
-      "title": "Meta旅遊AI「Muse」台灣開放下載！5款出國必備AI排行程比價攻略",
-      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQRGxTY2lqb1gxOFc1cmNucEVjNmFSZEVJQjVCc0c1ejFLNDVWajhjcUxQbF8yUHZpVnlCRWt1bU8wUEJndWkyczZ1NGhpN25vc2h1bGRtVWFHck1tVFI2aTBudHlob1JiQjlaaTlqMVE0c0RhUld0bDVkbVlpU1ZJb2tOWmNPLTF6c2phMEgybjA4YTdiRHJkSXBtcWFYQ1lTcDR0ZVJicHRCcy14SEo1UzVkYU1wZWxOSlpxOWs5YWJHOVR4WU9YSDhlc1RRbW94V05lZnBiUWYxaVNSc1JvMzlhZmZZTmQ4QXNlUGw1V0dCSlBrQjRrUlhBT0FlQ2MzN0FjUkgwREtXWVRuQ2Jtc0lPV1ZIYlNfYzZjUGhyZ3FQVXRSV0JFMHp5OXhiVXNRM205WUNmVXBvS05VSU9hVlgteUpueGpKZlFVMlpLYzJZbnZHTFc1SzNDb2NqOF9aYkFjb0dFaEEyamlHLXR4OG1rWTNaZkcw?oc=5",
-      "publisher": "Yahoo新聞",
-      "publishedAt": "2026-12-10T08:51:33.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
       ],
       "sourceKind": "search"
     },
@@ -4412,36 +5109,6 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb0x6U2IyS3RMRy1hQm91dHUyY2pzODkzeHVhQ05kWHZrMU1CQVktRXVjYXBwX21VazhkekNrandOMEZRdHhDQXRJX25hSU91YjJ6MkdkdGdqd3Z6ejdWVFRZdUhrZGoxWmRhNTRhSVNvR3BkRWxBNlJvLTdiaFRsZzdkTXdPNlE3YV8wNA?oc=5",
-      "title": "走鐵道、行冰川、踏黃金海岸金旅獎表揚行程- 旅遊新聞",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb0x6U2IyS3RMRy1hQm91dHUyY2pzODkzeHVhQ05kWHZrMU1CQVktRXVjYXBwX21VazhkekNrandOMEZRdHhDQXRJX25hSU91YjJ6MkdkdGdqd3Z6ejdWVFRZdUhrZGoxWmRhNTRhSVNvR3BkRWxBNlJvLTdiaFRsZzdkTXdPNlE3YV8wNA?oc=5",
-      "publisher": "PChome Online 新聞",
-      "publishedAt": "2026-12-10T08:47:19.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "交通",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fdV8tbnlPSWxsVnJvTlBoMzNNdlNRMEFZS09aWFdITXM3c3plMk1IcmhfdmsxRldmajU3X1M1RVNzTmhYbWVXMHV1bFZDOThBcUJvYlRRX0wyckRmbFlCaGZmcjfSAWpBVV95cUxPU1BSREo4c2R1NmdCUlBjMy1rbi1ZSlJ2OEF2X1BoZ0pJV1I5XzQ5aUJXbU8yMDA5Z1ZMREhzZUx3TjBPSlpZcUpVcGlndDd1djBFRXR6Y1ByNXFPMFIxMnpZdEVjeWZZeEl3?oc=5",
-      "title": "從祭典走向屏北觀光品牌 屏東「北野祭」獲台灣活動卓越獎",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fdV8tbnlPSWxsVnJvTlBoMzNNdlNRMEFZS09aWFdITXM3c3plMk1IcmhfdmsxRldmajU3X1M1RVNzTmhYbWVXMHV1bFZDOThBcUJvYlRRX0wyckRmbFlCaGZmcjfSAWpBVV95cUxPU1BSREo4c2R1NmdCUlBjMy1rbi1ZSlJ2OEF2X1BoZ0pJV1I5XzQ5aUJXbU8yMDA5Z1ZMREhzZUx3TjBPSlpZcUpVcGlndDd1djBFRXR6Y1ByNXFPMFIxMnpZdEVjeWZZeEl3?oc=5",
-      "publisher": "自由時報",
-      "publishedAt": "2026-12-10T08:43:53.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPbFpjWG1EcXBCWTMzMXFsaTB4YjJLWEo3ZEQ0V0hsTWpBT0RldllTLWVBWnNiRGdBYzcyT0FxTndlREJjZEVwX0M1MHFqQlFnZTNEb1FLaEJfcTlPRTc2ckVSWVRpUU93d1p0MGdzZDJWUk9aT3RpUEI2aklHQzNpZmZQdEtsU0lwOVU3cnFZSlVJbl9CLXNOeHBWQ0tIVS1neVRVZS1MTVczQU1nNU9EX3hCY1pNbGxDOEM5NElvWmh5SVpZWXBySzNrWktfVjRuaXFvX25NV3FhNFkxcVJqSERBQWRoNWcxR0k2WTdrY0JITGdNUE1XVVhSOTZhczh0Qnh2akZyNFFtTlQtNVhsOFo3Wldnc0JLRnBWRWlocVJ2dHloTmZULTg1VDhuXzFSNExLQWU2aFRvN2YtU3E1eVpfNG0wc1UxUHdKRlJZMUNTaHR4N213LUJ0VUV5MVp5T3MtcG5yODN3NDlRTzFYOXh0SmVNQWdxMlR1YTEyMWVGcXV3aFdua1U1Q1Bhd3c?oc=5",
       "title": "中華航空67週年慶大優惠！機票低至6折起 再送高達$2,000台幣Uber乘車金",
       "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPbFpjWG1EcXBCWTMzMXFsaTB4YjJLWEo3ZEQ0V0hsTWpBT0RldllTLWVBWnNiRGdBYzcyT0FxTndlREJjZEVwX0M1MHFqQlFnZTNEb1FLaEJfcTlPRTc2ckVSWVRpUU93d1p0MGdzZDJWUk9aT3RpUEI2aklHQzNpZmZQdEtsU0lwOVU3cnFZSlVJbl9CLXNOeHBWQ0tIVS1neVRVZS1MTVczQU1nNU9EX3hCY1pNbGxDOEM5NElvWmh5SVpZWXBySzNrWktfVjRuaXFvX25NV3FhNFkxcVJqSERBQWRoNWcxR0k2WTdrY0JITGdNUE1XVVhSOTZhczh0Qnh2akZyNFFtTlQtNVhsOFo3Wldnc0JLRnBWRWlocVJ2dHloTmZULTg1VDhuXzFSNExLQWU2aFRvN2YtU3E1eVpfNG0wc1UxUHdKRlJZMUNTaHR4N213LUJ0VUV5MVp5T3MtcG5yODN3NDlRTzFYOXh0SmVNQWdxMlR1YTEyMWVGcXV3aFdua1U1Q1Bhd3c?oc=5",
@@ -4457,83 +5124,6 @@
         "jp-deals",
         "tw-deals",
         "kr-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0wcEQ1NnhaN1g3d3lmYlpvS1FQRE9lS0hvM3hheDhfa21qdWdlck5CbXJSVWIyM2g2RGRLWFBVYThRWE8xMTFMTDJB0gFfQVVfeXFMTzRTWTlCUnVDUDc2S3JRYzlhektXc3Fvbnh1czhycnJyeDE3bVJDTTFVMlBtTko1VFlZS2JnTXdmRTRDdk1ydGg3MFJMLUxVRzZBMVZlYTEwY1doeWZmTEU?oc=5",
-      "title": "差點逃命！台灣女星中東旅遊遇飛彈警報　沙國首都遭炸驚險逃命返台",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0wcEQ1NnhaN1g3d3lmYlpvS1FQRE9lS0hvM3hheDhfa21qdWdlck5CbXJSVWIyM2g2RGRLWFBVYThRWE8xMTFMTDJB0gFfQVVfeXFMTzRTWTlCUnVDUDc2S3JRYzlhektXc3Fvbnh1czhycnJyeDE3bVJDTTFVMlBtTko1VFlZS2JnTXdmRTRDdk1ydGg3MFJMLUxVRzZBMVZlYTEwY1doeWZmTEU?oc=5",
-      "publisher": "娛樂星聞",
-      "publishedAt": "2026-12-10T08:41:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kdG9TZ1gzUUlDNWpwZVpfM2ZRZHAzT3AzaXZuWTItd1JLNUwyaHdSZllieFpSM0RYQ21JOXNibGNQWHFWZzE4RUpRZl9hZw?oc=5",
-      "title": "為何很多長輩退休都喜歡去中國旅遊？內行曝4大關鍵原因， 比日本韓國更有吸引力",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kdG9TZ1gzUUlDNWpwZVpfM2ZRZHAzT3AzaXZuWTItd1JLNUwyaHdSZllieFpSM0RYQ21JOXNibGNQWHFWZzE4RUpRZl9hZw?oc=5",
-      "publisher": "風傳媒",
-      "publishedAt": "2026-12-10T08:34:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://travel.ettoday.net/article/3286705.htm",
-      "title": "旅遊行程、住宿與門票「Muse」都能訂　一句話就搞定",
-      "url": "https://travel.ettoday.net/article/3286705.htm",
-      "publisher": "ETtoday 旅遊雲",
-      "publishedAt": "2026-12-10T08:27:00.000Z",
-      "regions": [
-        "其他／未判定",
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "ettoday-travel",
-        "tw-news"
-      ],
-      "sourceKind": "direct"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPRDhPU3N4NEdxSmk3YnY4eHM5THhQSnFOOHZfWGtHWGdzSktnaWFaN2dCQTBUNmF4aXVNVGZ3a0pQMVFJSTJMTDI4SmFuVzgzNlpqUzBHZmx0TXdSUjZkSXZHTWN2NEJ2Z3d4RDZXb010RmowVEV2M0ktN0Nqd3lwcW1KZXBzZGVIZU11bk9tdlQxcEh4SHlKY3ZaS2dacm5pVDI4VUw5YjlKVFBvcTJxR05xVEZSTFhRUEpVQzZVelFjYXpnV3REWkpIdWRRdXNNOGxZOXRVVFFQSEVmUXB2bGpIRlBVOWxLWnZmRWg5ODVmM3RkbXliZUpMVXNrQndIdk84ZWNTUWlGcGdrQmg3NV9FQ3Nubk90eXpUMXNWbXJBV181NTJtZGxVclI5Q3lEVmNyUVhQa09MTkRXVnNiNmptNUpGLUFYYnQyVTFuc0dKeHpLVHNGb0hhRFktT3MwSTFhZ0N6dEVEb0FWTWx0TWg3NG5IZw?oc=5",
-      "title": "LINE旅遊2026年度熱門城市出爐！台灣兩城市贏過東京、大阪、釜山",
-      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPRDhPU3N4NEdxSmk3YnY4eHM5THhQSnFOOHZfWGtHWGdzSktnaWFaN2dCQTBUNmF4aXVNVGZ3a0pQMVFJSTJMTDI4SmFuVzgzNlpqUzBHZmx0TXdSUjZkSXZHTWN2NEJ2Z3d4RDZXb010RmowVEV2M0ktN0Nqd3lwcW1KZXBzZGVIZU11bk9tdlQxcEh4SHlKY3ZaS2dacm5pVDI4VUw5YjlKVFBvcTJxR05xVEZSTFhRUEpVQzZVelFjYXpnV3REWkpIdWRRdXNNOGxZOXRVVFFQSEVmUXB2bGpIRlBVOWxLWnZmRWg5ODVmM3RkbXliZUpMVXNrQndIdk84ZWNTUWlGcGdrQmg3NV9FQ3Nubk90eXpUMXNWbXJBV181NTJtZGxVclI5Q3lEVmNyUVhQa09MTkRXVnNiNmptNUpGLUFYYnQyVTFuc0dKeHpLVHNGb0hhRFktT3MwSTFhZ0N6dEVEb0FWTWx0TWg3NG5IZw?oc=5",
-      "publisher": "Yahoo新聞",
-      "publishedAt": "2026-12-10T08:20:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xZXdVbWZsUEVwdE1sOW5uYUpqUE1udE5iSFNtcWN5d1N0clhLYVNvMzZtR0ttbE1Wa19VTGhya3NvdDdsRG1BQWk0Vm9YZmlsVE05Yg?oc=5",
-      "title": "獨家／第2例！赴日綁卡退稅 遭盜刷買「iPhone 18 Pro Max」",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xZXdVbWZsUEVwdE1sOW5uYUpqUE1udE5iSFNtcWN5d1N0clhLYVNvMzZtR0ttbE1Wa19VTGhya3NvdDdsRG1BQWk0Vm9YZmlsVE05Yg?oc=5",
-      "publisher": "東森新聞",
-      "publishedAt": "2026-12-10T08:18:00.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "政策",
-      "sourceIds": [
-        "jp-news"
       ],
       "sourceKind": "search"
     },
@@ -4623,51 +5213,6 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPOWlvay1XWDBvTUlBX3BQbnpTT3R6OUthaTlORDBYOGZYc1N5RnV6OWVqYkRYWFY5dE01MzJwM1VhcGthZU1YTW1SajhQWXh0cWp4N2dMbUt1ZkRzbWxuTm1PS3N6TV9jVzduamdRNWU3bnhLRkFZRHN3S1RkaGpfeFdqcnh6QTVjXzhzUVowOGdQdGk2N2lLbkFFNE91R0hlQ2k4OGJXTk5SYUZnOXo5Q0NOVU0xVGtCT3F3U3dKWC1DTFJuSm1yTE9va3pIb0o1OENpS1hHc2ZyMzNkZVdUcWpMSnJENk1NYlc5TlB1LS1fdFB2cEY5RXVjYXdjN25sX1NjZnNDbldpRE9mcURITWhrSW53b2E3VHRRdVBNeTRORVdvN0JFSXVHR0tMZFF3T3kzTmNudTZ3MGlLeGVTWUxuNGxBcXdXY0V2R0d6OWlQQzJkODN3Ml8xMEpwelhCV05qdWpBMnVvMDVDRUcxRnhnLWYwUDhQWEhUWFhoUFlIRDRFbmlkSlJQYUZQU3N4UkMtZnBaOUV3bjNKbjc4Q1NpV3lrbnVYWVoxS0w4R2dvWnhSbmh6dW1nMEFBOFJIRWU5WW9qWXNjM0VjeVp6UmkyQ3FKcWlMN0FLVk0zemdnWTE0RGtDOU1iNHl4Mi1RNFFJODdDa0U2OUFrY1hSZlVFSUJrOUU?oc=5",
-      "title": "從鳳梨酥、牛軋餅到台灣日常雜貨！日韓觀光客伴手禮清單變了 食品品牌如何抓住商機？",
-      "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPOWlvay1XWDBvTUlBX3BQbnpTT3R6OUthaTlORDBYOGZYc1N5RnV6OWVqYkRYWFY5dE01MzJwM1VhcGthZU1YTW1SajhQWXh0cWp4N2dMbUt1ZkRzbWxuTm1PS3N6TV9jVzduamdRNWU3bnhLRkFZRHN3S1RkaGpfeFdqcnh6QTVjXzhzUVowOGdQdGk2N2lLbkFFNE91R0hlQ2k4OGJXTk5SYUZnOXo5Q0NOVU0xVGtCT3F3U3dKWC1DTFJuSm1yTE9va3pIb0o1OENpS1hHc2ZyMzNkZVdUcWpMSnJENk1NYlc5TlB1LS1fdFB2cEY5RXVjYXdjN25sX1NjZnNDbldpRE9mcURITWhrSW53b2E3VHRRdVBNeTRORVdvN0JFSXVHR0tMZFF3T3kzTmNudTZ3MGlLeGVTWUxuNGxBcXdXY0V2R0d6OWlQQzJkODN3Ml8xMEpwelhCV05qdWpBMnVvMDVDRUcxRnhnLWYwUDhQWEhUWFhoUFlIRDRFbmlkSlJQYUZQU3N4UkMtZnBaOUV3bjNKbjc4Q1NpV3lrbnVYWVoxS0w4R2dvWnhSbmh6dW1nMEFBOFJIRWU5WW9qWXNjM0VjeVp6UmkyQ3FKcWlMN0FLVk0zemdnWTE0RGtDOU1iNHl4Mi1RNFFJODdDa0U2OUFrY1hSZlVFSUJrOUU?oc=5",
-      "publisher": "Yahoo新聞",
-      "publishedAt": "2026-12-10T07:48:48.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPbUxIN2pFOWdQVWFxVUNJYTFwR1RtOVRQS192ekFJUkFkMUlmNUw5Q0h4Q2FHdmdkUS1aMkxqcllzZXhfWFE5eC1ZOEJiNXY0QUlFN1hzN3A2YXJfRUVDWkx3VmlSTk83MmxhX19FdmNUYmNURG9ZektZcnhYS2VSS2E5N1h1RVJIN2g3RFFkenBwUndYYlBHdmMzakxyb2JMRHhzUzNvd3ZpNWdnRkduN0RpSXMzVW9Jc0ZibDlJbkNaN0dyb2lIWGlOTDJBUXFTaTVkSTgzbUZqSnB2WnBiODQ1VUxEVzl0T3VHcWVTYm1ueEk3VXA2cTU1MzA3NXNRRDdZaGFIa2I4X0pDeXBxMlowZlBHaWZFSlZwb0tEUklrQWVsZXJLWFNwTVZaSFBwUVJweHRVaEMzNy1VblRVSEY5ZzJlcHdwcGZwTU5zUjF2d2tDSnp5N3ExZ3VjMHRp?oc=5",
-      "title": "DoMo登紐約時代廣場那斯達克看板！ 獲台商轉型獎、旗下旅行社摘國際金旅獎",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPbUxIN2pFOWdQVWFxVUNJYTFwR1RtOVRQS192ekFJUkFkMUlmNUw5Q0h4Q2FHdmdkUS1aMkxqcllzZXhfWFE5eC1ZOEJiNXY0QUlFN1hzN3A2YXJfRUVDWkx3VmlSTk83MmxhX19FdmNUYmNURG9ZektZcnhYS2VSS2E5N1h1RVJIN2g3RFFkenBwUndYYlBHdmMzakxyb2JMRHhzUzNvd3ZpNWdnRkduN0RpSXMzVW9Jc0ZibDlJbkNaN0dyb2lIWGlOTDJBUXFTaTVkSTgzbUZqSnB2WnBiODQ1VUxEVzl0T3VHcWVTYm1ueEk3VXA2cTU1MzA3NXNRRDdZaGFIa2I4X0pDeXBxMlowZlBHaWZFSlZwb0tEUklrQWVsZXJLWFNwTVZaSFBwUVJweHRVaEMzNy1VblRVSEY5ZzJlcHdwcGZwTU5zUjF2d2tDSnp5N3ExZ3VjMHRp?oc=5",
-      "publisher": "報新聞 Mega News",
-      "publishedAt": "2026-12-10T07:45:23.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJNUd2QWhTakVUYkw5WkNNakI4VUNmUE9USzFMU1VMTDJ0YW1VUFhZWENoTGFlX1FXQ0U2VzFnbUxBekxVOUJtdmJna0s2Zw?oc=5",
-      "title": "日本經營管理簽證收緊，資本金門檻升至3000萬日圓，在日中國人陷入恐慌 | 溫芳瑜 | 新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJNUd2QWhTakVUYkw5WkNNakI4VUNmUE9USzFMU1VMTDJ0YW1VUFhZWENoTGFlX1FXQ0U2VzFnbUxBekxVOUJtdmJna0s2Zw?oc=5",
-      "publisher": "風傳媒",
-      "publishedAt": "2026-12-10T07:44:00.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "政策",
-      "sourceIds": [
-        "jp-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FTDk3ZGlmbGRTaW1LUF9ZSVBfUXdCLUhsMWpOYUVIZlF0LTNwN2N5UHVmX2dhdm9QVUZBcEtnMGYxTG04VlIwazFVOGVTdzYzbUdBUkM0TUduZFF3?oc=5",
       "title": "臺鐵假期Klook開賣！車票7折起 + Uber乘車金，比現場買票更划算",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FTDk3ZGlmbGRTaW1LUF9ZSVBfUXdCLUhsMWpOYUVIZlF0LTNwN2N5UHVmX2dhdm9QVUZBcEtnMGYxTG04VlIwazFVOGVTdzYzbUdBUkM0TUduZFF3?oc=5",
@@ -4683,26 +5228,11 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93V3VVeldBUW5tOVdFRTkzeEVSOTBGWjJsQUp2X2g5a1A1eFI2Z0VSX29vbkhUSWl2UVhLaXNNZm9Obzl5eVJEMW1JMFJTTDcwYjIwc29fRE96aXBfNEHSAUtBVV95cUxQZEtTN3l1YXBBQUpXcWRoeDVQSWN4S3V6dDFRMVlOU2Vxbmx5d082dDBDVEQ1SDdCbW1BbDVDejFVN2F0V0lka3ZMT1k?oc=5",
-      "title": "台東最美星空蘭嶼場獲台灣活動卓越獎　永續觀光成果獲肯定",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93V3VVeldBUW5tOVdFRTkzeEVSOTBGWjJsQUp2X2g5a1A1eFI2Z0VSX29vbkhUSWl2UVhLaXNNZm9Obzl5eVJEMW1JMFJTTDcwYjIwc29fRE96aXBfNEHSAUtBVV95cUxQZEtTN3l1YXBBQUpXcWRoeDVQSWN4S3V6dDFRMVlOU2Vxbmx5d082dDBDVEQ1SDdCbW1BbDVDejFVN2F0V0lka3ZMT1k?oc=5",
-      "publisher": "ETtoday新聞雲",
-      "publishedAt": "2026-12-10T07:11:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nUHBiejVGdGR4MDZ3V1BjaTZ4WDZaOE1fWXJpSjRuT3BXTnZJdklIU0l1UWw0TWxtelVXa0lCWDk1eDdsRnJyUk80RjVERDE5b0tTLThzdTNWdlNub3NBSG16UjJfX01oODVCYw?oc=5",
-      "title": "訪日旅客動線藏商機解析名城、吊橋大數據：亞洲重便利、歐美探秘境- 玩天下",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nUHBiejVGdGR4MDZ3V1BjaTZ4WDZaOE1fWXJpSjRuT3BXTnZJdklIU0l1UWw0TWxtelVXa0lCWDk1eDdsRnJyUk80RjVERDE5b0tTLThzdTNWdlNub3NBSG16UjJfX01oODVCYw?oc=5",
-      "publisher": "觸mii",
-      "publishedAt": "2026-12-10T07:00:30.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jRzZEOWRRQnZLSEZwZHAzdDBoZnVONkx2azFCeXpmTUFPcS00WS1LbnZucHBDNEh1ZTFBZ0l2NmNsUnE3N1NnWjE3Rk12a0RqLUppUlZIZjNYM0FTM2tz0gFkQVVfeXFMTW9rMzlZZVozWTh2U0NYbXllSGdSRVZnbEFnR2J1TF81UE9ybGNYT1UtcmpHU3ZrbFI1TFZkcm5ILVhMdXRsdkVNM0ZxODBBTVB3bzJ6Qlh2Z3hIMV9wUWUzZFpMTw?oc=5",
+      "title": "台灣人超強打壞習近平盤算！化身日本觀光大金主 補「中客不來」缺口",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jRzZEOWRRQnZLSEZwZHAzdDBoZnVONkx2azFCeXpmTUFPcS00WS1LbnZucHBDNEh1ZTFBZ0l2NmNsUnE3N1NnWjE3Rk12a0RqLUppUlZIZjNYM0FTM2tz0gFkQVVfeXFMTW9rMzlZZVozWTh2U0NYbXllSGdSRVZnbEFnR2J1TF81UE9ybGNYT1UtcmpHU3ZrbFI1TFZkcm5ILVhMdXRsdkVNM0ZxODBBTVB3bzJ6Qlh2Z3hIMV9wUWUzZFpMTw?oc=5",
+      "publisher": "自由財經",
+      "publishedAt": "2026-12-10T06:34:52.000Z",
       "regions": [
         "日本"
       ],
@@ -4713,84 +5243,19 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://travel.ettoday.net/article/3285635.htm",
-      "title": "秋田廢棄鐵道變身軌道自行車　來回半小時穿越溪谷紅橋美景",
-      "url": "https://travel.ettoday.net/article/3285635.htm",
-      "publisher": "ETtoday 旅遊雲",
-      "publishedAt": "2026-12-10T07:00:00.000Z",
-      "regions": [
-        "其他／未判定"
-      ],
-      "category": "交通",
-      "sourceIds": [
-        "ettoday-travel"
-      ],
-      "sourceKind": "direct"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN241ZVc0WGtLQ1dZYWRSWVo4SVBIcXlpYVE0Z2RmaVVSMlFYRThWZHpiME1xWF9WQkJkMDkyVWVialdvTV9zcnh2OGF3RTVNZFBpaVNBWUJxUHpSc1JzcmFqak9UNjl5VmZKRWpfZFlpYXVGSUxGTFhVclRQc2JkMG5jb1Z5SWs1TDRYVnEzRXF3X1FUVm5DZTVsOEF6UWtMUXZrdUt3Vzg?oc=5",
-      "title": "東南亞旅遊產品升級，對台灣觀光有何影響？",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN241ZVc0WGtLQ1dZYWRSWVo4SVBIcXlpYVE0Z2RmaVVSMlFYRThWZHpiME1xWF9WQkJkMDkyVWVialdvTV9zcnh2OGF3RTVNZFBpaVNBWUJxUHpSc1JzcmFqak9UNjl5VmZKRWpfZFlpYXVGSUxGTFhVclRQc2JkMG5jb1Z5SWs1TDRYVnEzRXF3X1FUVm5DZTVsOEF6UWtMUXZrdUt3Vzg?oc=5",
-      "publisher": "Bella.tw儂儂",
-      "publishedAt": "2026-12-10T06:46:57.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jRzZEOWRRQnZLSEZwZHAzdDBoZnVONkx2azFCeXpmTUFPcS00WS1LbnZucHBDNEh1ZTFBZ0l2NmNsUnE3N1NnWjE3Rk12a0RqLUppUlZIZjNYM0FTM2tz0gFkQVVfeXFMTW9rMzlZZVozWTh2U0NYbXllSGdSRVZnbEFnR2J1TF81UE9ybGNYT1UtcmpHU3ZrbFI1TFZkcm5ILVhMdXRsdkVNM0ZxODBBTVB3bzJ6Qlh2Z3hIMV9wUWUzZFpMTw?oc=5",
-      "title": "台灣人超強打壞習近平盤算！化身日本觀光大金主 補「中客不來」缺口",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jRzZEOWRRQnZLSEZwZHAzdDBoZnVONkx2azFCeXpmTUFPcS00WS1LbnZucHBDNEh1ZTFBZ0l2NmNsUnE3N1NnWjE3Rk12a0RqLUppUlZIZjNYM0FTM2tz0gFkQVVfeXFMTW9rMzlZZVozWTh2U0NYbXllSGdSRVZnbEFnR2J1TF81UE9ybGNYT1UtcmpHU3ZrbFI1TFZkcm5ILVhMdXRsdkVNM0ZxODBBTVB3bzJ6Qlh2Z3hIMV9wUWUzZFpMTw?oc=5",
-      "publisher": "自由財經",
-      "publishedAt": "2026-12-10T06:34:52.000Z",
-      "regions": [
-        "日本",
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "jp-news",
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://travel.ettoday.net/article/3284692.htm",
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BN3VtY3NvdlZhN2lYeF9nSmEwczRTTDR5NC1WWElXUE1SQVliR0NLa1g1T1B1cVpzd1hHdzFSbGp0UGptajlRdTlvOF95QlFKZWF0VUxZdUdNQdIBT0FVX3lxTE5WNW00OWFRTnpzYkxoc1U2RkFuaTg5OVZ3WXI5VmFiN0ppOG1MTjFSMWFkTXZvMXF6NUhpS3M0aHdDVmVtMnhHOWNtbHBEUUU?oc=5",
       "title": "胡瓜體驗「別府地獄巡禮」爽住溫泉旅館！樂揭「樂天旅遊」雙12月下殺63折優惠",
-      "url": "https://travel.ettoday.net/article/3284692.htm",
-      "publisher": "ETtoday 旅遊雲",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BN3VtY3NvdlZhN2lYeF9nSmEwczRTTDR5NC1WWElXUE1SQVliR0NLa1g1T1B1cVpzd1hHdzFSbGp0UGptajlRdTlvOF95QlFKZWF0VUxZdUdNQdIBT0FVX3lxTE5WNW00OWFRTnpzYkxoc1U2RkFuaTg5OVZ3WXI5VmFiN0ppOG1MTjFSMWFkTXZvMXF6NUhpS3M0aHdDVmVtMnhHOWNtbHBEUUU?oc=5",
+      "publisher": "ETtoday旅遊雲",
       "publishedAt": "2026-12-10T06:29:00.000Z",
       "regions": [
-        "其他／未判定",
         "日本"
       ],
       "category": "優惠",
       "sourceIds": [
-        "ettoday-travel",
-        "jp-news",
         "jp-deals"
       ],
-      "sourceKind": "direct"
-    },
-    {
-      "id": "https://travel.ettoday.net/article/3286537.htm",
-      "title": "跟著劉克襄走進台灣山林！從淺山古道到海岸步道　重新發現土地的美好",
-      "url": "https://travel.ettoday.net/article/3286537.htm",
-      "publisher": "ETtoday 旅遊雲",
-      "publishedAt": "2026-12-10T06:17:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "ettoday-travel"
-      ],
-      "sourceKind": "direct"
+      "sourceKind": "search"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRFpMcnNRa2RYbjFqSmpyS2lDbV93ZmlJMG54RUZGWkFMdjJBZE1RRmRpSmV0bHVrTlFUcGxIZlVEaGVaaE9EQXVISnVQU3B3Ui13T2xqbEFkSDRCaDRtdmo0Z3M3R1ZMSUwwQUdRWmJzR0t2RWgyb0w4X25zbGU3bE5BcGVaN3V4ZHlsNml3SUp5bmdNRmNFa3NLU2dXdkVtbXlxbHhJejV1N3M2N2tkb3RqUEhCNW1KTU1BV2dEckdaZjQ?oc=5",
@@ -4824,36 +5289,20 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvYjdCd0M3SVk2MTlWcVFVVDcxMWNnSC1uYkRHZFJkVF9iMmZaQWh4ZkNIelpzS1lwUXdJZENCXzVEWkVvUk51dE1pOGNQNDhq?oc=5",
-      "title": "出國不去日韓泰！台灣人改飛1高CP值國家「行程便宜充實、小吃美景多」： 自由行好玩方便",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvYjdCd0M3SVk2MTlWcVFVVDcxMWNnSC1uYkRHZFJkVF9iMmZaQWh4ZkNIelpzS1lwUXdJZENCXzVEWkVvUk51dE1pOGNQNDhq?oc=5",
-      "publisher": "風傳媒",
-      "publishedAt": "2026-12-10T05:55:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://travel.ettoday.net/article/3282965.htm",
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13VEpSMUYzSTJPQURrWm8wMGNYVEVPZlpybXRlNGpHXzZLbDNOb3RjbXAwQjR1c25WMlNDNWJCanBsVGxtYm5OSHJvNzJoTWx4VkpFaHhrQjQ0Z9IBT0FVX3lxTE1La0hXSFhaY3dudGJYeGVxU2J3SVZKT0J1Si05M2xWMjNxbXd3MXBuWjBYb1RuWk5saEtFT0k0Ui1NZDBqTjRCNjJYT2o4WUU?oc=5",
       "title": "住一晚要價2萬多元！Joeman開箱日本秘境溫泉旅館　樂天旅遊12月SUPER SALE曝光",
-      "url": "https://travel.ettoday.net/article/3282965.htm",
-      "publisher": "ETtoday 旅遊雲",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13VEpSMUYzSTJPQURrWm8wMGNYVEVPZlpybXRlNGpHXzZLbDNOb3RjbXAwQjR1c25WMlNDNWJCanBsVGxtYm5OSHJvNzJoTWx4VkpFaHhrQjQ0Z9IBT0FVX3lxTE1La0hXSFhaY3dudGJYeGVxU2J3SVZKT0J1Si05M2xWMjNxbXd3MXBuWjBYb1RuWk5saEtFT0k0Ui1NZDBqTjRCNjJYT2o4WUU?oc=5",
+      "publisher": "ETtoday旅遊雲",
       "publishedAt": "2026-12-10T05:11:00.000Z",
       "regions": [
         "日本"
       ],
       "category": "旅遊",
       "sourceIds": [
-        "ettoday-travel",
         "jp-news",
         "jp-deals"
       ],
-      "sourceKind": "direct"
+      "sourceKind": "search"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxPOUY4WFV4cGNDcUlMdTNyUXc5R3lNQTJMNmZkbENxMlFOLXBGR2Ntc0t1NDZLaDBoTnVkS3Z6Q1lOZW9laFhhRHpnbkk4SkkzV3ZUdGQ5UC1temFyZVlPOWs2ZlZ2TDlkWDhuSEhJa3lhbFRkMHA3MGN5a2tJMUc4blRIQmVvZzc4VHZkN204MVVDM2R0SW9lYVZ0VGxOb2pTekhSaGplWV9adFlKZmx0dlJuVE5Ub1J1NWc2WE1zY3JsMC1veEk5R0pMUU44dldwTUt4MTR4MlNLanBQV2JIaTBxdUctZGFZZlVPNVVFLXVlNzNvOGxzcHZWWlZOaW1rcGdRYVNoTnZXclJlaXZKUWg3dWU4OTRsWWRkTjVxSlJ3TXR2eG9QaTE3bUlUUmZhT2gxSjRMUkVqN1JjVktBN09YUVRVcTBZeTRNMnhDZW1pRkEybjA3ajJ4Tms1LXJwYXZHakt0SFQ2ZWlteHdBLXNxei1mTk1nVVJDeXQ4c0NZUzI2T0QyR3FkWkRONU1HdGhrZ3BRMy1sM0wtdnZUZV9DSkgteG9XQW1OZlhXUjRNUmI0QzY0ZU14WS1CNEJpMTY5RFBMSjJzTHBpWDV2Q3VDcFNYQ0FfYTFJR3JsUWFHbC1WbFZTeQ?oc=5",
@@ -4886,21 +5335,6 @@
       "sourceKind": "direct"
     },
     {
-      "id": "https://travel.ettoday.net/article/3282216.htm",
-      "title": "逢用餐時段門口必站滿排隊人龍　六張犁人氣牛肉麵清燉超搶手",
-      "url": "https://travel.ettoday.net/article/3282216.htm",
-      "publisher": "ETtoday 旅遊雲",
-      "publishedAt": "2026-12-10T04:00:00.000Z",
-      "regions": [
-        "其他／未判定"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "ettoday-travel"
-      ],
-      "sourceKind": "direct"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DVzBlYzkycUIxUUpYOEYzd0NzN3JGTEN4Q2xINWUxbWxMNjNuSlpBeWpzdVpWVXRkNURnSWlUWHpGVXJJZmVTckxJOEVjT0gxbmozeDdiNVlmeVV1cUlRWUpVSWdPS3E5VF9DNDJTUmJOYjluYTR4V09n?oc=5",
       "title": "滑雪季｜機票訂好了卻等不到粉雪？訂房退改關鍵、雪區備案與穿搭指南，2026 暖冬不踩雷全攻略",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DVzBlYzkycUIxUUpYOEYzd0NzN3JGTEN4Q2xINWUxbWxMNjNuSlpBeWpzdVpWVXRkNURnSWlUWHpGVXJJZmVTckxJOEVjT0gxbmozeDdiNVlmeVV1cUlRWUpVSWdPS3E5VF9DNDJTUmJOYjluYTR4V09n?oc=5",
@@ -4916,79 +5350,17 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://travel.ettoday.net/article/3286484.htm",
-      "title": "基隆「三多一吉」12/18回歸開幕　上午6:30販售碳烤三明治",
-      "url": "https://travel.ettoday.net/article/3286484.htm",
-      "publisher": "ETtoday 旅遊雲",
-      "publishedAt": "2026-12-10T03:51:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "ettoday-travel"
-      ],
-      "sourceKind": "direct"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96VW9PbW1MVzJSUFl3S2trNlEyZ0dIbjJvRldhamRxOWtMTjg3TnNkNlRaWTlaSUNsYW1QRGpWWGNlSnhndEVCV19QaTBoamFT?oc=5",
-      "title": "「1國家」超愛來台灣！遊客暴增到115萬人、有免簽航程短， 還喜歡來留學旅遊",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96VW9PbW1MVzJSUFl3S2trNlEyZ0dIbjJvRldhamRxOWtMTjg3TnNkNlRaWTlaSUNsYW1QRGpWWGNlSnhndEVCV19QaTBoamFT?oc=5",
-      "publisher": "風傳媒",
-      "publishedAt": "2026-12-10T03:21:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://travel.ettoday.net/article/3257767.htm",
-      "title": "出國搭機別再傻傻等　桃園機場貼心服務大公開！",
-      "url": "https://travel.ettoday.net/article/3257767.htm",
-      "publisher": "ETtoday 旅遊雲",
-      "publishedAt": "2026-12-10T03:12:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "交通",
-      "sourceIds": [
-        "ettoday-travel"
-      ],
-      "sourceKind": "direct"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPVlNBb1pkRVhBWURadmY3SEk0U2lyTDFTNWM1a3dKTEctQmNPSzJ1Wks5MUxBR2l1UUZVMVBRSGgzWG9JOFFxcGNldUxCWW9RYWN1aGpraTlUaGdsaUxqQzIxejNHNU01RmdjbTl1ZVZFNVk1aGFHc1Y1aW4zbFFEMWVmWnNwNFo2OE5NcjhuTlJXN1dKZ1A2eG50TjBMQWE2QWh2WXV0c0lLZW5lUWhNeXNLbjVGZ3d0TEhYSWFXV3Y0UC1lUGxHSEdpdGtZSW9pa2RWSTllRGp3U2MzeFdBTmxzNURVU0pEUkpyRUQ2d0ozcnJBTkdjNjZraHBKMVZXbDBRRWp0ZGZsRlVrSk9ZaWFNekJaaFBlYmU3OUU3YnJ2b3hkb0w0OWlxT3dESnpxTjFCVnNKQ0xMWFZmUkNUdWFBZnlxUlRWME5vZC1iTmxIbWtFWUZyYjFCelpOM2c?oc=5",
-      "title": "熱海溫泉旅館「熱海風雅」推藝術客房 7.5公尺壁畫完成、限定1間住宿方案開賣",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPVlNBb1pkRVhBWURadmY3SEk0U2lyTDFTNWM1a3dKTEctQmNPSzJ1Wks5MUxBR2l1UUZVMVBRSGgzWG9JOFFxcGNldUxCWW9RYWN1aGpraTlUaGdsaUxqQzIxejNHNU01RmdjbTl1ZVZFNVk1aGFHc1Y1aW4zbFFEMWVmWnNwNFo2OE5NcjhuTlJXN1dKZ1A2eG50TjBMQWE2QWh2WXV0c0lLZW5lUWhNeXNLbjVGZ3d0TEhYSWFXV3Y0UC1lUGxHSEdpdGtZSW9pa2RWSTllRGp3U2MzeFdBTmxzNURVU0pEUkpyRUQ2d0ozcnJBTkdjNjZraHBKMVZXbDBRRWp0ZGZsRlVrSk9ZaWFNekJaaFBlYmU3OUU3YnJ2b3hkb0w0OWlxT3dESnpxTjFCVnNKQ0xMWFZmUkNUdWFBZnlxUlRWME5vZC1iTmxIbWtFWUZyYjFCelpOM2c?oc=5",
-      "publisher": "報新聞 Mega News",
-      "publishedAt": "2026-12-10T02:54:39.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "jp-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15d1IzMGRkU09QX1ZKZXVmdzFYbWtzYTk4MzhhRWNWWldhNFFHRjZqOGU0V0FYZW1RbFI5R3lBOUJiQnh6c2lDRDlwQkE5N3J0N1NDSkVEX3pBVkdEVzRNN3pIalM5OE1uN1R3blVR?oc=5",
       "title": "陸喊別去滿1年日本觀光消費創新高始料未及關鍵是台灣- 國際",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15d1IzMGRkU09QX1ZKZXVmdzFYbWtzYTk4MzhhRWNWWldhNFFHRjZqOGU0V0FYZW1RbFI5R3lBOUJiQnh6c2lDRDlwQkE5N3J0N1NDSkVEX3pBVkdEVzRNN3pIalM5OE1uN1R3blVR?oc=5",
       "publisher": "中時新聞網",
       "publishedAt": "2026-12-10T02:49:49.000Z",
       "regions": [
-        "日本",
-        "台灣"
+        "日本"
       ],
       "category": "旅遊",
       "sourceIds": [
-        "jp-news",
-        "tw-news"
+        "jp-news"
       ],
       "sourceKind": "search"
     },
@@ -5008,21 +5380,6 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://travel.ettoday.net/article/3286405.htm",
-      "title": "台北萬豪肋眼牛排吃到飽再延長　明年6/30前平假日皆適用",
-      "url": "https://travel.ettoday.net/article/3286405.htm",
-      "publisher": "ETtoday 旅遊雲",
-      "publishedAt": "2026-12-10T02:36:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "ettoday-travel"
-      ],
-      "sourceKind": "direct"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMGdUektPZ0MtczNuaTJXd1paUm5DWXBUVWdySy14Ul90ZDA5c2EwZG0wR29QSndNWkdPdFg3R3V3bURmYXdoc1ktZm5NeW1OWi1hY29qU3N2UmkxOVRSeUpObTdYNXhpOWVqZi1Jd2ItWmF3bXZGeDBVb2k4cE9nN3pZd0YtbmtFZDVKNlZ3?oc=5",
       "title": "2026國際金旅獎揭曉！雄獅7大行程獲獎：阿里山夢幻雙鐵道、日本溫泉祭典全上榜，跟著這些遊程玩不踩雷- 旅遊新聞",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMGdUektPZ0MtczNuaTJXd1paUm5DWXBUVWdySy14Ul90ZDA5c2EwZG0wR29QSndNWkdPdFg3R3V3bURmYXdoc1ktZm5NeW1OWi1hY29qU3N2UmkxOVRSeUpObTdYNXhpOWVqZi1Jd2ItWmF3bXZGeDBVb2k4cE9nN3pZd0YtbmtFZDVKNlZ3?oc=5",
@@ -5036,36 +5393,6 @@
         "tw-news"
       ],
       "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wS2NQUUJnNEVOdVJGWExfTmhVeF9kNk85YjMwbDI2eHUtWnVZeU16RW40UGhSQXhicExlVXFFMi03a0pHQTZTWWNZZTBTaU1IbE1hMjRkVUN3UQ?oc=5",
-      "title": "臺鐵假期Klook正式開賣！車票7折起再享獨家Uber乘車金 比現場買更划算 | 運動休旅 | 商情",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wS2NQUUJnNEVOdVJGWExfTmhVeF9kNk85YjMwbDI2eHUtWnVZeU16RW40UGhSQXhicExlVXFFMi03a0pHQTZTWWNZZTBTaU1IbE1hMjRkVUN3UQ?oc=5",
-      "publisher": "經濟日報",
-      "publishedAt": "2026-12-10T02:00:29.000Z",
-      "regions": [
-        "其他／未判定"
-      ],
-      "category": "優惠",
-      "sourceIds": [
-        "klook-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://travel.ettoday.net/article/3273052.htm",
-      "title": "BTS柾國直播爆紅釜山炸雞營業到凌晨　麵衣薄脆不油膩",
-      "url": "https://travel.ettoday.net/article/3273052.htm",
-      "publisher": "ETtoday 旅遊雲",
-      "publishedAt": "2026-12-10T02:00:00.000Z",
-      "regions": [
-        "韓國"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "ettoday-travel"
-      ],
-      "sourceKind": "direct"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yQ0xGMVhNcmE5SkNsSU50dElhaFNuVHNaVExhdEJabGp6Tk4wc3VHQ1BQc3ZZWlBLbHZQYzQxdHVuTlcwMkJHVzl6OFRMMVNiQV82dG82NEJNb0RiVEJoRG5ZbkRjeEdnVWg0?oc=5",
@@ -5128,21 +5455,6 @@
       "sourceKind": "direct"
     },
     {
-      "id": "https://travel.ettoday.net/article/3286254.htm",
-      "title": "苗栗180秒跨年煙火免費看　逛40攤市集、看魔術雜技秀",
-      "url": "https://travel.ettoday.net/article/3286254.htm",
-      "publisher": "ETtoday 旅遊雲",
-      "publishedAt": "2026-12-10T00:50:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "優惠",
-      "sourceIds": [
-        "ettoday-travel"
-      ],
-      "sourceKind": "direct"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nX29QZ3Y3aDVxUFR1bXJ4Tm5EOU96SWVJRkZmaTc5VHNoMHJNOVc3QjNFSU94Rnk4MjBFTEM1TUxRb1dMOS1LcG5xakxyQQ?oc=5",
       "title": "65歲長輩搭飛機有半價！不只5折機票「出國也有1隱藏優惠」，4 家航空公司敬老優惠一次看",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nX29QZ3Y3aDVxUFR1bXJ4Tm5EOU96SWVJRkZmaTc5VHNoMHJNOVc3QjNFSU94Rnk4MjBFTEM1TUxRb1dMOS1LcG5xakxyQQ?oc=5",
@@ -5199,21 +5511,6 @@
       "category": "政策",
       "sourceIds": [
         "kr-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yODFXOWl2YU52dWczcHVySFNISE5UYmtjbjRHLTZlOVJQMFFpLUs1NHpBcHR1dkxXa1dwYW43YWNsTktwbkVXQi1QTDNLTldBUnh6allDNHhaUnVGUFRmNg?oc=5",
-      "title": "日本年末出遊潮精打細算 台灣、南韓成旅遊熱門選項",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yODFXOWl2YU52dWczcHVySFNISE5UYmtjbjRHLTZlOVJQMFFpLUs1NHpBcHR1dkxXa1dwYW43YWNsTktwbkVXQi1QTDNLTldBUnh6allDNHhaUnVGUFRmNg?oc=5",
-      "publisher": "民視新聞網",
-      "publishedAt": "2026-12-09T22:46:06.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
       ],
       "sourceKind": "search"
     },
@@ -5338,21 +5635,6 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yLWpDNjNiVzNxTVhub1ZPN3poNnFxNmQ3Nl9OZzNzTWFFbUtjN2tHcmQ1cUh1Ry1hY3BlX01pVEtaeURzekg0dHNyR09wOGpFQThiekR0LXJCUnBoeGNn0gFkQVVfeXFMTW12aGFnVVdkT3lIeG5pMXl1Wks5VE1RV3JoSnN6a29hNFpmM3VkaFlhWWNXdnEwWHRFZ0NMaW42X3E2NEFSTlRrUUNhVzBGSFBFYkpnR2J1QjdwR0RMeUdGc0laMA?oc=5",
-      "title": "台北首度奪冠！日本人跨年出國地點大洗牌 「2關鍵原因」贏首爾、曼谷",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yLWpDNjNiVzNxTVhub1ZPN3poNnFxNmQ3Nl9OZzNzTWFFbUtjN2tHcmQ1cUh1Ry1hY3BlX01pVEtaeURzekg0dHNyR09wOGpFQThiekR0LXJCUnBoeGNn0gFkQVVfeXFMTW12aGFnVVdkT3lIeG5pMXl1Wks5VE1RV3JoSnN6a29hNFpmM3VkaFlhWWNXdnEwWHRFZ0NMaW42X3E2NEFSTlRrUUNhVzBGSFBFYkpnR2J1QjdwR0RMeUdGc0laMA?oc=5",
-      "publisher": "自由財經",
-      "publishedAt": "2026-12-09T12:20:39.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "jp-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fbm1HcUVMU3hqeGZCUHZYZ3FwTll6cmZaeGZJdnN4TV8wU1VjSzdsQkhOSXFHaHh1d1BzaTFwd3MzOGlqYWw0TjhQY2ZYNTNPYi1NMGFnWDBJaHVYWW5naTlTV2VIUdIBa0FVX3lxTE1uTXJ0b0JnNE04ZzJOalkwVUw0RXVXUGxXUS10VUNuYW1saGNBZGJYc2FjVVFTYlVVVFFZckJzenVWamZMN2F4MHNVc1loUHVTTEVWeEZtMTJUNEd2TXVqTkpjUkFBdkpaM0Rv?oc=5",
       "title": "台北躍居日本跨年海外旅遊首選！超車「這地」 22年來首登榜首",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fbm1HcUVMU3hqeGZCUHZYZ3FwTll6cmZaeGZJdnN4TV8wU1VjSzdsQkhOSXFHaHh1d1BzaTFwd3MzOGlqYWw0TjhQY2ZYNTNPYi1NMGFnWDBJaHVYWW5naTlTV2VIUdIBa0FVX3lxTE1uTXJ0b0JnNE04ZzJOalkwVUw0RXVXUGxXUS10VUNuYW1saGNBZGJYc2FjVVFTYlVVVFFZckJzenVWamZMN2F4MHNVc1loUHVTTEVWeEZtMTJUNEd2TXVqTkpjUkFBdkpaM0Rv?oc=5",
@@ -5414,7 +5696,6 @@
       ],
       "category": "優惠",
       "sourceIds": [
-        "jp-news",
         "jp-deals",
         "tw-deals",
         "kr-deals"
@@ -5472,32 +5753,17 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2LWlOZW9sZlZpVEowTElxTGtFWHEteWt2cTZoYmhQRm80ai14Ul9LcDRkR0thWEtsX2VoMmVWSUhsWVBvUER6U3Y0bkjSAVJBVV95cUxOVmxyR0lxN3NycWtodzdLc1NrbTZubG1mRmxoNXRXemg5ekl1S1ZyaWstT0k5UUx4N1hyUlhkSHdtRWRvVFc2UUpJbWlLbUVNVUlB?oc=5",
-      "title": "日本退稅平台J-Tax Refund又傳盜刷！旅日達人「教3招」降低風險",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2LWlOZW9sZlZpVEowTElxTGtFWHEteWt2cTZoYmhQRm80ai14Ul9LcDRkR0thWEtsX2VoMmVWSUhsWVBvUER6U3Y0bkjSAVJBVV95cUxOVmxyR0lxN3NycWtodzdLc1NrbTZubG1mRmxoNXRXemg5ekl1S1ZyaWstT0k5UUx4N1hyUlhkSHdtRWRvVFc2UUpJbWlLbUVNVUlB?oc=5",
-      "publisher": "NOWnews今日新聞",
-      "publishedAt": "2026-12-09T08:21:29.000Z",
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByRnZXQ3YwVnE0aEFramdIRGI2bDE5MDlITkFFSnpEby01T3UzeTFDOHBrajVmd1Y5c3o5TnppNWx6SFpSNTNmdXZMYjlsOWM3cHBvcjI5cEdoTmxNSUxWX0tReTNBN0dnai1UUw?oc=5",
+      "title": "Datos clave: Booking Holdings apunta al crecimiento con recompras de acciones y herramientas de IA",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByRnZXQ3YwVnE0aEFramdIRGI2bDE5MDlITkFFSnpEby01T3UzeTFDOHBrajVmd1Y5c3o5TnppNWx6SFpSNTNmdXZMYjlsOWM3cHBvcjI5cEdoTmxNSUxWX0tReTNBN0dnai1UUw?oc=5",
+      "publisher": "TradingView",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
       "regions": [
-        "日本"
+        "其他／未判定"
       ],
-      "category": "政策",
+      "category": "旅遊",
       "sourceIds": [
-        "jp-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikANBVV95cUxNWXhPVEs4bk14dmdZcVFvZVZjdVdhbWJ0MmY0VEZaQXNzLTM0VlQxWHFyOWlCVGR4cG9YSUR4eENXcUh6NDdiZHNRUjFvcVNxMW5hLVM1ZkxUcmhjeDhUOGhpV2Vxd0tjS1pDc1A1UEpkWG03M2UtbE5iLURwWlhlQndVLUQ2ZHBGY25Vb2hCb25YZzZzWFFTMHlOZUZHQUI1TDJoQVdqVWRsV3g3d2hXMnE5ZUNNeklVUmZ1alNxNEJuSTBxUjU0WXRLR1pZenptcURYZTNhdXpMRHpfVTdYR2s1bFJCT01RQWQtOF9HX2E2dFliUTlvNjQ2M294bHU4SDNHRUU3OVp1azZQZG5ZSElmbmtaZzRuNVZDUUdkTE52TW0xaHg1M1BlQ0otZGRTZjhYU09obERPcHJjVDFmYlQxbEJ6cl80ejFOMWxtYzMtVmhmVWs5eElrZGN2cjVRR05oZmwwSWZGUVlwY2tSS3laR1c1SElrU3RrSjFnS2lGNFJVRlhTcnliOWQxdldY?oc=5",
-      "title": "快檢查帳單！旅客綁定日本退稅網第3天遭盜刷 林氏璧教2招防範",
-      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNWXhPVEs4bk14dmdZcVFvZVZjdVdhbWJ0MmY0VEZaQXNzLTM0VlQxWHFyOWlCVGR4cG9YSUR4eENXcUh6NDdiZHNRUjFvcVNxMW5hLVM1ZkxUcmhjeDhUOGhpV2Vxd0tjS1pDc1A1UEpkWG03M2UtbE5iLURwWlhlQndVLUQ2ZHBGY25Vb2hCb25YZzZzWFFTMHlOZUZHQUI1TDJoQVdqVWRsV3g3d2hXMnE5ZUNNeklVUmZ1alNxNEJuSTBxUjU0WXRLR1pZenptcURYZTNhdXpMRHpfVTdYR2s1bFJCT01RQWQtOF9HX2E2dFliUTlvNjQ2M294bHU4SDNHRUU3OVp1azZQZG5ZSElmbmtaZzRuNVZDUUdkTE52TW0xaHg1M1BlQ0otZGRTZjhYU09obERPcHJjVDFmYlQxbEJ6cl80ejFOMWxtYzMtVmhmVWs5eElrZGN2cjVRR05oZmwwSWZGUVlwY2tSS3laR1c1SElrU3RrSjFnS2lGNFJVRlhTcnliOWQxdldY?oc=5",
-      "publisher": "Yahoo新聞",
-      "publishedAt": "2026-12-09T08:13:43.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "政策",
-      "sourceIds": [
-        "jp-news"
+        "booking-deals"
       ],
       "sourceKind": "search"
     },
@@ -5586,6 +5852,21 @@
       "id": "https://news.google.com/rss/articles/CBMingNBVV95cUxPUkVncG1BX3pfQXdYbVJWLVRlR2NfTnh6aWVtZXQ5bkhZM1oxOVp4cHBDS2hfS2tNZkJHdF9YNm9rRlhkMG5nWWNrblBOYnU5amZiamlOY1UtcUJEd1VmeHV6dFV0ODQ3VkEzTVBBaXRncHdJUEhCRTN1bzdRcTJxYTNEaDluUV9PRHNYZ2d1dHpuNzRxTUZKcjBkLU41SXZIa1NNb1JIN2RNOU02NjI4Ung4S2NPWHp0NHF0eTdsQWxkd0dDRUdseDVzZTZjSTJFYWxGQkRIOWJXRVhwNnhlSURNaUd3QzJHS05tcEJyNGJ3WmdLS2owUUhEd0hPYXAyTVl1a1FlQTBfYW56MWVMVzJ3bE5BVVJJTncyNlpueVlpN3lMdG40cWx6SXdNbWVQOUdqZWw3MVJhZ29PY1hweHNaZ2hOd1c1YjJhZ3oxX0JfaXFQdEpKMFM3elVxVk5WYzVJaHpYSXVNX1l6RXYyZW1wc2liaU5FYTJTOFVLMjhlempzMy1ObmlJVE8wWTZYS1dqNmdJbVEzMDJpRFE?oc=5",
       "title": "首爾酒店｜明洞/弘大/東大門/江南區逾20間推介 近地鐵方便人均$2XX起",
       "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxPUkVncG1BX3pfQXdYbVJWLVRlR2NfTnh6aWVtZXQ5bkhZM1oxOVp4cHBDS2hfS2tNZkJHdF9YNm9rRlhkMG5nWWNrblBOYnU5amZiamlOY1UtcUJEd1VmeHV6dFV0ODQ3VkEzTVBBaXRncHdJUEhCRTN1bzdRcTJxYTNEaDluUV9PRHNYZ2d1dHpuNzRxTUZKcjBkLU41SXZIa1NNb1JIN2RNOU02NjI4Ung4S2NPWHp0NHF0eTdsQWxkd0dDRUdseDVzZTZjSTJFYWxGQkRIOWJXRVhwNnhlSURNaUd3QzJHS05tcEJyNGJ3WmdLS2owUUhEd0hPYXAyTVl1a1FlQTBfYW56MWVMVzJ3bE5BVVJJTncyNlpueVlpN3lMdG40cWx6SXdNbWVQOUdqZWw3MVJhZ29PY1hweHNaZ2hOd1c1YjJhZ3oxX0JfaXFQdEpKMFM3elVxVk5WYzVJaHpYSXVNX1l6RXYyZW1wc2liaU5FYTJTOFVLMjhlempzMy1ObmlJVE8wWTZYS1dqNmdJbVEzMDJpRFE?oc=5",
+      "publisher": "U Travel",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "regions": [
+        "韓國"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "kr-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMizANBVV95cUxOVmNXdEg1SktqTmwwLTFKaFRDUkhIMUNWOFpwRzdQVU1kUnFmNWR0YVc5UGpCUEVxVkxMQ0dPb0drTXB1eXB5S19Sbk02c05vWE5UWUVmaDhzamlPajU0dGZVNHlwVFkxRlJ3WENvRld3amdSX3BESVoyam52T3p3bWZkalBVS1JMNk9NQlAtNVFPZS1QMHpIX1gybTJobVB3ZVVMeXZNUWgxTW5WSjZLMUd2R0dpUFhiTlBkWWxuV2E4M21sbHRiOXpiczhTLU5qNHRDMnBKS1lHZ0VkbTd4N0w2c1FsZURhVC1UU2NnSmM4dkZJSDJpNUtBaW83NUYxVEY2QnNuUEVFVEJ1Q0RuM1FWREE5YktWSGVmY1o1ank4SG5qQWduVVNheDNoOGxGbXdjbmRZcDFPMWZpeEhONmZPdHlnRUhRbEFGZWVHMjkyTjQ5cTJVQXRkTElNTU1HZmxYWGloNEMwdkM1TmNidFFqcG9ESkpiV2EweHpzdDZDanlPYVhSa1M3ODVabmFJaThONFB5ZTZhd1lNTVltS3RPZGVZd0tUOGx1dWNQVER0ZFRGUkYzemp0bHNsaWdKVWlhNkN6bkl3b2gx?oc=5",
+      "title": "珠海酒店推介2026｜珠海5大人氣住宿人均$88起 獨角獸主題房/無敵海景/兒童遊樂園",
+      "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxOVmNXdEg1SktqTmwwLTFKaFRDUkhIMUNWOFpwRzdQVU1kUnFmNWR0YVc5UGpCUEVxVkxMQ0dPb0drTXB1eXB5S19Sbk02c05vWE5UWUVmaDhzamlPajU0dGZVNHlwVFkxRlJ3WENvRld3amdSX3BESVoyam52T3p3bWZkalBVS1JMNk9NQlAtNVFPZS1QMHpIX1gybTJobVB3ZVVMeXZNUWgxTW5WSjZLMUd2R0dpUFhiTlBkWWxuV2E4M21sbHRiOXpiczhTLU5qNHRDMnBKS1lHZ0VkbTd4N0w2c1FsZURhVC1UU2NnSmM4dkZJSDJpNUtBaW83NUYxVEY2QnNuUEVFVEJ1Q0RuM1FWREE5YktWSGVmY1o1ank4SG5qQWduVVNheDNoOGxGbXdjbmRZcDFPMWZpeEhONmZPdHlnRUhRbEFGZWVHMjkyTjQ5cTJVQXRkTElNTU1HZmxYWGloNEMwdkM1TmNidFFqcG9ESkpiV2EweHpzdDZDanlPYVhSa1M3ODVabmFJaThONFB5ZTZhd1lNTVltS3RPZGVZd0tUOGx1dWNQVER0ZFRGUkYzemp0bHNsaWdKVWlhNkN6bkl3b2gx?oc=5",
       "publisher": "U Travel",
       "publishedAt": "2026-12-09T08:00:00.000Z",
       "regions": [
@@ -5737,6 +6018,21 @@
       "sourceKind": "search"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNa0F6RlVLQjVmWDBOQmpTaDlCRVdRR0FpM0xGTWdGMnRicGhoWGhxX1hHUnpKZHVpZGlRcTZsaHZLZlhQcnNPaTJtdEJzczV1Q1NsZUphSWtEeS1seGxFTnRBTnV2TWhPZUQ0bENDU3JOaEtGQV9zVjRleDVDb09hWlFzRVlhNEEtZklXdkZjTVVXU3RoVTNNYXFjNlkzaFVNV1ZtaE14U29SaWZIVWd4NVlBQnlSeXVsV051SXd4R2xPcVBtaV9YTUVQS3lBamVlbThvYmt1TmJZbDNyV0tRNWVLTGkwandNSXh6LUM1QXVZVU5nUUFfZmppblBiTkJ2MS10b280TlpsWjc0WkJQTzVLRzU0NzkxTFY1c1BqaFI5Zk91N3p3VGpvZTlqTUxnbF90WVRXXzZzekljTW5ZMEkzX0s4RHVKQ1lMTFBwNGVHVGVVQnlQMFFNTV80VGNZNE9kWUg4MC13NWY1WFJZVllrU3dhNnNkMlBVTUhfNjRXdWt1Q2p0UDJJMkxHY0twMU5meFZtNXZFS09fUHVmZTVnTUY0MzcybVRYWk5qWTVuTTQ4SDFwejg3d2JIdmZnV041UW5BQ2VHVFU?oc=5",
+      "title": "粉絲破260萬美女格鬥冠軍來台灣自駕旅遊！網友喊：行車糾紛不要下車理論",
+      "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNa0F6RlVLQjVmWDBOQmpTaDlCRVdRR0FpM0xGTWdGMnRicGhoWGhxX1hHUnpKZHVpZGlRcTZsaHZLZlhQcnNPaTJtdEJzczV1Q1NsZUphSWtEeS1seGxFTnRBTnV2TWhPZUQ0bENDU3JOaEtGQV9zVjRleDVDb09hWlFzRVlhNEEtZklXdkZjTVVXU3RoVTNNYXFjNlkzaFVNV1ZtaE14U29SaWZIVWd4NVlBQnlSeXVsV051SXd4R2xPcVBtaV9YTUVQS3lBamVlbThvYmt1TmJZbDNyV0tRNWVLTGkwandNSXh6LUM1QXVZVU5nUUFfZmppblBiTkJ2MS10b280TlpsWjc0WkJQTzVLRzU0NzkxTFY1c1BqaFI5Zk91N3p3VGpvZTlqTUxnbF90WVRXXzZzekljTW5ZMEkzX0s4RHVKQ1lMTFBwNGVHVGVVQnlQMFFNTV80VGNZNE9kWUg4MC13NWY1WFJZVllrU3dhNnNkMlBVTUhfNjRXdWt1Q2p0UDJJMkxHY0twMU5meFZtNXZFS09fUHVmZTVnTUY0MzcybVRYWk5qWTVuTTQ4SDFwejg3d2JIdmZnV041UW5BQ2VHVFU?oc=5",
+      "publisher": "Yahoo運動",
+      "publishedAt": "2026-12-09T05:12:18.000Z",
+      "regions": [
+        "台灣"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "tw-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNSi1rMFhLQ0NzNWo3UmxfcEgyd1Z3ZklmVTBrVGhlaDJvWmlKNy1nZVdvZjRwVG85M2tyNVVqVm9PaUpWa0d6UWFXM0lWci1FSVRjb3kxemFzb0lMcmR6WFFaa3N4NTVKN05HbUk5RExHY1E2UktzRnhQNDlFWjFmYllDQlk0ek80MWlzR3FRWDc0dVdhLURRNlpUWFlPcHdldS1kZ2c4Tlg2bUhWTzkxZU9LUDRmOE54UUJCbVFGWXNQUGhBSHNsMUs4T0gyTVFxbDZLRVdneDBsSVI1dHd4NVY4MU1KcWlzZlQ1XzhmNU9fdmNGVkxlYkdEVjloeEhTZE5UcXE1SzlIVDBxWEdSbnVzVTcydU4wWXpOYmVvdUx5TTVVTUl0X19ReURDQkwxLUlRZ29GZW9aWEdxbjM2dEtaaXloRXBSMW9oN3Vib3ZhdnZlTU0yR0FaNDRhbTVEUW5LTkZHVTZvM3RLaTE4TGR0bW5XSVhVVXZVNEV5U2hCMUZlQkJFMkJEY3JldFRZZmRuaVNCVnJvU2ZCV29ET3FXYVAxdnlfOUJsQ0hsd0xuUjJJWFB2ekEyci1aR2YzQlJTOXNlZEowSGxZS2ZB?oc=5",
       "title": "封山期闖富士山無免費救援！靜岡縣擬向登山客徵直升機救援費 每5分鐘收$575",
       "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNSi1rMFhLQ0NzNWo3UmxfcEgyd1Z3ZklmVTBrVGhlaDJvWmlKNy1nZVdvZjRwVG85M2tyNVVqVm9PaUpWa0d6UWFXM0lWci1FSVRjb3kxemFzb0lMcmR6WFFaa3N4NTVKN05HbUk5RExHY1E2UktzRnhQNDlFWjFmYllDQlk0ek80MWlzR3FRWDc0dVdhLURRNlpUWFlPcHdldS1kZ2c4Tlg2bUhWTzkxZU9LUDRmOE54UUJCbVFGWXNQUGhBSHNsMUs4T0gyTVFxbDZLRVdneDBsSVI1dHd4NVY4MU1KcWlzZlQ1XzhmNU9fdmNGVkxlYkdEVjloeEhTZE5UcXE1SzlIVDBxWEdSbnVzVTcydU4wWXpOYmVvdUx5TTVVTUl0X19ReURDQkwxLUlRZ29GZW9aWEdxbjM2dEtaaXloRXBSMW9oN3Vib3ZhdnZlTU0yR0FaNDRhbTVEUW5LTkZHVTZvM3RLaTE4TGR0bW5XSVhVVXZVNEV5U2hCMUZlQkJFMkJEY3JldFRZZmRuaVNCVnJvU2ZCV29ET3FXYVAxdnlfOUJsQ0hsd0xuUjJJWFB2ekEyci1aR2YzQlJTOXNlZEowSGxZS2ZB?oc=5",
@@ -5763,36 +6059,6 @@
       "category": "旅遊",
       "sourceIds": [
         "kr-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwTGN5VXlmd1hfRnlrWnpvb19yenhibGlPOXFkOXdublI0dmVZV3RheE9JZUtGVTY0V2ZjWjJCUk50MVVjRHVKTU9mMTdQWmlERUJ0N3NZZmdKbHVZN2JVZg?oc=5",
-      "title": "綜合／粉絲破260萬美女格鬥冠軍來台灣自駕旅遊！網友喊：行車糾紛不要下車理論",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwTGN5VXlmd1hfRnlrWnpvb19yenhibGlPOXFkOXdublI0dmVZV3RheE9JZUtGVTY0V2ZjWjJCUk50MVVjRHVKTU9mMTdQWmlERUJ0N3NZZmdKbHVZN2JVZg?oc=5",
-      "publisher": "民視新聞網",
-      "publishedAt": "2026-12-09T04:40:12.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oLTMyWE9VcVBzQ3dMU1J1M2VoaWgtNC05MTA2YzNtbjVEZGNjbTl2QWNRaHRoQ3VBdWZjMTVkTGhUYzFkZlQ4WjZNWERMdw?oc=5",
-      "title": "明年赴日民眾注意！入境卡將多「1問題」 勾錯恐遭拒絕入境",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oLTMyWE9VcVBzQ3dMU1J1M2VoaWgtNC05MTA2YzNtbjVEZGNjbTl2QWNRaHRoQ3VBdWZjMTVkTGhUYzFkZlQ4WjZNWERMdw?oc=5",
-      "publisher": "TVBS新聞",
-      "publishedAt": "2026-12-09T04:11:00.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "政策",
-      "sourceIds": [
-        "jp-news"
       ],
       "sourceKind": "search"
     },
@@ -6029,6 +6295,21 @@
       "sourceKind": "search"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWGY3TGc3UUU4RDhIZlppd0g2M1ZCNmJ5RUtUYlBuaEpieG5TMGdEVDFkeHVCUWotTUFEcEVyaUFISHoxZlpjcGM3MG11YzZRSkc3ZlFqcUlYWi1RZEFGdWN0QjRmY1d1YkVHRXYySXZDZnRMSkpvcE9tSElFNjh3emVQLXZ5Sm8?oc=5",
+      "title": "Trip.com 雙 12 旅展單筆折 3333 元 指定住宿 999 元",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWGY3TGc3UUU4RDhIZlppd0g2M1ZCNmJ5RUtUYlBuaEpieG5TMGdEVDFkeHVCUWotTUFEcEVyaUFISHoxZlpjcGM3MG11YzZRSkc3ZlFqcUlYWi1RZEFGdWN0QjRmY1d1YkVHRXYySXZDZnRMSkpvcE9tSElFNjh3emVQLXZ5Sm8?oc=5",
+      "publisher": "PChome Online 新聞",
+      "publishedAt": "2026-12-08T22:45:04.000Z",
+      "regions": [
+        "其他／未判定"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "trip-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1WF91UXdUcHI1YVl0LUVGVUQ4alRseEVRSEppUF92bTVvcEZnNXpJMlFIZkptTE91eWJ1NFFDUXhHcGF6SDEyWUJJbnMxWDJ0bTQyS3ktc1NzSFZGT0NYWXFNSWhncXpxUTVKXzFHNm4?oc=5",
       "title": "古根海姆看好愛彼迎與Booking Holdings，對Expedia公司持中立態度 作者 Investing.com",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1WF91UXdUcHI1YVl0LUVGVUQ4alRseEVRSEppUF92bTVvcEZnNXpJMlFIZkptTE91eWJ1NFFDUXhHcGF6SDEyWUJJbnMxWDJ0bTQyS3ktc1NzSFZGT0NYWXFNSWhncXpxUTVKXzFHNm4?oc=5",
@@ -6070,21 +6351,6 @@
       "category": "優惠",
       "sourceIds": [
         "tw-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2LU1VNVZwdC1pT2VqeV8wcVN5Z1RNMzVZbWdpT1I0VmVXUlZDcU1YNzRKZXg0MDVVQ1hXekdsNVFtOENfSDgyNUozMHV3NjFhVDY3bnBTcFdEbXVuazhfN1ZxNTk2MlV3cllJTg?oc=5",
-      "title": "古根海姆首次涵蓋Booking Holdings，給予「買進」評等，目標價定為195美元",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2LU1VNVZwdC1pT2VqeV8wcVN5Z1RNMzVZbWdpT1I0VmVXUlZDcU1YNzRKZXg0MDVVQ1hXekdsNVFtOENfSDgyNUozMHV3NjFhVDY3bnBTcFdEbXVuazhfN1ZxNTk2MlV3cllJTg?oc=5",
-      "publisher": "TradingView",
-      "publishedAt": "2026-12-08T13:20:40.000Z",
-      "regions": [
-        "其他／未判定"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "booking-deals"
       ],
       "sourceKind": "search"
     },
@@ -6150,6 +6416,21 @@
         "jp-deals",
         "tw-deals",
         "kr-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vZ3NWaXRzV21UWTJoeXU2d3htTlZBS045TWp0aGJKVnpyM3h3NE15TFpNN0JER1Q5VG9XcVpNdk13WkpoMzItVW12WkpZR2s1VW9tRnpPSUg5bWtEejJMUkp5R08?oc=5",
+      "title": "韓文大字寫「猛健樂聖地」！福岡也爆醫療觀光潮 韓妹曝取藥僅10分鐘",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vZ3NWaXRzV21UWTJoeXU2d3htTlZBS045TWp0aGJKVnpyM3h3NE15TFpNN0JER1Q5VG9XcVpNdk13WkpoMzItVW12WkpZR2s1VW9tRnpPSUg5bWtEejJMUkp5R08?oc=5",
+      "publisher": "鏡週刊Mirror Media",
+      "publishedAt": "2026-12-08T09:53:00.000Z",
+      "regions": [
+        "韓國"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "kr-news"
       ],
       "sourceKind": "search"
     },
@@ -6316,6 +6597,23 @@
       "sourceKind": "search"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPMDJtanB4UGwyYTVHZXRfU3F0N0wxOGFjZWItelFJaldlUVBmNGcxelZYdll5UUd2NExzNkpJWFpDZVdkallFMHhjRzdvZzdoU3k3UWs5V0JUbTlNVXM1SEZzb3RmR1p6X2tpN0tOZ0R3d1JHdk5UcDlSd0RxbjFoMi1JUXI2TklfLWItaW85V1hxNjNlcmJON3lMZXEzdHhsNFU3aWFTNzU1cnYtV082S0J2RDNzUEhYVmtJMjhWSDFNVW5MUVN3VTg3MWMyYWpETDZ0dXhFSXRyRmx5eE1YWGRSWGhpZHROU25MVS1DcVpfT3EzZlB6Zm5lT1cyTURnc0JaNEJld3FJSmc2bXAyZFJtUjRZVHl2ZXlVTXhkS0MzNVM3SnI3cEw5RVVHT2p6OW1faUprOTRFYzhnWEZ4MGxyaXdKZl8xME1oQ2xEdWIyVFVXZUZnb0xwY0lLVHNwaHVQWW5kRlFJUHlpR3FpQThDT044blV6cXFiU2ZrTVUxMHNoQUhxVy1ha09ERnZCM0thVkpUVWhaSUFMMHlHQXFBQ1dRclpXODNCUFdvN0Q0Vkt6SzBr?oc=5",
+      "title": "國泰航空限時機票優惠！指定信用卡減高達$800 全線航點任揀！即睇優惠碼",
+      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPMDJtanB4UGwyYTVHZXRfU3F0N0wxOGFjZWItelFJaldlUVBmNGcxelZYdll5UUd2NExzNkpJWFpDZVdkallFMHhjRzdvZzdoU3k3UWs5V0JUbTlNVXM1SEZzb3RmR1p6X2tpN0tOZ0R3d1JHdk5UcDlSd0RxbjFoMi1JUXI2TklfLWItaW85V1hxNjNlcmJON3lMZXEzdHhsNFU3aWFTNzU1cnYtV082S0J2RDNzUEhYVmtJMjhWSDFNVW5MUVN3VTg3MWMyYWpETDZ0dXhFSXRyRmx5eE1YWGRSWGhpZHROU25MVS1DcVpfT3EzZlB6Zm5lT1cyTURnc0JaNEJld3FJSmc2bXAyZFJtUjRZVHl2ZXlVTXhkS0MzNVM3SnI3cEw5RVVHT2p6OW1faUprOTRFYzhnWEZ4MGxyaXdKZl8xME1oQ2xEdWIyVFVXZUZnb0xwY0lLVHNwaHVQWW5kRlFJUHlpR3FpQThDT044blV6cXFiU2ZrTVUxMHNoQUhxVy1ha09ERnZCM0thVkpUVWhaSUFMMHlHQXFBQ1dRclpXODNCUFdvN0Q0Vkt6SzBr?oc=5",
+      "publisher": "U Travel",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "regions": [
+        "日本",
+        "韓國"
+      ],
+      "category": "優惠",
+      "sourceIds": [
+        "jp-deals",
+        "kr-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMivANBVV95cUxPRkdUVFY2RlJMTk1saXZvTjdpVVhmOGFLcXUzd2NudDhPVG1ZZGVmRVN6bmdNdkExeXF5S01rcGZQSFpBNjE0RnkwYmYyZnEwNktnNi14MEVTZFVpTzctakYzcWZ0WllUTVVHSDEwNVp5Y3NvY2dseERmNVBfZjZ4T1I5NjE0aXNBclFwWmJxQzdtRWRjaUlhZHMyR0xoODc4SmdBZE9PVXdVMl9JQjZZMUY2OWNZSVZZdzIwMDA1SjJraEJDbUkwcThjS2ZQam5lOWx3OXh6aFoxcDc0eE5aaENma05HYko3WDN4cTdreFdZSHNnWVZ1dWRvWVVKUnVWOTFmbUhDZkNHRXNrdDJ2bEl4Z014YmlwN2lFd0k1R0dLZmh5dHRZclhjTUh2UnhnSFNOZjFYcnZEbUlHN1d4UHZBckxTUDc0Y09EV0c1U1dnZVlaMHgyWDc5eTdLSDZKdEF6YlJIcFBjcEVqQi1hMjBDUjRJZFlzQlZNU09RdllTWDVyTFVlZENuRktYa25XTTBMNlhEaUYzcWdLektYXzZHRlhzR0RCeEVVdWF3b1NXb2h4eFVwbHR0ckM?oc=5",
       "title": "英國ETA｜香港人持BNO入境英國不需申請ETA、特區護照要申請ETA申請App官網連結",
       "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPRkdUVFY2RlJMTk1saXZvTjdpVVhmOGFLcXUzd2NudDhPVG1ZZGVmRVN6bmdNdkExeXF5S01rcGZQSFpBNjE0RnkwYmYyZnEwNktnNi14MEVTZFVpTzctakYzcWZ0WllUTVVHSDEwNVp5Y3NvY2dseERmNVBfZjZ4T1I5NjE0aXNBclFwWmJxQzdtRWRjaUlhZHMyR0xoODc4SmdBZE9PVXdVMl9JQjZZMUY2OWNZSVZZdzIwMDA1SjJraEJDbUkwcThjS2ZQam5lOWx3OXh6aFoxcDc0eE5aaENma05HYko3WDN4cTdreFdZSHNnWVZ1dWRvWVVKUnVWOTFmbUhDZkNHRXNrdDJ2bEl4Z014YmlwN2lFd0k1R0dLZmh5dHRZclhjTUh2UnhnSFNOZjFYcnZEbUlHN1d4UHZBckxTUDc0Y09EV0c1U1dnZVlaMHgyWDc5eTdLSDZKdEF6YlJIcFBjcEVqQi1hMjBDUjRJZFlzQlZNU09RdllTWDVyTFVlZENuRktYa25XTTBMNlhEaUYzcWdLektYXzZHRlhzR0RCeEVVdWF3b1NXb2h4eFVwbHR0ckM?oc=5",
@@ -6342,21 +6640,6 @@
       "category": "優惠",
       "sourceIds": [
         "kr-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Wc09vaGR5LU9KVm54Zy1oU29KQ3ZsNEV0ektwWi1iYzFaM2JSRGs4UkMxQ1B4bDMtOVp0ZjZSXzhKcVUxdXloaFBtdEVZd1lHNEx3?oc=5",
-      "title": "明年去日本注意！入境卡新增1問題 答「否」恐進不了國門",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Wc09vaGR5LU9KVm54Zy1oU29KQ3ZsNEV0ektwWi1iYzFaM2JSRGs4UkMxQ1B4bDMtOVp0ZjZSXzhKcVUxdXloaFBtdEVZd1lHNEx3?oc=5",
-      "publisher": "東森新聞",
-      "publishedAt": "2026-12-08T07:47:00.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "政策",
-      "sourceIds": [
-        "jp-news"
       ],
       "sourceKind": "search"
     },
@@ -6407,6 +6690,21 @@
       "sourceKind": "search"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPZDlCY2tLZDZad2pxMWtjSldSZ1RZMzRYQzJzWWlOLV95NEFFZjNFWm1ISFpsSzdTWmd0RzFWaWhYS2hDQUttWGN5eXhmX1ZETnNob3ZyQi03d0x3cmQwcUxyVmxDdnBFOXV0a3kyemFKdUJJLTRXY1JOQ1RXeHNNSkxCeFBUR0U1X21yakhYb1lwZjBOYzdMZXo2cnVHLVNmWlc1VHVNbnlYd0x4UFA0V2t4Nms5VV9ZTUNmN3kzcHpmVGVjUmpibG1FUDNYXzZMSVo5eXM2ZDdwazZPX09ncWg4UWw2M3JNczZhbnNVMEwtdkV2a21JY2pVTldxbkRPT1R5S3llR19SQ2lEcGNja3dZV2lTVW84dHc?oc=5",
+      "title": "聖誕、跨年出國搶便宜！Trip.com雙12機票99元起 熱門住宿千元有找",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPZDlCY2tLZDZad2pxMWtjSldSZ1RZMzRYQzJzWWlOLV95NEFFZjNFWm1ISFpsSzdTWmd0RzFWaWhYS2hDQUttWGN5eXhmX1ZETnNob3ZyQi03d0x3cmQwcUxyVmxDdnBFOXV0a3kyemFKdUJJLTRXY1JOQ1RXeHNNSkxCeFBUR0U1X21yakhYb1lwZjBOYzdMZXo2cnVHLVNmWlc1VHVNbnlYd0x4UFA0V2t4Nms5VV9ZTUNmN3kzcHpmVGVjUmpibG1FUDNYXzZMSVo5eXM2ZDdwazZPX09ncWg4UWw2M3JNczZhbnNVMEwtdkV2a21JY2pVTldxbkRPT1R5S3llR19SQ2lEcGNja3dZV2lTVW84dHc?oc=5",
+      "publisher": "LIFE 生活網",
+      "publishedAt": "2026-12-08T06:47:00.000Z",
+      "regions": [
+        "其他／未判定"
+      ],
+      "category": "交通",
+      "sourceIds": [
+        "trip-deals"
+      ],
+      "sourceKind": "search"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOR2wtSzNWcUI0T2ZFZGEwbkFLWFR4b3JWOHFTWG5SWlFtU01uNG1YYmloSUx3Z2ZoMnJhcjYyYmJOUkcxZWozV3N4ZTJ3eWRKWjd5Yw?oc=5",
       "title": "2026首爾必拍４大聖誕景點！三麗鷗聖誕樹、夢幻歐風市集、復古紐約聖誕城",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOR2wtSzNWcUI0T2ZFZGEwbkFLWFR4b3JWOHFTWG5SWlFtU01uNG1YYmloSUx3Z2ZoMnJhcjYyYmJOUkcxZWozV3N4ZTJ3eWRKWjd5Yw?oc=5",
@@ -6438,6 +6736,21 @@
       "sourceKind": "search"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85ZGJlQVBkemJJOVE3bHJfeGYzNUNyNW9QXzl3VFVVT2lHX1N5V3dTY2hwRWJCVWU0MWVVeFhVNjBabUUxdG5JVWlfYXhuQWc?oc=5",
+      "title": "赴京都旅遊注意！公車「雙重票價案」通過 遊客車資大漲57%",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85ZGJlQVBkemJJOVE3bHJfeGYzNUNyNW9QXzl3VFVVT2lHX1N5V3dTY2hwRWJCVWU0MWVVeFhVNjBabUUxdG5JVWlfYXhuQWc?oc=5",
+      "publisher": "TVBS新聞",
+      "publishedAt": "2026-12-08T06:20:00.000Z",
+      "regions": [
+        "日本"
+      ],
+      "category": "旅遊",
+      "sourceIds": [
+        "jp-news"
+      ],
+      "sourceKind": "search"
+    },
+    {
       "id": "https://www.jnto.go.jp/news/press/20261208.html",
       "title": "２０２７年国際園芸博覧会プロモーション動画を公開！",
       "url": "https://www.jnto.go.jp/news/press/20261208.html",
@@ -6463,7 +6776,8 @@
       ],
       "category": "政策",
       "sourceIds": [
-        "kr-news"
+        "kr-news",
+        "kr-deals"
       ],
       "sourceKind": "search"
     },
@@ -6531,21 +6845,6 @@
       "sourceKind": "search"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04b1lLVnFueGRvVzZuQTVVUE4tSDRQSlFmLUJnQk9OLWp1cTBrUW8wY0xjeHpzLTBGTXhNTmpydkpQZmRzY0VkU1JaRFFRVW56ajdpc2hHa1dFdHdiNzZZ?oc=5",
-      "title": "東京市中心年雨量創148年新高赴日本旅遊多準備| 國際",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04b1lLVnFueGRvVzZuQTVVUE4tSDRQSlFmLUJnQk9OLWp1cTBrUW8wY0xjeHpzLTBGTXhNTmpydkpQZmRzY0VkU1JaRFFRVW56ajdpc2hHa1dFdHdiNzZZ?oc=5",
-      "publisher": "中央社 CNA",
-      "publishedAt": "2026-12-08T03:48:00.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "jp-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMilwRBVV95cUxNbEV3VTI4Q2hhWktwZU1LUkh5cWRqUkpCcElZTEFtdFdEQzUzLVNhUFl3N1JQMFdsN2taNDJIQmljaVNvRjM4LW4zSWhKS3l5b2lIVno0SjBiNmlnanBCX25SV1JWb19PNVE1YkxmNFA3ZGdHbTJMZkZjVnFUVDhOODhrczcwNVc4bVZ3UDRfaEhMRUQ2MEFIU2ZWd0tFZzNKS2k3MVNsS1NxSEhwVFkwZGRsdk9CSjF1TTRLUFZFSS10aVRpei1wX2ozME1iSHQ1VUNhZTU0M3Fkbm1hWnJQOUtOakhVZ09USFpxQlJWdkNpb3ZmZXd2OFpoNUhlZWh2SE9kRDJ3SmE5WGprMU5lejJMZVNLQU1XZXhyYjM1cGktMWpnbHFoTHluamthYlNCRk5OaDU2QVBDRVRINkgwbkRGdG4yZzBFZ282R2NlU0xoUE1DSnF0VE1ndTVReFRiMTNwc0FzMVdJczRDa09KakRoYUVXMU1NTFlIYXc4SF9Oelp3ZEg3YVV1YWZVS3FzQm1EY1BmT1U3aDJkSXBFcDMwN0ZVdkk5MVNVLXRBTkZZNk5mNnlCZWZaUGZOdnNMTlNjUVpRaUVmbHJJa3Q5RFlyQ2JyUjdNNWdrSzkzcDg4WjRSRjJjY1pjV19NQjZwRFlwMEE1UTdRMjdycXZHQ0FuYUlRSE5ObEk5SmRTZWJzTFN6bTBv?oc=5",
       "title": "今日消費優惠｜百佳消費滿$50抽東京雙人之旅 港航「周二激賞」台北、峴港來回機票$384",
       "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxNbEV3VTI4Q2hhWktwZU1LUkh5cWRqUkpCcElZTEFtdFdEQzUzLVNhUFl3N1JQMFdsN2taNDJIQmljaVNvRjM4LW4zSWhKS3l5b2lIVno0SjBiNmlnanBCX25SV1JWb19PNVE1YkxmNFA3ZGdHbTJMZkZjVnFUVDhOODhrczcwNVc4bVZ3UDRfaEhMRUQ2MEFIU2ZWd0tFZzNKS2k3MVNsS1NxSEhwVFkwZGRsdk9CSjF1TTRLUFZFSS10aVRpei1wX2ozME1iSHQ1VUNhZTU0M3Fkbm1hWnJQOUtOakhVZ09USFpxQlJWdkNpb3ZmZXd2OFpoNUhlZWh2SE9kRDJ3SmE5WGprMU5lejJMZVNLQU1XZXhyYjM1cGktMWpnbHFoTHluamthYlNCRk5OaDU2QVBDRVRINkgwbkRGdG4yZzBFZ282R2NlU0xoUE1DSnF0VE1ndTVReFRiMTNwc0FzMVdJczRDa09KakRoYUVXMU1NTFlIYXc4SF9Oelp3ZEg3YVV1YWZVS3FzQm1EY1BmT1U3aDJkSXBFcDMwN0ZVdkk5MVNVLXRBTkZZNk5mNnlCZWZaUGZOdnNMTlNjUVpRaUVmbHJJa3Q5RFlyQ2JyUjdNNWdrSzkzcDg4WjRSRjJjY1pjV19NQjZwRFlwMEE1UTdRMjdycXZHQ0FuYUlRSE5ObEk5SmRTZWJzTFN6bTBv?oc=5",
@@ -6582,12 +6881,10 @@
       "publisher": "蕃新聞",
       "publishedAt": "2026-12-07T12:41:57.000Z",
       "regions": [
-        "日本",
         "韓國"
       ],
       "category": "優惠",
       "sourceIds": [
-        "jp-deals",
         "kr-deals"
       ],
       "sourceKind": "search"
@@ -6606,187 +6903,6 @@
         "jp-deals"
       ],
       "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDbVdPUHVpaWlSZ21rSklVdXJ4RDhEVXZrd2xIRGtMYzIyQ1ktajJjMk5UOGdRajBZQmhwMy1ma3MtVG1xTHFlRmVZWGJtdU5LdUE?oc=5",
-      "title": "西拉雅攜手Klook 推旅遊優惠",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDbVdPUHVpaWlSZ21rSklVdXJ4RDhEVXZrd2xIRGtMYzIyQ1ktajJjMk5UOGdRajBZQmhwMy1ma3MtVG1xTHFlRmVZWGJtdU5LdUE?oc=5",
-      "publisher": "中華新聞雲／中華日報",
-      "publishedAt": "2026-12-07T11:43:38.000Z",
-      "regions": [
-        "其他／未判定"
-      ],
-      "category": "優惠",
-      "sourceIds": [
-        "klook-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOYXgwU2pYSlBxekY0cFY1aWlJZ3N6NGlmdEhZTlh2Z3VrOXI4MlAzX1VJU2NRd0FoQk9VcEt0d1FMQnM2YmJJZ1BHSXR4OUJKNXNNMnZRWlg0XzBrYmZkaHI0Z3F0NEtod1hGZkFWMV9zTnhTS1NHY3F4Z0lkNUxkcFBhTzJ1Rld2ZlFCaXFnMUxRZjZ4aGhiQWdYN1JyVDZPV1U5ZGZ5VHAtbW8xU21IQzJfbFdQWGdvRTVpWlNRNlZBNE9hLTFXRWdEekRfTVdSaWxfZmlsWVV5UEFqc2tCM25CZWdNNmZKUkdnelpEOGRHRklnQ0dseWU3V0lzOXdqY0c5TXJhTQ?oc=5",
-      "title": "雙12優惠！這飯店住宿1212元、自助餐買一送一",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOYXgwU2pYSlBxekY0cFY1aWlJZ3N6NGlmdEhZTlh2Z3VrOXI4MlAzX1VJU2NRd0FoQk9VcEt0d1FMQnM2YmJJZ1BHSXR4OUJKNXNNMnZRWlg0XzBrYmZkaHI0Z3F0NEtod1hGZkFWMV9zTnhTS1NHY3F4Z0lkNUxkcFBhTzJ1Rld2ZlFCaXFnMUxRZjZ4aGhiQWdYN1JyVDZPV1U5ZGZ5VHAtbW8xU21IQzJfbFdQWGdvRTVpWlNRNlZBNE9hLTFXRWdEekRfTVdSaWxfZmlsWVV5UEFqc2tCM25CZWdNNmZKUkdnelpEOGRHRklnQ0dseWU3V0lzOXdqY0c5TXJhTQ?oc=5",
-      "publisher": "Yahoo新聞",
-      "publishedAt": "2026-12-07T11:03:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "優惠",
-      "sourceIds": [
-        "tw-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeXZhWngzb2ZzUW1lV1l6cnJCUjg3bUxGV25QWE90Qk8xdzRGTUUtbEVyWFN3YjlQaXpVTmN1Sm81ek1WX2hYRnFmZWJMaGJFVFQyQzVsTHBUejFnZ0ktT2lONERFY0tjc19YTWFoR1NjSi1JX2VVbThHZUpFYi1kaXMya2MwS2xiWmFReWZR?oc=5",
-      "title": "參山處德里首航帶商機以松柏嶺茶香圈粉印度百萬網紅- 旅遊新聞",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeXZhWngzb2ZzUW1lV1l6cnJCUjg3bUxGV25QWE90Qk8xdzRGTUUtbEVyWFN3YjlQaXpVTmN1Sm81ek1WX2hYRnFmZWJMaGJFVFQyQzVsTHBUejFnZ0ktT2lONERFY0tjc19YTWFoR1NjSi1JX2VVbThHZUpFYi1kaXMya2MwS2xiWmFReWZR?oc=5",
-      "publisher": "PChome Online 新聞",
-      "publishedAt": "2026-12-07T09:58:11.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52UnU1RFdQN3R4WVAwZ3U3MFh5UHVXWVY1b1ZsVUczeUhJOTdKekFXVk9Xb2JOT3M4UW8wNXJaczV6NDBZRGZCdlpIV2dmZW4xY2haY2FUMWp2OVh0?oc=5",
-      "title": "Klook雙12快閃優惠 卡優讀者專屬滿$6000折$1212",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52UnU1RFdQN3R4WVAwZ3U3MFh5UHVXWVY1b1ZsVUczeUhJOTdKekFXVk9Xb2JOT3M4UW8wNXJaczV6NDBZRGZCdlpIV2dmZW4xY2haY2FUMWp2OVh0?oc=5",
-      "publisher": "卡優新聞網",
-      "publishedAt": "2026-12-07T08:00:00.000Z",
-      "regions": [
-        "其他／未判定"
-      ],
-      "category": "優惠",
-      "sourceIds": [
-        "klook-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HSDAyTWppcDVYcHh4aXlhWEhqMXVmdW4waHpJdTlhUFZubXNRNjJrekRIcXYtZnA0RnRJTlE2dE9qSW9qMTlEcVNQUDFObEo2dUxnX2U1NDcxdjQzVXhlaWprT1I5aERUT05hR0dWMlZYcm9lNjl5REY0Zw?oc=5",
-      "title": "1151207《今日觀光旅遊重點新聞》",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HSDAyTWppcDVYcHh4aXlhWEhqMXVmdW4waHpJdTlhUFZubXNRNjJrekRIcXYtZnA0RnRJTlE2dE9qSW9qMTlEcVNQUDFObEo2dUxnX2U1NDcxdjQzVXhlaWprT1I5aERUT05hR0dWMlZYcm9lNjl5REY0Zw?oc=5",
-      "publisher": "台灣華報",
-      "publishedAt": "2026-12-07T08:00:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "tw-news",
-        "tw-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pdzQ0a05MRzJBWjlfNjV5Q0ZhaVVyeVBiODRkbUJoeTFoNHlyMktBcG1ZUHJ0OEtubWo0c0VNTk8tSWtlVEV3dm9paWJDT2tSdnZqVE51VzVickh3QkpaS1Jn?oc=5",
-      "title": "2026國旅補助懶人包》怎麼用、5大方案金額一次看，最高折3700元－活動旅遊全攻略｜商周",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pdzQ0a05MRzJBWjlfNjV5Q0ZhaVVyeVBiODRkbUJoeTFoNHlyMktBcG1ZUHJ0OEtubWo0c0VNTk8tSWtlVEV3dm9paWJDT2tSdnZqVE51VzVickh3QkpaS1Jn?oc=5",
-      "publisher": "商業周刊",
-      "publishedAt": "2026-12-07T08:00:00.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "優惠",
-      "sourceIds": [
-        "tw-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmOGcwbHVtUDZkVkhaeU93bWpEeUNtbzUybV9wUXJDc2xqcjg5X1k5MmxBZy1MWlNzcE5GRmRMYVctN2ViZ2QwZkRZRHhUVlZhQ2FGSDhlZTRIb1R0VXc?oc=5",
-      "title": "可樂旅遊全球自由行/訂房 台新卡最高5%優惠",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmOGcwbHVtUDZkVkhaeU93bWpEeUNtbzUybV9wUXJDc2xqcjg5X1k5MmxBZy1MWlNzcE5GRmRMYVctN2ViZ2QwZkRZRHhUVlZhQ2FGSDhlZTRIb1R0VXc?oc=5",
-      "publisher": "卡優新聞網",
-      "publishedAt": "2026-12-07T07:33:36.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "優惠",
-      "sourceIds": [
-        "tw-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxOMU93VjN6WDdXT1V2YkpuaDV1dUhmZFBVUGFiWGRKeW9IOC1nQkRocWtPcDhqV2V0LWpOUHVhbnFnMVBTeC1ZMDVNSEhTNlh5SE13Y29WbHRPbVVBU01mUmV2V0g5c0haUmV2aTQ1VW9xZmFYRXZKOTJxbTdjM2w3WFJ1dUVLQzFwbUU1ZDhNTmJ1MXM3dk5yT0xqYVFXYVYzVU10Q1d0QmlEWGMzbDBQTVdPVFl4Nk9CN2cySlpMQU4wYmppRVVPemZ6d2FIX1Rra1dINFVPTkxwNzN2dzhHdmdUWldJN19WbU5yNDNXV0xmcVg1UVhDeS1RZFQ5SnJTRzBOZnM3RzV6cEFkdmVlaXRjbFgtNTNEdkdiVk12VF9Na0NBNjdSNGhNTG4zYWlGVzhSQTdFR3QxRkRYV3RYdHNyN0llQ0g3QjFISEVOVWpMTkRVMVNCeWJ0ZGktMDV0LWlSeVFsYzRSb3JpT1p3UEVRbmphUXRFRWYwSTMzNkhwTnNSc2JPQVByRUM2RXZlOXBsX245OVg4VnFGZi1qNFdtb2VzMktHT1pFUVBKbE5XaXg2R0JYWEQ4LXJ6cGJnWG40cVpfX3Qxc2hJdWpkNlhqbEowZWxTUHU3dmgtQTFadkQ0V09BVC16RExoZUxYdFNUVlhYRTRyYlkwc3M4TVFBSXc1dzViOEc0a3UxZG9FNzBHVnQxdnhvcVhBSkh0R2FXVTBVZUR1RHl6VzhOWDM4Rkc4cGRmbkxPVDNYRThubTQ?oc=5",
-      "title": "八達通消費抽日本機票！滿$100即賺印花 贏札幌／大阪／沖繩機票、「冬日美食節」免費入場券",
-      "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxOMU93VjN6WDdXT1V2YkpuaDV1dUhmZFBVUGFiWGRKeW9IOC1nQkRocWtPcDhqV2V0LWpOUHVhbnFnMVBTeC1ZMDVNSEhTNlh5SE13Y29WbHRPbVVBU01mUmV2V0g5c0haUmV2aTQ1VW9xZmFYRXZKOTJxbTdjM2w3WFJ1dUVLQzFwbUU1ZDhNTmJ1MXM3dk5yT0xqYVFXYVYzVU10Q1d0QmlEWGMzbDBQTVdPVFl4Nk9CN2cySlpMQU4wYmppRVVPemZ6d2FIX1Rra1dINFVPTkxwNzN2dzhHdmdUWldJN19WbU5yNDNXV0xmcVg1UVhDeS1RZFQ5SnJTRzBOZnM3RzV6cEFkdmVlaXRjbFgtNTNEdkdiVk12VF9Na0NBNjdSNGhNTG4zYWlGVzhSQTdFR3QxRkRYV3RYdHNyN0llQ0g3QjFISEVOVWpMTkRVMVNCeWJ0ZGktMDV0LWlSeVFsYzRSb3JpT1p3UEVRbmphUXRFRWYwSTMzNkhwTnNSc2JPQVByRUM2RXZlOXBsX245OVg4VnFGZi1qNFdtb2VzMktHT1pFUVBKbE5XaXg2R0JYWEQ4LXJ6cGJnWG40cVpfX3Qxc2hJdWpkNlhqbEowZWxTUHU3dmgtQTFadkQ0V09BVC16RExoZUxYdFNUVlhYRTRyYlkwc3M4TVFBSXc1dzViOEc0a3UxZG9FNzBHVnQxdnhvcVhBSkh0R2FXVTBVZUR1RHl6VzhOWDM4Rkc4cGRmbkxPVDNYRThubTQ?oc=5",
-      "publisher": "香港經濟日報HKET",
-      "publishedAt": "2026-12-07T06:55:29.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "優惠",
-      "sourceIds": [
-        "jp-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxNZHZUSXFJZTkwOHdJM2lMTzdfTkhrOHFIdVN4LWd2aWZvWXZTTHcwaGZKOWhlTk55dFFtbnp0NUxuTW1WajJudVdUeVB5M0lqdkgwWVYxeDJFRHVDMlFKSmEyQTNFdVZYa003ejRkQ09wVUV1SF9YOEJZcWFVQVluN1lkdDJJQkphRjVsd1VoSWdkWHRSdVRpemZZN0JSZGIxeHpySGlhTWkzUXpGQ1hFcDlEMmVIcldpOWItZi1SX01YMmFXM0hsb3BjeTlERnMxUS01M1Z5LXdENzVuVUxjamlqblJUNENqU1MwQTZhZFg1OUd5YXBNUXVKSXBZbXpyT3ZTMVgwclVGY2ZIRUt6RUV3UWU2VmhKQTFSYWdRc2tvVkVZSG5vR2lEQjhzUjNKUTIxcEdnZTUzU0RyRDZHWEt6T2lCZUpseFFsdGVNS1NoQ1FyYnpKTHRzTWp1M0V1cjIyMjhFdk01MElHOWh4c0Q0R2VTUjN6TkhQMXlIdDRneG9fYjVNNmVMUVNMQVRvVW5jdVBnMkUzYVBGTVBoQmtaSDBaVE5zOHdJcjQ1N3Y0czhSRk42UnVodDRQTlBCcG42ZmU0UFNZZ2FVbFJrZUk4MS1OaWNSdGt5STVtTGI?oc=5",
-      "title": "日本九州大雨｜鹿兒島4條JR線停駛、福岡破12月雨量紀錄 福岡馬拉松史上首次取消",
-      "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxNZHZUSXFJZTkwOHdJM2lMTzdfTkhrOHFIdVN4LWd2aWZvWXZTTHcwaGZKOWhlTk55dFFtbnp0NUxuTW1WajJudVdUeVB5M0lqdkgwWVYxeDJFRHVDMlFKSmEyQTNFdVZYa003ejRkQ09wVUV1SF9YOEJZcWFVQVluN1lkdDJJQkphRjVsd1VoSWdkWHRSdVRpemZZN0JSZGIxeHpySGlhTWkzUXpGQ1hFcDlEMmVIcldpOWItZi1SX01YMmFXM0hsb3BjeTlERnMxUS01M1Z5LXdENzVuVUxjamlqblJUNENqU1MwQTZhZFg1OUd5YXBNUXVKSXBZbXpyT3ZTMVgwclVGY2ZIRUt6RUV3UWU2VmhKQTFSYWdRc2tvVkVZSG5vR2lEQjhzUjNKUTIxcEdnZTUzU0RyRDZHWEt6T2lCZUpseFFsdGVNS1NoQ1FyYnpKTHRzTWp1M0V1cjIyMjhFdk01MElHOWh4c0Q0R2VTUjN6TkhQMXlIdDRneG9fYjVNNmVMUVNMQVRvVW5jdVBnMkUzYVBGTVBoQmtaSDBaVE5zOHdJcjQ1N3Y0czhSRk42UnVodDRQTlBCcG42ZmU0UFNZZ2FVbFJrZUk4MS1OaWNSdGt5STVtTGI?oc=5",
-      "publisher": "U Travel",
-      "publishedAt": "2026-12-07T06:19:42.000Z",
-      "regions": [
-        "日本"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "jp-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOU0I5dVBBX2V6X0xweEUtTy1jYnJnUTR4d0wxVm1CTXJDRy1WTm1XdnlaNzZHX0lKTHdZcmJDSXJ2N25NcUlSMHZDUzcxUjlRWjNHeWptOG9qMnVVVjU5bFprUkVJTnhnRGxIRTdpYTVEY2ZXOVg2R0h2NDN1TzZCMUtuR3ZyczV2X3VPdzhIcTFZeFZCM1JYNmFhOXE2Z0dQZ0szeXduMmt3MHp0eE9qRjZnYXlzc3N1Vnl6d3d0YjFIZW9GRmJkTmlyY3p6OVY5YnVGWXp3SDJyTm9FNklxUnhBRWxpZFoyckxvb1lOZURXbFItem0xRFRFOWJDYm5NR3BkV0EzX2RzZm9xWjVNbkhxVHJPX1dIbnMyVVFzeVRqTng5SDdKaW9TN2o1Z0gyU0N4dkdzZkYwSlpPb3RSSFRFTzd3UmY4WGdCeVJPYlU1NVdWV2IxcDdNSTlpc2NCYmFQTkptQmlCRFV6SWVkSVBwSVdIZEpCb0Y0d1ZxeU1JdFZXMlVGXzQwR183SEZxcXJJSW1CS0RYeDY2RW9NN012VHFJYjZ2TGc?oc=5",
-      "title": "Chiikawa×韓國愛寶樂園冬季限定溫泉！6大可愛打卡位/美食及限定精品一覽",
-      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOU0I5dVBBX2V6X0xweEUtTy1jYnJnUTR4d0wxVm1CTXJDRy1WTm1XdnlaNzZHX0lKTHdZcmJDSXJ2N25NcUlSMHZDUzcxUjlRWjNHeWptOG9qMnVVVjU5bFprUkVJTnhnRGxIRTdpYTVEY2ZXOVg2R0h2NDN1TzZCMUtuR3ZyczV2X3VPdzhIcTFZeFZCM1JYNmFhOXE2Z0dQZ0szeXduMmt3MHp0eE9qRjZnYXlzc3N1Vnl6d3d0YjFIZW9GRmJkTmlyY3p6OVY5YnVGWXp3SDJyTm9FNklxUnhBRWxpZFoyckxvb1lOZURXbFItem0xRFRFOWJDYm5NR3BkV0EzX2RzZm9xWjVNbkhxVHJPX1dIbnMyVVFzeVRqTng5SDdKaW9TN2o1Z0gyU0N4dkdzZkYwSlpPb3RSSFRFTzd3UmY4WGdCeVJPYlU1NVdWV2IxcDdNSTlpc2NCYmFQTkptQmlCRFV6SWVkSVBwSVdIZEpCb0Y0d1ZxeU1JdFZXMlVGXzQwR183SEZxcXJJSW1CS0RYeDY2RW9NN012VHFJYjZ2TGc?oc=5",
-      "publisher": "U Travel",
-      "publishedAt": "2026-12-07T04:58:17.000Z",
-      "regions": [
-        "韓國"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "kr-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNN2pKRFRGYWNsVXBVZGlEZmsxdlRxOHE0Skl2X21kQTdlU3h3b1VYMDBwZXVldng5Q0I1dkdiT3lIXzdHRXpjOUtpTHdGcGxWSXo5RUp5VC1IWER3WVU3bFMyN3UwYjBjSDZ3WGU5alZfSVRabnFXT1F0ZTBrbXU4aDNOYWtmZ1dyUC11VUttdEJOclNBWVh1WENacnBuM09RR0VLMTlSSF9IS2JXOXZ4Ymx4OU1pTUtCWDhaZkxZMmp3X3VuemJxRkFlaGl0RUpLTUlNQlY2Z1ZkV0RjRGt4YXpTWXNmZERNbXloNjhxRDlBV29nUHZiQUZLbzg4U3FFWld1cVdadG5STU0tTkJ3NkE5LUJQUklBbnExd2Z4c1pnVnIyeUtlbA?oc=5",
-      "title": "國旅補助剩27%…年底恐用罄！內行人曝「正確使用方法」：不用請假也能爽玩",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNN2pKRFRGYWNsVXBVZGlEZmsxdlRxOHE0Skl2X21kQTdlU3h3b1VYMDBwZXVldng5Q0I1dkdiT3lIXzdHRXpjOUtpTHdGcGxWSXo5RUp5VC1IWER3WVU3bFMyN3UwYjBjSDZ3WGU5alZfSVRabnFXT1F0ZTBrbXU4aDNOYWtmZ1dyUC11VUttdEJOclNBWVh1WENacnBuM09RR0VLMTlSSF9IS2JXOXZ4Ymx4OU1pTUtCWDhaZkxZMmp3X3VuemJxRkFlaGl0RUpLTUlNQlY2Z1ZkV0RjRGt4YXpTWXNmZERNbXloNjhxRDlBV29nUHZiQUZLbzg4U3FFWld1cVdadG5STU0tTkJ3NkE5LUJQUklBbnExd2Z4c1pnVnIyeUtlbA?oc=5",
-      "publisher": "Yahoo新聞",
-      "publishedAt": "2026-12-07T03:46:47.000Z",
-      "regions": [
-        "台灣"
-      ],
-      "category": "優惠",
-      "sourceIds": [
-        "tw-deals"
-      ],
-      "sourceKind": "search"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83RTB5b25iSU9ud2JDZDdfRUxUWGN6SzFwaVEycWVwejgxU3lKMnpuWHoweHJoN3dUZzdhMnRoRDBFekxEYk5zdDN5aw?oc=5",
-      "title": "首爾前10月湧入1480萬國際旅客破紀錄 南韓攻奢華觀光與AI防數位門檻",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83RTB5b25iSU9ud2JDZDdfRUxUWGN6SzFwaVEycWVwejgxU3lKMnpuWHoweHJoN3dUZzdhMnRoRDBFekxEYk5zdDN5aw?oc=5",
-      "publisher": "樂聯網",
-      "publishedAt": "2026-12-07T03:07:42.000Z",
-      "regions": [
-        "韓國"
-      ],
-      "category": "旅遊",
-      "sourceIds": [
-        "kr-news"
-      ],
-      "sourceKind": "search"
     }
   ],
   "sources": [
@@ -6797,8 +6913,8 @@
       "url": "https://news.google.com/rss/search?q=KKday%20(%E5%84%AA%E6%83%A0%20OR%20%E6%8A%98%E6%89%A3%20OR%20%E6%8A%98%E6%89%A3%E7%A2%BC%20OR%20%E4%BF%83%E9%8A%B7%20OR%20%E5%9B%9E%E9%A5%8B%20OR%20%E7%89%B9%E5%83%B9)%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "note": "品牌優惠新聞搜尋，保留原發布媒體；非品牌官方 RSS，也非即時房價或庫存。可能延遲或漏收，優惠條件請查原文。",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T02:03:54.141Z",
-      "latestPublishedAt": "2026-12-13T21:19:29.000Z",
+      "lastSuccessAt": "2026-12-14T12:00:40.540Z",
+      "latestPublishedAt": "2026-12-14T08:46:52.000Z",
       "count": 8
     },
     {
@@ -6808,9 +6924,9 @@
       "url": "https://news.google.com/rss/search?q=(Klook%20OR%20%E5%AE%A2%E8%B7%AF)%20(%E5%84%AA%E6%83%A0%20OR%20%E6%8A%98%E6%89%A3%20OR%20%E6%8A%98%E6%89%A3%E7%A2%BC%20OR%20%E4%BF%83%E9%8A%B7%20OR%20%E5%9B%9E%E9%A5%8B%20OR%20%E7%89%B9%E5%83%B9)%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "note": "品牌優惠新聞搜尋，保留原發布媒體；非品牌官方 RSS，也非即時房價或庫存。可能延遲或漏收，優惠條件請查原文。",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T02:03:54.120Z",
-      "latestPublishedAt": "2026-12-13T21:19:29.000Z",
-      "count": 17
+      "lastSuccessAt": "2026-12-14T12:00:40.666Z",
+      "latestPublishedAt": "2026-12-14T08:46:52.000Z",
+      "count": 13
     },
     {
       "id": "booking-deals",
@@ -6819,8 +6935,8 @@
       "url": "https://news.google.com/rss/search?q=(Booking.com%20OR%20Booking)%20(%E5%84%AA%E6%83%A0%20OR%20%E6%8A%98%E6%89%A3%20OR%20%E6%8A%98%E6%89%A3%E7%A2%BC%20OR%20%E4%BF%83%E9%8A%B7%20OR%20%E5%9B%9E%E9%A5%8B%20OR%20%E7%89%B9%E5%83%B9)%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "note": "品牌優惠新聞搜尋，保留原發布媒體；非品牌官方 RSS，也非即時房價或庫存。可能延遲或漏收，優惠條件請查原文。",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T02:03:54.131Z",
-      "latestPublishedAt": "2026-12-13T01:00:47.000Z",
+      "lastSuccessAt": "2026-12-14T12:00:40.696Z",
+      "latestPublishedAt": "2026-12-14T10:19:50.000Z",
       "count": 7
     },
     {
@@ -6830,9 +6946,9 @@
       "url": "https://news.google.com/rss/search?q=(%22Trip.com%22%20OR%20%E6%94%9C%E7%A8%8B)%20(%E5%84%AA%E6%83%A0%20OR%20%E6%8A%98%E6%89%A3%20OR%20%E6%8A%98%E6%89%A3%E7%A2%BC%20OR%20%E4%BF%83%E9%8A%B7%20OR%20%E5%9B%9E%E9%A5%8B%20OR%20%E7%89%B9%E5%83%B9)%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "note": "品牌優惠新聞搜尋，保留原發布媒體；非品牌官方 RSS，也非即時房價或庫存。可能延遲或漏收，優惠條件請查原文。",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T02:03:54.151Z",
-      "latestPublishedAt": "2026-12-13T01:00:00.000Z",
-      "count": 7
+      "lastSuccessAt": "2026-12-14T12:00:40.668Z",
+      "latestPublishedAt": "2026-12-14T08:27:20.000Z",
+      "count": 9
     },
     {
       "id": "eztravel-deals",
@@ -6840,7 +6956,7 @@
       "kind": "search",
       "url": "https://news.google.com/rss/search?q=(%E6%98%93%E9%81%8A%E7%B6%B2%20OR%20ezTravel)%20(%E5%84%AA%E6%83%A0%20OR%20%E6%8A%98%E6%89%A3%20OR%20%E6%8A%98%E6%89%A3%E7%A2%BC%20OR%20%E4%BF%83%E9%8A%B7%20OR%20%E5%9B%9E%E9%A5%8B%20OR%20%E7%89%B9%E5%83%B9)%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "note": "品牌優惠新聞搜尋，保留原發布媒體；非品牌官方 RSS，也非即時房價或庫存。可能延遲或漏收，優惠條件請查原文。",
-      "status": "ok",
+      "status": "stale",
       "lastSuccessAt": "2026-12-14T02:03:54.045Z",
       "latestPublishedAt": "2026-12-14T00:00:00.000Z",
       "count": 5
@@ -6852,8 +6968,8 @@
       "url": "https://feeds.feedburner.com/ettoday/travel",
       "note": "ETtoday 官方訂閱頁提供的旅遊 RSS。",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T02:03:54.117Z",
-      "latestPublishedAt": "2026-12-13T16:00:00.000Z",
+      "lastSuccessAt": "2026-12-14T12:00:40.391Z",
+      "latestPublishedAt": "2026-12-14T09:46:00.000Z",
       "count": 50
     },
     {
@@ -6863,7 +6979,7 @@
       "url": "https://www.jnto.go.jp/news/rss.xml",
       "note": "日文官方公告，包含統計、活動、招募等；不等同日本觀光廳或國稅廳的政策公告。",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T02:03:54.443Z",
+      "lastSuccessAt": "2026-12-14T12:00:40.727Z",
       "latestPublishedAt": "2026-12-11T05:30:00.000Z",
       "count": 6
     },
@@ -6874,7 +6990,7 @@
       "url": "https://www.cw.com.tw/RSS/cw_content.xml",
       "note": "2026/09/23 驗證時最新文章為 2021/09/29；保留狀態檢查，舊文不列入最新消息。",
       "status": "inactive",
-      "lastSuccessAt": "2026-12-14T02:03:53.879Z",
+      "lastSuccessAt": "2026-12-14T12:00:42.431Z",
       "latestPublishedAt": "2021-09-29T07:23:13.000Z",
       "count": 0
     },
@@ -6884,10 +7000,10 @@
       "kind": "search",
       "url": "https://news.google.com/rss/search?q=site%3Asupertaste.tvbs.com.tw%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "note": "尚未驗證官方 RSS，使用 Google 新聞網站限定索引，可能延遲或漏收。",
-      "status": "ok",
+      "status": "stale",
       "lastSuccessAt": "2026-12-14T02:03:54.302Z",
       "latestPublishedAt": "2026-12-13T01:43:29.000Z",
-      "count": 100
+      "count": 99
     },
     {
       "id": "cw-search",
@@ -6896,9 +7012,9 @@
       "url": "https://news.google.com/rss/search?q=site%3Awww.cw.com.tw%20(%E6%97%85%E9%81%8A%20OR%20%E8%A7%80%E5%85%89%20OR%20%E9%80%80%E7%A8%85%20OR%20%E5%84%AA%E6%83%A0%20OR%20%E4%BA%A4%E9%80%9A%20OR%20%E5%85%A5%E5%A2%83)%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "note": "舊 RSS 目前無近期文章，透過 Google 新聞補充旅遊相關標題，不讀取付費全文。",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T02:03:54.177Z",
-      "latestPublishedAt": "2026-12-11T16:34:00.000Z",
-      "count": 2
+      "lastSuccessAt": "2026-12-14T12:00:40.701Z",
+      "latestPublishedAt": "2026-12-14T10:21:00.000Z",
+      "count": 3
     },
     {
       "id": "jp-news",
@@ -6907,9 +7023,9 @@
       "url": "https://news.google.com/rss/search?q=%E6%97%A5%E6%9C%AC%20(%E6%97%85%E9%81%8A%20OR%20%E8%A7%80%E5%85%89%20OR%20%E9%80%80%E7%A8%85%20OR%20%E5%85%A5%E5%A2%83%20OR%20%E7%B0%BD%E8%AD%89)%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "note": "Google 新聞地區查詢頻道，並非媒體官方 RSS。",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T02:03:54.279Z",
-      "latestPublishedAt": "2026-12-14T01:35:00.000Z",
-      "count": 72
+      "lastSuccessAt": "2026-12-14T12:00:40.799Z",
+      "latestPublishedAt": "2026-12-14T10:17:41.000Z",
+      "count": 70
     },
     {
       "id": "jp-deals",
@@ -6918,9 +7034,9 @@
       "url": "https://news.google.com/rss/search?q=%E6%97%A5%E6%9C%AC%20(%E6%A9%9F%E7%A5%A8%20OR%20%E9%A3%AF%E5%BA%97%20OR%20%E4%BD%8F%E5%AE%BF%20OR%20%E6%96%B0%E5%B9%B9%E7%B7%9A)%20(%E5%84%AA%E6%83%A0%20OR%20%E4%BF%83%E9%8A%B7%20OR%20%E7%89%B9%E5%83%B9%20OR%20%E5%85%8D%E8%B2%BB%20OR%20%E6%96%B0%E5%88%B6)%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "note": "Google 新聞地區查詢頻道，並非媒體官方 RSS。",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T02:03:54.247Z",
-      "latestPublishedAt": "2026-12-13T01:00:00.000Z",
-      "count": 47
+      "lastSuccessAt": "2026-12-14T12:00:40.860Z",
+      "latestPublishedAt": "2026-12-14T09:18:13.000Z",
+      "count": 50
     },
     {
       "id": "tw-news",
@@ -6929,9 +7045,9 @@
       "url": "https://news.google.com/rss/search?q=%E5%8F%B0%E7%81%A3%20(%E6%97%85%E9%81%8A%20OR%20%E8%A7%80%E5%85%89%20OR%20%E5%85%A5%E5%A2%83%20OR%20%E5%9C%8B%E6%97%85)%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "note": "Google 新聞地區查詢頻道，並非媒體官方 RSS。",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T02:03:54.347Z",
-      "latestPublishedAt": "2026-12-14T01:28:53.000Z",
-      "count": 72
+      "lastSuccessAt": "2026-12-14T12:00:40.723Z",
+      "latestPublishedAt": "2026-12-14T07:59:37.000Z",
+      "count": 71
     },
     {
       "id": "tw-deals",
@@ -6940,9 +7056,9 @@
       "url": "https://news.google.com/rss/search?q=%E5%8F%B0%E7%81%A3%20(%E6%97%85%E9%81%8A%20OR%20%E6%A9%9F%E7%A5%A8%20OR%20%E9%A3%AF%E5%BA%97%20OR%20%E4%BD%8F%E5%AE%BF%20OR%20%E9%AB%98%E9%90%B5)%20(%E5%84%AA%E6%83%A0%20OR%20%E4%BF%83%E9%8A%B7%20OR%20%E7%89%B9%E5%83%B9%20OR%20%E8%A3%9C%E5%8A%A9)%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "note": "Google 新聞地區查詢頻道，並非媒體官方 RSS。",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T02:03:54.287Z",
-      "latestPublishedAt": "2026-12-12T08:00:00.000Z",
-      "count": 59
+      "lastSuccessAt": "2026-12-14T12:00:40.781Z",
+      "latestPublishedAt": "2026-12-14T09:27:00.000Z",
+      "count": 63
     },
     {
       "id": "kr-news",
@@ -6951,7 +7067,7 @@
       "url": "https://news.google.com/rss/search?q=%E9%9F%93%E5%9C%8B%20(%E6%97%85%E9%81%8A%20OR%20%E8%A7%80%E5%85%89%20OR%20%E5%85%A5%E5%A2%83%20OR%20%E9%80%80%E7%A8%85%20OR%20%E7%B0%BD%E8%AD%89)%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "note": "Google 新聞地區查詢頻道，並非媒體官方 RSS。",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T02:03:54.171Z",
+      "lastSuccessAt": "2026-12-14T12:00:40.625Z",
       "latestPublishedAt": "2026-12-13T01:18:00.000Z",
       "count": 36
     },
@@ -6962,10 +7078,10 @@
       "url": "https://news.google.com/rss/search?q=%E9%9F%93%E5%9C%8B%20(%E6%A9%9F%E7%A5%A8%20OR%20%E9%A3%AF%E5%BA%97%20OR%20%E4%BD%8F%E5%AE%BF%20OR%20%E4%BA%A4%E9%80%9A)%20(%E5%84%AA%E6%83%A0%20OR%20%E4%BF%83%E9%8A%B7%20OR%20%E7%89%B9%E5%83%B9%20OR%20%E5%85%8D%E8%B2%BB%20OR%20%E6%96%B0%E5%88%B6)%20when%3A7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
       "note": "Google 新聞地區查詢頻道，並非媒體官方 RSS。",
       "status": "ok",
-      "lastSuccessAt": "2026-12-14T02:03:54.266Z",
-      "latestPublishedAt": "2026-12-12T16:00:00.000Z",
-      "count": 46
+      "lastSuccessAt": "2026-12-14T12:00:40.708Z",
+      "latestPublishedAt": "2026-12-14T06:52:14.000Z",
+      "count": 48
     }
   ],
-  "checkedAt": "2026-12-14T02:03:53.520Z"
+  "checkedAt": "2026-12-14T12:00:40.095Z"
 }
