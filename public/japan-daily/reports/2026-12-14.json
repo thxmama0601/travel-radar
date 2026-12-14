@@ -1,0 +1,1208 @@
+{
+  "date": "2026-12-14",
+  "cutoff": "2026-12-14 10:03:17 Asia/Taipei（日本11:03:17 Asia/Tokyo）；社群截止10:00:15、平台查閱至10:00:37；最後補核官方交通公告",
+  "scopeNote": "15條候選線索，2題完成核心事實交叉與6串草稿，13題未達門檻、不湊TOP10；未入選題八項與星等未評估，不能稱15題已完整評分。今日完成全國及分區掃描，但不是各類別均有合格新訊。12/12～13既有Suica、JR、福岡補助與流星雨沒有核到新進展，不重複精選。全部熱度未確認，本期無法建立社群熱榜；依內容分數排序。",
+  "trends": [
+    "已查證：赤穗義士祭12/14舉行，觀覽席申請已結束。",
+    "已查證：當日雨天原則舉行，部分取消及警報取消仍可能發生。",
+    "已查證：北海道蝦夷鹿美食活動12/15～2/11，不是12/14公開試吃。",
+    "已查證：蝦夷鹿活動分散各參加店，沒有統一票價；個別餐價供應需詢店。",
+    "編輯觀察：今天宜優先當日交通與參加條件，再介紹明天可規劃的餐食。",
+    "限制：搜尋有舊年度、異地活動及同稿轉載，未取到可比較的48小時社群原始互動。"
+  ],
+  "top10": [
+    {
+      "id": "ako-gishisai-20261214",
+      "title": "赤穗義士祭今天舉行：義士行列14:10出發，觀覽席申請已結束",
+      "region": "關西兵庫縣赤穗市，赤穗城跡／お城通り",
+      "category": "活動／交通",
+      "announcementDate": "原概要2026/9/10；市府頁12/10更新；地方報紙12/11報導",
+      "eventDate": "2026/12/14 JST 10:00～16:00左右；義士行列14:10預定出發",
+      "freshness": "今天活動；超過7天例外：當日行前提醒，非今天新公告",
+      "stars": {
+        "viral": 4,
+        "save": 4,
+        "share": 5
+      },
+      "risk": "中",
+      "lifecycle": "1天",
+      "publishDecision": "現在發",
+      "publishAt": "12/14 10:15 Asia/Taipei（編輯建議）",
+      "why": "適合已在關西且能趕到的旅客；提醒管制與報名結束比臨時推訂房更實用。",
+      "facts": "市府與赤穗民報交叉確認12/14祭典及松平健出演。民報記義士行列14:10由赤穗城跡大手門出發；整體活動與各行列時段不同。市府明示雨天原則舉行，但當日可能局部取消、氣象警報時可能全體取消，未取得現場實況，不稱已順利開始。有料觀覽席原價2,000日圓，申請已結束，不當成現售票券。一般沿線觀覽未列國籍限制；個別寺院設施另收費。交通規制9:00～17:30見民報與市府露店募集公告，並非JR停駛。",
+      "sources": [
+        {
+          "label": "市府最新活動及雨天說明",
+          "url": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai123.html"
+        },
+        {
+          "label": "赤穗民報12/11",
+          "url": "https://www.ako-minpo.jp/news/19490.html"
+        },
+        {
+          "label": "原概要9/10",
+          "url": "https://www.ako-minpo.jp/news/19365.html"
+        },
+        {
+          "label": "官方觀覽席募集已結束",
+          "url": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/kanranseki123.html"
+        },
+        {
+          "label": "官方交通規制時段",
+          "url": "https://www.city.ako.lg.jp/kensetsu/kankou/123roten-bosyuu.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "祭典今天即舉行，讀者多已安排行程；觀覽席申請已結束，不能自然接成可購票商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "score": 88,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 16,
+        "社群討論潛力": 12,
+        "實用性": 15,
+        "稀缺性": 9,
+        "視覺吸引力": 9,
+        "標題吸引力": 4,
+        "延伸內容價值": 3
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "熱度未確認：未取得兩位作者的48小時內原始讚與留言樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "赤穂義士祭 エゾシカフェア 2026 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc",
+          "赤穂義士祭 エゾシカフェア 2026 site:x.com OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "查閱至10:00:37台灣時間：Trip赤穗站前飯店地圖頁讀取失敗，其他結果是異地石像或旭川講談會，不是本祭票券。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已讀 https://www.booking.com/accommodation/city/jp/ako.ja.html ，住宿列表有舊月份日曆；今天祭典讀者多已訂房，不推臨時訂房，不引用房價庫存。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已讀 https://www.kkday.com/ko/product/216491 ，為鹿久居莊座位預約，非義士祭觀覽席，不推薦、不帶入cid。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已搜尋本事件與平台，未核到直接適用商品；低適合度不硬推，空白不等於平台沒有商品。",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "今天12/14人在關西、準備去赤穗看義士祭，先記兩件事：義士行列預定日本時間14:10從赤穗城跡大手門出發；有料觀覽席的申請已經結束。\n\n不是看到原價2,000日圓，就代表現在還能買座位。這則比較適合已在附近、時間趕得上的旅伴，不適合看完才安排遠程往返。",
+          "第123回赤穗義士祭的活動範圍包括赤穗城跡、お城通り與いきつぎ廣場周邊，整體預定10:00～16:00左右。松平健今年飾演大石內藏助。\n\n14:10是壓軸義士行列的預定出發時間，不是整場祭典開場時間。周邊道路預定9:00～17:30管制；自駕者先看官方管制圖，搭車者也別把道路管制誤認成JR停駛。",
+          "市府目前寫明雨天原則舉行，但部分行列或會場活動可能臨時取消，氣象警報時也可能整體取消；這不是現場已確認照常的保證。\n\n出發前重看市府最新說明與管制圖，再估算抵達時間。一般沿線觀覽與有料座席不同，寺院內部分設施也可能另外收費。\n\n官方活動與當日異動：https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai123.html"
+        ],
+        "angles": [
+          {
+            "name": "當日避錯",
+            "opening": "赤穗義士祭今天舉行，但有料觀覽席申請已結束。"
+          },
+          {
+            "name": "時間",
+            "opening": "義士行列14:10才預定出發，不是整個祭典14:10開場。"
+          },
+          {
+            "name": "交通",
+            "opening": "今天去赤穗，先看9:00～17:30道路管制範圍。"
+          },
+          {
+            "name": "天氣",
+            "opening": "雨天原則舉行，不等於所有節目都保證照常。"
+          },
+          {
+            "name": "現地讀者",
+            "opening": "已在關西的旅伴，赤穗今天有一年一度義士祭。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方活動主視覺、日期或路線圖可查找；未確認商用或轉載授權，建議自行製作重點圖並標來源。",
+            "url": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai123.html"
+          }
+        ],
+        "extensions": [
+          "可延伸行前日期與路線核對清單；本期沒有可確認適用的分潤商品。"
+        ]
+      }
+    },
+    {
+      "id": "hokkaido-ezoshika-20261215",
+      "title": "北海道蝦夷鹿美食活動明天開始，別把今天媒體試吃會當公開活動",
+      "region": "北海道，參加餐廳與販售店",
+      "category": "美食／活動",
+      "announcementDate": "2026/12/2 15:00 JST原始道廳公告；農水省頁未標初刊日期",
+      "eventDate": "2026/12/15～2027/2/11；12/14為媒體試吃會",
+      "freshness": "超過7天例外：明天正式開始，今日可先查餐廳",
+      "stars": {
+        "viral": 3,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "低",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/14 19:30 Asia/Taipei（編輯建議）",
+      "why": "提供冬季北海道餐食選擇，也修正容易被摘要帶偏的開始日期；不是免費試吃或統一折扣。",
+      "facts": "道廳12/2 PDF、農林水產省活動頁、營運活動頁都列12/15～2/11。100家以上餐廳／販售店參與，沒有單一會場或統一票價，餐點與商品依店收費。12/14媒體試吃不對一般旅客推薦。一般用餐公告未列國籍限制，但抽獎的海外地址、獎品寄送及外國旅客申請資格尚未完全確認，主文不推抽獎。餐廳各自營業日、預約、菜單供應與價格須另詢店；本期未確認個別名額。農水省屬另一政府機關的資訊核對，非獨立現場採訪；PR TIMES道廳稿不另算第二獨立來源。",
+      "sources": [
+        {
+          "label": "道廳12/2原始公告",
+          "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/8/9/7/5/_/02_ezodeer.pdf"
+        },
+        {
+          "label": "農林水產省活動日期",
+          "url": "https://www.maff.go.jp/j/nousin/gibier/event.html"
+        },
+        {
+          "label": "營運活動頁與參加店入口",
+          "url": "https://www.gutabi.jp/pickup/detail/2237"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "主要是各店用餐，尚無已核的本活動預訂商品；不為一餐硬推飯店或無關一日遊。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "score": 80,
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 16,
+        "社群討論潛力": 10,
+        "實用性": 13,
+        "稀缺性": 7,
+        "視覺吸引力": 8,
+        "標題吸引力": 4,
+        "延伸內容價值": 4
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "熱度未確認：未取得兩位作者的48小時內原始讚與留言樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "赤穂義士祭 エゾシカフェア 2026 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc",
+          "赤穂義士祭 エゾシカフェア 2026 site:x.com OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀 https://jp.trip.com/travel-guide/attraction/biei/panoramic-flower-gardens-shikisai-no-oka-90529 ，為四季彩之丘景點頁，不證明參與蝦夷鹿活動。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已讀 https://www.booking.com/accommodation/region/jp/hokkaido.ja.html ，僅全北海道住宿列表，地區過廣且無活動餐食包含證據，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "https://www.kkday.com/ja/product/182384 原頁讀取失敗；搜尋摘要又含5～11月季節營業內容，無法確認冬季可用，不推薦、不產生分潤網址。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已讀 https://www.klook.com/en-US/activity/15633-asahiyama-zoo-shirogane-pond-tour-sapporo/ ，旭山動物園等日遊不能證明包含本活動料理，排除。",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "冬天去北海道，想在海鮮之外多留一餐選擇，可以查「北海道エゾシカフェア」。正式活動是12/15開始，到2027/2/11，不是今天12/14。\n\n官方資料另列了12/14媒體試吃會，別把那天當成一般旅客可以直接去吃的公開場次。",
+          "這次有100家以上餐廳、販售店參加，在各自店內提供蝦夷鹿料理或肉品，不是集合在同一場地的美食展。\n\n也沒有一張通用入場券或統一餐價；請先從活動頁找符合路線的店，再確認當天營業、菜單價格、是否需要訂位。活動期間不等於每家店每天都有相同品項。",
+          "對赴日旅客，最實用的做法是把參加店當作行程中的餐食備選，再直接向店家確認供應。這次尚未查到可保證適用的旅遊平台商品，也沒有核實抽獎能否填海外地址，所以不把贈獎當作訂餐誘因。\n\n先決定要去哪一區，再找順路的店，比為了活動特地繞遠更容易安排。\n\n官方活動與參加店入口：https://www.gutabi.jp/pickup/detail/2237"
+        ],
+        "angles": [
+          {
+            "name": "日期",
+            "opening": "北海道蝦夷鹿活動12/15開始，12/14是媒體試吃。"
+          },
+          {
+            "name": "用餐選擇",
+            "opening": "冬季北海道，海鮮之外還能查這份蝦夷鹿料理名單。"
+          },
+          {
+            "name": "分散會場",
+            "opening": "100家以上參加店，不是一個集中式美食展。"
+          },
+          {
+            "name": "價格辨別",
+            "opening": "這個美食活動沒有統一票價，各店料理另外收費。"
+          },
+          {
+            "name": "路線",
+            "opening": "先找順路餐廳，再確認當天供應與訂位。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方活動主視覺、日期或路線圖可查找；未確認商用或轉載授權，建議自行製作重點圖並標來源。",
+            "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/8/9/7/5/_/02_ezodeer.pdf"
+          }
+        ],
+        "extensions": [
+          "可延伸行前日期與路線核對清單；本期沒有可確認適用的分潤商品。"
+        ]
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "ako-gishisai-20261214",
+      "title": "赤穗義士祭今天舉行：義士行列14:10出發，觀覽席申請已結束",
+      "region": "關西兵庫縣赤穗市，赤穗城跡／お城通り",
+      "category": "活動／交通",
+      "announcementDate": "原概要2026/9/10；市府頁12/10更新；地方報紙12/11報導",
+      "eventDate": "2026/12/14 JST 10:00～16:00左右；義士行列14:10預定出發",
+      "freshness": "今天活動；超過7天例外：當日行前提醒，非今天新公告",
+      "stars": {
+        "viral": 4,
+        "save": 4,
+        "share": 5
+      },
+      "risk": "中",
+      "lifecycle": "1天",
+      "publishDecision": "現在發",
+      "publishAt": "12/14 10:15 Asia/Taipei（編輯建議）",
+      "why": "適合已在關西且能趕到的旅客；提醒管制與報名結束比臨時推訂房更實用。",
+      "facts": "市府與赤穗民報交叉確認12/14祭典及松平健出演。民報記義士行列14:10由赤穗城跡大手門出發；整體活動與各行列時段不同。市府明示雨天原則舉行，但當日可能局部取消、氣象警報時可能全體取消，未取得現場實況，不稱已順利開始。有料觀覽席原價2,000日圓，申請已結束，不當成現售票券。一般沿線觀覽未列國籍限制；個別寺院設施另收費。交通規制9:00～17:30見民報與市府露店募集公告，並非JR停駛。",
+      "sources": [
+        {
+          "label": "市府最新活動及雨天說明",
+          "url": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai123.html"
+        },
+        {
+          "label": "赤穗民報12/11",
+          "url": "https://www.ako-minpo.jp/news/19490.html"
+        },
+        {
+          "label": "原概要9/10",
+          "url": "https://www.ako-minpo.jp/news/19365.html"
+        },
+        {
+          "label": "官方觀覽席募集已結束",
+          "url": "https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/kanranseki123.html"
+        },
+        {
+          "label": "官方交通規制時段",
+          "url": "https://www.city.ako.lg.jp/kensetsu/kankou/123roten-bosyuu.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "祭典今天即舉行，讀者多已安排行程；觀覽席申請已結束，不能自然接成可購票商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "score": 88,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 16,
+        "社群討論潛力": 12,
+        "實用性": 15,
+        "稀缺性": 9,
+        "視覺吸引力": 9,
+        "標題吸引力": 4,
+        "延伸內容價值": 3
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "熱度未確認：未取得兩位作者的48小時內原始讚與留言樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "赤穂義士祭 エゾシカフェア 2026 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc",
+          "赤穂義士祭 エゾシカフェア 2026 site:x.com OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "查閱至10:00:37台灣時間：Trip赤穗站前飯店地圖頁讀取失敗，其他結果是異地石像或旭川講談會，不是本祭票券。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已讀 https://www.booking.com/accommodation/city/jp/ako.ja.html ，住宿列表有舊月份日曆；今天祭典讀者多已訂房，不推臨時訂房，不引用房價庫存。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已讀 https://www.kkday.com/ko/product/216491 ，為鹿久居莊座位預約，非義士祭觀覽席，不推薦、不帶入cid。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已搜尋本事件與平台，未核到直接適用商品；低適合度不硬推，空白不等於平台沒有商品。",
+          "pages": []
+        }
+      ],
+      "reason": "入選；限制及交叉來源性質見facts。"
+    },
+    {
+      "id": "hokkaido-ezoshika-20261215",
+      "title": "北海道蝦夷鹿美食活動明天開始，別把今天媒體試吃會當公開活動",
+      "region": "北海道，參加餐廳與販售店",
+      "category": "美食／活動",
+      "announcementDate": "2026/12/2 15:00 JST原始道廳公告；農水省頁未標初刊日期",
+      "eventDate": "2026/12/15～2027/2/11；12/14為媒體試吃會",
+      "freshness": "超過7天例外：明天正式開始，今日可先查餐廳",
+      "stars": {
+        "viral": 3,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "低",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/14 19:30 Asia/Taipei（編輯建議）",
+      "why": "提供冬季北海道餐食選擇，也修正容易被摘要帶偏的開始日期；不是免費試吃或統一折扣。",
+      "facts": "道廳12/2 PDF、農林水產省活動頁、營運活動頁都列12/15～2/11。100家以上餐廳／販售店參與，沒有單一會場或統一票價，餐點與商品依店收費。12/14媒體試吃不對一般旅客推薦。一般用餐公告未列國籍限制，但抽獎的海外地址、獎品寄送及外國旅客申請資格尚未完全確認，主文不推抽獎。餐廳各自營業日、預約、菜單供應與價格須另詢店；本期未確認個別名額。農水省屬另一政府機關的資訊核對，非獨立現場採訪；PR TIMES道廳稿不另算第二獨立來源。",
+      "sources": [
+        {
+          "label": "道廳12/2原始公告",
+          "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/8/9/7/5/_/02_ezodeer.pdf"
+        },
+        {
+          "label": "農林水產省活動日期",
+          "url": "https://www.maff.go.jp/j/nousin/gibier/event.html"
+        },
+        {
+          "label": "營運活動頁與參加店入口",
+          "url": "https://www.gutabi.jp/pickup/detail/2237"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "主要是各店用餐，尚無已核的本活動預訂商品；不為一餐硬推飯店或無關一日遊。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "score": 80,
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 16,
+        "社群討論潛力": 10,
+        "實用性": 13,
+        "稀缺性": 7,
+        "視覺吸引力": 8,
+        "標題吸引力": 4,
+        "延伸內容價值": 4
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "熱度未確認：未取得兩位作者的48小時內原始讚與留言樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "赤穂義士祭 エゾシカフェア 2026 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc",
+          "赤穂義士祭 エゾシカフェア 2026 site:x.com OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀 https://jp.trip.com/travel-guide/attraction/biei/panoramic-flower-gardens-shikisai-no-oka-90529 ，為四季彩之丘景點頁，不證明參與蝦夷鹿活動。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已讀 https://www.booking.com/accommodation/region/jp/hokkaido.ja.html ，僅全北海道住宿列表，地區過廣且無活動餐食包含證據，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "https://www.kkday.com/ja/product/182384 原頁讀取失敗；搜尋摘要又含5～11月季節營業內容，無法確認冬季可用，不推薦、不產生分潤網址。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已讀 https://www.klook.com/en-US/activity/15633-asahiyama-zoo-shirogane-pond-tour-sapporo/ ，旭山動物園等日遊不能證明包含本活動料理，排除。",
+          "pages": []
+        }
+      ],
+      "reason": "入選；限制及交叉來源性質見facts。"
+    },
+    {
+      "id": "pending-20261214-0",
+      "title": "東北三麗鷗小熊吊飾",
+      "category": "購物",
+      "region": "東北六縣",
+      "announcementDate": "12/11公告；12/14起順次販售",
+      "eventDate": "日期線索見上，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始或索引頁",
+          "url": "https://www.anatc.com/wp-content/uploads/2026/12/News-Release-26-13FUJISEY.pdf"
+        }
+      ],
+      "reason": "已讀官方：各3,300日圓；其他檢索多為同稿轉載，未完成獨立交叉與各店上架確認。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "pending-20261214-1",
+      "title": "CARAPPO虎之門更新",
+      "category": "住宿／設施",
+      "region": "東京",
+      "announcementDate": "12/1公告；12/14更新線索",
+      "eventDate": "日期線索見上，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始或索引頁",
+          "url": "https://www.s-renaissance.co.jp/file.jsp?id=13220"
+        }
+      ],
+      "reason": "未核旅客單次入場資格與費用。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com",
+          "SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261214-2",
+      "title": "博多大眾あいらしか澀谷優惠",
+      "category": "美食",
+      "region": "東京",
+      "announcementDate": "12/6索引；12/14～16線索",
+      "eventDate": "日期線索見上，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始或索引頁",
+          "url": "https://eatdrinktokyo.com/ja/news/"
+        }
+      ],
+      "reason": "尚未核餐點低消、席費與優惠資格，不能推薦330日圓總價。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com",
+          "SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261214-3",
+      "title": "三方五湖遊船優惠",
+      "category": "票券",
+      "region": "北陸福井",
+      "announcementDate": "12/14～3/15線索；原公告未核",
+      "eventDate": "日期線索見上，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始或索引頁",
+          "url": "https://straightpress.jp/20260901"
+        }
+      ],
+      "reason": "索引日期異常，未核實票根限制與實際活動年。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com",
+          "SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261214-4",
+      "title": "SiOKUMA BAKERY開幕",
+      "category": "美食",
+      "region": "關東茨城筑波",
+      "announcementDate": "12/14線索；原公告未核",
+      "eventDate": "日期線索見上，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始或索引頁",
+          "url": "https://straightpress.jp/20260901"
+        }
+      ],
+      "reason": "僅索引線索，未取得原公告與第二來源。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com",
+          "SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261214-5",
+      "title": "TXまるしぇ秋葉原",
+      "category": "購物",
+      "region": "東京",
+      "announcementDate": "12/16開幕線索；原公告未核",
+      "eventDate": "日期線索見上，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始或索引頁",
+          "url": "https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf"
+        }
+      ],
+      "reason": "未讀完原PDF及核預覽會資格，列明日追蹤。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com",
+          "SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261214-6",
+      "title": "日本橋高島屋南館",
+      "category": "購物",
+      "region": "東京",
+      "announcementDate": "12/8公告線索；12/20開幕",
+      "eventDate": "日期線索見上，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始或索引頁",
+          "url": "https://www.takashimaya.co.jp/base/corp/topics/261208a.pdf"
+        }
+      ],
+      "reason": "距開幕仍6天，未核今日新進展與旅客實用項目。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com",
+          "SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261214-7",
+      "title": "島田飴祭",
+      "category": "活動",
+      "region": "東北宮城大和町",
+      "announcementDate": "12/14線索；原公告未核",
+      "eventDate": "日期線索見上，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始或索引頁",
+          "url": "https://www.pref.miyagi.jp/documents/67656/event-2026-december_2.pdf"
+        }
+      ],
+      "reason": "販售時間、數量與旅客取得方式未完成查核。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com",
+          "SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261214-8",
+      "title": "山科義士祭",
+      "category": "活動",
+      "region": "京都",
+      "announcementDate": "12/14日曆線索；原公告未核",
+      "eventDate": "日期線索見上，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始或索引頁",
+          "url": "https://www.event-report.jp/calendar/"
+        }
+      ],
+      "reason": "未讀主辦原頁與當日異動，不混用赤穗活動資訊。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com",
+          "SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261214-9",
+      "title": "銀鏡神樂",
+      "category": "活動",
+      "region": "九州宮崎西都",
+      "announcementDate": "12/14～15線索；原公告未核",
+      "eventDate": "日期線索見上，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始或索引頁",
+          "url": "https://matsurigoto.jp/date/2026-12-14"
+        }
+      ],
+      "reason": "未核夜間交通、參加資格與預約，不推臨時遠途。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com",
+          "SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com"
+        ]
+      }
+    },
+    {
+      "id": "pending-20261214-10",
+      "title": "小樽運河燭光夜",
+      "category": "季節情報",
+      "region": "北海道小樽",
+      "announcementDate": "12/18～27線索；原公告未核",
+      "eventDate": "日期線索見上，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始或索引頁",
+          "url": "https://joino.me/ja/hokkaido/"
+        }
+      ],
+      "reason": "索引未經原始主辦交叉，列觀察。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "pending-20261214-11",
+      "title": "莫埃來白色聖誕",
+      "category": "季節情報",
+      "region": "北海道札幌",
+      "announcementDate": "12/19～20線索；原公告未核",
+      "eventDate": "日期線索見上，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始或索引頁",
+          "url": "https://joino.me/ja/hokkaido/"
+        }
+      ],
+      "reason": "未核400日圓是否為活動費或其他費用，排除價格推薦。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "pending-20261214-12",
+      "title": "南條明珊瑚展",
+      "category": "活動",
+      "region": "沖繩",
+      "announcementDate": "12/15線索；原公告未核",
+      "eventDate": "日期線索見上，尚未完全確認",
+      "sources": [
+        {
+          "label": "待查原始或索引頁",
+          "url": "https://www.okinawastory.jp/event/list?month=12&page=3"
+        }
+      ],
+      "reason": "官方列表僅提供線索，未核展場、票價與第二來源。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達發布門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。",
+        "assessedOn": "2026-12-14"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-14T10:00:15+08:00",
+        "summary": "未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    }
+  ],
+  "followups": [
+    {
+      "title": "蝦夷鹿活動開跑",
+      "next": "12/15～16查參加店實際冬季菜單、價格與預約；目前未確認個別庫存。",
+      "sources": [
+        {
+          "label": "活動頁",
+          "url": "https://www.gutabi.jp/pickup/detail/2237"
+        }
+      ]
+    },
+    {
+      "title": "TXまるしぇ12/16開幕線索",
+      "next": "未來48小時補讀公告、確認12/15預覽會是否對一般人開放，不把預覽當正式營業。",
+      "sources": [
+        {
+          "label": "鐵路公司PDF",
+          "url": "https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf"
+        }
+      ]
+    },
+    {
+      "title": "沖繩珊瑚展",
+      "next": "12/15前核主辦頁、地點、門票及開放時間；目前僅官方列表線索，非確定推薦。",
+      "sources": [
+        {
+          "label": "沖繩觀光活動列表",
+          "url": "https://www.okinawastory.jp/event/list?month=12&page=3"
+        }
+      ]
+    }
+  ],
+  "choice": {
+    "id": "ako-gishisai-20261214",
+    "title": "赤穗義士祭今天舉行：義士行列14:10出發，觀覽席申請已結束",
+    "score": 88,
+    "reason": "僅編輯推薦標籤，不替使用者預選。當日活動與管制更具行動時效。",
+    "versusSecond": "北海道活動明天開始且持續兩個月；赤穗提醒今天午後即失去效用。",
+    "publishAt": "12/14 10:15 Asia/Taipei（編輯建議）",
+    "audience": "已在關西並準備前往赤穗的台灣旅客",
+    "angle": "先釐清時間與座位募集結束，再提醒管制及雨天",
+    "lifecycle": "1天"
+  },
+  "socialResearch": {
+    "checkedAt": "2026-12-14T10:00:15+08:00",
+    "windowHours": 48,
+    "methodVersion": "public-sample-v1",
+    "searchedTopicCount": 12,
+    "qualifiedTopicCount": 0,
+    "limitation": "兩題精選已補查八平台；另十條候選以合併關鍵字查詢，三條未完成逐題補查。原始社群時間與讚／留言不足，不能以新聞或搜尋索引當熱度；Facebook、TikTok回傳robots限制。沒有可計分evidence或虛構零值。",
+    "platformAccess": {
+      "Threads": "未取得合格原貼",
+      "Facebook": "robots限制",
+      "Instagram": "未取得合格原貼",
+      "Dcard": "未取得合格原貼",
+      "PTT": "主要舊遊記或異地泉岳寺，非本事件近期互動",
+      "X": "無合格原始互動；小熊結果為鏡像不採用",
+      "TikTok": "robots限制",
+      "YouTube": "未取得合格原貼"
+    }
+  },
+  "researchText": "日本每日內容雷達\n\n2026-12-14\n\n2026-12-14 10:03:17 Asia/Taipei（日本11:03:17 Asia/Tokyo）；社群截止10:00:15、平台查閱至10:00:37；最後補核官方交通公告\n\n15條候選線索，2題完成核心事實交叉與6串草稿，13題未達門檻、不湊TOP10；未入選題八項與星等未評估，不能稱15題已完整評分。今日完成全國及分區掃描，但不是各類別均有合格新訊。12/12～13既有Suica、JR、福岡補助與流星雨沒有核到新進展，不重複精選。全部熱度未確認，本期無法建立社群熱榜；依內容分數排序。\n\n已查證：赤穗義士祭12/14舉行，觀覽席申請已結束。\n\n已查證：當日雨天原則舉行，部分取消及警報取消仍可能發生。\n\n已查證：北海道蝦夷鹿美食活動12/15～2/11，不是12/14公開試吃。\n\n已查證：蝦夷鹿活動分散各參加店，沒有統一票價；個別餐價供應需詢店。\n\n編輯觀察：今天宜優先當日交通與參加條件，再介紹明天可規劃的餐食。\n\n限制：搜尋有舊年度、異地活動及同稿轉載，未取到可比較的48小時社群原始互動。\n\n八項依序：即時性/台灣旅客相關性/社群討論潛力/實用性/稀缺性/視覺吸引力/標題吸引力/延伸內容價值；上限20/20/15/15/10/10/5/5；分數星等為編輯預估，非已驗證熱度。\n\n赤穗義士祭今天舉行：義士行列14:10出發，觀覽席申請已結束\n關西兵庫縣赤穗市，赤穗城跡／お城通り／活動／交通\n原概要2026/9/10；市府頁12/10更新；地方報紙12/11報導\n2026/12/14 JST 10:00～16:00左右；義士行列14:10預定出發\n八項 20/16/12/15/9/9/4/3；總分 88\n爆紅／收藏／分享 ★★★★/★★★★/★★★★★；風險中；時效今天活動；超過7天例外：當日行前提醒，非今天新公告；生命週期1天\n現在發 12/14 10:15 Asia/Taipei（編輯建議）\n市府與赤穗民報交叉確認12/14祭典及松平健出演。民報記義士行列14:10由赤穗城跡大手門出發；整體活動與各行列時段不同。市府明示雨天原則舉行，但當日可能局部取消、氣象警報時可能全體取消，未取得現場實況，不稱已順利開始。有料觀覽席原價2,000日圓，申請已結束，不當成現售票券。一般沿線觀覽未列國籍限制；個別寺院設施另收費。交通規制9:00～17:30見民報與市府露店募集公告，並非JR停駛。\n分潤低：祭典今天即舉行，讀者多已安排行程；觀覽席申請已結束，不能自然接成可購票商品。\n[市府最新活動及雨天說明](https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai123.html)\n[赤穗民報12/11](https://www.ako-minpo.jp/news/19490.html)\n[原概要9/10](https://www.ako-minpo.jp/news/19365.html)\n[官方觀覽席募集已結束](https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/kanranseki123.html)\n[官方交通規制時段](https://www.city.ako.lg.jp/kensetsu/kankou/123roten-bosyuu.html)\n\n北海道蝦夷鹿美食活動明天開始，別把今天媒體試吃會當公開活動\n北海道，參加餐廳與販售店／美食／活動\n2026/12/2 15:00 JST原始道廳公告；農水省頁未標初刊日期\n2026/12/15～2027/2/11；12/14為媒體試吃會\n八項 18/16/10/13/7/8/4/4；總分 80\n爆紅／收藏／分享 ★★★/★★★★/★★★★；風險低；時效超過7天例外：明天正式開始，今日可先查餐廳；生命週期1個月以上\n晚上發 12/14 19:30 Asia/Taipei（編輯建議）\n道廳12/2 PDF、農林水產省活動頁、營運活動頁都列12/15～2/11。100家以上餐廳／販售店參與，沒有單一會場或統一票價，餐點與商品依店收費。12/14媒體試吃不對一般旅客推薦。一般用餐公告未列國籍限制，但抽獎的海外地址、獎品寄送及外國旅客申請資格尚未完全確認，主文不推抽獎。餐廳各自營業日、預約、菜單供應與價格須另詢店；本期未確認個別名額。農水省屬另一政府機關的資訊核對，非獨立現場採訪；PR TIMES道廳稿不另算第二獨立來源。\n分潤低：主要是各店用餐，尚無已核的本活動預訂商品；不為一餐硬推飯店或無關一日遊。\n[道廳12/2原始公告](https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/8/9/7/5/_/02_ezodeer.pdf)\n[農林水產省活動日期](https://www.maff.go.jp/j/nousin/gibier/event.html)\n[營運活動頁與參加店入口](https://www.gutabi.jp/pickup/detail/2237)\n\n東北三麗鷗小熊吊飾\n東北六縣／購物\n12/11公告；12/14起順次販售\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n已讀官方：各3,300日圓；其他檢索多為同稿轉載，未完成獨立交叉與各店上架確認。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://www.anatc.com/wp-content/uploads/2026/12/News-Release-26-13FUJISEY.pdf)\n\nCARAPPO虎之門更新\n東京／住宿／設施\n12/1公告；12/14更新線索\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n未核旅客單次入場資格與費用。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://www.s-renaissance.co.jp/file.jsp?id=13220)\n\n博多大眾あいらしか澀谷優惠\n東京／美食\n12/6索引；12/14～16線索\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n尚未核餐點低消、席費與優惠資格，不能推薦330日圓總價。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://eatdrinktokyo.com/ja/news/)\n\n三方五湖遊船優惠\n北陸福井／票券\n12/14～3/15線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n索引日期異常，未核實票根限制與實際活動年。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://straightpress.jp/20260901)\n\nSiOKUMA BAKERY開幕\n關東茨城筑波／美食\n12/14線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n僅索引線索，未取得原公告與第二來源。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://straightpress.jp/20260901)\n\nTXまるしぇ秋葉原\n東京／購物\n12/16開幕線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n未讀完原PDF及核預覽會資格，列明日追蹤。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf)\n\n日本橋高島屋南館\n東京／購物\n12/8公告線索；12/20開幕\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n距開幕仍6天，未核今日新進展與旅客實用項目。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://www.takashimaya.co.jp/base/corp/topics/261208a.pdf)\n\n島田飴祭\n東北宮城大和町／活動\n12/14線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n販售時間、數量與旅客取得方式未完成查核。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://www.pref.miyagi.jp/documents/67656/event-2026-december_2.pdf)\n\n山科義士祭\n京都／活動\n12/14日曆線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n未讀主辦原頁與當日異動，不混用赤穗活動資訊。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://www.event-report.jp/calendar/)\n\n銀鏡神樂\n九州宮崎西都／活動\n12/14～15線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n未核夜間交通、參加資格與預約，不推臨時遠途。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://matsurigoto.jp/date/2026-12-14)\n\n小樽運河燭光夜\n北海道小樽／季節情報\n12/18～27線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n索引未經原始主辦交叉，列觀察。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://joino.me/ja/hokkaido/)\n\n莫埃來白色聖誕\n北海道札幌／季節情報\n12/19～20線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n未核400日圓是否為活動費或其他費用，排除價格推薦。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://joino.me/ja/hokkaido/)\n\n南條明珊瑚展\n沖繩／活動\n12/15線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n官方列表僅提供線索，未核展場、票價與第二來源。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://www.okinawastory.jp/event/list?month=12&page=3)\n\n完整查核資料（不含草稿）\n\n{\n  \"candidates\": [\n    {\n      \"id\": \"ako-gishisai-20261214\",\n      \"title\": \"赤穗義士祭今天舉行：義士行列14:10出發，觀覽席申請已結束\",\n      \"region\": \"關西兵庫縣赤穗市，赤穗城跡／お城通り\",\n      \"category\": \"活動／交通\",\n      \"announcementDate\": \"原概要2026/9/10；市府頁12/10更新；地方報紙12/11報導\",\n      \"eventDate\": \"2026/12/14 JST 10:00～16:00左右；義士行列14:10預定出發\",\n      \"freshness\": \"今天活動；超過7天例外：當日行前提醒，非今天新公告\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 4,\n        \"share\": 5\n      },\n      \"risk\": \"中\",\n      \"lifecycle\": \"1天\",\n      \"publishDecision\": \"現在發\",\n      \"publishAt\": \"12/14 10:15 Asia/Taipei（編輯建議）\",\n      \"why\": \"適合已在關西且能趕到的旅客；提醒管制與報名結束比臨時推訂房更實用。\",\n      \"facts\": \"市府與赤穗民報交叉確認12/14祭典及松平健出演。民報記義士行列14:10由赤穗城跡大手門出發；整體活動與各行列時段不同。市府明示雨天原則舉行，但當日可能局部取消、氣象警報時可能全體取消，未取得現場實況，不稱已順利開始。有料觀覽席原價2,000日圓，申請已結束，不當成現售票券。一般沿線觀覽未列國籍限制；個別寺院設施另收費。交通規制9:00～17:30見民報與市府露店募集公告，並非JR停駛。\",\n      \"sources\": [\n        {\n          \"label\": \"市府最新活動及雨天說明\",\n          \"url\": \"https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai123.html\"\n        },\n        {\n          \"label\": \"赤穗民報12/11\",\n          \"url\": \"https://www.ako-minpo.jp/news/19490.html\"\n        },\n        {\n          \"label\": \"原概要9/10\",\n          \"url\": \"https://www.ako-minpo.jp/news/19365.html\"\n        },\n        {\n          \"label\": \"官方觀覽席募集已結束\",\n          \"url\": \"https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/kanranseki123.html\"\n        },\n        {\n          \"label\": \"官方交通規制時段\",\n          \"url\": \"https://www.city.ako.lg.jp/kensetsu/kankou/123roten-bosyuu.html\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"低\",\n        \"reason\": \"祭典今天即舉行，讀者多已安排行程；觀覽席申請已結束，不能自然接成可購票商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"score\": 88,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 16,\n        \"社群討論潛力\": 12,\n        \"實用性\": 15,\n        \"稀缺性\": 9,\n        \"視覺吸引力\": 9,\n        \"標題吸引力\": 4,\n        \"延伸內容價值\": 3\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"熱度未確認：未取得兩位作者的48小時內原始讚與留言樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"赤穂義士祭 エゾシカフェア 2026 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc\",\n          \"赤穂義士祭 エゾシカフェア 2026 site:x.com OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"查閱至10:00:37台灣時間：Trip赤穗站前飯店地圖頁讀取失敗，其他結果是異地石像或旭川講談會，不是本祭票券。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已讀 https://www.booking.com/accommodation/city/jp/ako.ja.html ，住宿列表有舊月份日曆；今天祭典讀者多已訂房，不推臨時訂房，不引用房價庫存。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已讀 https://www.kkday.com/ko/product/216491 ，為鹿久居莊座位預約，非義士祭觀覽席，不推薦、不帶入cid。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已搜尋本事件與平台，未核到直接適用商品；低適合度不硬推，空白不等於平台沒有商品。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；限制及交叉來源性質見facts。\"\n    },\n    {\n      \"id\": \"hokkaido-ezoshika-20261215\",\n      \"title\": \"北海道蝦夷鹿美食活動明天開始，別把今天媒體試吃會當公開活動\",\n      \"region\": \"北海道，參加餐廳與販售店\",\n      \"category\": \"美食／活動\",\n      \"announcementDate\": \"2026/12/2 15:00 JST原始道廳公告；農水省頁未標初刊日期\",\n      \"eventDate\": \"2026/12/15～2027/2/11；12/14為媒體試吃會\",\n      \"freshness\": \"超過7天例外：明天正式開始，今日可先查餐廳\",\n      \"stars\": {\n        \"viral\": 3,\n        \"save\": 4,\n        \"share\": 4\n      },\n      \"risk\": \"低\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/14 19:30 Asia/Taipei（編輯建議）\",\n      \"why\": \"提供冬季北海道餐食選擇，也修正容易被摘要帶偏的開始日期；不是免費試吃或統一折扣。\",\n      \"facts\": \"道廳12/2 PDF、農林水產省活動頁、營運活動頁都列12/15～2/11。100家以上餐廳／販售店參與，沒有單一會場或統一票價，餐點與商品依店收費。12/14媒體試吃不對一般旅客推薦。一般用餐公告未列國籍限制，但抽獎的海外地址、獎品寄送及外國旅客申請資格尚未完全確認，主文不推抽獎。餐廳各自營業日、預約、菜單供應與價格須另詢店；本期未確認個別名額。農水省屬另一政府機關的資訊核對，非獨立現場採訪；PR TIMES道廳稿不另算第二獨立來源。\",\n      \"sources\": [\n        {\n          \"label\": \"道廳12/2原始公告\",\n          \"url\": \"https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/8/9/7/5/_/02_ezodeer.pdf\"\n        },\n        {\n          \"label\": \"農林水產省活動日期\",\n          \"url\": \"https://www.maff.go.jp/j/nousin/gibier/event.html\"\n        },\n        {\n          \"label\": \"營運活動頁與參加店入口\",\n          \"url\": \"https://www.gutabi.jp/pickup/detail/2237\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"低\",\n        \"reason\": \"主要是各店用餐，尚無已核的本活動預訂商品；不為一餐硬推飯店或無關一日遊。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"score\": 80,\n      \"scoreBreakdown\": {\n        \"即時性\": 18,\n        \"台灣旅客相關性\": 16,\n        \"社群討論潛力\": 10,\n        \"實用性\": 13,\n        \"稀缺性\": 7,\n        \"視覺吸引力\": 8,\n        \"標題吸引力\": 4,\n        \"延伸內容價值\": 4\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"熱度未確認：未取得兩位作者的48小時內原始讚與留言樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"赤穂義士祭 エゾシカフェア 2026 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc\",\n          \"赤穂義士祭 エゾシカフェア 2026 site:x.com OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已讀 https://jp.trip.com/travel-guide/attraction/biei/panoramic-flower-gardens-shikisai-no-oka-90529 ，為四季彩之丘景點頁，不證明參與蝦夷鹿活動。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已讀 https://www.booking.com/accommodation/region/jp/hokkaido.ja.html ，僅全北海道住宿列表，地區過廣且無活動餐食包含證據，不推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"https://www.kkday.com/ja/product/182384 原頁讀取失敗；搜尋摘要又含5～11月季節營業內容，無法確認冬季可用，不推薦、不產生分潤網址。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已讀 https://www.klook.com/en-US/activity/15633-asahiyama-zoo-shirogane-pond-tour-sapporo/ ，旭山動物園等日遊不能證明包含本活動料理，排除。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；限制及交叉來源性質見facts。\"\n    },\n    {\n      \"id\": \"pending-20261214-0\",\n      \"title\": \"東北三麗鷗小熊吊飾\",\n      \"category\": \"購物\",\n      \"region\": \"東北六縣\",\n      \"announcementDate\": \"12/11公告；12/14起順次販售\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://www.anatc.com/wp-content/uploads/2026/12/News-Release-26-13FUJISEY.pdf\"\n        }\n      ],\n      \"reason\": \"已讀官方：各3,300日圓；其他檢索多為同稿轉載，未完成獨立交叉與各店上架確認。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": []\n      }\n    },\n    {\n      \"id\": \"pending-20261214-1\",\n      \"title\": \"CARAPPO虎之門更新\",\n      \"category\": \"住宿／設施\",\n      \"region\": \"東京\",\n      \"announcementDate\": \"12/1公告；12/14更新線索\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://www.s-renaissance.co.jp/file.jsp?id=13220\"\n        }\n      ],\n      \"reason\": \"未核旅客單次入場資格與費用。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-2\",\n      \"title\": \"博多大眾あいらしか澀谷優惠\",\n      \"category\": \"美食\",\n      \"region\": \"東京\",\n      \"announcementDate\": \"12/6索引；12/14～16線索\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://eatdrinktokyo.com/ja/news/\"\n        }\n      ],\n      \"reason\": \"尚未核餐點低消、席費與優惠資格，不能推薦330日圓總價。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-3\",\n      \"title\": \"三方五湖遊船優惠\",\n      \"category\": \"票券\",\n      \"region\": \"北陸福井\",\n      \"announcementDate\": \"12/14～3/15線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://straightpress.jp/20260901\"\n        }\n      ],\n      \"reason\": \"索引日期異常，未核實票根限制與實際活動年。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-4\",\n      \"title\": \"SiOKUMA BAKERY開幕\",\n      \"category\": \"美食\",\n      \"region\": \"關東茨城筑波\",\n      \"announcementDate\": \"12/14線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://straightpress.jp/20260901\"\n        }\n      ],\n      \"reason\": \"僅索引線索，未取得原公告與第二來源。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-5\",\n      \"title\": \"TXまるしぇ秋葉原\",\n      \"category\": \"購物\",\n      \"region\": \"東京\",\n      \"announcementDate\": \"12/16開幕線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf\"\n        }\n      ],\n      \"reason\": \"未讀完原PDF及核預覽會資格，列明日追蹤。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-6\",\n      \"title\": \"日本橋高島屋南館\",\n      \"category\": \"購物\",\n      \"region\": \"東京\",\n      \"announcementDate\": \"12/8公告線索；12/20開幕\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://www.takashimaya.co.jp/base/corp/topics/261208a.pdf\"\n        }\n      ],\n      \"reason\": \"距開幕仍6天，未核今日新進展與旅客實用項目。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-7\",\n      \"title\": \"島田飴祭\",\n      \"category\": \"活動\",\n      \"region\": \"東北宮城大和町\",\n      \"announcementDate\": \"12/14線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://www.pref.miyagi.jp/documents/67656/event-2026-december_2.pdf\"\n        }\n      ],\n      \"reason\": \"販售時間、數量與旅客取得方式未完成查核。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-8\",\n      \"title\": \"山科義士祭\",\n      \"category\": \"活動\",\n      \"region\": \"京都\",\n      \"announcementDate\": \"12/14日曆線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://www.event-report.jp/calendar/\"\n        }\n      ],\n      \"reason\": \"未讀主辦原頁與當日異動，不混用赤穗活動資訊。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-9\",\n      \"title\": \"銀鏡神樂\",\n      \"category\": \"活動\",\n      \"region\": \"九州宮崎西都\",\n      \"announcementDate\": \"12/14～15線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://matsurigoto.jp/date/2026-12-14\"\n        }\n      ],\n      \"reason\": \"未核夜間交通、參加資格與預約，不推臨時遠途。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-10\",\n      \"title\": \"小樽運河燭光夜\",\n      \"category\": \"季節情報\",\n      \"region\": \"北海道小樽\",\n      \"announcementDate\": \"12/18～27線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://joino.me/ja/hokkaido/\"\n        }\n      ],\n      \"reason\": \"索引未經原始主辦交叉，列觀察。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": []\n      }\n    },\n    {\n      \"id\": \"pending-20261214-11\",\n      \"title\": \"莫埃來白色聖誕\",\n      \"category\": \"季節情報\",\n      \"region\": \"北海道札幌\",\n      \"announcementDate\": \"12/19～20線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://joino.me/ja/hokkaido/\"\n        }\n      ],\n      \"reason\": \"未核400日圓是否為活動費或其他費用，排除價格推薦。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": []\n      }\n    },\n    {\n      \"id\": \"pending-20261214-12\",\n      \"title\": \"南條明珊瑚展\",\n      \"category\": \"活動\",\n      \"region\": \"沖繩\",\n      \"announcementDate\": \"12/15線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://www.okinawastory.jp/event/list?month=12&page=3\"\n        }\n      ],\n      \"reason\": \"官方列表僅提供線索，未核展場、票價與第二來源。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": []\n      }\n    }\n  ],\n  \"choice\": {\n    \"id\": \"ako-gishisai-20261214\",\n    \"title\": \"赤穗義士祭今天舉行：義士行列14:10出發，觀覽席申請已結束\",\n    \"score\": 88,\n    \"reason\": \"僅編輯推薦標籤，不替使用者預選。當日活動與管制更具行動時效。\",\n    \"versusSecond\": \"北海道活動明天開始且持續兩個月；赤穗提醒今天午後即失去效用。\",\n    \"publishAt\": \"12/14 10:15 Asia/Taipei（編輯建議）\",\n    \"audience\": \"已在關西並準備前往赤穗的台灣旅客\",\n    \"angle\": \"先釐清時間與座位募集結束，再提醒管制及雨天\",\n    \"lifecycle\": \"1天\"\n  },\n  \"socialResearch\": {\n    \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n    \"windowHours\": 48,\n    \"methodVersion\": \"public-sample-v1\",\n    \"searchedTopicCount\": 12,\n    \"qualifiedTopicCount\": 0,\n    \"limitation\": \"兩題精選已補查八平台；另十條候選以合併關鍵字查詢，三條未完成逐題補查。原始社群時間與讚／留言不足，不能以新聞或搜尋索引當熱度；Facebook、TikTok回傳robots限制。沒有可計分evidence或虛構零值。\",\n    \"platformAccess\": {\n      \"Threads\": \"未取得合格原貼\",\n      \"Facebook\": \"robots限制\",\n      \"Instagram\": \"未取得合格原貼\",\n      \"Dcard\": \"未取得合格原貼\",\n      \"PTT\": \"主要舊遊記或異地泉岳寺，非本事件近期互動\",\n      \"X\": \"無合格原始互動；小熊結果為鏡像不採用\",\n      \"TikTok\": \"robots限制\",\n      \"YouTube\": \"未取得合格原貼\"\n    }\n  },\n  \"followups\": [\n    {\n      \"title\": \"蝦夷鹿活動開跑\",\n      \"next\": \"12/15～16查參加店實際冬季菜單、價格與預約；目前未確認個別庫存。\",\n      \"sources\": [\n        {\n          \"label\": \"活動頁\",\n          \"url\": \"https://www.gutabi.jp/pickup/detail/2237\"\n        }\n      ]\n    },\n    {\n      \"title\": \"TXまるしぇ12/16開幕線索\",\n      \"next\": \"未來48小時補讀公告、確認12/15預覽會是否對一般人開放，不把預覽當正式營業。\",\n      \"sources\": [\n        {\n          \"label\": \"鐵路公司PDF\",\n          \"url\": \"https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf\"\n        }\n      ]\n    },\n    {\n      \"title\": \"沖繩珊瑚展\",\n      \"next\": \"12/15前核主辦頁、地點、門票及開放時間；目前僅官方列表線索，非確定推薦。\",\n      \"sources\": [\n        {\n          \"label\": \"沖繩觀光活動列表\",\n          \"url\": \"https://www.okinawastory.jp/event/list?month=12&page=3\"\n        }\n      ]\n    }\n  ]\n}",
+  "fullText": "日本每日內容雷達\n\n2026-12-14\n\n2026-12-14 10:03:17 Asia/Taipei（日本11:03:17 Asia/Tokyo）；社群截止10:00:15、平台查閱至10:00:37；最後補核官方交通公告\n\n15條候選線索，2題完成核心事實交叉與6串草稿，13題未達門檻、不湊TOP10；未入選題八項與星等未評估，不能稱15題已完整評分。今日完成全國及分區掃描，但不是各類別均有合格新訊。12/12～13既有Suica、JR、福岡補助與流星雨沒有核到新進展，不重複精選。全部熱度未確認，本期無法建立社群熱榜；依內容分數排序。\n\n已查證：赤穗義士祭12/14舉行，觀覽席申請已結束。\n\n已查證：當日雨天原則舉行，部分取消及警報取消仍可能發生。\n\n已查證：北海道蝦夷鹿美食活動12/15～2/11，不是12/14公開試吃。\n\n已查證：蝦夷鹿活動分散各參加店，沒有統一票價；個別餐價供應需詢店。\n\n編輯觀察：今天宜優先當日交通與參加條件，再介紹明天可規劃的餐食。\n\n限制：搜尋有舊年度、異地活動及同稿轉載，未取到可比較的48小時社群原始互動。\n\n八項依序：即時性/台灣旅客相關性/社群討論潛力/實用性/稀缺性/視覺吸引力/標題吸引力/延伸內容價值；上限20/20/15/15/10/10/5/5；分數星等為編輯預估，非已驗證熱度。\n\n赤穗義士祭今天舉行：義士行列14:10出發，觀覽席申請已結束\n關西兵庫縣赤穗市，赤穗城跡／お城通り／活動／交通\n原概要2026/9/10；市府頁12/10更新；地方報紙12/11報導\n2026/12/14 JST 10:00～16:00左右；義士行列14:10預定出發\n八項 20/16/12/15/9/9/4/3；總分 88\n爆紅／收藏／分享 ★★★★/★★★★/★★★★★；風險中；時效今天活動；超過7天例外：當日行前提醒，非今天新公告；生命週期1天\n現在發 12/14 10:15 Asia/Taipei（編輯建議）\n市府與赤穗民報交叉確認12/14祭典及松平健出演。民報記義士行列14:10由赤穗城跡大手門出發；整體活動與各行列時段不同。市府明示雨天原則舉行，但當日可能局部取消、氣象警報時可能全體取消，未取得現場實況，不稱已順利開始。有料觀覽席原價2,000日圓，申請已結束，不當成現售票券。一般沿線觀覽未列國籍限制；個別寺院設施另收費。交通規制9:00～17:30見民報與市府露店募集公告，並非JR停駛。\n分潤低：祭典今天即舉行，讀者多已安排行程；觀覽席申請已結束，不能自然接成可購票商品。\n[市府最新活動及雨天說明](https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai123.html)\n[赤穗民報12/11](https://www.ako-minpo.jp/news/19490.html)\n[原概要9/10](https://www.ako-minpo.jp/news/19365.html)\n[官方觀覽席募集已結束](https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/kanranseki123.html)\n[官方交通規制時段](https://www.city.ako.lg.jp/kensetsu/kankou/123roten-bosyuu.html)\n\n北海道蝦夷鹿美食活動明天開始，別把今天媒體試吃會當公開活動\n北海道，參加餐廳與販售店／美食／活動\n2026/12/2 15:00 JST原始道廳公告；農水省頁未標初刊日期\n2026/12/15～2027/2/11；12/14為媒體試吃會\n八項 18/16/10/13/7/8/4/4；總分 80\n爆紅／收藏／分享 ★★★/★★★★/★★★★；風險低；時效超過7天例外：明天正式開始，今日可先查餐廳；生命週期1個月以上\n晚上發 12/14 19:30 Asia/Taipei（編輯建議）\n道廳12/2 PDF、農林水產省活動頁、營運活動頁都列12/15～2/11。100家以上餐廳／販售店參與，沒有單一會場或統一票價，餐點與商品依店收費。12/14媒體試吃不對一般旅客推薦。一般用餐公告未列國籍限制，但抽獎的海外地址、獎品寄送及外國旅客申請資格尚未完全確認，主文不推抽獎。餐廳各自營業日、預約、菜單供應與價格須另詢店；本期未確認個別名額。農水省屬另一政府機關的資訊核對，非獨立現場採訪；PR TIMES道廳稿不另算第二獨立來源。\n分潤低：主要是各店用餐，尚無已核的本活動預訂商品；不為一餐硬推飯店或無關一日遊。\n[道廳12/2原始公告](https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/8/9/7/5/_/02_ezodeer.pdf)\n[農林水產省活動日期](https://www.maff.go.jp/j/nousin/gibier/event.html)\n[營運活動頁與參加店入口](https://www.gutabi.jp/pickup/detail/2237)\n\n東北三麗鷗小熊吊飾\n東北六縣／購物\n12/11公告；12/14起順次販售\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n已讀官方：各3,300日圓；其他檢索多為同稿轉載，未完成獨立交叉與各店上架確認。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://www.anatc.com/wp-content/uploads/2026/12/News-Release-26-13FUJISEY.pdf)\n\nCARAPPO虎之門更新\n東京／住宿／設施\n12/1公告；12/14更新線索\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n未核旅客單次入場資格與費用。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://www.s-renaissance.co.jp/file.jsp?id=13220)\n\n博多大眾あいらしか澀谷優惠\n東京／美食\n12/6索引；12/14～16線索\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n尚未核餐點低消、席費與優惠資格，不能推薦330日圓總價。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://eatdrinktokyo.com/ja/news/)\n\n三方五湖遊船優惠\n北陸福井／票券\n12/14～3/15線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n索引日期異常，未核實票根限制與實際活動年。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://straightpress.jp/20260901)\n\nSiOKUMA BAKERY開幕\n關東茨城筑波／美食\n12/14線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n僅索引線索，未取得原公告與第二來源。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://straightpress.jp/20260901)\n\nTXまるしぇ秋葉原\n東京／購物\n12/16開幕線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n未讀完原PDF及核預覽會資格，列明日追蹤。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf)\n\n日本橋高島屋南館\n東京／購物\n12/8公告線索；12/20開幕\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n距開幕仍6天，未核今日新進展與旅客實用項目。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://www.takashimaya.co.jp/base/corp/topics/261208a.pdf)\n\n島田飴祭\n東北宮城大和町／活動\n12/14線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n販售時間、數量與旅客取得方式未完成查核。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://www.pref.miyagi.jp/documents/67656/event-2026-december_2.pdf)\n\n山科義士祭\n京都／活動\n12/14日曆線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n未讀主辦原頁與當日異動，不混用赤穗活動資訊。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://www.event-report.jp/calendar/)\n\n銀鏡神樂\n九州宮崎西都／活動\n12/14～15線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n未核夜間交通、參加資格與預約，不推臨時遠途。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://matsurigoto.jp/date/2026-12-14)\n\n小樽運河燭光夜\n北海道小樽／季節情報\n12/18～27線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n索引未經原始主辦交叉，列觀察。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://joino.me/ja/hokkaido/)\n\n莫埃來白色聖誕\n北海道札幌／季節情報\n12/19～20線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n未核400日圓是否為活動費或其他費用，排除價格推薦。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://joino.me/ja/hokkaido/)\n\n南條明珊瑚展\n沖繩／活動\n12/15線索；原公告未核\n日期線索見上，尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達發布門檻；生命週期未評估\n先收藏觀察 \n官方列表僅提供線索，未核展場、票價與第二來源。\n分潤未評估：未完成查核，不推薦商品。\n[待查原始或索引頁](https://www.okinawastory.jp/event/list?month=12&page=3)\n\n完整查核資料（不含草稿）\n\n{\n  \"candidates\": [\n    {\n      \"id\": \"ako-gishisai-20261214\",\n      \"title\": \"赤穗義士祭今天舉行：義士行列14:10出發，觀覽席申請已結束\",\n      \"region\": \"關西兵庫縣赤穗市，赤穗城跡／お城通り\",\n      \"category\": \"活動／交通\",\n      \"announcementDate\": \"原概要2026/9/10；市府頁12/10更新；地方報紙12/11報導\",\n      \"eventDate\": \"2026/12/14 JST 10:00～16:00左右；義士行列14:10預定出發\",\n      \"freshness\": \"今天活動；超過7天例外：當日行前提醒，非今天新公告\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 4,\n        \"share\": 5\n      },\n      \"risk\": \"中\",\n      \"lifecycle\": \"1天\",\n      \"publishDecision\": \"現在發\",\n      \"publishAt\": \"12/14 10:15 Asia/Taipei（編輯建議）\",\n      \"why\": \"適合已在關西且能趕到的旅客；提醒管制與報名結束比臨時推訂房更實用。\",\n      \"facts\": \"市府與赤穗民報交叉確認12/14祭典及松平健出演。民報記義士行列14:10由赤穗城跡大手門出發；整體活動與各行列時段不同。市府明示雨天原則舉行，但當日可能局部取消、氣象警報時可能全體取消，未取得現場實況，不稱已順利開始。有料觀覽席原價2,000日圓，申請已結束，不當成現售票券。一般沿線觀覽未列國籍限制；個別寺院設施另收費。交通規制9:00～17:30見民報與市府露店募集公告，並非JR停駛。\",\n      \"sources\": [\n        {\n          \"label\": \"市府最新活動及雨天說明\",\n          \"url\": \"https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai123.html\"\n        },\n        {\n          \"label\": \"赤穗民報12/11\",\n          \"url\": \"https://www.ako-minpo.jp/news/19490.html\"\n        },\n        {\n          \"label\": \"原概要9/10\",\n          \"url\": \"https://www.ako-minpo.jp/news/19365.html\"\n        },\n        {\n          \"label\": \"官方觀覽席募集已結束\",\n          \"url\": \"https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/kanranseki123.html\"\n        },\n        {\n          \"label\": \"官方交通規制時段\",\n          \"url\": \"https://www.city.ako.lg.jp/kensetsu/kankou/123roten-bosyuu.html\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"低\",\n        \"reason\": \"祭典今天即舉行，讀者多已安排行程；觀覽席申請已結束，不能自然接成可購票商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"score\": 88,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 16,\n        \"社群討論潛力\": 12,\n        \"實用性\": 15,\n        \"稀缺性\": 9,\n        \"視覺吸引力\": 9,\n        \"標題吸引力\": 4,\n        \"延伸內容價值\": 3\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"熱度未確認：未取得兩位作者的48小時內原始讚與留言樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"赤穂義士祭 エゾシカフェア 2026 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc\",\n          \"赤穂義士祭 エゾシカフェア 2026 site:x.com OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"查閱至10:00:37台灣時間：Trip赤穗站前飯店地圖頁讀取失敗，其他結果是異地石像或旭川講談會，不是本祭票券。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已讀 https://www.booking.com/accommodation/city/jp/ako.ja.html ，住宿列表有舊月份日曆；今天祭典讀者多已訂房，不推臨時訂房，不引用房價庫存。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已讀 https://www.kkday.com/ko/product/216491 ，為鹿久居莊座位預約，非義士祭觀覽席，不推薦、不帶入cid。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已搜尋本事件與平台，未核到直接適用商品；低適合度不硬推，空白不等於平台沒有商品。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；限制及交叉來源性質見facts。\"\n    },\n    {\n      \"id\": \"hokkaido-ezoshika-20261215\",\n      \"title\": \"北海道蝦夷鹿美食活動明天開始，別把今天媒體試吃會當公開活動\",\n      \"region\": \"北海道，參加餐廳與販售店\",\n      \"category\": \"美食／活動\",\n      \"announcementDate\": \"2026/12/2 15:00 JST原始道廳公告；農水省頁未標初刊日期\",\n      \"eventDate\": \"2026/12/15～2027/2/11；12/14為媒體試吃會\",\n      \"freshness\": \"超過7天例外：明天正式開始，今日可先查餐廳\",\n      \"stars\": {\n        \"viral\": 3,\n        \"save\": 4,\n        \"share\": 4\n      },\n      \"risk\": \"低\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/14 19:30 Asia/Taipei（編輯建議）\",\n      \"why\": \"提供冬季北海道餐食選擇，也修正容易被摘要帶偏的開始日期；不是免費試吃或統一折扣。\",\n      \"facts\": \"道廳12/2 PDF、農林水產省活動頁、營運活動頁都列12/15～2/11。100家以上餐廳／販售店參與，沒有單一會場或統一票價，餐點與商品依店收費。12/14媒體試吃不對一般旅客推薦。一般用餐公告未列國籍限制，但抽獎的海外地址、獎品寄送及外國旅客申請資格尚未完全確認，主文不推抽獎。餐廳各自營業日、預約、菜單供應與價格須另詢店；本期未確認個別名額。農水省屬另一政府機關的資訊核對，非獨立現場採訪；PR TIMES道廳稿不另算第二獨立來源。\",\n      \"sources\": [\n        {\n          \"label\": \"道廳12/2原始公告\",\n          \"url\": \"https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/8/9/7/5/_/02_ezodeer.pdf\"\n        },\n        {\n          \"label\": \"農林水產省活動日期\",\n          \"url\": \"https://www.maff.go.jp/j/nousin/gibier/event.html\"\n        },\n        {\n          \"label\": \"營運活動頁與參加店入口\",\n          \"url\": \"https://www.gutabi.jp/pickup/detail/2237\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"低\",\n        \"reason\": \"主要是各店用餐，尚無已核的本活動預訂商品；不為一餐硬推飯店或無關一日遊。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"score\": 80,\n      \"scoreBreakdown\": {\n        \"即時性\": 18,\n        \"台灣旅客相關性\": 16,\n        \"社群討論潛力\": 10,\n        \"實用性\": 13,\n        \"稀缺性\": 7,\n        \"視覺吸引力\": 8,\n        \"標題吸引力\": 4,\n        \"延伸內容價值\": 4\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"熱度未確認：未取得兩位作者的48小時內原始讚與留言樣本。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"赤穂義士祭 エゾシカフェア 2026 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc\",\n          \"赤穂義士祭 エゾシカフェア 2026 site:x.com OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已讀 https://jp.trip.com/travel-guide/attraction/biei/panoramic-flower-gardens-shikisai-no-oka-90529 ，為四季彩之丘景點頁，不證明參與蝦夷鹿活動。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已讀 https://www.booking.com/accommodation/region/jp/hokkaido.ja.html ，僅全北海道住宿列表，地區過廣且無活動餐食包含證據，不推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"https://www.kkday.com/ja/product/182384 原頁讀取失敗；搜尋摘要又含5～11月季節營業內容，無法確認冬季可用，不推薦、不產生分潤網址。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已讀 https://www.klook.com/en-US/activity/15633-asahiyama-zoo-shirogane-pond-tour-sapporo/ ，旭山動物園等日遊不能證明包含本活動料理，排除。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；限制及交叉來源性質見facts。\"\n    },\n    {\n      \"id\": \"pending-20261214-0\",\n      \"title\": \"東北三麗鷗小熊吊飾\",\n      \"category\": \"購物\",\n      \"region\": \"東北六縣\",\n      \"announcementDate\": \"12/11公告；12/14起順次販售\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://www.anatc.com/wp-content/uploads/2026/12/News-Release-26-13FUJISEY.pdf\"\n        }\n      ],\n      \"reason\": \"已讀官方：各3,300日圓；其他檢索多為同稿轉載，未完成獨立交叉與各店上架確認。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": []\n      }\n    },\n    {\n      \"id\": \"pending-20261214-1\",\n      \"title\": \"CARAPPO虎之門更新\",\n      \"category\": \"住宿／設施\",\n      \"region\": \"東京\",\n      \"announcementDate\": \"12/1公告；12/14更新線索\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://www.s-renaissance.co.jp/file.jsp?id=13220\"\n        }\n      ],\n      \"reason\": \"未核旅客單次入場資格與費用。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-2\",\n      \"title\": \"博多大眾あいらしか澀谷優惠\",\n      \"category\": \"美食\",\n      \"region\": \"東京\",\n      \"announcementDate\": \"12/6索引；12/14～16線索\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://eatdrinktokyo.com/ja/news/\"\n        }\n      ],\n      \"reason\": \"尚未核餐點低消、席費與優惠資格，不能推薦330日圓總價。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-3\",\n      \"title\": \"三方五湖遊船優惠\",\n      \"category\": \"票券\",\n      \"region\": \"北陸福井\",\n      \"announcementDate\": \"12/14～3/15線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://straightpress.jp/20260901\"\n        }\n      ],\n      \"reason\": \"索引日期異常，未核實票根限制與實際活動年。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-4\",\n      \"title\": \"SiOKUMA BAKERY開幕\",\n      \"category\": \"美食\",\n      \"region\": \"關東茨城筑波\",\n      \"announcementDate\": \"12/14線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://straightpress.jp/20260901\"\n        }\n      ],\n      \"reason\": \"僅索引線索，未取得原公告與第二來源。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-5\",\n      \"title\": \"TXまるしぇ秋葉原\",\n      \"category\": \"購物\",\n      \"region\": \"東京\",\n      \"announcementDate\": \"12/16開幕線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf\"\n        }\n      ],\n      \"reason\": \"未讀完原PDF及核預覽會資格，列明日追蹤。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-6\",\n      \"title\": \"日本橋高島屋南館\",\n      \"category\": \"購物\",\n      \"region\": \"東京\",\n      \"announcementDate\": \"12/8公告線索；12/20開幕\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://www.takashimaya.co.jp/base/corp/topics/261208a.pdf\"\n        }\n      ],\n      \"reason\": \"距開幕仍6天，未核今日新進展與旅客實用項目。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-7\",\n      \"title\": \"島田飴祭\",\n      \"category\": \"活動\",\n      \"region\": \"東北宮城大和町\",\n      \"announcementDate\": \"12/14線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://www.pref.miyagi.jp/documents/67656/event-2026-december_2.pdf\"\n        }\n      ],\n      \"reason\": \"販售時間、數量與旅客取得方式未完成查核。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-8\",\n      \"title\": \"山科義士祭\",\n      \"category\": \"活動\",\n      \"region\": \"京都\",\n      \"announcementDate\": \"12/14日曆線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://www.event-report.jp/calendar/\"\n        }\n      ],\n      \"reason\": \"未讀主辦原頁與當日異動，不混用赤穗活動資訊。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-9\",\n      \"title\": \"銀鏡神樂\",\n      \"category\": \"活動\",\n      \"region\": \"九州宮崎西都\",\n      \"announcementDate\": \"12/14～15線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://matsurigoto.jp/date/2026-12-14\"\n        }\n      ],\n      \"reason\": \"未核夜間交通、參加資格與預約，不推臨時遠途。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"CARAPPO TXまるしぇ 山科義士祭 銀鏡神楽 島田飴 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"SiOKUMA 三方五湖 小樽運河 モエレ 日本橋高島屋 2026 12月 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"pending-20261214-10\",\n      \"title\": \"小樽運河燭光夜\",\n      \"category\": \"季節情報\",\n      \"region\": \"北海道小樽\",\n      \"announcementDate\": \"12/18～27線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://joino.me/ja/hokkaido/\"\n        }\n      ],\n      \"reason\": \"索引未經原始主辦交叉，列觀察。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": []\n      }\n    },\n    {\n      \"id\": \"pending-20261214-11\",\n      \"title\": \"莫埃來白色聖誕\",\n      \"category\": \"季節情報\",\n      \"region\": \"北海道札幌\",\n      \"announcementDate\": \"12/19～20線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://joino.me/ja/hokkaido/\"\n        }\n      ],\n      \"reason\": \"未核400日圓是否為活動費或其他費用，排除價格推薦。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": []\n      }\n    },\n    {\n      \"id\": \"pending-20261214-12\",\n      \"title\": \"南條明珊瑚展\",\n      \"category\": \"活動\",\n      \"region\": \"沖繩\",\n      \"announcementDate\": \"12/15線索；原公告未核\",\n      \"eventDate\": \"日期線索見上，尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"待查原始或索引頁\",\n          \"url\": \"https://www.okinawastory.jp/event/list?month=12&page=3\"\n        }\n      ],\n      \"reason\": \"官方列表僅提供線索，未核展場、票價與第二來源。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達發布門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"未確認適用商品、日期庫存、包含內容或分潤資格；不保證佣金。\",\n        \"assessedOn\": \"2026-12-14\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n        \"summary\": \"未取得本事件合格原貼；部分僅合併關鍵字搜尋，未完成逐題補查。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": []\n      }\n    }\n  ],\n  \"choice\": {\n    \"id\": \"ako-gishisai-20261214\",\n    \"title\": \"赤穗義士祭今天舉行：義士行列14:10出發，觀覽席申請已結束\",\n    \"score\": 88,\n    \"reason\": \"僅編輯推薦標籤，不替使用者預選。當日活動與管制更具行動時效。\",\n    \"versusSecond\": \"北海道活動明天開始且持續兩個月；赤穗提醒今天午後即失去效用。\",\n    \"publishAt\": \"12/14 10:15 Asia/Taipei（編輯建議）\",\n    \"audience\": \"已在關西並準備前往赤穗的台灣旅客\",\n    \"angle\": \"先釐清時間與座位募集結束，再提醒管制及雨天\",\n    \"lifecycle\": \"1天\"\n  },\n  \"socialResearch\": {\n    \"checkedAt\": \"2026-12-14T10:00:15+08:00\",\n    \"windowHours\": 48,\n    \"methodVersion\": \"public-sample-v1\",\n    \"searchedTopicCount\": 12,\n    \"qualifiedTopicCount\": 0,\n    \"limitation\": \"兩題精選已補查八平台；另十條候選以合併關鍵字查詢，三條未完成逐題補查。原始社群時間與讚／留言不足，不能以新聞或搜尋索引當熱度；Facebook、TikTok回傳robots限制。沒有可計分evidence或虛構零值。\",\n    \"platformAccess\": {\n      \"Threads\": \"未取得合格原貼\",\n      \"Facebook\": \"robots限制\",\n      \"Instagram\": \"未取得合格原貼\",\n      \"Dcard\": \"未取得合格原貼\",\n      \"PTT\": \"主要舊遊記或異地泉岳寺，非本事件近期互動\",\n      \"X\": \"無合格原始互動；小熊結果為鏡像不採用\",\n      \"TikTok\": \"robots限制\",\n      \"YouTube\": \"未取得合格原貼\"\n    }\n  },\n  \"followups\": [\n    {\n      \"title\": \"蝦夷鹿活動開跑\",\n      \"next\": \"12/15～16查參加店實際冬季菜單、價格與預約；目前未確認個別庫存。\",\n      \"sources\": [\n        {\n          \"label\": \"活動頁\",\n          \"url\": \"https://www.gutabi.jp/pickup/detail/2237\"\n        }\n      ]\n    },\n    {\n      \"title\": \"TXまるしぇ12/16開幕線索\",\n      \"next\": \"未來48小時補讀公告、確認12/15預覽會是否對一般人開放，不把預覽當正式營業。\",\n      \"sources\": [\n        {\n          \"label\": \"鐵路公司PDF\",\n          \"url\": \"https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf\"\n        }\n      ]\n    },\n    {\n      \"title\": \"沖繩珊瑚展\",\n      \"next\": \"12/15前核主辦頁、地點、門票及開放時間；目前僅官方列表線索，非確定推薦。\",\n      \"sources\": [\n        {\n          \"label\": \"沖繩觀光活動列表\",\n          \"url\": \"https://www.okinawastory.jp/event/list?month=12&page=3\"\n        }\n      ]\n    }\n  ]\n}\n各題草稿／切角／配圖：\n[\n  {\n    \"id\": \"ako-gishisai-20261214\",\n    \"title\": \"赤穗義士祭今天舉行：義士行列14:10出發，觀覽席申請已結束\",\n    \"threads\": [\n      \"今天12/14人在關西、準備去赤穗看義士祭，先記兩件事：義士行列預定日本時間14:10從赤穗城跡大手門出發；有料觀覽席的申請已經結束。\\n\\n不是看到原價2,000日圓，就代表現在還能買座位。這則比較適合已在附近、時間趕得上的旅伴，不適合看完才安排遠程往返。\",\n      \"第123回赤穗義士祭的活動範圍包括赤穗城跡、お城通り與いきつぎ廣場周邊，整體預定10:00～16:00左右。松平健今年飾演大石內藏助。\\n\\n14:10是壓軸義士行列的預定出發時間，不是整場祭典開場時間。周邊道路預定9:00～17:30管制；自駕者先看官方管制圖，搭車者也別把道路管制誤認成JR停駛。\",\n      \"市府目前寫明雨天原則舉行，但部分行列或會場活動可能臨時取消，氣象警報時也可能整體取消；這不是現場已確認照常的保證。\\n\\n出發前重看市府最新說明與管制圖，再估算抵達時間。一般沿線觀覽與有料座席不同，寺院內部分設施也可能另外收費。\\n\\n官方活動與當日異動：https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai123.html\"\n    ],\n    \"angles\": [\n      {\n        \"name\": \"當日避錯\",\n        \"opening\": \"赤穗義士祭今天舉行，但有料觀覽席申請已結束。\"\n      },\n      {\n        \"name\": \"時間\",\n        \"opening\": \"義士行列14:10才預定出發，不是整個祭典14:10開場。\"\n      },\n      {\n        \"name\": \"交通\",\n        \"opening\": \"今天去赤穗，先看9:00～17:30道路管制範圍。\"\n      },\n      {\n        \"name\": \"天氣\",\n        \"opening\": \"雨天原則舉行，不等於所有節目都保證照常。\"\n      },\n      {\n        \"name\": \"現地讀者\",\n        \"opening\": \"已在關西的旅伴，赤穗今天有一年一度義士祭。\"\n      }\n    ],\n    \"images\": [\n      {\n        \"description\": \"官方活動主視覺、日期或路線圖可查找；未確認商用或轉載授權，建議自行製作重點圖並標來源。\",\n        \"url\": \"https://www.city.ako.lg.jp/kensetsu/kankou/matsuri/gishisai123.html\"\n      }\n    ],\n    \"extensions\": [\n      \"可延伸行前日期與路線核對清單；本期沒有可確認適用的分潤商品。\"\n    ]\n  },\n  {\n    \"id\": \"hokkaido-ezoshika-20261215\",\n    \"title\": \"北海道蝦夷鹿美食活動明天開始，別把今天媒體試吃會當公開活動\",\n    \"threads\": [\n      \"冬天去北海道，想在海鮮之外多留一餐選擇，可以查「北海道エゾシカフェア」。正式活動是12/15開始，到2027/2/11，不是今天12/14。\\n\\n官方資料另列了12/14媒體試吃會，別把那天當成一般旅客可以直接去吃的公開場次。\",\n      \"這次有100家以上餐廳、販售店參加，在各自店內提供蝦夷鹿料理或肉品，不是集合在同一場地的美食展。\\n\\n也沒有一張通用入場券或統一餐價；請先從活動頁找符合路線的店，再確認當天營業、菜單價格、是否需要訂位。活動期間不等於每家店每天都有相同品項。\",\n      \"對赴日旅客，最實用的做法是把參加店當作行程中的餐食備選，再直接向店家確認供應。這次尚未查到可保證適用的旅遊平台商品，也沒有核實抽獎能否填海外地址，所以不把贈獎當作訂餐誘因。\\n\\n先決定要去哪一區，再找順路的店，比為了活動特地繞遠更容易安排。\\n\\n官方活動與參加店入口：https://www.gutabi.jp/pickup/detail/2237\"\n    ],\n    \"angles\": [\n      {\n        \"name\": \"日期\",\n        \"opening\": \"北海道蝦夷鹿活動12/15開始，12/14是媒體試吃。\"\n      },\n      {\n        \"name\": \"用餐選擇\",\n        \"opening\": \"冬季北海道，海鮮之外還能查這份蝦夷鹿料理名單。\"\n      },\n      {\n        \"name\": \"分散會場\",\n        \"opening\": \"100家以上參加店，不是一個集中式美食展。\"\n      },\n      {\n        \"name\": \"價格辨別\",\n        \"opening\": \"這個美食活動沒有統一票價，各店料理另外收費。\"\n      },\n      {\n        \"name\": \"路線\",\n        \"opening\": \"先找順路餐廳，再確認當天供應與訂位。\"\n      }\n    ],\n    \"images\": [\n      {\n        \"description\": \"官方活動主視覺、日期或路線圖可查找；未確認商用或轉載授權，建議自行製作重點圖並標來源。\",\n        \"url\": \"https://www.pref.hokkaido.lg.jp/fs/1/3/2/5/8/9/7/5/_/02_ezodeer.pdf\"\n      }\n    ],\n    \"extensions\": [\n      \"可延伸行前日期與路線核對清單；本期沒有可確認適用的分潤商品。\"\n    ]\n  }\n]"
+}
