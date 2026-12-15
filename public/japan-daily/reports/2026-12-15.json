@@ -1,0 +1,1781 @@
+{
+  "date": "2026-12-15",
+  "cutoff": "2026-12-15 10:00:54 Asia/Taipei（日本11:00:54 Asia/Tokyo）；社群查閱截止同時，平台頁查閱09:59～10:00；不代表現場即時運行",
+  "scopeNote": "建立15個不同事件候選，5題完成核心事實交叉與16串草稿，10題保留未入選原因及未評估欄位；不足10題不湊數，不能稱15題皆完成評分。已掃描全國及北海道、東北、關東、北陸、中部、關西、中國四國、九州沖繩，但沒有每區都達標。本期沒有合格社群樣本，無法建立熱榜，以下依內容分數排序，分潤另列。昨天蝦夷鹿活動沒有新查核進展，不因今天開始再重複精選；TX昨日未入選，今天補齊原公告及第二來源。",
+  "trends": [
+    "已查證：OSAKA WHEEL今天重開，官方今天另發平日、週末及跨年時段。",
+    "已查證：票券平台仍有停業舊註記或兒童年齡差異，不能當成重開後可用保證。",
+    "已查證：HOTEL THE MITSUI HAKONE今天開業，全126室有天然溫泉；不是今天才開訂。",
+    "已查證：FamilyMart兩款Pierre Hermé監修甜點今天上市，與12/8泡芙分批。",
+    "已查證：TXまるしぇ今天12～16試營運，明天起通常11～19。",
+    "已查證：廣島福富太郎展今天開展，年末休館與月曜資訊需分別核對。",
+    "編輯觀察：今日價值集中在開始營業／販售與容易誤讀的條件，沒有證據稱任何題全網爆紅。"
+  ],
+  "top10": [
+    {
+      "id": "osaka-wheel-reopen-20261215",
+      "title": "大阪OSAKA WHEEL今天重開：普通票1,000日圓，跨年夜提早關門",
+      "region": "關西大阪府吹田市EXPOCITY",
+      "category": "景點／票券",
+      "announcementDate": "重開原公告2026/11/18 11:00 JST；營業與年末年始時段2026/12/15公布，未標時刻",
+      "eventDate": "2026/12/15重新開業；平日11:00～20:00 JST，19:40最後受理",
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "今天公告；重開原公告超過7天，例外理由為今天實施",
+      "lifecycle": "1週",
+      "publishDecision": "現在發",
+      "publishAt": "12/15 10:15 Asia/Taipei（編輯建議）",
+      "why": "大阪自由行讀者可直接修正行程與末段時間；今日新時段資訊比純開幕照片更值得收藏。",
+      "facts": "官方與MBS採訪報導交叉確認12/15重開。普通車廂當日票每人含稅1,000日圓、0～3歲免費、未滿6歲須有16歲以上付費者同行，每廂最多6人、一圈約18分鐘。一般票未列國籍限制。平日11～20、週末假日11～21，最後受理均提前20分鐘；12/31改11～18（17:40最後受理），1/1為12～20（19:40），1/2～3為12～21（20:40）。普通營業與假期特例已分開。未取得即時現場運行證據；風雷或檢查可停駛。KKday舊頁免費年齡寫4歲以下，與現官方0～3歲不同；Klook通票仍列停業，不可保證舊票或通票適用。",
+      "sources": [
+        {
+          "label": "官方票價與限制",
+          "url": "https://osaka-wheel.com/"
+        },
+        {
+          "label": "今天營業時間公告",
+          "url": "https://osaka-wheel.com/news_detail.php?id=2820"
+        },
+        {
+          "label": "今天年末年始公告",
+          "url": "https://osaka-wheel.com/news_detail.php?id=2824"
+        },
+        {
+          "label": "11/18營運方原公告",
+          "url": "https://prtimes.jp/main/html/rd/p/000000075.000030897.html"
+        },
+        {
+          "label": "MBS採訪報導12/9，livedoor刊載",
+          "url": "https://news.livedoor.com/article/detail/33017456/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "有直接購票需求，但平台舊條款與重開後官方不一致；先核實新票效期，不能直接推通票。",
+        "products": [
+          "重開後普通車廂票"
+        ],
+        "platforms": [
+          "KKday",
+          "Klook"
+        ],
+        "commentOpening": "準備把摩天輪排進大阪行程的話，購票前先確認票券適用重開後日期，以及兒童年齡規則。",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "score": 90,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 18,
+        "社群討論潛力": 12,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 9,
+        "標題吸引力": 4,
+        "延伸內容價值": 4
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=KM-mU8I7nmI",
+            "label": "MBS重開報導影片",
+            "reason": "原頁讀取失敗；索引發布12/8超出48小時，不採搜尋互動數。"
+          }
+        ],
+        "queries": [
+          "OSAKA WHEEL HOTEL THE MITSUI HAKONE site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc",
+          "OSAKA WHEEL ホテル ザ ミツイ ハコネ 2026 12月 site:x.com OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀 https://jp.trip.com/travel-guide/attraction/suita/redhorse-osaka-wheel-30805775/ ，景點介紹未證明重開後票券效期，不列已核商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已搜尋OSAKA WHEEL與Booking，未找到本景點直接售票頁；不為單一搭乘硬推住宿。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已讀乾淨網址 https://www.kkday.com/en/product/35306-redhorse-osaka-wheel-admission-ticket-japan ，仍寫4歲以下免費，與官方0～3歲不同；未核重開日期適用，故不列推薦或帶入cid。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已讀 https://www.klook.com/activity/82312-amazing-pass-osaka/ ，仍寫摩天輪停業且重開未定；通票是否恢復適用尚未確認，不推薦。",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "大阪EXPOCITY的OSAKA WHEEL，今天12/15重新開業，普通車廂票是每人1,000日圓含稅。年底要去的人，先留意：12/31只營業到日本時間18:00，最後受理17:40，別照平常夜間時段安排。\n\n這次最值得更新的，是你行程表上的票價與時間。",
+          "一般日子的時段是：\n・平日11:00～20:00，19:40最後受理。\n・週末與日本國定假日11:00～21:00，20:40最後受理。\n\n以上都是日本時間，年末年始另有特例。1/1改成12:00～20:00；1/2、1/3是12:00～21:00。最後受理均提前20分鐘，不能把它寫成保證能搭上的時間。",
+          "帶小孩要按現在的官方規則看：0～3歲免費；未滿6歲須有16歲以上、付費的同伴一起搭。普通車廂最多6人，一圈約18分鐘；1,000日圓是每人票價，不是包一整廂。\n\n部分平台還留著停業說明或不同兒童年齡條款，先別直接買舊商品，也不能因為重開就認定所有通票都恢復適用。",
+          "出發前先看官方最新消息，再確認當日售票與運行。雷、強風或安全檢查都可能造成暫停，開業公告不等於每個時段保證運行。\n\n普通票價與兒童規則：https://osaka-wheel.com/\n年末年始時段：https://osaka-wheel.com/news_detail.php?id=2824"
+        ],
+        "angles": [
+          {
+            "name": "行程更新",
+            "opening": "大阪摩天輪今天重開，但12/31只營業到18:00。"
+          },
+          {
+            "name": "票價",
+            "opening": "1,000日圓是每人票價，不是包廂價。"
+          },
+          {
+            "name": "親子",
+            "opening": "0～3歲免費；帶幼兒請看重開後官方規則。"
+          },
+          {
+            "name": "跨年",
+            "opening": "想在大阪搭摩天輪看夜景，跨年夜先注意17:40最後受理。"
+          },
+          {
+            "name": "購票避錯",
+            "opening": "摩天輪重開，不代表所有舊平台票券都已恢復適用。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方頁可查找主視覺與設施／商品照片；未確認轉載或商用授權，建議自製資訊圖標來源。",
+            "url": "https://osaka-wheel.com/"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：重開後票券與EXPOCITY半日攻略；目前平台條款未同步，先暫緩放購票分潤網址。"
+        ]
+      }
+    },
+    {
+      "id": "mitsui-hakone-open-20261215",
+      "title": "HOTEL THE MITSUI HAKONE今天開業：126間客房皆設天然溫泉",
+      "region": "關東神奈川縣箱根町小涌谷",
+      "category": "住宿",
+      "announcementDate": "2026/7/13原公告；12/7官方詳介及媒體更新；不是今天才開放預訂",
+      "eventDate": "2026/12/15開業；原公告預訂自7/15起",
+      "stars": {
+        "viral": 4,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：今天正式開業；12/7資訊也已超過7天",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/15 20:00 Asia/Taipei（編輯建議）",
+      "why": "客房內天然溫泉是具體選房理由；適合正在比較箱根高預算住宿的讀者，不靠未核房價吸引。",
+      "facts": "7/13官方PDF、12/7官方詳介與Fashion Press現場圖文確認12/15開業、全126室有天然溫泉。位於小涌谷，並非京都同品牌。不同房型浴池及戶外配置不同，全室天然溫泉不等於全室露天風呂。原公告7/15開始訂房，不能稱今日搶先開賣。官方接待國內外旅客。尚未鎖定入住日期，沒有核實即時房價、空房、餐食是否包含或加床費；不推最低價。Trip.com已讀同名、同地點實際訂房頁；Booking原頁驗證阻擋，只搜尋摘要不算讀取成功。",
+      "sources": [
+        {
+          "label": "飯店官方",
+          "url": "https://www.hotelthemitsui.com/ja/hakone/"
+        },
+        {
+          "label": "7/13開業及預訂原公告",
+          "url": "https://www.hotelthemitsui.com/assets/files/hakone/opening-announcement.pdf"
+        },
+        {
+          "label": "12/7官方詳介",
+          "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1207_01/download/20261207_01.pdf"
+        },
+        {
+          "label": "Fashion Press現場報導，12/7更新",
+          "url": "https://www.fashion-press.net/news/154021"
+        }
+      ],
+      "affiliateFit": {
+        "level": "高",
+        "reason": "新飯店與訂房需求直接相關，適合尚未決定箱根住宿的高預算旅客；有已讀同飯店商品頁，但不能保證房況與分潤。",
+        "products": [
+          "同飯店指定日期住宿"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Booking.com"
+        ],
+        "commentOpening": "如果你正在比較箱根住宿，可以先查這家飯店的實際入住日期與房型；請一起看餐食、稅費和取消條件，再決定是否預訂。",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "score": 84,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 17,
+        "社群討論潛力": 11,
+        "實用性": 12,
+        "稀缺性": 8,
+        "視覺吸引力": 9,
+        "標題吸引力": 4,
+        "延伸內容價值": 3
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "OSAKA WHEEL HOTEL THE MITSUI HAKONE site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc",
+          "OSAKA WHEEL ホテル ザ ミツイ ハコネ 2026 12月 site:x.com OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀實際同飯店頁，僅作指定日期查房入口，不承諾庫存價格。",
+          "pages": [
+            {
+              "title": "HOTEL THE MITSUI HAKONE實際訂房頁",
+              "url": "https://us.trip.com/hotels/hakone-hotel-detail-135329978/hotel-the-mitsui-hakone/",
+              "kind": "商品頁",
+              "reason": "名稱、箱根小涌谷地點與126間客房相符，可自然銜接本題訂房比較。",
+              "checks": "需輸入入住日與人數，核對房型浴池、餐食、稅費、取消及分潤資格；未鎖定房價。",
+              "checkedAt": "2026-12-15T09:59:48+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "booking",
+          "note": "https://www.booking.com/hotel/jp/hotel-the-mitsui-hakone-a-luxury-collection-hotel-spa.html 原頁要求JavaScript機器人驗證；搜尋摘要不當已讀，未列推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "想去箱根、希望在自己房間泡天然溫泉，可以把今天12/15開業的HOTEL THE MITSUI HAKONE放進住宿比較。全126間客房都設天然溫泉，地點在小涌谷。\n\n先分清楚：全室有天然溫泉，不代表每種房型都是露天風呂。選房時仍要看浴池位置與戶外空間。",
+          "這是HOTEL THE MITSUI繼京都之後的第二間飯店，與Marriott的Luxury Collection合作。箱根館面向山林，除了客房泡湯，也設有需要穿泳裝使用的Thermal Spring。\n\n打算安排住宿的人，先決定你要的是房內泡湯、露天浴池，還是較大的戶外空間，再逐一比房型，別只看相同飯店名稱。",
+          "訂房並不是今天才開放：官方7月公告就列出7/15起受理。現在實際房價與空房要輸入入住日期、成人及兒童人數後查詢；本次沒有核到可通用的起價，也不保證早餐、晚餐都包含。\n\n下一步先從官方房型與住宿方案確認浴池、餐食、稅費、取消規則。海外旅客也可查詢預訂。\n官方：https://www.hotelthemitsui.com/ja/hakone/"
+        ],
+        "angles": [
+          {
+            "name": "選房",
+            "opening": "箱根新飯店126間客房皆有天然溫泉，露天與否仍要選房型。"
+          },
+          {
+            "name": "開業",
+            "opening": "HOTEL THE MITSUI今天在箱根開業，地點是小涌谷。"
+          },
+          {
+            "name": "規劃",
+            "opening": "想把箱根一晚留給泡湯，先比較房內浴池與戶外配置。"
+          },
+          {
+            "name": "日期辨別",
+            "opening": "今天是開業日，不是訂房首次開放日。"
+          },
+          {
+            "name": "費用",
+            "opening": "看箱根新飯店，先看指定日期總價與餐食，不只看房間照片。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方頁可查找主視覺與設施／商品照片；未確認轉載或商用授權，建議自製資訊圖標來源。",
+            "url": "https://www.hotelthemitsui.com/ja/hakone/"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：比較同飯店不同房型與餐食方案，留言可銜接已核Trip訂房頁；另查本人分潤後台，不保證房況或佣金。"
+        ]
+      }
+    },
+    {
+      "id": "famima-herme-20261215",
+      "title": "日本全家今天推出Pierre Hermé監修冰淇淋378日圓、蛋糕528日圓",
+      "region": "日本全國FamilyMart，依地區與店鋪供應",
+      "category": "美食／便利商店",
+      "announcementDate": "2026/12/3 10:00 JST官方發稿；Gourmet Watch同日10:30報導",
+      "eventDate": "冰淇淋與蛋糕2026/12/15上市；咖啡閃電泡芙12/8已上市",
+      "stars": {
+        "viral": 4,
+        "save": 3,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：今天兩款商品開始販售；不是整系列首次上市",
+      "lifecycle": "1週",
+      "publishDecision": "晚上發",
+      "publishAt": "12/15 19:00 Asia/Taipei（編輯建議）",
+      "why": "全日本行程都容易順路遇到，價格與品項能直接幫讀者選擇；不假稱試吃或爆紅。",
+      "facts": "官方商品頁與品牌12/3發稿，對照Gourmet Watch編輯報導確認：三重巧克力香草杯裝冰淇淋含稅378日圓，巧克力莓果蛋糕528日圓，12/15起。全國販售範圍不等於每店有貨；數量限定但未公布剩餘數量與統一結束日，不寫即將售罄。區域售價、上市日或規格可能有差異。普通門市購買未列國籍會員限制，未核預約或線上配送，不引導線上買。報導引用品牌資訊，非獨立試吃或庫存調查；PR TIMES同稿不再算第二次採訪。",
+      "sources": [
+        {
+          "label": "官方冰淇淋商品頁",
+          "url": "https://www.family.co.jp/goods/ice/3450581.html"
+        },
+        {
+          "label": "品牌12/3原稿與蛋糕資料",
+          "url": "https://prtimes.jp/main/html/rd/p/000002679.000046210.html"
+        },
+        {
+          "label": "Gourmet Watch編輯報導",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2161463.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "門市甜點是順路購物，不需旅遊預訂；不為378日圓冰品硬接飯店或一日遊。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "score": 82,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 19,
+        "社群討論潛力": 12,
+        "實用性": 12,
+        "稀缺性": 6,
+        "視覺吸引力": 7,
+        "標題吸引力": 4,
+        "延伸內容價值": 2
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.ptt.cc/bbs/CVS/M.1629581891.A.59A.html",
+            "label": "PTT日本超商甜點討論",
+            "reason": "2021舊文，非此次商品；僅索引，不納入。"
+          }
+        ],
+        "queries": [
+          "TXまるしぇ ファミマ ピエール エルメ 2026 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:threads.com",
+          "ピエール・エルメ 2026 12月15 site:x.com OR site:threads.com OR site:youtube.com OR site:tiktok.com",
+          "TXまるしぇ ピエールエルメ 2026 site:youtube.com OR site:tiktok.com OR site:instagram.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "這週在日本逛全家，可以留意今天12/15開始的兩款Pierre Hermé Anthology監修甜點：杯裝冰淇淋378日圓、巧克力莓果蛋糕528日圓，都是含稅標示。\n\n不是三款一起今天上市：同系列咖啡閃電泡芙已在12/8開賣，這次新增的是蛋糕與冰淇淋。",
+          "冰淇淋是「トリプルショコラ＆バニラ」，把三種巧克力與香草組合，上面撒可可餅乾；蛋糕是「チョコレート＆ベリーのケーキ」，走巧克力配莓果的方向。\n\n這是按官方品項整理，沒有試吃後的甜度評價。想買回飯店吃，選冰品或冷藏蛋糕時，也一起考慮回程多久、是否能妥善保冷。",
+          "兩款都列數量限定，但沒有公開剩餘數量或統一販售截止日，不能解讀成今天不買就沒了。官方也提醒部分地區售價、上市日及規格可能不同，有些門市不販售。\n\n路過附近全家再看冷藏甜點櫃或冰櫃，按現場標價確認即可，不必為了尚未確認的庫存特地繞遠。\n官方冰淇淋資料：https://www.family.co.jp/goods/ice/3450581.html"
+        ],
+        "angles": [
+          {
+            "name": "新品",
+            "opening": "今天日本全家新增兩款Pierre Hermé監修甜點，378與528日圓。"
+          },
+          {
+            "name": "品項",
+            "opening": "想吃冰還是蛋糕？這次是三重巧克力香草與巧克力莓果。"
+          },
+          {
+            "name": "日期",
+            "opening": "同系列分兩天開賣，今天12/15輪到蛋糕和冰淇淋。"
+          },
+          {
+            "name": "順路",
+            "opening": "住處附近有日本全家，可以順路看今天的新甜點。"
+          },
+          {
+            "name": "限制",
+            "opening": "數量限定沒有公布剩餘數字，不代表今天就會售罄。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方頁可查找主視覺與設施／商品照片；未確認轉載或商用授權，建議自製資訊圖標來源。",
+            "url": "https://www.family.co.jp/goods/ice/3450581.html"
+          }
+        ],
+        "extensions": [
+          "可延伸行程與日期限制整理；分潤適合度獨立評估，不代表有可用優惠或已取得分潤資格。"
+        ]
+      }
+    },
+    {
+      "id": "tx-marche-open-20261216",
+      "title": "秋葉原TXまるしぇ今天12～16時試營運，明天才是正常營業",
+      "region": "東京秋葉原AKIBA TOLIM一樓",
+      "category": "購物／新店",
+      "announcementDate": "2026/11/16鐵路公司原公告；12/7 AKIBA PC Hotline現場報導",
+      "eventDate": "12/15 12:00～16:00 JST試營運；12/16 11:00開幕，通常11:00～19:00",
+      "stars": {
+        "viral": 3,
+        "save": 4,
+        "share": 3
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：今天試營運、明天正式開幕",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "12/15 10:30 Asia/Taipei（編輯建議）",
+      "why": "昨日僅待查線索，今日補齊原PDF與現場報導；對在秋葉原的旅客，4小時試營運限制比泛稱新店更有用。",
+      "facts": "TX原PDF及AKIBA PC Hotline現場報導交叉確認原TX PLAZA更新為沿線選物店，正式開幕12/16。今天12～16試營運是來店者活動，不寫媒體限定。TX秋葉原A1直結、JR中央改札步行約1分。食品、菓子、飲料、雜貨、工藝品依品項另收費，沒有核到統一門票或商品價格表；未列國籍限制。官方IG讀取失敗，開幕贈品與庫存未確認，不推索引中的高麗菜贈送。常態11～19，年末休業／臨時異動另查。",
+      "sources": [
+        {
+          "label": "TX官方11/16公告",
+          "url": "https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf"
+        },
+        {
+          "label": "AKIBA PC Hotline12/7現場報導",
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162322.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "小型選物店可順路逛，沒有直接預訂商品需求，不把附近住宿硬綁成必要消費。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "score": 78,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 16,
+        "社群討論潛力": 9,
+        "實用性": 13,
+        "稀缺性": 6,
+        "視覺吸引力": 7,
+        "標題吸引力": 3,
+        "延伸內容價值": 4
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.instagram.com/tx_marche/",
+            "label": "官方Instagram",
+            "reason": "原頁讀取失敗；即使可讀，官方公告也不算自然討論。"
+          }
+        ],
+        "queries": [
+          "TXまるしぇ 2026 site:x.com OR site:threads.com OR site:instagram.com",
+          "TXまるしぇ ファミマ ピエール エルメ 2026 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:threads.com",
+          "TXまるしぇ ピエールエルメ 2026 site:youtube.com OR site:tiktok.com OR site:instagram.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "今天12/15在秋葉原，想逛新開的TXまるしぇ，請抓日本時間12:00～16:00：今天只是4小時試營運，正式開幕是明天12/16。\n\n店在AKIBA TOLIM一樓，TX秋葉原站A1出口直結，從JR中央改札走過去約1分鐘，適合原本就會經過的人順路看看。",
+          "這裡由原本的TX PLAZA秋葉原更新而來，主角是筑波快線沿線地區的食品、點心、飲料、雜貨與工藝品。\n\n它是選物店，不是大型美食展，也不是每樣商品都免費試吃。明天12/16起通常營業11:00～19:00；未來另有市集或限定企畫，目前不能把尚未公布的日期當作已排定活動。",
+          "今天與明天都預告有開幕企畫，但本次未能讀取官方Instagram的最新內容，贈品、門檻和數量尚未完全確認，所以不把贈品當成趕去的理由。\n\n今天趕不上16:00，就依明天正式營業安排；年末年始可能休業或改時段，出發前再查。商品各自計價，沒有可推薦的套票。\n鐵路公司原始公告：https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf"
+        ],
+        "angles": [
+          {
+            "name": "時間",
+            "opening": "秋葉原新選物店今天只開12～16時，明天才正式營業。"
+          },
+          {
+            "name": "順路",
+            "opening": "從JR秋葉原中央改札約1分鐘，多一個沿線伴手禮選擇。"
+          },
+          {
+            "name": "地方物產",
+            "opening": "在秋葉原逛筑波快線沿線食品與工藝品。"
+          },
+          {
+            "name": "避錯",
+            "opening": "別把試營運4小時，當成每天正常營業時間。"
+          },
+          {
+            "name": "安排",
+            "opening": "今天趕不上16:00，明天11:00起再安排。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方頁可查找主視覺與設施／商品照片；未確認轉載或商用授權，建議自製資訊圖標來源。",
+            "url": "https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf"
+          }
+        ],
+        "extensions": [
+          "可延伸行程與日期限制整理；分潤適合度獨立評估，不代表有可用優惠或已取得分潤資格。"
+        ]
+      }
+    },
+    {
+      "id": "hiroshima-fukutomi-20261215",
+      "title": "廣島福富太郎收藏展今天開展：票根可100日圓進縮景園",
+      "region": "中國地方廣島市，廣島縣立美術館3樓企畫展示室",
+      "category": "活動／票券",
+      "announcementDate": "官方展頁未標初刊日；已見10/15售票公告，RCC11/13專訪；國立新美術館12/8登錄非原公告",
+      "eventDate": "2026/12/15～2027/2/7；12/25～1/1休館；首日10:00 JST開場",
+      "stars": {
+        "viral": 3,
+        "save": 4,
+        "share": 3
+      },
+      "risk": "中",
+      "freshness": "超過7天例外：今天開展；原始首次公布日期尚未完全確認",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/15 20:30 Asia/Taipei（編輯建議）",
+      "why": "展覽票根與縮景園可自然串成半日路線，適合冬季廣島文化行程；休館期間需明確。",
+      "facts": "美術館原頁、國立新美術館展覽資料、RCC學藝員專訪交叉確認展期與當日票1,500/1,000/700日圓（一般／高中大學／小中學生）。前售截止12/14，今天不能再當現售折扣。展覽券含會期內所藏作品展，會期內出示本展票根可100日圓入縮景園，非免費且須另看園方開園日。官方展頁與國立資料只列12/25～1/1休館，RCC另列月曜休館，存在不一致；周一行程須向館方再確認，主文明列，不自行解決為確定照常。一般9～17、週五至19、最後入場提前30分，首日10時。未列一般票國籍限制；海外學生證、障礙者優惠資格未確認。RCC亦為共同主辦，標明其角色，不稱無利益關係的獨立來源。",
+      "sources": [
+        {
+          "label": "美術館本展原頁",
+          "url": "https://www.hpam.jp/museum/exhibitions/fukutomi/"
+        },
+        {
+          "label": "國立新美術館展覽資料12/8登錄",
+          "url": "https://www.nact.jp/artcommons/user/detail/83231"
+        },
+        {
+          "label": "RCC11/13學藝員專訪，亦為共同主辦",
+          "url": "https://iraw.rcc.jp/topics/articles/37553"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "可延伸展覽加庭園半日路線，但尚無已核本展平台票券；讀者未必需要住宿，不評高。",
+        "products": [
+          "本展門票（平台販售未確認）"
+        ],
+        "platforms": [],
+        "commentOpening": "如果要把展覽與縮景園排在同一天，先核對各自開放日，再確認票券包含內容。",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "score": 77,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 13,
+        "社群討論潛力": 9,
+        "實用性": 13,
+        "稀缺性": 7,
+        "視覺吸引力": 8,
+        "標題吸引力": 3,
+        "延伸內容價值": 4
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "福富太郎 2026 12月 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:tiktok.com OR site:youtube.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "冬天到廣島看展，可以留一張票根：今天12/15開展的「コレクター福富太郎の眼」，會期內出示本展入館券或半券，可另付100日圓進縮景園。\n\n展期到2027/2/7，但12/25～1/1休館。這不是花100日圓就能看展；展覽一般當日票是1,500日圓。",
+          "展覽在廣島縣立美術館3樓企畫展示室，介紹福富太郎收藏的近代日本繪畫，包括鏑木清方、上村松園等作品。\n\n當日票：一般1,500日圓、高中與大學生1,000日圓、小中學生700日圓，學生票需出示學生證。前售已在12/14結束；本展券另可參觀會期內所藏作品展，縮景園仍須另外付100日圓。",
+          "通常9:00～17:00、週五到19:00，最後入場提前30分鐘；今天首日改10:00開場，以上為日本時間。\n\n周一安排請再問館方：官方展頁只列年末休館，但RCC介紹另寫周一休館，兩處資訊尚未完全一致。縮景園也要另查開園日。先確定參觀日，再決定是否串成同日行程。\n官方展覽及購票資訊：https://www.hpam.jp/museum/exhibitions/fukutomi/"
+        ],
+        "angles": [
+          {
+            "name": "票根",
+            "opening": "廣島這檔展覽的票根，會期內可另付100日圓進縮景園。"
+          },
+          {
+            "name": "冬季路線",
+            "opening": "冬天廣島半日行程，可以考慮美術館加庭園。"
+          },
+          {
+            "name": "費用",
+            "opening": "100日圓是縮景園加購費，不是展覽門票。"
+          },
+          {
+            "name": "日期",
+            "opening": "展期跨年，但12/25～1/1休館，別只看展期起訖。"
+          },
+          {
+            "name": "作品",
+            "opening": "從一位收藏家的選擇，認識近代日本繪畫。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方頁有作品與傳單可供查閱，但明示禁止傳單資料轉用／轉載。請自製展期與費用資訊圖，作品圖片另向權利人取得授權，不直接重貼傳單。",
+            "url": "https://www.hpam.jp/museum/exhibitions/fukutomi/"
+          }
+        ],
+        "extensions": [
+          "可延伸行程與日期限制整理；分潤適合度獨立評估，不代表有可用優惠或已取得分潤資格。"
+        ]
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "osaka-wheel-reopen-20261215",
+      "title": "大阪OSAKA WHEEL今天重開：普通票1,000日圓，跨年夜提早關門",
+      "region": "關西大阪府吹田市EXPOCITY",
+      "category": "景點／票券",
+      "announcementDate": "重開原公告2026/11/18 11:00 JST；營業與年末年始時段2026/12/15公布，未標時刻",
+      "eventDate": "2026/12/15重新開業；平日11:00～20:00 JST，19:40最後受理",
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "今天公告；重開原公告超過7天，例外理由為今天實施",
+      "lifecycle": "1週",
+      "publishDecision": "現在發",
+      "publishAt": "12/15 10:15 Asia/Taipei（編輯建議）",
+      "why": "大阪自由行讀者可直接修正行程與末段時間；今日新時段資訊比純開幕照片更值得收藏。",
+      "facts": "官方與MBS採訪報導交叉確認12/15重開。普通車廂當日票每人含稅1,000日圓、0～3歲免費、未滿6歲須有16歲以上付費者同行，每廂最多6人、一圈約18分鐘。一般票未列國籍限制。平日11～20、週末假日11～21，最後受理均提前20分鐘；12/31改11～18（17:40最後受理），1/1為12～20（19:40），1/2～3為12～21（20:40）。普通營業與假期特例已分開。未取得即時現場運行證據；風雷或檢查可停駛。KKday舊頁免費年齡寫4歲以下，與現官方0～3歲不同；Klook通票仍列停業，不可保證舊票或通票適用。",
+      "sources": [
+        {
+          "label": "官方票價與限制",
+          "url": "https://osaka-wheel.com/"
+        },
+        {
+          "label": "今天營業時間公告",
+          "url": "https://osaka-wheel.com/news_detail.php?id=2820"
+        },
+        {
+          "label": "今天年末年始公告",
+          "url": "https://osaka-wheel.com/news_detail.php?id=2824"
+        },
+        {
+          "label": "11/18營運方原公告",
+          "url": "https://prtimes.jp/main/html/rd/p/000000075.000030897.html"
+        },
+        {
+          "label": "MBS採訪報導12/9，livedoor刊載",
+          "url": "https://news.livedoor.com/article/detail/33017456/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "有直接購票需求，但平台舊條款與重開後官方不一致；先核實新票效期，不能直接推通票。",
+        "products": [
+          "重開後普通車廂票"
+        ],
+        "platforms": [
+          "KKday",
+          "Klook"
+        ],
+        "commentOpening": "準備把摩天輪排進大阪行程的話，購票前先確認票券適用重開後日期，以及兒童年齡規則。",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "score": 90,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 18,
+        "社群討論潛力": 12,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 9,
+        "標題吸引力": 4,
+        "延伸內容價值": 4
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=KM-mU8I7nmI",
+            "label": "MBS重開報導影片",
+            "reason": "原頁讀取失敗；索引發布12/8超出48小時，不採搜尋互動數。"
+          }
+        ],
+        "queries": [
+          "OSAKA WHEEL HOTEL THE MITSUI HAKONE site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc",
+          "OSAKA WHEEL ホテル ザ ミツイ ハコネ 2026 12月 site:x.com OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀 https://jp.trip.com/travel-guide/attraction/suita/redhorse-osaka-wheel-30805775/ ，景點介紹未證明重開後票券效期，不列已核商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已搜尋OSAKA WHEEL與Booking，未找到本景點直接售票頁；不為單一搭乘硬推住宿。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已讀乾淨網址 https://www.kkday.com/en/product/35306-redhorse-osaka-wheel-admission-ticket-japan ，仍寫4歲以下免費，與官方0～3歲不同；未核重開日期適用，故不列推薦或帶入cid。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已讀 https://www.klook.com/activity/82312-amazing-pass-osaka/ ，仍寫摩天輪停業且重開未定；通票是否恢復適用尚未確認，不推薦。",
+          "pages": []
+        }
+      ],
+      "reason": "入選；完整日期、限制及來源性質見facts。"
+    },
+    {
+      "id": "mitsui-hakone-open-20261215",
+      "title": "HOTEL THE MITSUI HAKONE今天開業：126間客房皆設天然溫泉",
+      "region": "關東神奈川縣箱根町小涌谷",
+      "category": "住宿",
+      "announcementDate": "2026/7/13原公告；12/7官方詳介及媒體更新；不是今天才開放預訂",
+      "eventDate": "2026/12/15開業；原公告預訂自7/15起",
+      "stars": {
+        "viral": 4,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：今天正式開業；12/7資訊也已超過7天",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/15 20:00 Asia/Taipei（編輯建議）",
+      "why": "客房內天然溫泉是具體選房理由；適合正在比較箱根高預算住宿的讀者，不靠未核房價吸引。",
+      "facts": "7/13官方PDF、12/7官方詳介與Fashion Press現場圖文確認12/15開業、全126室有天然溫泉。位於小涌谷，並非京都同品牌。不同房型浴池及戶外配置不同，全室天然溫泉不等於全室露天風呂。原公告7/15開始訂房，不能稱今日搶先開賣。官方接待國內外旅客。尚未鎖定入住日期，沒有核實即時房價、空房、餐食是否包含或加床費；不推最低價。Trip.com已讀同名、同地點實際訂房頁；Booking原頁驗證阻擋，只搜尋摘要不算讀取成功。",
+      "sources": [
+        {
+          "label": "飯店官方",
+          "url": "https://www.hotelthemitsui.com/ja/hakone/"
+        },
+        {
+          "label": "7/13開業及預訂原公告",
+          "url": "https://www.hotelthemitsui.com/assets/files/hakone/opening-announcement.pdf"
+        },
+        {
+          "label": "12/7官方詳介",
+          "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1207_01/download/20261207_01.pdf"
+        },
+        {
+          "label": "Fashion Press現場報導，12/7更新",
+          "url": "https://www.fashion-press.net/news/154021"
+        }
+      ],
+      "affiliateFit": {
+        "level": "高",
+        "reason": "新飯店與訂房需求直接相關，適合尚未決定箱根住宿的高預算旅客；有已讀同飯店商品頁，但不能保證房況與分潤。",
+        "products": [
+          "同飯店指定日期住宿"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Booking.com"
+        ],
+        "commentOpening": "如果你正在比較箱根住宿，可以先查這家飯店的實際入住日期與房型；請一起看餐食、稅費和取消條件，再決定是否預訂。",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "score": 84,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 17,
+        "社群討論潛力": 11,
+        "實用性": 12,
+        "稀缺性": 8,
+        "視覺吸引力": 9,
+        "標題吸引力": 4,
+        "延伸內容價值": 3
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "OSAKA WHEEL HOTEL THE MITSUI HAKONE site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc",
+          "OSAKA WHEEL ホテル ザ ミツイ ハコネ 2026 12月 site:x.com OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀實際同飯店頁，僅作指定日期查房入口，不承諾庫存價格。",
+          "pages": [
+            {
+              "title": "HOTEL THE MITSUI HAKONE實際訂房頁",
+              "url": "https://us.trip.com/hotels/hakone-hotel-detail-135329978/hotel-the-mitsui-hakone/",
+              "kind": "商品頁",
+              "reason": "名稱、箱根小涌谷地點與126間客房相符，可自然銜接本題訂房比較。",
+              "checks": "需輸入入住日與人數，核對房型浴池、餐食、稅費、取消及分潤資格；未鎖定房價。",
+              "checkedAt": "2026-12-15T09:59:48+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "booking",
+          "note": "https://www.booking.com/hotel/jp/hotel-the-mitsui-hakone-a-luxury-collection-hotel-spa.html 原頁要求JavaScript機器人驗證；搜尋摘要不當已讀，未列推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        }
+      ],
+      "reason": "入選；完整日期、限制及來源性質見facts。"
+    },
+    {
+      "id": "famima-herme-20261215",
+      "title": "日本全家今天推出Pierre Hermé監修冰淇淋378日圓、蛋糕528日圓",
+      "region": "日本全國FamilyMart，依地區與店鋪供應",
+      "category": "美食／便利商店",
+      "announcementDate": "2026/12/3 10:00 JST官方發稿；Gourmet Watch同日10:30報導",
+      "eventDate": "冰淇淋與蛋糕2026/12/15上市；咖啡閃電泡芙12/8已上市",
+      "stars": {
+        "viral": 4,
+        "save": 3,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：今天兩款商品開始販售；不是整系列首次上市",
+      "lifecycle": "1週",
+      "publishDecision": "晚上發",
+      "publishAt": "12/15 19:00 Asia/Taipei（編輯建議）",
+      "why": "全日本行程都容易順路遇到，價格與品項能直接幫讀者選擇；不假稱試吃或爆紅。",
+      "facts": "官方商品頁與品牌12/3發稿，對照Gourmet Watch編輯報導確認：三重巧克力香草杯裝冰淇淋含稅378日圓，巧克力莓果蛋糕528日圓，12/15起。全國販售範圍不等於每店有貨；數量限定但未公布剩餘數量與統一結束日，不寫即將售罄。區域售價、上市日或規格可能有差異。普通門市購買未列國籍會員限制，未核預約或線上配送，不引導線上買。報導引用品牌資訊，非獨立試吃或庫存調查；PR TIMES同稿不再算第二次採訪。",
+      "sources": [
+        {
+          "label": "官方冰淇淋商品頁",
+          "url": "https://www.family.co.jp/goods/ice/3450581.html"
+        },
+        {
+          "label": "品牌12/3原稿與蛋糕資料",
+          "url": "https://prtimes.jp/main/html/rd/p/000002679.000046210.html"
+        },
+        {
+          "label": "Gourmet Watch編輯報導",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2161463.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "門市甜點是順路購物，不需旅遊預訂；不為378日圓冰品硬接飯店或一日遊。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "score": 82,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 19,
+        "社群討論潛力": 12,
+        "實用性": 12,
+        "稀缺性": 6,
+        "視覺吸引力": 7,
+        "標題吸引力": 4,
+        "延伸內容價值": 2
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.ptt.cc/bbs/CVS/M.1629581891.A.59A.html",
+            "label": "PTT日本超商甜點討論",
+            "reason": "2021舊文，非此次商品；僅索引，不納入。"
+          }
+        ],
+        "queries": [
+          "TXまるしぇ ファミマ ピエール エルメ 2026 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:threads.com",
+          "ピエール・エルメ 2026 12月15 site:x.com OR site:threads.com OR site:youtube.com OR site:tiktok.com",
+          "TXまるしぇ ピエールエルメ 2026 site:youtube.com OR site:tiktok.com OR site:instagram.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        }
+      ],
+      "reason": "入選；完整日期、限制及來源性質見facts。"
+    },
+    {
+      "id": "tx-marche-open-20261216",
+      "title": "秋葉原TXまるしぇ今天12～16時試營運，明天才是正常營業",
+      "region": "東京秋葉原AKIBA TOLIM一樓",
+      "category": "購物／新店",
+      "announcementDate": "2026/11/16鐵路公司原公告；12/7 AKIBA PC Hotline現場報導",
+      "eventDate": "12/15 12:00～16:00 JST試營運；12/16 11:00開幕，通常11:00～19:00",
+      "stars": {
+        "viral": 3,
+        "save": 4,
+        "share": 3
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：今天試營運、明天正式開幕",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "12/15 10:30 Asia/Taipei（編輯建議）",
+      "why": "昨日僅待查線索，今日補齊原PDF與現場報導；對在秋葉原的旅客，4小時試營運限制比泛稱新店更有用。",
+      "facts": "TX原PDF及AKIBA PC Hotline現場報導交叉確認原TX PLAZA更新為沿線選物店，正式開幕12/16。今天12～16試營運是來店者活動，不寫媒體限定。TX秋葉原A1直結、JR中央改札步行約1分。食品、菓子、飲料、雜貨、工藝品依品項另收費，沒有核到統一門票或商品價格表；未列國籍限制。官方IG讀取失敗，開幕贈品與庫存未確認，不推索引中的高麗菜贈送。常態11～19，年末休業／臨時異動另查。",
+      "sources": [
+        {
+          "label": "TX官方11/16公告",
+          "url": "https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf"
+        },
+        {
+          "label": "AKIBA PC Hotline12/7現場報導",
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162322.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "小型選物店可順路逛，沒有直接預訂商品需求，不把附近住宿硬綁成必要消費。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "score": 78,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 16,
+        "社群討論潛力": 9,
+        "實用性": 13,
+        "稀缺性": 6,
+        "視覺吸引力": 7,
+        "標題吸引力": 3,
+        "延伸內容價值": 4
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.instagram.com/tx_marche/",
+            "label": "官方Instagram",
+            "reason": "原頁讀取失敗；即使可讀，官方公告也不算自然討論。"
+          }
+        ],
+        "queries": [
+          "TXまるしぇ 2026 site:x.com OR site:threads.com OR site:instagram.com",
+          "TXまるしぇ ファミマ ピエール エルメ 2026 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:threads.com",
+          "TXまるしぇ ピエールエルメ 2026 site:youtube.com OR site:tiktok.com OR site:instagram.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        }
+      ],
+      "reason": "入選；完整日期、限制及來源性質見facts。"
+    },
+    {
+      "id": "hiroshima-fukutomi-20261215",
+      "title": "廣島福富太郎收藏展今天開展：票根可100日圓進縮景園",
+      "region": "中國地方廣島市，廣島縣立美術館3樓企畫展示室",
+      "category": "活動／票券",
+      "announcementDate": "官方展頁未標初刊日；已見10/15售票公告，RCC11/13專訪；國立新美術館12/8登錄非原公告",
+      "eventDate": "2026/12/15～2027/2/7；12/25～1/1休館；首日10:00 JST開場",
+      "stars": {
+        "viral": 3,
+        "save": 4,
+        "share": 3
+      },
+      "risk": "中",
+      "freshness": "超過7天例外：今天開展；原始首次公布日期尚未完全確認",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/15 20:30 Asia/Taipei（編輯建議）",
+      "why": "展覽票根與縮景園可自然串成半日路線，適合冬季廣島文化行程；休館期間需明確。",
+      "facts": "美術館原頁、國立新美術館展覽資料、RCC學藝員專訪交叉確認展期與當日票1,500/1,000/700日圓（一般／高中大學／小中學生）。前售截止12/14，今天不能再當現售折扣。展覽券含會期內所藏作品展，會期內出示本展票根可100日圓入縮景園，非免費且須另看園方開園日。官方展頁與國立資料只列12/25～1/1休館，RCC另列月曜休館，存在不一致；周一行程須向館方再確認，主文明列，不自行解決為確定照常。一般9～17、週五至19、最後入場提前30分，首日10時。未列一般票國籍限制；海外學生證、障礙者優惠資格未確認。RCC亦為共同主辦，標明其角色，不稱無利益關係的獨立來源。",
+      "sources": [
+        {
+          "label": "美術館本展原頁",
+          "url": "https://www.hpam.jp/museum/exhibitions/fukutomi/"
+        },
+        {
+          "label": "國立新美術館展覽資料12/8登錄",
+          "url": "https://www.nact.jp/artcommons/user/detail/83231"
+        },
+        {
+          "label": "RCC11/13學藝員專訪，亦為共同主辦",
+          "url": "https://iraw.rcc.jp/topics/articles/37553"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "可延伸展覽加庭園半日路線，但尚無已核本展平台票券；讀者未必需要住宿，不評高。",
+        "products": [
+          "本展門票（平台販售未確認）"
+        ],
+        "platforms": [],
+        "commentOpening": "如果要把展覽與縮景園排在同一天，先核對各自開放日，再確認票券包含內容。",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "score": 77,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 13,
+        "社群討論潛力": 9,
+        "實用性": 13,
+        "稀缺性": 7,
+        "視覺吸引力": 8,
+        "標題吸引力": 3,
+        "延伸內容價值": 4
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "福富太郎 2026 12月 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:tiktok.com OR site:youtube.com"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。",
+          "pages": []
+        }
+      ],
+      "reason": "入選；完整日期、限制及來源性質見facts。"
+    },
+    {
+      "id": "noctis-akiba-20261215",
+      "title": "NOCTIS秋葉原末廣町新飯店",
+      "category": "住宿",
+      "region": "東京",
+      "announcementDate": "12/15開幕線索；原公告日未核",
+      "eventDate": "日期線索見公告欄；尚未完全確認",
+      "sources": [
+        {
+          "label": "原始頁或未合格線索",
+          "url": "https://noctishotels.com/akihabara-suehirocho/"
+        }
+      ],
+      "reason": "已讀官方房型網站，但本次未在頁面找到12/15日期，未完成開業日交叉，不發布當日開幕斷言。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達精選查核門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實尚未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認；未取到合格原貼。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "NOCTIS ゴディバ カレー クーリッシュ 2026 12月15 site:x.com OR site:instagram.com OR site:threads.com"
+        ]
+      }
+    },
+    {
+      "id": "lawson-godiva-20261215",
+      "title": "Lawson GODIVA牛肉咖哩",
+      "category": "美食",
+      "region": "全國",
+      "announcementDate": "原頁系列12/1起；咖哩12/15線索",
+      "eventDate": "日期線索見公告欄；尚未完全確認",
+      "sources": [
+        {
+          "label": "原始頁或未合格線索",
+          "url": "https://mldata.lawson.co.jp/lab/uchicafe/art/1534958_4787.html"
+        }
+      ],
+      "reason": "已讀官方系列頁，尚未逐項核對咖哩販售地區、規格與第二來源，不沿用其他巧克力商品價格。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達精選查核門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實尚未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認；未取到合格原貼。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "NOCTIS ゴディバ カレー クーリッシュ 2026 12月15 site:x.com OR site:instagram.com OR site:threads.com"
+        ]
+      }
+    },
+    {
+      "id": "jr-hatobus-20261214",
+      "title": "JR東日本與Hato Bus特別行程",
+      "category": "交通／票券",
+      "region": "關東",
+      "announcementDate": "2026/12/14原公告；2027/1/31等出發",
+      "eventDate": "日期線索見公告欄；尚未完全確認",
+      "sources": [
+        {
+          "label": "原始頁或未合格線索",
+          "url": "https://www.jreast.co.jp/press/2026/sendai_j/20261214_s01.pdf"
+        }
+      ],
+      "reason": "已讀官方，含北斗星住宿等特別行程；尚未核清大人休日俱樂部會員限制與外國短期旅客資格，不推為全旅客優惠。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達精選查核門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實尚未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認；未取到合格原貼。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "matsuo-kitakyushu-20261215",
+      "title": "北九州大松尾鈴木展",
+      "category": "活動",
+      "region": "九州北九州",
+      "announcementDate": "12/1市政刊；12/15～2/21",
+      "eventDate": "日期線索見公告欄；尚未完全確認",
+      "sources": [
+        {
+          "label": "原始頁或未合格線索",
+          "url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/pdf/files/261201_page03.pdf"
+        }
+      ],
+      "reason": "已讀市府PDF；價格有前售及當日差異，月曜與年末休館排版需補主辦原頁確認，未完成第二來源。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達精選查核門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實尚未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認；未取到合格原貼。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "松尾スズキ展 齋理 福富太郎 くし葉 北谷 2026 12月 site:instagram.com OR site:x.com OR site:youtube.com OR site:ptt.cc"
+        ]
+      }
+    },
+    {
+      "id": "famima-print-20261215",
+      "title": "全家聖誕限定列印貼紙",
+      "category": "購物",
+      "region": "全國",
+      "announcementDate": "12/1原公告；貼紙12/15起、襪子12/18起",
+      "eventDate": "日期線索見公告欄；尚未完全確認",
+      "sources": [
+        {
+          "label": "原始頁或未合格線索",
+          "url": "https://www.family.co.jp/content/dam/family/famima/assets/pdf/news/0012.pdf"
+        }
+      ],
+      "reason": "已讀PDF，修正搜尋誤讀：12/15主題是多功能機列印貼紙，不把各縣襪子12/18再販寫成今天。未完成購買操作與交叉。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達精選查核門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實尚未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認；未取到合格原貼。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "ファミマ 地方デザイン 東武ストア チーズ 七カフェ ピザ 2026 12月 site:threads.com OR site:instagram.com OR site:x.com"
+        ]
+      }
+    },
+    {
+      "id": "tobu-cheese-20261215",
+      "title": "東武超市起司揚仙貝",
+      "category": "美食／購物",
+      "region": "關東東武超市",
+      "announcementDate": "12/10公告；12/15販售",
+      "eventDate": "日期線索見公告欄；尚未完全確認",
+      "sources": [
+        {
+          "label": "原始頁或未合格線索",
+          "url": "https://www.tobustore.co.jp/news_release/uploads/535/news-20261210.pdf"
+        }
+      ],
+      "reason": "已讀原公告；缺少第二來源與今日討論證據，旅客差異性較低，不為湊題精選。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達精選查核門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實尚未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認；未取到合格原貼。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "ファミマ 地方デザイン 東武ストア チーズ 七カフェ ピザ 2026 12月 site:threads.com OR site:instagram.com OR site:x.com"
+        ]
+      }
+    },
+    {
+      "id": "coolish-20261215",
+      "title": "Coolish鮮奶油彩糖新口味",
+      "category": "美食",
+      "region": "全國便利商店",
+      "announcementDate": "12/15索引線索；原公告未核",
+      "eventDate": "日期線索見公告欄；尚未完全確認",
+      "sources": [
+        {
+          "label": "原始頁或未合格線索",
+          "url": "https://umatoku.jp/calendar/2026-12-15"
+        }
+      ],
+      "reason": "已讀日曆但未開到Lotte原公告，不能把索引259日圓直接當確認零售價。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達精選查核門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實尚未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認；未取到合格原貼。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "NOCTIS ゴディバ カレー クーリッシュ 2026 12月15 site:x.com OR site:instagram.com OR site:threads.com"
+        ]
+      }
+    },
+    {
+      "id": "sairi-newyear-20261215",
+      "title": "齋理屋敷歲迎展",
+      "category": "活動",
+      "region": "東北宮城丸森",
+      "announcementDate": "12/15～1/17索引；原公告未核",
+      "eventDate": "日期線索見公告欄；尚未完全確認",
+      "sources": [
+        {
+          "label": "原始頁或未合格線索",
+          "url": "https://matsurievent.sustia.co.jp/event/%E9%BD%8B%E7%90%86%E3%81%AE%E6%AD%B3%E8%BF%8E%E3%81%88/"
+        }
+      ],
+      "reason": "原頁讀取失敗；未核入場費、休館日與交通，保留追蹤。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達精選查核門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實尚未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認；未取到合格原貼。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "松尾スズキ展 齋理 福富太郎 くし葉 北谷 2026 12月 site:instagram.com OR site:x.com OR site:youtube.com OR site:ptt.cc"
+        ]
+      }
+    },
+    {
+      "id": "kushiba-shizuoka-20261215",
+      "title": "くし葉新靜岡Cenova",
+      "category": "美食",
+      "region": "中部靜岡",
+      "announcementDate": "12/15開店索引；原公告未核",
+      "eventDate": "日期線索見公告欄；尚未完全確認",
+      "sources": [
+        {
+          "label": "原始頁或未合格線索",
+          "url": "https://yurunago.or.jp/spot/monthly-genre-new-open-202612/"
+        }
+      ],
+      "reason": "已讀開店彙整頁，未取得新店官方菜單與價目、第二來源，不把吃到飽條件猜成既有店相同。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達精選查核門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實尚未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認；未取到合格原貼。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "松尾スズキ展 齋理 福富太郎 くし葉 北谷 2026 12月 site:instagram.com OR site:x.com OR site:youtube.com OR site:ptt.cc"
+        ]
+      }
+    },
+    {
+      "id": "burgerking-chatan-20261215",
+      "title": "Burger King北谷Hamby新店",
+      "category": "美食",
+      "region": "沖繩北谷",
+      "announcementDate": "12/15開店索引；原公告未核",
+      "eventDate": "日期線索見公告欄；尚未完全確認",
+      "sources": [
+        {
+          "label": "原始頁或未合格線索",
+          "url": "https://yurunago.or.jp/spot/monthly-genre-new-open-202612/"
+        }
+      ],
+      "reason": "已讀彙整；缺少今日差異性、官方開店條件與獨立核對，不為地域數量納入精選。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未達精選查核門檻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實尚未完成查核，不推薦商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。",
+        "assessedOn": "2026-12-15"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-15T10:00:54+08:00",
+        "summary": "熱度未確認；未取到合格原貼。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "松尾スズキ展 齋理 福富太郎 くし葉 北谷 2026 12月 site:instagram.com OR site:x.com OR site:youtube.com OR site:ptt.cc"
+        ]
+      }
+    }
+  ],
+  "followups": [
+    {
+      "title": "TXまるしぇ12/16正式開幕",
+      "next": "未來24小時核11～19實際營業與開幕商品；官方IG讀取受阻，不保證取得贈品數據。",
+      "sources": [
+        {
+          "label": "TX官方PDF",
+          "url": "https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf"
+        },
+        {
+          "label": "官方IG",
+          "url": "https://www.instagram.com/tx_marche/"
+        }
+      ]
+    },
+    {
+      "title": "OSAKA WHEEL重開後平台票券",
+      "next": "未來24～72小時追KKday兒童免費年齡與Klook通票停業註記是否修正；目前不確認可用。",
+      "sources": [
+        {
+          "label": "官方規則",
+          "url": "https://osaka-wheel.com/"
+        },
+        {
+          "label": "KKday舊票頁",
+          "url": "https://www.kkday.com/en/product/35306-redhorse-osaka-wheel-admission-ticket-japan"
+        }
+      ]
+    },
+    {
+      "title": "廣島展12/18畫廊導覽與音樂會",
+      "next": "官網列12/18 11時導覽（需展票）與17時免費大廳音樂會；追取消異動與周一休館歧義，無售罄推測。",
+      "sources": [
+        {
+          "label": "本展活動表",
+          "url": "https://www.hpam.jp/museum/exhibitions/fukutomi/"
+        }
+      ]
+    },
+    {
+      "title": "全家47都道府縣襪子12/18再販",
+      "next": "已公布12/18起順次再販，補查各地販售方式、海外旅客購買及庫存，不把順次上架當每店同時有貨。",
+      "sources": [
+        {
+          "label": "品牌12/1 PDF",
+          "url": "https://www.family.co.jp/content/dam/family/famima/assets/pdf/news/0012.pdf"
+        }
+      ]
+    }
+  ],
+  "choice": {
+    "id": "osaka-wheel-reopen-20261215",
+    "title": "大阪OSAKA WHEEL今天重開：普通票1,000日圓，跨年夜提早關門",
+    "score": 90,
+    "reason": "僅編輯推薦標籤，不預先替使用者選題；票價、兒童與假期時段可直接修正大阪行程。",
+    "versusSecond": "比箱根高預算新飯店適用讀者更廣，且今天新公告能避免跨年夜白跑；飯店則有較長比較時間與較高分潤適合度。",
+    "publishAt": "12/15 10:15 Asia/Taipei（編輯建議）",
+    "audience": "近期赴大阪、尤其親子與跨年自由行旅客",
+    "angle": "重開後規則與跨年提早結束，先於純景觀介紹",
+    "lifecycle": "1週"
+  },
+  "socialResearch": {
+    "checkedAt": "2026-12-15T10:00:54+08:00",
+    "windowHours": 48,
+    "methodVersion": "public-sample-v1",
+    "searchedTopicCount": 14,
+    "qualifiedTopicCount": 0,
+    "limitation": "五題精選補查八平台組合關鍵字；其餘九題以組合查詢，JR行程未另做逐題社群查詢。Facebook/TikTok robots限制，Instagram官方頁及MBS YouTube原頁讀取失敗；其他結果為舊文、異題或缺乏原始互動。沒有可核兩位作者的48小時樣本，無法建立熱榜，不填虛構零值。",
+    "platformAccess": {
+      "Threads": "未取得可核對原貼",
+      "Facebook": "robots限制",
+      "Instagram": "TX官方頁讀取失敗，無合格自然貼文",
+      "Dcard": "未取得本期合格原貼",
+      "PTT": "返回2021超商甜點等舊文，排除",
+      "X": "未取得本期原始讚與留言",
+      "TikTok": "robots限制",
+      "YouTube": "MBS原頁讀取失敗且索引日期超48小時"
+    }
+  },
+  "researchText": "日本每日內容雷達\n\n2026-12-15\n\n2026-12-15 10:00:54 Asia/Taipei（日本11:00:54 Asia/Tokyo）；社群查閱截止同時，平台頁查閱09:59～10:00；不代表現場即時運行\n\n建立15個不同事件候選，5題完成核心事實交叉與16串草稿，10題保留未入選原因及未評估欄位；不足10題不湊數，不能稱15題皆完成評分。已掃描全國及北海道、東北、關東、北陸、中部、關西、中國四國、九州沖繩，但沒有每區都達標。本期沒有合格社群樣本，無法建立熱榜，以下依內容分數排序，分潤另列。昨天蝦夷鹿活動沒有新查核進展，不因今天開始再重複精選；TX昨日未入選，今天補齊原公告及第二來源。\n\n已查證：OSAKA WHEEL今天重開，官方今天另發平日、週末及跨年時段。\n\n已查證：票券平台仍有停業舊註記或兒童年齡差異，不能當成重開後可用保證。\n\n已查證：HOTEL THE MITSUI HAKONE今天開業，全126室有天然溫泉；不是今天才開訂。\n\n已查證：FamilyMart兩款Pierre Hermé監修甜點今天上市，與12/8泡芙分批。\n\n已查證：TXまるしぇ今天12～16試營運，明天起通常11～19。\n\n已查證：廣島福富太郎展今天開展，年末休館與月曜資訊需分別核對。\n\n編輯觀察：今日價值集中在開始營業／販售與容易誤讀的條件，沒有證據稱任何題全網爆紅。\n\n八項分數依序：即時性/台灣旅客相關性/社群討論潛力/實用性/稀缺性/視覺吸引力/標題吸引力/延伸內容價值；上限20/20/15/15/10/10/5/5，星等與內容分數是編輯評估，非熱度或流量保證。\n\n大阪OSAKA WHEEL今天重開：普通票1,000日圓，跨年夜提早關門\n關西大阪府吹田市EXPOCITY／景點／票券\n重開原公告2026/11/18 11:00 JST；營業與年末年始時段2026/12/15公布，未標時刻\n2026/12/15重新開業；平日11:00～20:00 JST，19:40最後受理\n八項 20/18/12/15/8/9/4/4；總分 90\n爆紅／收藏／分享 ★★★★/★★★★★/★★★★★；風險中；時效今天公告；重開原公告超過7天，例外理由為今天實施；生命週期1週\n現在發 12/15 10:15 Asia/Taipei（編輯建議）\n官方與MBS採訪報導交叉確認12/15重開。普通車廂當日票每人含稅1,000日圓、0～3歲免費、未滿6歲須有16歲以上付費者同行，每廂最多6人、一圈約18分鐘。一般票未列國籍限制。平日11～20、週末假日11～21，最後受理均提前20分鐘；12/31改11～18（17:40最後受理），1/1為12～20（19:40），1/2～3為12～21（20:40）。普通營業與假期特例已分開。未取得即時現場運行證據；風雷或檢查可停駛。KKday舊頁免費年齡寫4歲以下，與現官方0～3歲不同；Klook通票仍列停業，不可保證舊票或通票適用。\n分潤中：有直接購票需求，但平台舊條款與重開後官方不一致；先核實新票效期，不能直接推通票。\n[官方票價與限制](https://osaka-wheel.com/)\n[今天營業時間公告](https://osaka-wheel.com/news_detail.php?id=2820)\n[今天年末年始公告](https://osaka-wheel.com/news_detail.php?id=2824)\n[11/18營運方原公告](https://prtimes.jp/main/html/rd/p/000000075.000030897.html)\n[MBS採訪報導12/9，livedoor刊載](https://news.livedoor.com/article/detail/33017456/)\n\nHOTEL THE MITSUI HAKONE今天開業：126間客房皆設天然溫泉\n關東神奈川縣箱根町小涌谷／住宿\n2026/7/13原公告；12/7官方詳介及媒體更新；不是今天才開放預訂\n2026/12/15開業；原公告預訂自7/15起\n八項 20/17/11/12/8/9/4/3；總分 84\n爆紅／收藏／分享 ★★★★/★★★★/★★★★；風險低；時效超過7天例外：今天正式開業；12/7資訊也已超過7天；生命週期1個月以上\n晚上發 12/15 20:00 Asia/Taipei（編輯建議）\n7/13官方PDF、12/7官方詳介與Fashion Press現場圖文確認12/15開業、全126室有天然溫泉。位於小涌谷，並非京都同品牌。不同房型浴池及戶外配置不同，全室天然溫泉不等於全室露天風呂。原公告7/15開始訂房，不能稱今日搶先開賣。官方接待國內外旅客。尚未鎖定入住日期，沒有核實即時房價、空房、餐食是否包含或加床費；不推最低價。Trip.com已讀同名、同地點實際訂房頁；Booking原頁驗證阻擋，只搜尋摘要不算讀取成功。\n分潤高：新飯店與訂房需求直接相關，適合尚未決定箱根住宿的高預算旅客；有已讀同飯店商品頁，但不能保證房況與分潤。\n[飯店官方](https://www.hotelthemitsui.com/ja/hakone/)\n[7/13開業及預訂原公告](https://www.hotelthemitsui.com/assets/files/hakone/opening-announcement.pdf)\n[12/7官方詳介](https://www.mitsuifudosan.co.jp/corporate/news/2026/1207_01/download/20261207_01.pdf)\n[Fashion Press現場報導，12/7更新](https://www.fashion-press.net/news/154021)\n\n日本全家今天推出Pierre Hermé監修冰淇淋378日圓、蛋糕528日圓\n日本全國FamilyMart，依地區與店鋪供應／美食／便利商店\n2026/12/3 10:00 JST官方發稿；Gourmet Watch同日10:30報導\n冰淇淋與蛋糕2026/12/15上市；咖啡閃電泡芙12/8已上市\n八項 20/19/12/12/6/7/4/2；總分 82\n爆紅／收藏／分享 ★★★★/★★★/★★★★；風險低；時效超過7天例外：今天兩款商品開始販售；不是整系列首次上市；生命週期1週\n晚上發 12/15 19:00 Asia/Taipei（編輯建議）\n官方商品頁與品牌12/3發稿，對照Gourmet Watch編輯報導確認：三重巧克力香草杯裝冰淇淋含稅378日圓，巧克力莓果蛋糕528日圓，12/15起。全國販售範圍不等於每店有貨；數量限定但未公布剩餘數量與統一結束日，不寫即將售罄。區域售價、上市日或規格可能有差異。普通門市購買未列國籍會員限制，未核預約或線上配送，不引導線上買。報導引用品牌資訊，非獨立試吃或庫存調查；PR TIMES同稿不再算第二次採訪。\n分潤低：門市甜點是順路購物，不需旅遊預訂；不為378日圓冰品硬接飯店或一日遊。\n[官方冰淇淋商品頁](https://www.family.co.jp/goods/ice/3450581.html)\n[品牌12/3原稿與蛋糕資料](https://prtimes.jp/main/html/rd/p/000002679.000046210.html)\n[Gourmet Watch編輯報導](https://gourmet.watch.impress.co.jp/docs/news/2161463.html)\n\n秋葉原TXまるしぇ今天12～16時試營運，明天才是正常營業\n東京秋葉原AKIBA TOLIM一樓／購物／新店\n2026/11/16鐵路公司原公告；12/7 AKIBA PC Hotline現場報導\n12/15 12:00～16:00 JST試營運；12/16 11:00開幕，通常11:00～19:00\n八項 20/16/9/13/6/7/3/4；總分 78\n爆紅／收藏／分享 ★★★/★★★★/★★★；風險低；時效超過7天例外：今天試營運、明天正式開幕；生命週期3天\n現在發 12/15 10:30 Asia/Taipei（編輯建議）\nTX原PDF及AKIBA PC Hotline現場報導交叉確認原TX PLAZA更新為沿線選物店，正式開幕12/16。今天12～16試營運是來店者活動，不寫媒體限定。TX秋葉原A1直結、JR中央改札步行約1分。食品、菓子、飲料、雜貨、工藝品依品項另收費，沒有核到統一門票或商品價格表；未列國籍限制。官方IG讀取失敗，開幕贈品與庫存未確認，不推索引中的高麗菜贈送。常態11～19，年末休業／臨時異動另查。\n分潤低：小型選物店可順路逛，沒有直接預訂商品需求，不把附近住宿硬綁成必要消費。\n[TX官方11/16公告](https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf)\n[AKIBA PC Hotline12/7現場報導](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162322.html)\n\n廣島福富太郎收藏展今天開展：票根可100日圓進縮景園\n中國地方廣島市，廣島縣立美術館3樓企畫展示室／活動／票券\n官方展頁未標初刊日；已見10/15售票公告，RCC11/13專訪；國立新美術館12/8登錄非原公告\n2026/12/15～2027/2/7；12/25～1/1休館；首日10:00 JST開場\n八項 20/13/9/13/7/8/3/4；總分 77\n爆紅／收藏／分享 ★★★/★★★★/★★★；風險中；時效超過7天例外：今天開展；原始首次公布日期尚未完全確認；生命週期1個月以上\n晚上發 12/15 20:30 Asia/Taipei（編輯建議）\n美術館原頁、國立新美術館展覽資料、RCC學藝員專訪交叉確認展期與當日票1,500/1,000/700日圓（一般／高中大學／小中學生）。前售截止12/14，今天不能再當現售折扣。展覽券含會期內所藏作品展，會期內出示本展票根可100日圓入縮景園，非免費且須另看園方開園日。官方展頁與國立資料只列12/25～1/1休館，RCC另列月曜休館，存在不一致；周一行程須向館方再確認，主文明列，不自行解決為確定照常。一般9～17、週五至19、最後入場提前30分，首日10時。未列一般票國籍限制；海外學生證、障礙者優惠資格未確認。RCC亦為共同主辦，標明其角色，不稱無利益關係的獨立來源。\n分潤中：可延伸展覽加庭園半日路線，但尚無已核本展平台票券；讀者未必需要住宿，不評高。\n[美術館本展原頁](https://www.hpam.jp/museum/exhibitions/fukutomi/)\n[國立新美術館展覽資料12/8登錄](https://www.nact.jp/artcommons/user/detail/83231)\n[RCC11/13學藝員專訪，亦為共同主辦](https://iraw.rcc.jp/topics/articles/37553)\n\nNOCTIS秋葉原末廣町新飯店\n東京／住宿\n12/15開幕線索；原公告日未核\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀官方房型網站，但本次未在頁面找到12/15日期，未完成開業日交叉，不發布當日開幕斷言。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://noctishotels.com/akihabara-suehirocho/)\n\nLawson GODIVA牛肉咖哩\n全國／美食\n原頁系列12/1起；咖哩12/15線索\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀官方系列頁，尚未逐項核對咖哩販售地區、規格與第二來源，不沿用其他巧克力商品價格。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://mldata.lawson.co.jp/lab/uchicafe/art/1534958_4787.html)\n\nJR東日本與Hato Bus特別行程\n關東／交通／票券\n2026/12/14原公告；2027/1/31等出發\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀官方，含北斗星住宿等特別行程；尚未核清大人休日俱樂部會員限制與外國短期旅客資格，不推為全旅客優惠。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://www.jreast.co.jp/press/2026/sendai_j/20261214_s01.pdf)\n\n北九州大松尾鈴木展\n九州北九州／活動\n12/1市政刊；12/15～2/21\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀市府PDF；價格有前售及當日差異，月曜與年末休館排版需補主辦原頁確認，未完成第二來源。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://www.city.kitakyushu.lg.jp/page/dayori/261201/pdf/files/261201_page03.pdf)\n\n全家聖誕限定列印貼紙\n全國／購物\n12/1原公告；貼紙12/15起、襪子12/18起\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀PDF，修正搜尋誤讀：12/15主題是多功能機列印貼紙，不把各縣襪子12/18再販寫成今天。未完成購買操作與交叉。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://www.family.co.jp/content/dam/family/famima/assets/pdf/news/0012.pdf)\n\n東武超市起司揚仙貝\n關東東武超市／美食／購物\n12/10公告；12/15販售\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀原公告；缺少第二來源與今日討論證據，旅客差異性較低，不為湊題精選。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://www.tobustore.co.jp/news_release/uploads/535/news-20261210.pdf)\n\nCoolish鮮奶油彩糖新口味\n全國便利商店／美食\n12/15索引線索；原公告未核\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀日曆但未開到Lotte原公告，不能把索引259日圓直接當確認零售價。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://umatoku.jp/calendar/2026-12-15)\n\n齋理屋敷歲迎展\n東北宮城丸森／活動\n12/15～1/17索引；原公告未核\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n原頁讀取失敗；未核入場費、休館日與交通，保留追蹤。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://matsurievent.sustia.co.jp/event/%E9%BD%8B%E7%90%86%E3%81%AE%E6%AD%B3%E8%BF%8E%E3%81%88/)\n\nくし葉新靜岡Cenova\n中部靜岡／美食\n12/15開店索引；原公告未核\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀開店彙整頁，未取得新店官方菜單與價目、第二來源，不把吃到飽條件猜成既有店相同。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://yurunago.or.jp/spot/monthly-genre-new-open-202612/)\n\nBurger King北谷Hamby新店\n沖繩北谷／美食\n12/15開店索引；原公告未核\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀彙整；缺少今日差異性、官方開店條件與獨立核對，不為地域數量納入精選。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://yurunago.or.jp/spot/monthly-genre-new-open-202612/)\n\n完整查核紀錄（不含草稿）\n\n{\n  \"candidates\": [\n    {\n      \"id\": \"osaka-wheel-reopen-20261215\",\n      \"title\": \"大阪OSAKA WHEEL今天重開：普通票1,000日圓，跨年夜提早關門\",\n      \"region\": \"關西大阪府吹田市EXPOCITY\",\n      \"category\": \"景點／票券\",\n      \"announcementDate\": \"重開原公告2026/11/18 11:00 JST；營業與年末年始時段2026/12/15公布，未標時刻\",\n      \"eventDate\": \"2026/12/15重新開業；平日11:00～20:00 JST，19:40最後受理\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 5,\n        \"share\": 5\n      },\n      \"risk\": \"中\",\n      \"freshness\": \"今天公告；重開原公告超過7天，例外理由為今天實施\",\n      \"lifecycle\": \"1週\",\n      \"publishDecision\": \"現在發\",\n      \"publishAt\": \"12/15 10:15 Asia/Taipei（編輯建議）\",\n      \"why\": \"大阪自由行讀者可直接修正行程與末段時間；今日新時段資訊比純開幕照片更值得收藏。\",\n      \"facts\": \"官方與MBS採訪報導交叉確認12/15重開。普通車廂當日票每人含稅1,000日圓、0～3歲免費、未滿6歲須有16歲以上付費者同行，每廂最多6人、一圈約18分鐘。一般票未列國籍限制。平日11～20、週末假日11～21，最後受理均提前20分鐘；12/31改11～18（17:40最後受理），1/1為12～20（19:40），1/2～3為12～21（20:40）。普通營業與假期特例已分開。未取得即時現場運行證據；風雷或檢查可停駛。KKday舊頁免費年齡寫4歲以下，與現官方0～3歲不同；Klook通票仍列停業，不可保證舊票或通票適用。\",\n      \"sources\": [\n        {\n          \"label\": \"官方票價與限制\",\n          \"url\": \"https://osaka-wheel.com/\"\n        },\n        {\n          \"label\": \"今天營業時間公告\",\n          \"url\": \"https://osaka-wheel.com/news_detail.php?id=2820\"\n        },\n        {\n          \"label\": \"今天年末年始公告\",\n          \"url\": \"https://osaka-wheel.com/news_detail.php?id=2824\"\n        },\n        {\n          \"label\": \"11/18營運方原公告\",\n          \"url\": \"https://prtimes.jp/main/html/rd/p/000000075.000030897.html\"\n        },\n        {\n          \"label\": \"MBS採訪報導12/9，livedoor刊載\",\n          \"url\": \"https://news.livedoor.com/article/detail/33017456/\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"中\",\n        \"reason\": \"有直接購票需求，但平台舊條款與重開後官方不一致；先核實新票效期，不能直接推通票。\",\n        \"products\": [\n          \"重開後普通車廂票\"\n        ],\n        \"platforms\": [\n          \"KKday\",\n          \"Klook\"\n        ],\n        \"commentOpening\": \"準備把摩天輪排進大阪行程的話，購票前先確認票券適用重開後日期，以及兒童年齡規則。\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"score\": 90,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 18,\n        \"社群討論潛力\": 12,\n        \"實用性\": 15,\n        \"稀缺性\": 8,\n        \"視覺吸引力\": 9,\n        \"標題吸引力\": 4,\n        \"延伸內容價值\": 4\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.youtube.com/watch?v=KM-mU8I7nmI\",\n            \"label\": \"MBS重開報導影片\",\n            \"reason\": \"原頁讀取失敗；索引發布12/8超出48小時，不採搜尋互動數。\"\n          }\n        ],\n        \"queries\": [\n          \"OSAKA WHEEL HOTEL THE MITSUI HAKONE site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc\",\n          \"OSAKA WHEEL ホテル ザ ミツイ ハコネ 2026 12月 site:x.com OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已讀 https://jp.trip.com/travel-guide/attraction/suita/redhorse-osaka-wheel-30805775/ ，景點介紹未證明重開後票券效期，不列已核商品。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已搜尋OSAKA WHEEL與Booking，未找到本景點直接售票頁；不為單一搭乘硬推住宿。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已讀乾淨網址 https://www.kkday.com/en/product/35306-redhorse-osaka-wheel-admission-ticket-japan ，仍寫4歲以下免費，與官方0～3歲不同；未核重開日期適用，故不列推薦或帶入cid。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已讀 https://www.klook.com/activity/82312-amazing-pass-osaka/ ，仍寫摩天輪停業且重開未定；通票是否恢復適用尚未確認，不推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；完整日期、限制及來源性質見facts。\"\n    },\n    {\n      \"id\": \"mitsui-hakone-open-20261215\",\n      \"title\": \"HOTEL THE MITSUI HAKONE今天開業：126間客房皆設天然溫泉\",\n      \"region\": \"關東神奈川縣箱根町小涌谷\",\n      \"category\": \"住宿\",\n      \"announcementDate\": \"2026/7/13原公告；12/7官方詳介及媒體更新；不是今天才開放預訂\",\n      \"eventDate\": \"2026/12/15開業；原公告預訂自7/15起\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 4,\n        \"share\": 4\n      },\n      \"risk\": \"低\",\n      \"freshness\": \"超過7天例外：今天正式開業；12/7資訊也已超過7天\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/15 20:00 Asia/Taipei（編輯建議）\",\n      \"why\": \"客房內天然溫泉是具體選房理由；適合正在比較箱根高預算住宿的讀者，不靠未核房價吸引。\",\n      \"facts\": \"7/13官方PDF、12/7官方詳介與Fashion Press現場圖文確認12/15開業、全126室有天然溫泉。位於小涌谷，並非京都同品牌。不同房型浴池及戶外配置不同，全室天然溫泉不等於全室露天風呂。原公告7/15開始訂房，不能稱今日搶先開賣。官方接待國內外旅客。尚未鎖定入住日期，沒有核實即時房價、空房、餐食是否包含或加床費；不推最低價。Trip.com已讀同名、同地點實際訂房頁；Booking原頁驗證阻擋，只搜尋摘要不算讀取成功。\",\n      \"sources\": [\n        {\n          \"label\": \"飯店官方\",\n          \"url\": \"https://www.hotelthemitsui.com/ja/hakone/\"\n        },\n        {\n          \"label\": \"7/13開業及預訂原公告\",\n          \"url\": \"https://www.hotelthemitsui.com/assets/files/hakone/opening-announcement.pdf\"\n        },\n        {\n          \"label\": \"12/7官方詳介\",\n          \"url\": \"https://www.mitsuifudosan.co.jp/corporate/news/2026/1207_01/download/20261207_01.pdf\"\n        },\n        {\n          \"label\": \"Fashion Press現場報導，12/7更新\",\n          \"url\": \"https://www.fashion-press.net/news/154021\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"高\",\n        \"reason\": \"新飯店與訂房需求直接相關，適合尚未決定箱根住宿的高預算旅客；有已讀同飯店商品頁，但不能保證房況與分潤。\",\n        \"products\": [\n          \"同飯店指定日期住宿\"\n        ],\n        \"platforms\": [\n          \"Trip.com\",\n          \"Booking.com\"\n        ],\n        \"commentOpening\": \"如果你正在比較箱根住宿，可以先查這家飯店的實際入住日期與房型；請一起看餐食、稅費和取消條件，再決定是否預訂。\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"score\": 84,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 17,\n        \"社群討論潛力\": 11,\n        \"實用性\": 12,\n        \"稀缺性\": 8,\n        \"視覺吸引力\": 9,\n        \"標題吸引力\": 4,\n        \"延伸內容價值\": 3\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"OSAKA WHEEL HOTEL THE MITSUI HAKONE site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc\",\n          \"OSAKA WHEEL ホテル ザ ミツイ ハコネ 2026 12月 site:x.com OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已讀實際同飯店頁，僅作指定日期查房入口，不承諾庫存價格。\",\n          \"pages\": [\n            {\n              \"title\": \"HOTEL THE MITSUI HAKONE實際訂房頁\",\n              \"url\": \"https://us.trip.com/hotels/hakone-hotel-detail-135329978/hotel-the-mitsui-hakone/\",\n              \"kind\": \"商品頁\",\n              \"reason\": \"名稱、箱根小涌谷地點與126間客房相符，可自然銜接本題訂房比較。\",\n              \"checks\": \"需輸入入住日與人數，核對房型浴池、餐食、稅費、取消及分潤資格；未鎖定房價。\",\n              \"checkedAt\": \"2026-12-15T09:59:48+08:00\",\n              \"verified\": true\n            }\n          ]\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"https://www.booking.com/hotel/jp/hotel-the-mitsui-hakone-a-luxury-collection-hotel-spa.html 原頁要求JavaScript機器人驗證；搜尋摘要不當已讀，未列推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；完整日期、限制及來源性質見facts。\"\n    },\n    {\n      \"id\": \"famima-herme-20261215\",\n      \"title\": \"日本全家今天推出Pierre Hermé監修冰淇淋378日圓、蛋糕528日圓\",\n      \"region\": \"日本全國FamilyMart，依地區與店鋪供應\",\n      \"category\": \"美食／便利商店\",\n      \"announcementDate\": \"2026/12/3 10:00 JST官方發稿；Gourmet Watch同日10:30報導\",\n      \"eventDate\": \"冰淇淋與蛋糕2026/12/15上市；咖啡閃電泡芙12/8已上市\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 3,\n        \"share\": 4\n      },\n      \"risk\": \"低\",\n      \"freshness\": \"超過7天例外：今天兩款商品開始販售；不是整系列首次上市\",\n      \"lifecycle\": \"1週\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/15 19:00 Asia/Taipei（編輯建議）\",\n      \"why\": \"全日本行程都容易順路遇到，價格與品項能直接幫讀者選擇；不假稱試吃或爆紅。\",\n      \"facts\": \"官方商品頁與品牌12/3發稿，對照Gourmet Watch編輯報導確認：三重巧克力香草杯裝冰淇淋含稅378日圓，巧克力莓果蛋糕528日圓，12/15起。全國販售範圍不等於每店有貨；數量限定但未公布剩餘數量與統一結束日，不寫即將售罄。區域售價、上市日或規格可能有差異。普通門市購買未列國籍會員限制，未核預約或線上配送，不引導線上買。報導引用品牌資訊，非獨立試吃或庫存調查；PR TIMES同稿不再算第二次採訪。\",\n      \"sources\": [\n        {\n          \"label\": \"官方冰淇淋商品頁\",\n          \"url\": \"https://www.family.co.jp/goods/ice/3450581.html\"\n        },\n        {\n          \"label\": \"品牌12/3原稿與蛋糕資料\",\n          \"url\": \"https://prtimes.jp/main/html/rd/p/000002679.000046210.html\"\n        },\n        {\n          \"label\": \"Gourmet Watch編輯報導\",\n          \"url\": \"https://gourmet.watch.impress.co.jp/docs/news/2161463.html\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"低\",\n        \"reason\": \"門市甜點是順路購物，不需旅遊預訂；不為378日圓冰品硬接飯店或一日遊。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"score\": 82,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 19,\n        \"社群討論潛力\": 12,\n        \"實用性\": 12,\n        \"稀缺性\": 6,\n        \"視覺吸引力\": 7,\n        \"標題吸引力\": 4,\n        \"延伸內容價值\": 2\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.ptt.cc/bbs/CVS/M.1629581891.A.59A.html\",\n            \"label\": \"PTT日本超商甜點討論\",\n            \"reason\": \"2021舊文，非此次商品；僅索引，不納入。\"\n          }\n        ],\n        \"queries\": [\n          \"TXまるしぇ ファミマ ピエール エルメ 2026 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:threads.com\",\n          \"ピエール・エルメ 2026 12月15 site:x.com OR site:threads.com OR site:youtube.com OR site:tiktok.com\",\n          \"TXまるしぇ ピエールエルメ 2026 site:youtube.com OR site:tiktok.com OR site:instagram.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；完整日期、限制及來源性質見facts。\"\n    },\n    {\n      \"id\": \"tx-marche-open-20261216\",\n      \"title\": \"秋葉原TXまるしぇ今天12～16時試營運，明天才是正常營業\",\n      \"region\": \"東京秋葉原AKIBA TOLIM一樓\",\n      \"category\": \"購物／新店\",\n      \"announcementDate\": \"2026/11/16鐵路公司原公告；12/7 AKIBA PC Hotline現場報導\",\n      \"eventDate\": \"12/15 12:00～16:00 JST試營運；12/16 11:00開幕，通常11:00～19:00\",\n      \"stars\": {\n        \"viral\": 3,\n        \"save\": 4,\n        \"share\": 3\n      },\n      \"risk\": \"低\",\n      \"freshness\": \"超過7天例外：今天試營運、明天正式開幕\",\n      \"lifecycle\": \"3天\",\n      \"publishDecision\": \"現在發\",\n      \"publishAt\": \"12/15 10:30 Asia/Taipei（編輯建議）\",\n      \"why\": \"昨日僅待查線索，今日補齊原PDF與現場報導；對在秋葉原的旅客，4小時試營運限制比泛稱新店更有用。\",\n      \"facts\": \"TX原PDF及AKIBA PC Hotline現場報導交叉確認原TX PLAZA更新為沿線選物店，正式開幕12/16。今天12～16試營運是來店者活動，不寫媒體限定。TX秋葉原A1直結、JR中央改札步行約1分。食品、菓子、飲料、雜貨、工藝品依品項另收費，沒有核到統一門票或商品價格表；未列國籍限制。官方IG讀取失敗，開幕贈品與庫存未確認，不推索引中的高麗菜贈送。常態11～19，年末休業／臨時異動另查。\",\n      \"sources\": [\n        {\n          \"label\": \"TX官方11/16公告\",\n          \"url\": \"https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf\"\n        },\n        {\n          \"label\": \"AKIBA PC Hotline12/7現場報導\",\n          \"url\": \"https://akiba-pc.watch.impress.co.jp/docs/news/news/2162322.html\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"低\",\n        \"reason\": \"小型選物店可順路逛，沒有直接預訂商品需求，不把附近住宿硬綁成必要消費。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"score\": 78,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 16,\n        \"社群討論潛力\": 9,\n        \"實用性\": 13,\n        \"稀缺性\": 6,\n        \"視覺吸引力\": 7,\n        \"標題吸引力\": 3,\n        \"延伸內容價值\": 4\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.instagram.com/tx_marche/\",\n            \"label\": \"官方Instagram\",\n            \"reason\": \"原頁讀取失敗；即使可讀，官方公告也不算自然討論。\"\n          }\n        ],\n        \"queries\": [\n          \"TXまるしぇ 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"TXまるしぇ ファミマ ピエール エルメ 2026 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:threads.com\",\n          \"TXまるしぇ ピエールエルメ 2026 site:youtube.com OR site:tiktok.com OR site:instagram.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；完整日期、限制及來源性質見facts。\"\n    },\n    {\n      \"id\": \"hiroshima-fukutomi-20261215\",\n      \"title\": \"廣島福富太郎收藏展今天開展：票根可100日圓進縮景園\",\n      \"region\": \"中國地方廣島市，廣島縣立美術館3樓企畫展示室\",\n      \"category\": \"活動／票券\",\n      \"announcementDate\": \"官方展頁未標初刊日；已見10/15售票公告，RCC11/13專訪；國立新美術館12/8登錄非原公告\",\n      \"eventDate\": \"2026/12/15～2027/2/7；12/25～1/1休館；首日10:00 JST開場\",\n      \"stars\": {\n        \"viral\": 3,\n        \"save\": 4,\n        \"share\": 3\n      },\n      \"risk\": \"中\",\n      \"freshness\": \"超過7天例外：今天開展；原始首次公布日期尚未完全確認\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/15 20:30 Asia/Taipei（編輯建議）\",\n      \"why\": \"展覽票根與縮景園可自然串成半日路線，適合冬季廣島文化行程；休館期間需明確。\",\n      \"facts\": \"美術館原頁、國立新美術館展覽資料、RCC學藝員專訪交叉確認展期與當日票1,500/1,000/700日圓（一般／高中大學／小中學生）。前售截止12/14，今天不能再當現售折扣。展覽券含會期內所藏作品展，會期內出示本展票根可100日圓入縮景園，非免費且須另看園方開園日。官方展頁與國立資料只列12/25～1/1休館，RCC另列月曜休館，存在不一致；周一行程須向館方再確認，主文明列，不自行解決為確定照常。一般9～17、週五至19、最後入場提前30分，首日10時。未列一般票國籍限制；海外學生證、障礙者優惠資格未確認。RCC亦為共同主辦，標明其角色，不稱無利益關係的獨立來源。\",\n      \"sources\": [\n        {\n          \"label\": \"美術館本展原頁\",\n          \"url\": \"https://www.hpam.jp/museum/exhibitions/fukutomi/\"\n        },\n        {\n          \"label\": \"國立新美術館展覽資料12/8登錄\",\n          \"url\": \"https://www.nact.jp/artcommons/user/detail/83231\"\n        },\n        {\n          \"label\": \"RCC11/13學藝員專訪，亦為共同主辦\",\n          \"url\": \"https://iraw.rcc.jp/topics/articles/37553\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"中\",\n        \"reason\": \"可延伸展覽加庭園半日路線，但尚無已核本展平台票券；讀者未必需要住宿，不評高。\",\n        \"products\": [\n          \"本展門票（平台販售未確認）\"\n        ],\n        \"platforms\": [],\n        \"commentOpening\": \"如果要把展覽與縮景園排在同一天，先核對各自開放日，再確認票券包含內容。\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"score\": 77,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 13,\n        \"社群討論潛力\": 9,\n        \"實用性\": 13,\n        \"稀缺性\": 7,\n        \"視覺吸引力\": 8,\n        \"標題吸引力\": 3,\n        \"延伸內容價值\": 4\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"福富太郎 2026 12月 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:tiktok.com OR site:youtube.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；完整日期、限制及來源性質見facts。\"\n    },\n    {\n      \"id\": \"noctis-akiba-20261215\",\n      \"title\": \"NOCTIS秋葉原末廣町新飯店\",\n      \"category\": \"住宿\",\n      \"region\": \"東京\",\n      \"announcementDate\": \"12/15開幕線索；原公告日未核\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://noctishotels.com/akihabara-suehirocho/\"\n        }\n      ],\n      \"reason\": \"已讀官方房型網站，但本次未在頁面找到12/15日期，未完成開業日交叉，不發布當日開幕斷言。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"NOCTIS ゴディバ カレー クーリッシュ 2026 12月15 site:x.com OR site:instagram.com OR site:threads.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"lawson-godiva-20261215\",\n      \"title\": \"Lawson GODIVA牛肉咖哩\",\n      \"category\": \"美食\",\n      \"region\": \"全國\",\n      \"announcementDate\": \"原頁系列12/1起；咖哩12/15線索\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://mldata.lawson.co.jp/lab/uchicafe/art/1534958_4787.html\"\n        }\n      ],\n      \"reason\": \"已讀官方系列頁，尚未逐項核對咖哩販售地區、規格與第二來源，不沿用其他巧克力商品價格。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"NOCTIS ゴディバ カレー クーリッシュ 2026 12月15 site:x.com OR site:instagram.com OR site:threads.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"jr-hatobus-20261214\",\n      \"title\": \"JR東日本與Hato Bus特別行程\",\n      \"category\": \"交通／票券\",\n      \"region\": \"關東\",\n      \"announcementDate\": \"2026/12/14原公告；2027/1/31等出發\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://www.jreast.co.jp/press/2026/sendai_j/20261214_s01.pdf\"\n        }\n      ],\n      \"reason\": \"已讀官方，含北斗星住宿等特別行程；尚未核清大人休日俱樂部會員限制與外國短期旅客資格，不推為全旅客優惠。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": []\n      }\n    },\n    {\n      \"id\": \"matsuo-kitakyushu-20261215\",\n      \"title\": \"北九州大松尾鈴木展\",\n      \"category\": \"活動\",\n      \"region\": \"九州北九州\",\n      \"announcementDate\": \"12/1市政刊；12/15～2/21\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://www.city.kitakyushu.lg.jp/page/dayori/261201/pdf/files/261201_page03.pdf\"\n        }\n      ],\n      \"reason\": \"已讀市府PDF；價格有前售及當日差異，月曜與年末休館排版需補主辦原頁確認，未完成第二來源。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"松尾スズキ展 齋理 福富太郎 くし葉 北谷 2026 12月 site:instagram.com OR site:x.com OR site:youtube.com OR site:ptt.cc\"\n        ]\n      }\n    },\n    {\n      \"id\": \"famima-print-20261215\",\n      \"title\": \"全家聖誕限定列印貼紙\",\n      \"category\": \"購物\",\n      \"region\": \"全國\",\n      \"announcementDate\": \"12/1原公告；貼紙12/15起、襪子12/18起\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://www.family.co.jp/content/dam/family/famima/assets/pdf/news/0012.pdf\"\n        }\n      ],\n      \"reason\": \"已讀PDF，修正搜尋誤讀：12/15主題是多功能機列印貼紙，不把各縣襪子12/18再販寫成今天。未完成購買操作與交叉。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"ファミマ 地方デザイン 東武ストア チーズ 七カフェ ピザ 2026 12月 site:threads.com OR site:instagram.com OR site:x.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"tobu-cheese-20261215\",\n      \"title\": \"東武超市起司揚仙貝\",\n      \"category\": \"美食／購物\",\n      \"region\": \"關東東武超市\",\n      \"announcementDate\": \"12/10公告；12/15販售\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://www.tobustore.co.jp/news_release/uploads/535/news-20261210.pdf\"\n        }\n      ],\n      \"reason\": \"已讀原公告；缺少第二來源與今日討論證據，旅客差異性較低，不為湊題精選。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"ファミマ 地方デザイン 東武ストア チーズ 七カフェ ピザ 2026 12月 site:threads.com OR site:instagram.com OR site:x.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"coolish-20261215\",\n      \"title\": \"Coolish鮮奶油彩糖新口味\",\n      \"category\": \"美食\",\n      \"region\": \"全國便利商店\",\n      \"announcementDate\": \"12/15索引線索；原公告未核\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://umatoku.jp/calendar/2026-12-15\"\n        }\n      ],\n      \"reason\": \"已讀日曆但未開到Lotte原公告，不能把索引259日圓直接當確認零售價。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"NOCTIS ゴディバ カレー クーリッシュ 2026 12月15 site:x.com OR site:instagram.com OR site:threads.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"sairi-newyear-20261215\",\n      \"title\": \"齋理屋敷歲迎展\",\n      \"category\": \"活動\",\n      \"region\": \"東北宮城丸森\",\n      \"announcementDate\": \"12/15～1/17索引；原公告未核\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://matsurievent.sustia.co.jp/event/%E9%BD%8B%E7%90%86%E3%81%AE%E6%AD%B3%E8%BF%8E%E3%81%88/\"\n        }\n      ],\n      \"reason\": \"原頁讀取失敗；未核入場費、休館日與交通，保留追蹤。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"松尾スズキ展 齋理 福富太郎 くし葉 北谷 2026 12月 site:instagram.com OR site:x.com OR site:youtube.com OR site:ptt.cc\"\n        ]\n      }\n    },\n    {\n      \"id\": \"kushiba-shizuoka-20261215\",\n      \"title\": \"くし葉新靜岡Cenova\",\n      \"category\": \"美食\",\n      \"region\": \"中部靜岡\",\n      \"announcementDate\": \"12/15開店索引；原公告未核\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://yurunago.or.jp/spot/monthly-genre-new-open-202612/\"\n        }\n      ],\n      \"reason\": \"已讀開店彙整頁，未取得新店官方菜單與價目、第二來源，不把吃到飽條件猜成既有店相同。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"松尾スズキ展 齋理 福富太郎 くし葉 北谷 2026 12月 site:instagram.com OR site:x.com OR site:youtube.com OR site:ptt.cc\"\n        ]\n      }\n    },\n    {\n      \"id\": \"burgerking-chatan-20261215\",\n      \"title\": \"Burger King北谷Hamby新店\",\n      \"category\": \"美食\",\n      \"region\": \"沖繩北谷\",\n      \"announcementDate\": \"12/15開店索引；原公告未核\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://yurunago.or.jp/spot/monthly-genre-new-open-202612/\"\n        }\n      ],\n      \"reason\": \"已讀彙整；缺少今日差異性、官方開店條件與獨立核對，不為地域數量納入精選。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"松尾スズキ展 齋理 福富太郎 くし葉 北谷 2026 12月 site:instagram.com OR site:x.com OR site:youtube.com OR site:ptt.cc\"\n        ]\n      }\n    }\n  ],\n  \"choice\": {\n    \"id\": \"osaka-wheel-reopen-20261215\",\n    \"title\": \"大阪OSAKA WHEEL今天重開：普通票1,000日圓，跨年夜提早關門\",\n    \"score\": 90,\n    \"reason\": \"僅編輯推薦標籤，不預先替使用者選題；票價、兒童與假期時段可直接修正大阪行程。\",\n    \"versusSecond\": \"比箱根高預算新飯店適用讀者更廣，且今天新公告能避免跨年夜白跑；飯店則有較長比較時間與較高分潤適合度。\",\n    \"publishAt\": \"12/15 10:15 Asia/Taipei（編輯建議）\",\n    \"audience\": \"近期赴大阪、尤其親子與跨年自由行旅客\",\n    \"angle\": \"重開後規則與跨年提早結束，先於純景觀介紹\",\n    \"lifecycle\": \"1週\"\n  },\n  \"socialResearch\": {\n    \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n    \"windowHours\": 48,\n    \"methodVersion\": \"public-sample-v1\",\n    \"searchedTopicCount\": 14,\n    \"qualifiedTopicCount\": 0,\n    \"limitation\": \"五題精選補查八平台組合關鍵字；其餘九題以組合查詢，JR行程未另做逐題社群查詢。Facebook/TikTok robots限制，Instagram官方頁及MBS YouTube原頁讀取失敗；其他結果為舊文、異題或缺乏原始互動。沒有可核兩位作者的48小時樣本，無法建立熱榜，不填虛構零值。\",\n    \"platformAccess\": {\n      \"Threads\": \"未取得可核對原貼\",\n      \"Facebook\": \"robots限制\",\n      \"Instagram\": \"TX官方頁讀取失敗，無合格自然貼文\",\n      \"Dcard\": \"未取得本期合格原貼\",\n      \"PTT\": \"返回2021超商甜點等舊文，排除\",\n      \"X\": \"未取得本期原始讚與留言\",\n      \"TikTok\": \"robots限制\",\n      \"YouTube\": \"MBS原頁讀取失敗且索引日期超48小時\"\n    }\n  },\n  \"followups\": [\n    {\n      \"title\": \"TXまるしぇ12/16正式開幕\",\n      \"next\": \"未來24小時核11～19實際營業與開幕商品；官方IG讀取受阻，不保證取得贈品數據。\",\n      \"sources\": [\n        {\n          \"label\": \"TX官方PDF\",\n          \"url\": \"https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf\"\n        },\n        {\n          \"label\": \"官方IG\",\n          \"url\": \"https://www.instagram.com/tx_marche/\"\n        }\n      ]\n    },\n    {\n      \"title\": \"OSAKA WHEEL重開後平台票券\",\n      \"next\": \"未來24～72小時追KKday兒童免費年齡與Klook通票停業註記是否修正；目前不確認可用。\",\n      \"sources\": [\n        {\n          \"label\": \"官方規則\",\n          \"url\": \"https://osaka-wheel.com/\"\n        },\n        {\n          \"label\": \"KKday舊票頁\",\n          \"url\": \"https://www.kkday.com/en/product/35306-redhorse-osaka-wheel-admission-ticket-japan\"\n        }\n      ]\n    },\n    {\n      \"title\": \"廣島展12/18畫廊導覽與音樂會\",\n      \"next\": \"官網列12/18 11時導覽（需展票）與17時免費大廳音樂會；追取消異動與周一休館歧義，無售罄推測。\",\n      \"sources\": [\n        {\n          \"label\": \"本展活動表\",\n          \"url\": \"https://www.hpam.jp/museum/exhibitions/fukutomi/\"\n        }\n      ]\n    },\n    {\n      \"title\": \"全家47都道府縣襪子12/18再販\",\n      \"next\": \"已公布12/18起順次再販，補查各地販售方式、海外旅客購買及庫存，不把順次上架當每店同時有貨。\",\n      \"sources\": [\n        {\n          \"label\": \"品牌12/1 PDF\",\n          \"url\": \"https://www.family.co.jp/content/dam/family/famima/assets/pdf/news/0012.pdf\"\n        }\n      ]\n    }\n  ]\n}",
+  "fullText": "日本每日內容雷達\n\n2026-12-15\n\n2026-12-15 10:00:54 Asia/Taipei（日本11:00:54 Asia/Tokyo）；社群查閱截止同時，平台頁查閱09:59～10:00；不代表現場即時運行\n\n建立15個不同事件候選，5題完成核心事實交叉與16串草稿，10題保留未入選原因及未評估欄位；不足10題不湊數，不能稱15題皆完成評分。已掃描全國及北海道、東北、關東、北陸、中部、關西、中國四國、九州沖繩，但沒有每區都達標。本期沒有合格社群樣本，無法建立熱榜，以下依內容分數排序，分潤另列。昨天蝦夷鹿活動沒有新查核進展，不因今天開始再重複精選；TX昨日未入選，今天補齊原公告及第二來源。\n\n已查證：OSAKA WHEEL今天重開，官方今天另發平日、週末及跨年時段。\n\n已查證：票券平台仍有停業舊註記或兒童年齡差異，不能當成重開後可用保證。\n\n已查證：HOTEL THE MITSUI HAKONE今天開業，全126室有天然溫泉；不是今天才開訂。\n\n已查證：FamilyMart兩款Pierre Hermé監修甜點今天上市，與12/8泡芙分批。\n\n已查證：TXまるしぇ今天12～16試營運，明天起通常11～19。\n\n已查證：廣島福富太郎展今天開展，年末休館與月曜資訊需分別核對。\n\n編輯觀察：今日價值集中在開始營業／販售與容易誤讀的條件，沒有證據稱任何題全網爆紅。\n\n八項分數依序：即時性/台灣旅客相關性/社群討論潛力/實用性/稀缺性/視覺吸引力/標題吸引力/延伸內容價值；上限20/20/15/15/10/10/5/5，星等與內容分數是編輯評估，非熱度或流量保證。\n\n大阪OSAKA WHEEL今天重開：普通票1,000日圓，跨年夜提早關門\n關西大阪府吹田市EXPOCITY／景點／票券\n重開原公告2026/11/18 11:00 JST；營業與年末年始時段2026/12/15公布，未標時刻\n2026/12/15重新開業；平日11:00～20:00 JST，19:40最後受理\n八項 20/18/12/15/8/9/4/4；總分 90\n爆紅／收藏／分享 ★★★★/★★★★★/★★★★★；風險中；時效今天公告；重開原公告超過7天，例外理由為今天實施；生命週期1週\n現在發 12/15 10:15 Asia/Taipei（編輯建議）\n官方與MBS採訪報導交叉確認12/15重開。普通車廂當日票每人含稅1,000日圓、0～3歲免費、未滿6歲須有16歲以上付費者同行，每廂最多6人、一圈約18分鐘。一般票未列國籍限制。平日11～20、週末假日11～21，最後受理均提前20分鐘；12/31改11～18（17:40最後受理），1/1為12～20（19:40），1/2～3為12～21（20:40）。普通營業與假期特例已分開。未取得即時現場運行證據；風雷或檢查可停駛。KKday舊頁免費年齡寫4歲以下，與現官方0～3歲不同；Klook通票仍列停業，不可保證舊票或通票適用。\n分潤中：有直接購票需求，但平台舊條款與重開後官方不一致；先核實新票效期，不能直接推通票。\n[官方票價與限制](https://osaka-wheel.com/)\n[今天營業時間公告](https://osaka-wheel.com/news_detail.php?id=2820)\n[今天年末年始公告](https://osaka-wheel.com/news_detail.php?id=2824)\n[11/18營運方原公告](https://prtimes.jp/main/html/rd/p/000000075.000030897.html)\n[MBS採訪報導12/9，livedoor刊載](https://news.livedoor.com/article/detail/33017456/)\n\nHOTEL THE MITSUI HAKONE今天開業：126間客房皆設天然溫泉\n關東神奈川縣箱根町小涌谷／住宿\n2026/7/13原公告；12/7官方詳介及媒體更新；不是今天才開放預訂\n2026/12/15開業；原公告預訂自7/15起\n八項 20/17/11/12/8/9/4/3；總分 84\n爆紅／收藏／分享 ★★★★/★★★★/★★★★；風險低；時效超過7天例外：今天正式開業；12/7資訊也已超過7天；生命週期1個月以上\n晚上發 12/15 20:00 Asia/Taipei（編輯建議）\n7/13官方PDF、12/7官方詳介與Fashion Press現場圖文確認12/15開業、全126室有天然溫泉。位於小涌谷，並非京都同品牌。不同房型浴池及戶外配置不同，全室天然溫泉不等於全室露天風呂。原公告7/15開始訂房，不能稱今日搶先開賣。官方接待國內外旅客。尚未鎖定入住日期，沒有核實即時房價、空房、餐食是否包含或加床費；不推最低價。Trip.com已讀同名、同地點實際訂房頁；Booking原頁驗證阻擋，只搜尋摘要不算讀取成功。\n分潤高：新飯店與訂房需求直接相關，適合尚未決定箱根住宿的高預算旅客；有已讀同飯店商品頁，但不能保證房況與分潤。\n[飯店官方](https://www.hotelthemitsui.com/ja/hakone/)\n[7/13開業及預訂原公告](https://www.hotelthemitsui.com/assets/files/hakone/opening-announcement.pdf)\n[12/7官方詳介](https://www.mitsuifudosan.co.jp/corporate/news/2026/1207_01/download/20261207_01.pdf)\n[Fashion Press現場報導，12/7更新](https://www.fashion-press.net/news/154021)\n\n日本全家今天推出Pierre Hermé監修冰淇淋378日圓、蛋糕528日圓\n日本全國FamilyMart，依地區與店鋪供應／美食／便利商店\n2026/12/3 10:00 JST官方發稿；Gourmet Watch同日10:30報導\n冰淇淋與蛋糕2026/12/15上市；咖啡閃電泡芙12/8已上市\n八項 20/19/12/12/6/7/4/2；總分 82\n爆紅／收藏／分享 ★★★★/★★★/★★★★；風險低；時效超過7天例外：今天兩款商品開始販售；不是整系列首次上市；生命週期1週\n晚上發 12/15 19:00 Asia/Taipei（編輯建議）\n官方商品頁與品牌12/3發稿，對照Gourmet Watch編輯報導確認：三重巧克力香草杯裝冰淇淋含稅378日圓，巧克力莓果蛋糕528日圓，12/15起。全國販售範圍不等於每店有貨；數量限定但未公布剩餘數量與統一結束日，不寫即將售罄。區域售價、上市日或規格可能有差異。普通門市購買未列國籍會員限制，未核預約或線上配送，不引導線上買。報導引用品牌資訊，非獨立試吃或庫存調查；PR TIMES同稿不再算第二次採訪。\n分潤低：門市甜點是順路購物，不需旅遊預訂；不為378日圓冰品硬接飯店或一日遊。\n[官方冰淇淋商品頁](https://www.family.co.jp/goods/ice/3450581.html)\n[品牌12/3原稿與蛋糕資料](https://prtimes.jp/main/html/rd/p/000002679.000046210.html)\n[Gourmet Watch編輯報導](https://gourmet.watch.impress.co.jp/docs/news/2161463.html)\n\n秋葉原TXまるしぇ今天12～16時試營運，明天才是正常營業\n東京秋葉原AKIBA TOLIM一樓／購物／新店\n2026/11/16鐵路公司原公告；12/7 AKIBA PC Hotline現場報導\n12/15 12:00～16:00 JST試營運；12/16 11:00開幕，通常11:00～19:00\n八項 20/16/9/13/6/7/3/4；總分 78\n爆紅／收藏／分享 ★★★/★★★★/★★★；風險低；時效超過7天例外：今天試營運、明天正式開幕；生命週期3天\n現在發 12/15 10:30 Asia/Taipei（編輯建議）\nTX原PDF及AKIBA PC Hotline現場報導交叉確認原TX PLAZA更新為沿線選物店，正式開幕12/16。今天12～16試營運是來店者活動，不寫媒體限定。TX秋葉原A1直結、JR中央改札步行約1分。食品、菓子、飲料、雜貨、工藝品依品項另收費，沒有核到統一門票或商品價格表；未列國籍限制。官方IG讀取失敗，開幕贈品與庫存未確認，不推索引中的高麗菜贈送。常態11～19，年末休業／臨時異動另查。\n分潤低：小型選物店可順路逛，沒有直接預訂商品需求，不把附近住宿硬綁成必要消費。\n[TX官方11/16公告](https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf)\n[AKIBA PC Hotline12/7現場報導](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162322.html)\n\n廣島福富太郎收藏展今天開展：票根可100日圓進縮景園\n中國地方廣島市，廣島縣立美術館3樓企畫展示室／活動／票券\n官方展頁未標初刊日；已見10/15售票公告，RCC11/13專訪；國立新美術館12/8登錄非原公告\n2026/12/15～2027/2/7；12/25～1/1休館；首日10:00 JST開場\n八項 20/13/9/13/7/8/3/4；總分 77\n爆紅／收藏／分享 ★★★/★★★★/★★★；風險中；時效超過7天例外：今天開展；原始首次公布日期尚未完全確認；生命週期1個月以上\n晚上發 12/15 20:30 Asia/Taipei（編輯建議）\n美術館原頁、國立新美術館展覽資料、RCC學藝員專訪交叉確認展期與當日票1,500/1,000/700日圓（一般／高中大學／小中學生）。前售截止12/14，今天不能再當現售折扣。展覽券含會期內所藏作品展，會期內出示本展票根可100日圓入縮景園，非免費且須另看園方開園日。官方展頁與國立資料只列12/25～1/1休館，RCC另列月曜休館，存在不一致；周一行程須向館方再確認，主文明列，不自行解決為確定照常。一般9～17、週五至19、最後入場提前30分，首日10時。未列一般票國籍限制；海外學生證、障礙者優惠資格未確認。RCC亦為共同主辦，標明其角色，不稱無利益關係的獨立來源。\n分潤中：可延伸展覽加庭園半日路線，但尚無已核本展平台票券；讀者未必需要住宿，不評高。\n[美術館本展原頁](https://www.hpam.jp/museum/exhibitions/fukutomi/)\n[國立新美術館展覽資料12/8登錄](https://www.nact.jp/artcommons/user/detail/83231)\n[RCC11/13學藝員專訪，亦為共同主辦](https://iraw.rcc.jp/topics/articles/37553)\n\nNOCTIS秋葉原末廣町新飯店\n東京／住宿\n12/15開幕線索；原公告日未核\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀官方房型網站，但本次未在頁面找到12/15日期，未完成開業日交叉，不發布當日開幕斷言。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://noctishotels.com/akihabara-suehirocho/)\n\nLawson GODIVA牛肉咖哩\n全國／美食\n原頁系列12/1起；咖哩12/15線索\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀官方系列頁，尚未逐項核對咖哩販售地區、規格與第二來源，不沿用其他巧克力商品價格。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://mldata.lawson.co.jp/lab/uchicafe/art/1534958_4787.html)\n\nJR東日本與Hato Bus特別行程\n關東／交通／票券\n2026/12/14原公告；2027/1/31等出發\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀官方，含北斗星住宿等特別行程；尚未核清大人休日俱樂部會員限制與外國短期旅客資格，不推為全旅客優惠。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://www.jreast.co.jp/press/2026/sendai_j/20261214_s01.pdf)\n\n北九州大松尾鈴木展\n九州北九州／活動\n12/1市政刊；12/15～2/21\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀市府PDF；價格有前售及當日差異，月曜與年末休館排版需補主辦原頁確認，未完成第二來源。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://www.city.kitakyushu.lg.jp/page/dayori/261201/pdf/files/261201_page03.pdf)\n\n全家聖誕限定列印貼紙\n全國／購物\n12/1原公告；貼紙12/15起、襪子12/18起\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀PDF，修正搜尋誤讀：12/15主題是多功能機列印貼紙，不把各縣襪子12/18再販寫成今天。未完成購買操作與交叉。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://www.family.co.jp/content/dam/family/famima/assets/pdf/news/0012.pdf)\n\n東武超市起司揚仙貝\n關東東武超市／美食／購物\n12/10公告；12/15販售\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀原公告；缺少第二來源與今日討論證據，旅客差異性較低，不為湊題精選。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://www.tobustore.co.jp/news_release/uploads/535/news-20261210.pdf)\n\nCoolish鮮奶油彩糖新口味\n全國便利商店／美食\n12/15索引線索；原公告未核\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀日曆但未開到Lotte原公告，不能把索引259日圓直接當確認零售價。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://umatoku.jp/calendar/2026-12-15)\n\n齋理屋敷歲迎展\n東北宮城丸森／活動\n12/15～1/17索引；原公告未核\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n原頁讀取失敗；未核入場費、休館日與交通，保留追蹤。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://matsurievent.sustia.co.jp/event/%E9%BD%8B%E7%90%86%E3%81%AE%E6%AD%B3%E8%BF%8E%E3%81%88/)\n\nくし葉新靜岡Cenova\n中部靜岡／美食\n12/15開店索引；原公告未核\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀開店彙整頁，未取得新店官方菜單與價目、第二來源，不把吃到飽條件猜成既有店相同。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://yurunago.or.jp/spot/monthly-genre-new-open-202612/)\n\nBurger King北谷Hamby新店\n沖繩北谷／美食\n12/15開店索引；原公告未核\n日期線索見公告欄；尚未完全確認\n八項 未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分 未評估\n爆紅／收藏／分享 未評估/未評估/未評估；風險未評估；時效未達精選查核門檻；生命週期未評估\n先收藏觀察 \n已讀彙整；缺少今日差異性、官方開店條件與獨立核對，不為地域數量納入精選。\n分潤未評估：事實尚未完成查核，不推薦商品。\n[原始頁或未合格線索](https://yurunago.or.jp/spot/monthly-genre-new-open-202612/)\n\n完整查核紀錄（不含草稿）\n\n{\n  \"candidates\": [\n    {\n      \"id\": \"osaka-wheel-reopen-20261215\",\n      \"title\": \"大阪OSAKA WHEEL今天重開：普通票1,000日圓，跨年夜提早關門\",\n      \"region\": \"關西大阪府吹田市EXPOCITY\",\n      \"category\": \"景點／票券\",\n      \"announcementDate\": \"重開原公告2026/11/18 11:00 JST；營業與年末年始時段2026/12/15公布，未標時刻\",\n      \"eventDate\": \"2026/12/15重新開業；平日11:00～20:00 JST，19:40最後受理\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 5,\n        \"share\": 5\n      },\n      \"risk\": \"中\",\n      \"freshness\": \"今天公告；重開原公告超過7天，例外理由為今天實施\",\n      \"lifecycle\": \"1週\",\n      \"publishDecision\": \"現在發\",\n      \"publishAt\": \"12/15 10:15 Asia/Taipei（編輯建議）\",\n      \"why\": \"大阪自由行讀者可直接修正行程與末段時間；今日新時段資訊比純開幕照片更值得收藏。\",\n      \"facts\": \"官方與MBS採訪報導交叉確認12/15重開。普通車廂當日票每人含稅1,000日圓、0～3歲免費、未滿6歲須有16歲以上付費者同行，每廂最多6人、一圈約18分鐘。一般票未列國籍限制。平日11～20、週末假日11～21，最後受理均提前20分鐘；12/31改11～18（17:40最後受理），1/1為12～20（19:40），1/2～3為12～21（20:40）。普通營業與假期特例已分開。未取得即時現場運行證據；風雷或檢查可停駛。KKday舊頁免費年齡寫4歲以下，與現官方0～3歲不同；Klook通票仍列停業，不可保證舊票或通票適用。\",\n      \"sources\": [\n        {\n          \"label\": \"官方票價與限制\",\n          \"url\": \"https://osaka-wheel.com/\"\n        },\n        {\n          \"label\": \"今天營業時間公告\",\n          \"url\": \"https://osaka-wheel.com/news_detail.php?id=2820\"\n        },\n        {\n          \"label\": \"今天年末年始公告\",\n          \"url\": \"https://osaka-wheel.com/news_detail.php?id=2824\"\n        },\n        {\n          \"label\": \"11/18營運方原公告\",\n          \"url\": \"https://prtimes.jp/main/html/rd/p/000000075.000030897.html\"\n        },\n        {\n          \"label\": \"MBS採訪報導12/9，livedoor刊載\",\n          \"url\": \"https://news.livedoor.com/article/detail/33017456/\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"中\",\n        \"reason\": \"有直接購票需求，但平台舊條款與重開後官方不一致；先核實新票效期，不能直接推通票。\",\n        \"products\": [\n          \"重開後普通車廂票\"\n        ],\n        \"platforms\": [\n          \"KKday\",\n          \"Klook\"\n        ],\n        \"commentOpening\": \"準備把摩天輪排進大阪行程的話，購票前先確認票券適用重開後日期，以及兒童年齡規則。\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"score\": 90,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 18,\n        \"社群討論潛力\": 12,\n        \"實用性\": 15,\n        \"稀缺性\": 8,\n        \"視覺吸引力\": 9,\n        \"標題吸引力\": 4,\n        \"延伸內容價值\": 4\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.youtube.com/watch?v=KM-mU8I7nmI\",\n            \"label\": \"MBS重開報導影片\",\n            \"reason\": \"原頁讀取失敗；索引發布12/8超出48小時，不採搜尋互動數。\"\n          }\n        ],\n        \"queries\": [\n          \"OSAKA WHEEL HOTEL THE MITSUI HAKONE site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc\",\n          \"OSAKA WHEEL ホテル ザ ミツイ ハコネ 2026 12月 site:x.com OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已讀 https://jp.trip.com/travel-guide/attraction/suita/redhorse-osaka-wheel-30805775/ ，景點介紹未證明重開後票券效期，不列已核商品。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已搜尋OSAKA WHEEL與Booking，未找到本景點直接售票頁；不為單一搭乘硬推住宿。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已讀乾淨網址 https://www.kkday.com/en/product/35306-redhorse-osaka-wheel-admission-ticket-japan ，仍寫4歲以下免費，與官方0～3歲不同；未核重開日期適用，故不列推薦或帶入cid。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已讀 https://www.klook.com/activity/82312-amazing-pass-osaka/ ，仍寫摩天輪停業且重開未定；通票是否恢復適用尚未確認，不推薦。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；完整日期、限制及來源性質見facts。\"\n    },\n    {\n      \"id\": \"mitsui-hakone-open-20261215\",\n      \"title\": \"HOTEL THE MITSUI HAKONE今天開業：126間客房皆設天然溫泉\",\n      \"region\": \"關東神奈川縣箱根町小涌谷\",\n      \"category\": \"住宿\",\n      \"announcementDate\": \"2026/7/13原公告；12/7官方詳介及媒體更新；不是今天才開放預訂\",\n      \"eventDate\": \"2026/12/15開業；原公告預訂自7/15起\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 4,\n        \"share\": 4\n      },\n      \"risk\": \"低\",\n      \"freshness\": \"超過7天例外：今天正式開業；12/7資訊也已超過7天\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/15 20:00 Asia/Taipei（編輯建議）\",\n      \"why\": \"客房內天然溫泉是具體選房理由；適合正在比較箱根高預算住宿的讀者，不靠未核房價吸引。\",\n      \"facts\": \"7/13官方PDF、12/7官方詳介與Fashion Press現場圖文確認12/15開業、全126室有天然溫泉。位於小涌谷，並非京都同品牌。不同房型浴池及戶外配置不同，全室天然溫泉不等於全室露天風呂。原公告7/15開始訂房，不能稱今日搶先開賣。官方接待國內外旅客。尚未鎖定入住日期，沒有核實即時房價、空房、餐食是否包含或加床費；不推最低價。Trip.com已讀同名、同地點實際訂房頁；Booking原頁驗證阻擋，只搜尋摘要不算讀取成功。\",\n      \"sources\": [\n        {\n          \"label\": \"飯店官方\",\n          \"url\": \"https://www.hotelthemitsui.com/ja/hakone/\"\n        },\n        {\n          \"label\": \"7/13開業及預訂原公告\",\n          \"url\": \"https://www.hotelthemitsui.com/assets/files/hakone/opening-announcement.pdf\"\n        },\n        {\n          \"label\": \"12/7官方詳介\",\n          \"url\": \"https://www.mitsuifudosan.co.jp/corporate/news/2026/1207_01/download/20261207_01.pdf\"\n        },\n        {\n          \"label\": \"Fashion Press現場報導，12/7更新\",\n          \"url\": \"https://www.fashion-press.net/news/154021\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"高\",\n        \"reason\": \"新飯店與訂房需求直接相關，適合尚未決定箱根住宿的高預算旅客；有已讀同飯店商品頁，但不能保證房況與分潤。\",\n        \"products\": [\n          \"同飯店指定日期住宿\"\n        ],\n        \"platforms\": [\n          \"Trip.com\",\n          \"Booking.com\"\n        ],\n        \"commentOpening\": \"如果你正在比較箱根住宿，可以先查這家飯店的實際入住日期與房型；請一起看餐食、稅費和取消條件，再決定是否預訂。\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"score\": 84,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 17,\n        \"社群討論潛力\": 11,\n        \"實用性\": 12,\n        \"稀缺性\": 8,\n        \"視覺吸引力\": 9,\n        \"標題吸引力\": 4,\n        \"延伸內容價值\": 3\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"OSAKA WHEEL HOTEL THE MITSUI HAKONE site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc\",\n          \"OSAKA WHEEL ホテル ザ ミツイ ハコネ 2026 12月 site:x.com OR site:youtube.com OR site:tiktok.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已讀實際同飯店頁，僅作指定日期查房入口，不承諾庫存價格。\",\n          \"pages\": [\n            {\n              \"title\": \"HOTEL THE MITSUI HAKONE實際訂房頁\",\n              \"url\": \"https://us.trip.com/hotels/hakone-hotel-detail-135329978/hotel-the-mitsui-hakone/\",\n              \"kind\": \"商品頁\",\n              \"reason\": \"名稱、箱根小涌谷地點與126間客房相符，可自然銜接本題訂房比較。\",\n              \"checks\": \"需輸入入住日與人數，核對房型浴池、餐食、稅費、取消及分潤資格；未鎖定房價。\",\n              \"checkedAt\": \"2026-12-15T09:59:48+08:00\",\n              \"verified\": true\n            }\n          ]\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"https://www.booking.com/hotel/jp/hotel-the-mitsui-hakone-a-luxury-collection-hotel-spa.html 原頁要求JavaScript機器人驗證；搜尋摘要不當已讀，未列推薦。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；完整日期、限制及來源性質見facts。\"\n    },\n    {\n      \"id\": \"famima-herme-20261215\",\n      \"title\": \"日本全家今天推出Pierre Hermé監修冰淇淋378日圓、蛋糕528日圓\",\n      \"region\": \"日本全國FamilyMart，依地區與店鋪供應\",\n      \"category\": \"美食／便利商店\",\n      \"announcementDate\": \"2026/12/3 10:00 JST官方發稿；Gourmet Watch同日10:30報導\",\n      \"eventDate\": \"冰淇淋與蛋糕2026/12/15上市；咖啡閃電泡芙12/8已上市\",\n      \"stars\": {\n        \"viral\": 4,\n        \"save\": 3,\n        \"share\": 4\n      },\n      \"risk\": \"低\",\n      \"freshness\": \"超過7天例外：今天兩款商品開始販售；不是整系列首次上市\",\n      \"lifecycle\": \"1週\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/15 19:00 Asia/Taipei（編輯建議）\",\n      \"why\": \"全日本行程都容易順路遇到，價格與品項能直接幫讀者選擇；不假稱試吃或爆紅。\",\n      \"facts\": \"官方商品頁與品牌12/3發稿，對照Gourmet Watch編輯報導確認：三重巧克力香草杯裝冰淇淋含稅378日圓，巧克力莓果蛋糕528日圓，12/15起。全國販售範圍不等於每店有貨；數量限定但未公布剩餘數量與統一結束日，不寫即將售罄。區域售價、上市日或規格可能有差異。普通門市購買未列國籍會員限制，未核預約或線上配送，不引導線上買。報導引用品牌資訊，非獨立試吃或庫存調查；PR TIMES同稿不再算第二次採訪。\",\n      \"sources\": [\n        {\n          \"label\": \"官方冰淇淋商品頁\",\n          \"url\": \"https://www.family.co.jp/goods/ice/3450581.html\"\n        },\n        {\n          \"label\": \"品牌12/3原稿與蛋糕資料\",\n          \"url\": \"https://prtimes.jp/main/html/rd/p/000002679.000046210.html\"\n        },\n        {\n          \"label\": \"Gourmet Watch編輯報導\",\n          \"url\": \"https://gourmet.watch.impress.co.jp/docs/news/2161463.html\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"低\",\n        \"reason\": \"門市甜點是順路購物，不需旅遊預訂；不為378日圓冰品硬接飯店或一日遊。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"score\": 82,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 19,\n        \"社群討論潛力\": 12,\n        \"實用性\": 12,\n        \"稀缺性\": 6,\n        \"視覺吸引力\": 7,\n        \"標題吸引力\": 4,\n        \"延伸內容價值\": 2\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.ptt.cc/bbs/CVS/M.1629581891.A.59A.html\",\n            \"label\": \"PTT日本超商甜點討論\",\n            \"reason\": \"2021舊文，非此次商品；僅索引，不納入。\"\n          }\n        ],\n        \"queries\": [\n          \"TXまるしぇ ファミマ ピエール エルメ 2026 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:threads.com\",\n          \"ピエール・エルメ 2026 12月15 site:x.com OR site:threads.com OR site:youtube.com OR site:tiktok.com\",\n          \"TXまるしぇ ピエールエルメ 2026 site:youtube.com OR site:tiktok.com OR site:instagram.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；完整日期、限制及來源性質見facts。\"\n    },\n    {\n      \"id\": \"tx-marche-open-20261216\",\n      \"title\": \"秋葉原TXまるしぇ今天12～16時試營運，明天才是正常營業\",\n      \"region\": \"東京秋葉原AKIBA TOLIM一樓\",\n      \"category\": \"購物／新店\",\n      \"announcementDate\": \"2026/11/16鐵路公司原公告；12/7 AKIBA PC Hotline現場報導\",\n      \"eventDate\": \"12/15 12:00～16:00 JST試營運；12/16 11:00開幕，通常11:00～19:00\",\n      \"stars\": {\n        \"viral\": 3,\n        \"save\": 4,\n        \"share\": 3\n      },\n      \"risk\": \"低\",\n      \"freshness\": \"超過7天例外：今天試營運、明天正式開幕\",\n      \"lifecycle\": \"3天\",\n      \"publishDecision\": \"現在發\",\n      \"publishAt\": \"12/15 10:30 Asia/Taipei（編輯建議）\",\n      \"why\": \"昨日僅待查線索，今日補齊原PDF與現場報導；對在秋葉原的旅客，4小時試營運限制比泛稱新店更有用。\",\n      \"facts\": \"TX原PDF及AKIBA PC Hotline現場報導交叉確認原TX PLAZA更新為沿線選物店，正式開幕12/16。今天12～16試營運是來店者活動，不寫媒體限定。TX秋葉原A1直結、JR中央改札步行約1分。食品、菓子、飲料、雜貨、工藝品依品項另收費，沒有核到統一門票或商品價格表；未列國籍限制。官方IG讀取失敗，開幕贈品與庫存未確認，不推索引中的高麗菜贈送。常態11～19，年末休業／臨時異動另查。\",\n      \"sources\": [\n        {\n          \"label\": \"TX官方11/16公告\",\n          \"url\": \"https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf\"\n        },\n        {\n          \"label\": \"AKIBA PC Hotline12/7現場報導\",\n          \"url\": \"https://akiba-pc.watch.impress.co.jp/docs/news/news/2162322.html\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"低\",\n        \"reason\": \"小型選物店可順路逛，沒有直接預訂商品需求，不把附近住宿硬綁成必要消費。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"score\": 78,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 16,\n        \"社群討論潛力\": 9,\n        \"實用性\": 13,\n        \"稀缺性\": 6,\n        \"視覺吸引力\": 7,\n        \"標題吸引力\": 3,\n        \"延伸內容價值\": 4\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。\",\n        \"evidence\": [],\n        \"leads\": [\n          {\n            \"url\": \"https://www.instagram.com/tx_marche/\",\n            \"label\": \"官方Instagram\",\n            \"reason\": \"原頁讀取失敗；即使可讀，官方公告也不算自然討論。\"\n          }\n        ],\n        \"queries\": [\n          \"TXまるしぇ 2026 site:x.com OR site:threads.com OR site:instagram.com\",\n          \"TXまるしぇ ファミマ ピエール エルメ 2026 site:facebook.com OR site:dcard.tw OR site:ptt.cc OR site:threads.com\",\n          \"TXまるしぇ ピエールエルメ 2026 site:youtube.com OR site:tiktok.com OR site:instagram.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；完整日期、限制及來源性質見facts。\"\n    },\n    {\n      \"id\": \"hiroshima-fukutomi-20261215\",\n      \"title\": \"廣島福富太郎收藏展今天開展：票根可100日圓進縮景園\",\n      \"region\": \"中國地方廣島市，廣島縣立美術館3樓企畫展示室\",\n      \"category\": \"活動／票券\",\n      \"announcementDate\": \"官方展頁未標初刊日；已見10/15售票公告，RCC11/13專訪；國立新美術館12/8登錄非原公告\",\n      \"eventDate\": \"2026/12/15～2027/2/7；12/25～1/1休館；首日10:00 JST開場\",\n      \"stars\": {\n        \"viral\": 3,\n        \"save\": 4,\n        \"share\": 3\n      },\n      \"risk\": \"中\",\n      \"freshness\": \"超過7天例外：今天開展；原始首次公布日期尚未完全確認\",\n      \"lifecycle\": \"1個月以上\",\n      \"publishDecision\": \"晚上發\",\n      \"publishAt\": \"12/15 20:30 Asia/Taipei（編輯建議）\",\n      \"why\": \"展覽票根與縮景園可自然串成半日路線，適合冬季廣島文化行程；休館期間需明確。\",\n      \"facts\": \"美術館原頁、國立新美術館展覽資料、RCC學藝員專訪交叉確認展期與當日票1,500/1,000/700日圓（一般／高中大學／小中學生）。前售截止12/14，今天不能再當現售折扣。展覽券含會期內所藏作品展，會期內出示本展票根可100日圓入縮景園，非免費且須另看園方開園日。官方展頁與國立資料只列12/25～1/1休館，RCC另列月曜休館，存在不一致；周一行程須向館方再確認，主文明列，不自行解決為確定照常。一般9～17、週五至19、最後入場提前30分，首日10時。未列一般票國籍限制；海外學生證、障礙者優惠資格未確認。RCC亦為共同主辦，標明其角色，不稱無利益關係的獨立來源。\",\n      \"sources\": [\n        {\n          \"label\": \"美術館本展原頁\",\n          \"url\": \"https://www.hpam.jp/museum/exhibitions/fukutomi/\"\n        },\n        {\n          \"label\": \"國立新美術館展覽資料12/8登錄\",\n          \"url\": \"https://www.nact.jp/artcommons/user/detail/83231\"\n        },\n        {\n          \"label\": \"RCC11/13學藝員專訪，亦為共同主辦\",\n          \"url\": \"https://iraw.rcc.jp/topics/articles/37553\"\n        }\n      ],\n      \"affiliateFit\": {\n        \"level\": \"中\",\n        \"reason\": \"可延伸展覽加庭園半日路線，但尚無已核本展平台票券；讀者未必需要住宿，不評高。\",\n        \"products\": [\n          \"本展門票（平台販售未確認）\"\n        ],\n        \"platforms\": [],\n        \"commentOpening\": \"如果要把展覽與縮景園排在同一天，先核對各自開放日，再確認票券包含內容。\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"score\": 77,\n      \"scoreBreakdown\": {\n        \"即時性\": 20,\n        \"台灣旅客相關性\": 13,\n        \"社群討論潛力\": 9,\n        \"實用性\": 13,\n        \"稀缺性\": 7,\n        \"視覺吸引力\": 8,\n        \"標題吸引力\": 3,\n        \"延伸內容價值\": 4\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認：未取得兩位作者近期原始讚與留言；星等為編輯預估。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"福富太郎 2026 12月 site:threads.com OR site:facebook.com OR site:instagram.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:tiktok.com OR site:youtube.com\"\n        ]\n      },\n      \"affiliatePages\": [\n        {\n          \"platform\": \"trip\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"booking\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"kkday\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        },\n        {\n          \"platform\": \"klook\",\n          \"note\": \"已以本事件名稱與四平台搜尋，未找到已讀且直接適用的商品頁；不硬推無關住宿，未找到不等於平台沒有販售。\",\n          \"pages\": []\n        }\n      ],\n      \"reason\": \"入選；完整日期、限制及來源性質見facts。\"\n    },\n    {\n      \"id\": \"noctis-akiba-20261215\",\n      \"title\": \"NOCTIS秋葉原末廣町新飯店\",\n      \"category\": \"住宿\",\n      \"region\": \"東京\",\n      \"announcementDate\": \"12/15開幕線索；原公告日未核\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://noctishotels.com/akihabara-suehirocho/\"\n        }\n      ],\n      \"reason\": \"已讀官方房型網站，但本次未在頁面找到12/15日期，未完成開業日交叉，不發布當日開幕斷言。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"NOCTIS ゴディバ カレー クーリッシュ 2026 12月15 site:x.com OR site:instagram.com OR site:threads.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"lawson-godiva-20261215\",\n      \"title\": \"Lawson GODIVA牛肉咖哩\",\n      \"category\": \"美食\",\n      \"region\": \"全國\",\n      \"announcementDate\": \"原頁系列12/1起；咖哩12/15線索\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://mldata.lawson.co.jp/lab/uchicafe/art/1534958_4787.html\"\n        }\n      ],\n      \"reason\": \"已讀官方系列頁，尚未逐項核對咖哩販售地區、規格與第二來源，不沿用其他巧克力商品價格。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"NOCTIS ゴディバ カレー クーリッシュ 2026 12月15 site:x.com OR site:instagram.com OR site:threads.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"jr-hatobus-20261214\",\n      \"title\": \"JR東日本與Hato Bus特別行程\",\n      \"category\": \"交通／票券\",\n      \"region\": \"關東\",\n      \"announcementDate\": \"2026/12/14原公告；2027/1/31等出發\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://www.jreast.co.jp/press/2026/sendai_j/20261214_s01.pdf\"\n        }\n      ],\n      \"reason\": \"已讀官方，含北斗星住宿等特別行程；尚未核清大人休日俱樂部會員限制與外國短期旅客資格，不推為全旅客優惠。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": []\n      }\n    },\n    {\n      \"id\": \"matsuo-kitakyushu-20261215\",\n      \"title\": \"北九州大松尾鈴木展\",\n      \"category\": \"活動\",\n      \"region\": \"九州北九州\",\n      \"announcementDate\": \"12/1市政刊；12/15～2/21\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://www.city.kitakyushu.lg.jp/page/dayori/261201/pdf/files/261201_page03.pdf\"\n        }\n      ],\n      \"reason\": \"已讀市府PDF；價格有前售及當日差異，月曜與年末休館排版需補主辦原頁確認，未完成第二來源。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"松尾スズキ展 齋理 福富太郎 くし葉 北谷 2026 12月 site:instagram.com OR site:x.com OR site:youtube.com OR site:ptt.cc\"\n        ]\n      }\n    },\n    {\n      \"id\": \"famima-print-20261215\",\n      \"title\": \"全家聖誕限定列印貼紙\",\n      \"category\": \"購物\",\n      \"region\": \"全國\",\n      \"announcementDate\": \"12/1原公告；貼紙12/15起、襪子12/18起\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://www.family.co.jp/content/dam/family/famima/assets/pdf/news/0012.pdf\"\n        }\n      ],\n      \"reason\": \"已讀PDF，修正搜尋誤讀：12/15主題是多功能機列印貼紙，不把各縣襪子12/18再販寫成今天。未完成購買操作與交叉。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"ファミマ 地方デザイン 東武ストア チーズ 七カフェ ピザ 2026 12月 site:threads.com OR site:instagram.com OR site:x.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"tobu-cheese-20261215\",\n      \"title\": \"東武超市起司揚仙貝\",\n      \"category\": \"美食／購物\",\n      \"region\": \"關東東武超市\",\n      \"announcementDate\": \"12/10公告；12/15販售\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://www.tobustore.co.jp/news_release/uploads/535/news-20261210.pdf\"\n        }\n      ],\n      \"reason\": \"已讀原公告；缺少第二來源與今日討論證據，旅客差異性較低，不為湊題精選。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"ファミマ 地方デザイン 東武ストア チーズ 七カフェ ピザ 2026 12月 site:threads.com OR site:instagram.com OR site:x.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"coolish-20261215\",\n      \"title\": \"Coolish鮮奶油彩糖新口味\",\n      \"category\": \"美食\",\n      \"region\": \"全國便利商店\",\n      \"announcementDate\": \"12/15索引線索；原公告未核\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://umatoku.jp/calendar/2026-12-15\"\n        }\n      ],\n      \"reason\": \"已讀日曆但未開到Lotte原公告，不能把索引259日圓直接當確認零售價。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"NOCTIS ゴディバ カレー クーリッシュ 2026 12月15 site:x.com OR site:instagram.com OR site:threads.com\"\n        ]\n      }\n    },\n    {\n      \"id\": \"sairi-newyear-20261215\",\n      \"title\": \"齋理屋敷歲迎展\",\n      \"category\": \"活動\",\n      \"region\": \"東北宮城丸森\",\n      \"announcementDate\": \"12/15～1/17索引；原公告未核\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://matsurievent.sustia.co.jp/event/%E9%BD%8B%E7%90%86%E3%81%AE%E6%AD%B3%E8%BF%8E%E3%81%88/\"\n        }\n      ],\n      \"reason\": \"原頁讀取失敗；未核入場費、休館日與交通，保留追蹤。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"松尾スズキ展 齋理 福富太郎 くし葉 北谷 2026 12月 site:instagram.com OR site:x.com OR site:youtube.com OR site:ptt.cc\"\n        ]\n      }\n    },\n    {\n      \"id\": \"kushiba-shizuoka-20261215\",\n      \"title\": \"くし葉新靜岡Cenova\",\n      \"category\": \"美食\",\n      \"region\": \"中部靜岡\",\n      \"announcementDate\": \"12/15開店索引；原公告未核\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://yurunago.or.jp/spot/monthly-genre-new-open-202612/\"\n        }\n      ],\n      \"reason\": \"已讀開店彙整頁，未取得新店官方菜單與價目、第二來源，不把吃到飽條件猜成既有店相同。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"松尾スズキ展 齋理 福富太郎 くし葉 北谷 2026 12月 site:instagram.com OR site:x.com OR site:youtube.com OR site:ptt.cc\"\n        ]\n      }\n    },\n    {\n      \"id\": \"burgerking-chatan-20261215\",\n      \"title\": \"Burger King北谷Hamby新店\",\n      \"category\": \"美食\",\n      \"region\": \"沖繩北谷\",\n      \"announcementDate\": \"12/15開店索引；原公告未核\",\n      \"eventDate\": \"日期線索見公告欄；尚未完全確認\",\n      \"sources\": [\n        {\n          \"label\": \"原始頁或未合格線索\",\n          \"url\": \"https://yurunago.or.jp/spot/monthly-genre-new-open-202612/\"\n        }\n      ],\n      \"reason\": \"已讀彙整；缺少今日差異性、官方開店條件與獨立核對，不為地域數量納入精選。\",\n      \"score\": null,\n      \"scoreBreakdown\": {\n        \"即時性\": null,\n        \"台灣旅客相關性\": null,\n        \"社群討論潛力\": null,\n        \"實用性\": null,\n        \"稀缺性\": null,\n        \"視覺吸引力\": null,\n        \"標題吸引力\": null,\n        \"延伸內容價值\": null\n      },\n      \"stars\": {\n        \"viral\": null,\n        \"save\": null,\n        \"share\": null\n      },\n      \"risk\": \"未評估\",\n      \"freshness\": \"未達精選查核門檻\",\n      \"lifecycle\": \"未評估\",\n      \"publishDecision\": \"先收藏觀察\",\n      \"affiliateFit\": {\n        \"level\": \"未評估\",\n        \"reason\": \"事實尚未完成查核，不推薦商品。\",\n        \"products\": [],\n        \"platforms\": [],\n        \"commentOpening\": \"\",\n        \"checks\": \"須重查指定日期庫存、票種／房型、包含內容、取消條款與本人分潤資格；不保證佣金或最低價。\",\n        \"assessedOn\": \"2026-12-15\"\n      },\n      \"socialHeat\": {\n        \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n        \"summary\": \"熱度未確認；未取到合格原貼。\",\n        \"evidence\": [],\n        \"leads\": [],\n        \"queries\": [\n          \"松尾スズキ展 齋理 福富太郎 くし葉 北谷 2026 12月 site:instagram.com OR site:x.com OR site:youtube.com OR site:ptt.cc\"\n        ]\n      }\n    }\n  ],\n  \"choice\": {\n    \"id\": \"osaka-wheel-reopen-20261215\",\n    \"title\": \"大阪OSAKA WHEEL今天重開：普通票1,000日圓，跨年夜提早關門\",\n    \"score\": 90,\n    \"reason\": \"僅編輯推薦標籤，不預先替使用者選題；票價、兒童與假期時段可直接修正大阪行程。\",\n    \"versusSecond\": \"比箱根高預算新飯店適用讀者更廣，且今天新公告能避免跨年夜白跑；飯店則有較長比較時間與較高分潤適合度。\",\n    \"publishAt\": \"12/15 10:15 Asia/Taipei（編輯建議）\",\n    \"audience\": \"近期赴大阪、尤其親子與跨年自由行旅客\",\n    \"angle\": \"重開後規則與跨年提早結束，先於純景觀介紹\",\n    \"lifecycle\": \"1週\"\n  },\n  \"socialResearch\": {\n    \"checkedAt\": \"2026-12-15T10:00:54+08:00\",\n    \"windowHours\": 48,\n    \"methodVersion\": \"public-sample-v1\",\n    \"searchedTopicCount\": 14,\n    \"qualifiedTopicCount\": 0,\n    \"limitation\": \"五題精選補查八平台組合關鍵字；其餘九題以組合查詢，JR行程未另做逐題社群查詢。Facebook/TikTok robots限制，Instagram官方頁及MBS YouTube原頁讀取失敗；其他結果為舊文、異題或缺乏原始互動。沒有可核兩位作者的48小時樣本，無法建立熱榜，不填虛構零值。\",\n    \"platformAccess\": {\n      \"Threads\": \"未取得可核對原貼\",\n      \"Facebook\": \"robots限制\",\n      \"Instagram\": \"TX官方頁讀取失敗，無合格自然貼文\",\n      \"Dcard\": \"未取得本期合格原貼\",\n      \"PTT\": \"返回2021超商甜點等舊文，排除\",\n      \"X\": \"未取得本期原始讚與留言\",\n      \"TikTok\": \"robots限制\",\n      \"YouTube\": \"MBS原頁讀取失敗且索引日期超48小時\"\n    }\n  },\n  \"followups\": [\n    {\n      \"title\": \"TXまるしぇ12/16正式開幕\",\n      \"next\": \"未來24小時核11～19實際營業與開幕商品；官方IG讀取受阻，不保證取得贈品數據。\",\n      \"sources\": [\n        {\n          \"label\": \"TX官方PDF\",\n          \"url\": \"https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf\"\n        },\n        {\n          \"label\": \"官方IG\",\n          \"url\": \"https://www.instagram.com/tx_marche/\"\n        }\n      ]\n    },\n    {\n      \"title\": \"OSAKA WHEEL重開後平台票券\",\n      \"next\": \"未來24～72小時追KKday兒童免費年齡與Klook通票停業註記是否修正；目前不確認可用。\",\n      \"sources\": [\n        {\n          \"label\": \"官方規則\",\n          \"url\": \"https://osaka-wheel.com/\"\n        },\n        {\n          \"label\": \"KKday舊票頁\",\n          \"url\": \"https://www.kkday.com/en/product/35306-redhorse-osaka-wheel-admission-ticket-japan\"\n        }\n      ]\n    },\n    {\n      \"title\": \"廣島展12/18畫廊導覽與音樂會\",\n      \"next\": \"官網列12/18 11時導覽（需展票）與17時免費大廳音樂會；追取消異動與周一休館歧義，無售罄推測。\",\n      \"sources\": [\n        {\n          \"label\": \"本展活動表\",\n          \"url\": \"https://www.hpam.jp/museum/exhibitions/fukutomi/\"\n        }\n      ]\n    },\n    {\n      \"title\": \"全家47都道府縣襪子12/18再販\",\n      \"next\": \"已公布12/18起順次再販，補查各地販售方式、海外旅客購買及庫存，不把順次上架當每店同時有貨。\",\n      \"sources\": [\n        {\n          \"label\": \"品牌12/1 PDF\",\n          \"url\": \"https://www.family.co.jp/content/dam/family/famima/assets/pdf/news/0012.pdf\"\n        }\n      ]\n    }\n  ]\n}\n各題串文、切角、圖片與延伸：\n[\n  {\n    \"id\": \"osaka-wheel-reopen-20261215\",\n    \"title\": \"大阪OSAKA WHEEL今天重開：普通票1,000日圓，跨年夜提早關門\",\n    \"threads\": [\n      \"大阪EXPOCITY的OSAKA WHEEL，今天12/15重新開業，普通車廂票是每人1,000日圓含稅。年底要去的人，先留意：12/31只營業到日本時間18:00，最後受理17:40，別照平常夜間時段安排。\\n\\n這次最值得更新的，是你行程表上的票價與時間。\",\n      \"一般日子的時段是：\\n・平日11:00～20:00，19:40最後受理。\\n・週末與日本國定假日11:00～21:00，20:40最後受理。\\n\\n以上都是日本時間，年末年始另有特例。1/1改成12:00～20:00；1/2、1/3是12:00～21:00。最後受理均提前20分鐘，不能把它寫成保證能搭上的時間。\",\n      \"帶小孩要按現在的官方規則看：0～3歲免費；未滿6歲須有16歲以上、付費的同伴一起搭。普通車廂最多6人，一圈約18分鐘；1,000日圓是每人票價，不是包一整廂。\\n\\n部分平台還留著停業說明或不同兒童年齡條款，先別直接買舊商品，也不能因為重開就認定所有通票都恢復適用。\",\n      \"出發前先看官方最新消息，再確認當日售票與運行。雷、強風或安全檢查都可能造成暫停，開業公告不等於每個時段保證運行。\\n\\n普通票價與兒童規則：https://osaka-wheel.com/\\n年末年始時段：https://osaka-wheel.com/news_detail.php?id=2824\"\n    ],\n    \"angles\": [\n      {\n        \"name\": \"行程更新\",\n        \"opening\": \"大阪摩天輪今天重開，但12/31只營業到18:00。\"\n      },\n      {\n        \"name\": \"票價\",\n        \"opening\": \"1,000日圓是每人票價，不是包廂價。\"\n      },\n      {\n        \"name\": \"親子\",\n        \"opening\": \"0～3歲免費；帶幼兒請看重開後官方規則。\"\n      },\n      {\n        \"name\": \"跨年\",\n        \"opening\": \"想在大阪搭摩天輪看夜景，跨年夜先注意17:40最後受理。\"\n      },\n      {\n        \"name\": \"購票避錯\",\n        \"opening\": \"摩天輪重開，不代表所有舊平台票券都已恢復適用。\"\n      }\n    ],\n    \"images\": [\n      {\n        \"description\": \"官方頁可查找主視覺與設施／商品照片；未確認轉載或商用授權，建議自製資訊圖標來源。\",\n        \"url\": \"https://osaka-wheel.com/\"\n      }\n    ],\n    \"extensions\": [\n      \"可延伸商業內容：重開後票券與EXPOCITY半日攻略；目前平台條款未同步，先暫緩放購票分潤網址。\"\n    ]\n  },\n  {\n    \"id\": \"mitsui-hakone-open-20261215\",\n    \"title\": \"HOTEL THE MITSUI HAKONE今天開業：126間客房皆設天然溫泉\",\n    \"threads\": [\n      \"想去箱根、希望在自己房間泡天然溫泉，可以把今天12/15開業的HOTEL THE MITSUI HAKONE放進住宿比較。全126間客房都設天然溫泉，地點在小涌谷。\\n\\n先分清楚：全室有天然溫泉，不代表每種房型都是露天風呂。選房時仍要看浴池位置與戶外空間。\",\n      \"這是HOTEL THE MITSUI繼京都之後的第二間飯店，與Marriott的Luxury Collection合作。箱根館面向山林，除了客房泡湯，也設有需要穿泳裝使用的Thermal Spring。\\n\\n打算安排住宿的人，先決定你要的是房內泡湯、露天浴池，還是較大的戶外空間，再逐一比房型，別只看相同飯店名稱。\",\n      \"訂房並不是今天才開放：官方7月公告就列出7/15起受理。現在實際房價與空房要輸入入住日期、成人及兒童人數後查詢；本次沒有核到可通用的起價，也不保證早餐、晚餐都包含。\\n\\n下一步先從官方房型與住宿方案確認浴池、餐食、稅費、取消規則。海外旅客也可查詢預訂。\\n官方：https://www.hotelthemitsui.com/ja/hakone/\"\n    ],\n    \"angles\": [\n      {\n        \"name\": \"選房\",\n        \"opening\": \"箱根新飯店126間客房皆有天然溫泉，露天與否仍要選房型。\"\n      },\n      {\n        \"name\": \"開業\",\n        \"opening\": \"HOTEL THE MITSUI今天在箱根開業，地點是小涌谷。\"\n      },\n      {\n        \"name\": \"規劃\",\n        \"opening\": \"想把箱根一晚留給泡湯，先比較房內浴池與戶外配置。\"\n      },\n      {\n        \"name\": \"日期辨別\",\n        \"opening\": \"今天是開業日，不是訂房首次開放日。\"\n      },\n      {\n        \"name\": \"費用\",\n        \"opening\": \"看箱根新飯店，先看指定日期總價與餐食，不只看房間照片。\"\n      }\n    ],\n    \"images\": [\n      {\n        \"description\": \"官方頁可查找主視覺與設施／商品照片；未確認轉載或商用授權，建議自製資訊圖標來源。\",\n        \"url\": \"https://www.hotelthemitsui.com/ja/hakone/\"\n      }\n    ],\n    \"extensions\": [\n      \"可延伸商業內容：比較同飯店不同房型與餐食方案，留言可銜接已核Trip訂房頁；另查本人分潤後台，不保證房況或佣金。\"\n    ]\n  },\n  {\n    \"id\": \"famima-herme-20261215\",\n    \"title\": \"日本全家今天推出Pierre Hermé監修冰淇淋378日圓、蛋糕528日圓\",\n    \"threads\": [\n      \"這週在日本逛全家，可以留意今天12/15開始的兩款Pierre Hermé Anthology監修甜點：杯裝冰淇淋378日圓、巧克力莓果蛋糕528日圓，都是含稅標示。\\n\\n不是三款一起今天上市：同系列咖啡閃電泡芙已在12/8開賣，這次新增的是蛋糕與冰淇淋。\",\n      \"冰淇淋是「トリプルショコラ＆バニラ」，把三種巧克力與香草組合，上面撒可可餅乾；蛋糕是「チョコレート＆ベリーのケーキ」，走巧克力配莓果的方向。\\n\\n這是按官方品項整理，沒有試吃後的甜度評價。想買回飯店吃，選冰品或冷藏蛋糕時，也一起考慮回程多久、是否能妥善保冷。\",\n      \"兩款都列數量限定，但沒有公開剩餘數量或統一販售截止日，不能解讀成今天不買就沒了。官方也提醒部分地區售價、上市日及規格可能不同，有些門市不販售。\\n\\n路過附近全家再看冷藏甜點櫃或冰櫃，按現場標價確認即可，不必為了尚未確認的庫存特地繞遠。\\n官方冰淇淋資料：https://www.family.co.jp/goods/ice/3450581.html\"\n    ],\n    \"angles\": [\n      {\n        \"name\": \"新品\",\n        \"opening\": \"今天日本全家新增兩款Pierre Hermé監修甜點，378與528日圓。\"\n      },\n      {\n        \"name\": \"品項\",\n        \"opening\": \"想吃冰還是蛋糕？這次是三重巧克力香草與巧克力莓果。\"\n      },\n      {\n        \"name\": \"日期\",\n        \"opening\": \"同系列分兩天開賣，今天12/15輪到蛋糕和冰淇淋。\"\n      },\n      {\n        \"name\": \"順路\",\n        \"opening\": \"住處附近有日本全家，可以順路看今天的新甜點。\"\n      },\n      {\n        \"name\": \"限制\",\n        \"opening\": \"數量限定沒有公布剩餘數字，不代表今天就會售罄。\"\n      }\n    ],\n    \"images\": [\n      {\n        \"description\": \"官方頁可查找主視覺與設施／商品照片；未確認轉載或商用授權，建議自製資訊圖標來源。\",\n        \"url\": \"https://www.family.co.jp/goods/ice/3450581.html\"\n      }\n    ],\n    \"extensions\": [\n      \"可延伸行程與日期限制整理；分潤適合度獨立評估，不代表有可用優惠或已取得分潤資格。\"\n    ]\n  },\n  {\n    \"id\": \"tx-marche-open-20261216\",\n    \"title\": \"秋葉原TXまるしぇ今天12～16時試營運，明天才是正常營業\",\n    \"threads\": [\n      \"今天12/15在秋葉原，想逛新開的TXまるしぇ，請抓日本時間12:00～16:00：今天只是4小時試營運，正式開幕是明天12/16。\\n\\n店在AKIBA TOLIM一樓，TX秋葉原站A1出口直結，從JR中央改札走過去約1分鐘，適合原本就會經過的人順路看看。\",\n      \"這裡由原本的TX PLAZA秋葉原更新而來，主角是筑波快線沿線地區的食品、點心、飲料、雜貨與工藝品。\\n\\n它是選物店，不是大型美食展，也不是每樣商品都免費試吃。明天12/16起通常營業11:00～19:00；未來另有市集或限定企畫，目前不能把尚未公布的日期當作已排定活動。\",\n      \"今天與明天都預告有開幕企畫，但本次未能讀取官方Instagram的最新內容，贈品、門檻和數量尚未完全確認，所以不把贈品當成趕去的理由。\\n\\n今天趕不上16:00，就依明天正式營業安排；年末年始可能休業或改時段，出發前再查。商品各自計價，沒有可推薦的套票。\\n鐵路公司原始公告：https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf\"\n    ],\n    \"angles\": [\n      {\n        \"name\": \"時間\",\n        \"opening\": \"秋葉原新選物店今天只開12～16時，明天才正式營業。\"\n      },\n      {\n        \"name\": \"順路\",\n        \"opening\": \"從JR秋葉原中央改札約1分鐘，多一個沿線伴手禮選擇。\"\n      },\n      {\n        \"name\": \"地方物產\",\n        \"opening\": \"在秋葉原逛筑波快線沿線食品與工藝品。\"\n      },\n      {\n        \"name\": \"避錯\",\n        \"opening\": \"別把試營運4小時，當成每天正常營業時間。\"\n      },\n      {\n        \"name\": \"安排\",\n        \"opening\": \"今天趕不上16:00，明天11:00起再安排。\"\n      }\n    ],\n    \"images\": [\n      {\n        \"description\": \"官方頁可查找主視覺與設施／商品照片；未確認轉載或商用授權，建議自製資訊圖標來源。\",\n        \"url\": \"https://www.mir.co.jp/assets_rti/pdf/91279b79dedd12b4ffe31f2fcc8a4cda.pdf\"\n      }\n    ],\n    \"extensions\": [\n      \"可延伸行程與日期限制整理；分潤適合度獨立評估，不代表有可用優惠或已取得分潤資格。\"\n    ]\n  },\n  {\n    \"id\": \"hiroshima-fukutomi-20261215\",\n    \"title\": \"廣島福富太郎收藏展今天開展：票根可100日圓進縮景園\",\n    \"threads\": [\n      \"冬天到廣島看展，可以留一張票根：今天12/15開展的「コレクター福富太郎の眼」，會期內出示本展入館券或半券，可另付100日圓進縮景園。\\n\\n展期到2027/2/7，但12/25～1/1休館。這不是花100日圓就能看展；展覽一般當日票是1,500日圓。\",\n      \"展覽在廣島縣立美術館3樓企畫展示室，介紹福富太郎收藏的近代日本繪畫，包括鏑木清方、上村松園等作品。\\n\\n當日票：一般1,500日圓、高中與大學生1,000日圓、小中學生700日圓，學生票需出示學生證。前售已在12/14結束；本展券另可參觀會期內所藏作品展，縮景園仍須另外付100日圓。\",\n      \"通常9:00～17:00、週五到19:00，最後入場提前30分鐘；今天首日改10:00開場，以上為日本時間。\\n\\n周一安排請再問館方：官方展頁只列年末休館，但RCC介紹另寫周一休館，兩處資訊尚未完全一致。縮景園也要另查開園日。先確定參觀日，再決定是否串成同日行程。\\n官方展覽及購票資訊：https://www.hpam.jp/museum/exhibitions/fukutomi/\"\n    ],\n    \"angles\": [\n      {\n        \"name\": \"票根\",\n        \"opening\": \"廣島這檔展覽的票根，會期內可另付100日圓進縮景園。\"\n      },\n      {\n        \"name\": \"冬季路線\",\n        \"opening\": \"冬天廣島半日行程，可以考慮美術館加庭園。\"\n      },\n      {\n        \"name\": \"費用\",\n        \"opening\": \"100日圓是縮景園加購費，不是展覽門票。\"\n      },\n      {\n        \"name\": \"日期\",\n        \"opening\": \"展期跨年，但12/25～1/1休館，別只看展期起訖。\"\n      },\n      {\n        \"name\": \"作品\",\n        \"opening\": \"從一位收藏家的選擇，認識近代日本繪畫。\"\n      }\n    ],\n    \"images\": [\n      {\n        \"description\": \"官方頁有作品與傳單可供查閱，但明示禁止傳單資料轉用／轉載。請自製展期與費用資訊圖，作品圖片另向權利人取得授權，不直接重貼傳單。\",\n        \"url\": \"https://www.hpam.jp/museum/exhibitions/fukutomi/\"\n      }\n    ],\n    \"extensions\": [\n      \"可延伸行程與日期限制整理；分潤適合度獨立評估，不代表有可用優惠或已取得分潤資格。\"\n    ]\n  }\n]"
+}
