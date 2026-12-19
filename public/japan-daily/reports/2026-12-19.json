@@ -1,0 +1,1831 @@
+{
+  "date": "2026-12-19",
+  "cutoff": "2026-12-19 10:12:06 Asia/Taipei（日本11:12:06 Asia/Tokyo）；新聞與社群查核截止，平台頁亦於此前嘗試讀取；非即時庫存或現場監控。",
+  "scopeNote": "15個不同事件候選，3題完成可發布核心查核及八項評分、各3串草稿；12題仍待核，不給虛構分數與星等。未達10題，原因為原頁失敗、日期／運行未核或第二來源不足。搜尋涉及北海道、東北、關東、北陸、中部、關西、中國、四國、九州、沖繩，不宣稱完整普查。三個入選題均為今天開始的舊公告例外。已讀12/17、18報告，羽田、Denny’s、新宿改道等無已核新進展不重複入選。",
+  "trends": [
+    "已查證：京都冬ねぶた今天開始，行列限指定日期，一般平日節目不同。",
+    "已查證：橫濱お城EXPO今天開幕，普通入城券與指定講座票不同。",
+    "已查證：松山燭光夜今天開始，泡泡表演僅在明天12/20。",
+    "單一官方來源已查：JAM福井勝山僅600m人工雪道開放；第二來源不足留候選。",
+    "編輯觀察：開幕日有提醒價值，但不能把舊公告寫成今天新公布。",
+    "商品頁限制：出現舊年份及舊營業時間，本期不推薦未核定的第三方商品。",
+    "社群限制：15題分組搜尋，0題達原文及互動門檻；無法建立本期社群熱榜。"
+  ],
+  "choice": {
+    "id": "kyoto-winter-nebuta-20261219",
+    "title": "京都冬ねぶた今天開幕：想看行列，先選對日期",
+    "score": 91,
+    "reason": "編輯推薦標籤，不預先代使用者選題。日期與夜票條件有保存及行程規劃價值。",
+    "versusSecond": "比只剩兩天的橫濱展會有更長規劃期，赴京都受眾也更廣；已在關東的城郭迷可優先第二題。",
+    "publishAt": "12/19 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）",
+    "audience": "冬季赴京都、想安排夜遊的台灣旅客",
+    "angle": "先挑有行列的日子，再比較夜票和全天票",
+    "lifecycle": "1個月以上"
+  },
+  "top10": [
+    {
+      "id": "kyoto-winter-nebuta-20261219",
+      "title": "京都冬ねぶた今天開幕：想看行列，先選對日期",
+      "category": "活動",
+      "region": "關西京都・東映太秦映画村",
+      "announcementDate": "已核品牌詳情公告2026/11/26 14:00 JST；至少11/15已有Lmaga報導，最初發布日未完全確認",
+      "eventDate": "2026/12/19～2027/2/28，指定休村日除外；行列僅週末、日本國定假日及12/30～1/3",
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：今天開始；不是今天新公告",
+      "lifecycle": "1個月以上",
+      "why": "仍有兩個多月規劃期；行列日期、夜間票與休村日，對台灣旅客有直接排程價值。",
+      "facts": "活動營業10～21時JST。行列17:30、19:30限週末、日本國定假日及12/30～1/3，一般平日光音節目不同。1DAY成人（國中以上）2800日圓、3歲至小學生1600；17時後夜票2000／1300，未滿3歲免費，遊樂設施另計。休村12/22、29；1/5、12、18～26；2/2、9、16。節目可能因天候調整或取消。官方活動頁有票券入口；未列外國旅客排除，海外支付與即時庫存未實測。",
+      "sources": [
+        {
+          "label": "官方活動、票價、休村日",
+          "url": "https://www.eigamura.com/feature/nebuta2026/"
+        },
+        {
+          "label": "京都官方觀光交叉確認",
+          "url": "https://ja.kyoto.travel/event/single.php?event_id=16101"
+        },
+        {
+          "label": "Lmaga 11/15報導",
+          "url": "https://www.lmaga.jp/news/2026/11/1119894/"
+        },
+        {
+          "label": "品牌11/26詳情稿，不另算獨立採訪",
+          "url": "https://prtimes.jp/main/html/rd/p/000000038.000144842.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "高",
+        "reason": "活動至2月底，有直接購票及京都住宿需求；平台冬季適用未核定，不能推薦舊票。",
+        "products": [
+          "指定日期入園／夜間票",
+          "京都住宿"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Booking.com",
+          "KKday",
+          "Klook"
+        ],
+        "commentOpening": "規劃這段行程前，先確認票券日期、包含內容與取消條件；合適的預訂選項可另放在這則留言。",
+        "checks": "商品使用日期、票種／房型、庫存、包含內容、取消條件及自己的分潤資格均須確認；未驗證佣金或最低價。",
+        "assessedOn": "2026-12-19"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "Trip景點頁返回舊快取，未核定冬季票：https://tw.trip.com/travel-guide/attraction/kyoto/uzumasa-kyoto-village-10758530",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "Booking住宿頁讀取失敗：https://www.booking.com/hotel/jp/travel-in-kyoto.zh-tw.html",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "KKday乾淨頁讀到舊休村日與10～17時時段，未核本期適用，不帶入cid：https://www.kkday.com/zh-tw/product/24831",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "Klook讀到夏季／8月資料，未確認冬祭適用：https://www.klook.com/zh-TW/activity/48327-toei-kyoto-studio-park/",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "冬天去京都想看ねぶた行列，日期要先選對。\n\n東映太秦映画村的「冬ねぶた祭」從今天12/19辦到2027/2/28，但行列只在週末、日本國定假日，以及12/30～1/3演出，時間是17:30、19:30（日本時間）。一般平日有其他光音節目，不能直接當成同一場行列。",
+          "只想安排晚上的人，可以比較17:00後入園的夜間票：國中以上2,000日圓、3歲至小學生1,300日圓；1DAY則為2,800／1,600日圓。未滿3歲免費，遊樂設施另計。\n\n活動營業時間為10:00～21:00，不代表每個設施全時段開放。先決定以白天設施還是晚間行列為主，再從官方活動頁的票券入口選票。",
+          "排程還要避開休村日：12/22、29；1/5、12、18～26；2/2、9、16。尤其1/18～26整段休村，包含週末。\n\n節目可能因天候調整或取消，出發當天再核對公告。這次讀到部分第三方票券頁仍是舊時段，購買前務必確認冬季使用日期與入園時間。\n官方活動、票價與休村表：https://www.eigamura.com/feature/nebuta2026/"
+        ],
+        "angles": [
+          {
+            "name": "排程避雷",
+            "opening": "京都冬ねぶた不是每天都有行列。想看17:30、19:30那兩場，先核對日期。"
+          },
+          {
+            "name": "票種比較",
+            "opening": "只排京都晚間行程，可先比較17時後入園票。"
+          },
+          {
+            "name": "冬季夜遊",
+            "opening": "12/19起，太秦映画村多了一個冬季夜遊安排，行列演出日要另看。"
+          },
+          {
+            "name": "休村提醒",
+            "opening": "1月去太秦，先避開1/18～26整段休村，週末也在其中。"
+          },
+          {
+            "name": "購票查核",
+            "opening": "買冬ねぶた相關票券，先看商品是不是仍寫夏季或10～17時營業。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方主視覺、行列照片與票價表可查找；商用、轉載授權未核，使用前另詢權利人。",
+            "url": "https://www.eigamura.com/feature/nebuta2026/"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：京都夜遊住宿動線、全天與夜間票比較；須另核冬季票，住宿不代表含門票。"
+        ]
+      },
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 19,
+        "社群討論潛力": 12,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 9,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "score": 91,
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "publishDecision": "現在發",
+      "publishAt": "12/19 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）"
+    },
+    {
+      "id": "yokohama-shiroexpo-20261219",
+      "title": "橫濱お城EXPO只辦兩天：普通入城券不含所有講座",
+      "category": "票券",
+      "region": "關東橫濱・Pacifico橫濱North",
+      "announcementDate": "官方消息歷史首則2026/4/14；非今日新公告",
+      "eventDate": "12/19 9:30～17:30，最後入場17:00；12/20 9:30～17:00，最後入場16:30（JST）",
+      "stars": {
+        "viral": 3,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：今天正式開始、明天結束",
+      "lifecycle": "1天",
+      "why": "適合已在關東的城郭迷，票種差異能避免到場才發現不能進指定講座。",
+      "facts": "普通當日入城券成人2500日圓、小中學生1000，未就學免費，擇一天看主題展示。厳選プログラム另購指定券1500～2500並需入城券；未就學者不能參加此講座。普通預售1800不適用今天現場。售票位於North 2F入口附近；未驗證即時餘量。未列外國旅客排除，海外付款未實測。官方連出KKday商品實讀卻為2025年，排除推薦。",
+      "sources": [
+        {
+          "label": "官方概要及公告歷史",
+          "url": "https://www.shiroexpo.jp/"
+        },
+        {
+          "label": "官方票券條件",
+          "url": "https://www.shiroexpo.jp/ticket/"
+        },
+        {
+          "label": "橫濱觀光交叉確認",
+          "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw6151"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "只剩兩天，主要受眾已在關東；需先確認2026票券與節目庫存，不硬推住宿。",
+        "products": [
+          "活動入城券及指定講座票"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Booking.com",
+          "KKday",
+          "Klook"
+        ],
+        "commentOpening": "規劃這段行程前，先確認票券日期、包含內容與取消條件；合適的預訂選項可另放在這則留言。",
+        "checks": "商品使用日期、票種／房型、庫存、包含內容、取消條件及自己的分潤資格均須確認；未驗證佣金或最低價。",
+        "assessedOn": "2026-12-19"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "四平台相關搜尋未找到已確認2026適用的自然商品，不以泛用住宿湊數。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "沒有完成查核且自然銜接的住宿頁。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "乾淨商品頁仍寫2025/12/20～21，排除：https://www.kkday.com/ja/product/146517-himeji-special-edition-castle-expo-admission-ticket-reservation-japan",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未取得本活動2026有效商品，留空。",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "這週末在東京、橫濱，想逛「お城EXPO」的城郭迷，先分清楚門票和講座票。\n\n活動只在12/19、20兩天，地點是Pacifico橫濱North。普通當日入城券成人2,500日圓、小中學生1,000日圓，擇一天參觀主題展示；它不是所有付費講座都能進的通票。",
+          "想聽「厳選プログラム」，還要另買該場指定券，每場1,500～2,500日圓，並持入城券。小中學生也需要講座指定券，未就學兒童不能參加這類講座。\n\n普通入場的未就學兒童則免費，兩種規則別混在一起。網上看到1,800日圓，是普通預售票價，不能當成今天現場價。",
+          "今天12/19開到17:30、最後入場17:00；明天12/20開到17:00、最後入場16:30，都是日本時間。現場售票在North 2F入口附近，指定節目可能售罄，先查場次再出發。\n\n這次核對到官方連出的KKday頁仍標2025年，別只看名稱就付款。請從2026官方票券頁確認日期、內容與販售狀態：https://www.shiroexpo.jp/ticket/"
+        ],
+        "angles": [
+          {
+            "name": "票種避雷",
+            "opening": "お城EXPO普通入城券，不等於所有講座都能進。"
+          },
+          {
+            "name": "週末備案",
+            "opening": "已在東京橫濱的城郭迷，12/19、20可留意這場兩日展會。"
+          },
+          {
+            "name": "當日價格",
+            "opening": "看到お城EXPO 1,800日圓？那是預售價，普通成人當日票是2,500日圓。"
+          },
+          {
+            "name": "親子條件",
+            "opening": "未就學兒童普通入場免費，但不能參加厳選プログラム。"
+          },
+          {
+            "name": "年份確認",
+            "opening": "買票也要看年份：本次讀到的KKday頁仍寫2025年。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方票價表、活動主視覺與場地圖；可查找不代表有商用授權。",
+            "url": "https://www.shiroexpo.jp/ticket/"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：只有已確認2026日期和節目內容的活動票可自然銜接；不硬推住宿。"
+        ]
+      },
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 15,
+        "社群討論潛力": 10,
+        "實用性": 14,
+        "稀缺性": 8,
+        "視覺吸引力": 8,
+        "標題吸引力": 4,
+        "延伸內容價值": 4
+      },
+      "score": 81,
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "publishDecision": "現在發",
+      "publishAt": "12/19 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）"
+    },
+    {
+      "id": "matsuyama-christmas-night-20261219",
+      "title": "松山燭光夜今晚開始：夜間泡泡表演在12/20",
+      "category": "季節情報",
+      "region": "四國愛媛・松山城山公園やすらぎ広場",
+      "announcementDate": "已讀地方媒體2026/10/23報導、場地11/21月曆；主辦最初公布日未標",
+      "eventDate": "12/19、20各14:00～20:00；燭光17:00開始，泡泡僅12/20（JST）",
+      "stars": {
+        "viral": 4,
+        "save": 3,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：今天開始，不是今天公布",
+      "lifecycle": "1天",
+      "why": "適合已在松山的旅客，兩天節目差異可避免為泡泡表演挑錯日期。",
+      "facts": "一般入場免費，泡泡前方觀賞區另售票，價格與餘票尚未完全確認。每晚約3000燭光，6000是兩天合計。地點是城山公園やすらぎ広場，不是山上天守。場內無汽車停車場。一般入場無國籍限制資訊；天候及臨時異動出發前查主辦，不保證如期演出。",
+      "sources": [
+        {
+          "label": "主辦官方時間及售票入口",
+          "url": "https://www.christmasnightehime.com/"
+        },
+        {
+          "label": "松山城場地活動月曆",
+          "url": "https://www.matsuyamajo.jp/event/horinouchi/12-1.html"
+        },
+        {
+          "label": "愛媛地方媒體10/23報導",
+          "url": "https://ehime-epuri.jp/82470"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "一般入場免費且只剩兩天，適合已在當地的人；住宿交通商品與短消息關聯薄弱。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "商品使用日期、票種／房型、庫存、包含內容、取消條件及自己的分潤資格均須確認；未驗證佣金或最低價。",
+        "assessedOn": "2026-12-19"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "今天在松山想找傍晚散步行程，可以留意城山公園的Christmas Night。\n\n活動是12/19、20兩天，14:00～20:00，燭光要到17:00才開始。每晚約3,000個燭光，一般入場免費；看到「6,000個」時別誤會，那是兩天合計。時間均為日本時間。",
+          "如果你是為了夜間泡泡表演而去，要選12/20。今天12/19有燭光活動，不能把隔天的泡泡節目一起算進來。\n\n泡泡表演的前方觀賞區另售票，免費入場不等於免費進這一區；票價與餘票本次尚未完全確認，請直接查看主辦售票入口。",
+          "導航請設定「城山公園 やすらぎ広場」，不要排成登上松山城天守。場內沒有汽車停車場，可搭大眾交通，或自行確認附近停車場。\n\n出發前再查天候與活動公告；若只想看燭光，依17:00點燈時間安排即可，不必把14:00開場當成點燈。\n官方時間與付費觀賞區入口：https://www.christmasnightehime.com/"
+        ],
+        "angles": [
+          {
+            "name": "時間提醒",
+            "opening": "松山Christmas Night下午兩點開場，燭光傍晚五點才亮。"
+          },
+          {
+            "name": "日期差別",
+            "opening": "想看松山夜間泡泡表演，要選12/20。"
+          },
+          {
+            "name": "數字查核",
+            "opening": "松山這場每晚約3,000個燭光，6,000是兩天合計。"
+          },
+          {
+            "name": "地點提醒",
+            "opening": "活動在城山公園廣場，不是松山城天守上。"
+          },
+          {
+            "name": "免費範圍",
+            "opening": "一般入場免費，泡泡前方觀賞區另售票。"
+          }
+        ],
+        "images": [
+          {
+            "description": "主辦燭光及泡泡照片與主視覺；轉載、商用授權未確認。",
+            "url": "https://www.christmasnightehime.com/"
+          }
+        ],
+        "extensions": [
+          "延伸松山市區傍晚散步動線；本題不硬接分潤商品。"
+        ]
+      },
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 13,
+        "社群討論潛力": 10,
+        "實用性": 12,
+        "稀缺性": 8,
+        "視覺吸引力": 10,
+        "標題吸引力": 4,
+        "延伸內容價值": 3
+      },
+      "score": 78,
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "publishDecision": "現在發",
+      "publishAt": "12/19 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "kyoto-winter-nebuta-20261219",
+      "title": "京都冬ねぶた今天開幕：想看行列，先選對日期",
+      "category": "活動",
+      "region": "關西京都・東映太秦映画村",
+      "announcementDate": "已核品牌詳情公告2026/11/26 14:00 JST；至少11/15已有Lmaga報導，最初發布日未完全確認",
+      "eventDate": "2026/12/19～2027/2/28，指定休村日除外；行列僅週末、日本國定假日及12/30～1/3",
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：今天開始；不是今天新公告",
+      "lifecycle": "1個月以上",
+      "why": "仍有兩個多月規劃期；行列日期、夜間票與休村日，對台灣旅客有直接排程價值。",
+      "facts": "活動營業10～21時JST。行列17:30、19:30限週末、日本國定假日及12/30～1/3，一般平日光音節目不同。1DAY成人（國中以上）2800日圓、3歲至小學生1600；17時後夜票2000／1300，未滿3歲免費，遊樂設施另計。休村12/22、29；1/5、12、18～26；2/2、9、16。節目可能因天候調整或取消。官方活動頁有票券入口；未列外國旅客排除，海外支付與即時庫存未實測。",
+      "sources": [
+        {
+          "label": "官方活動、票價、休村日",
+          "url": "https://www.eigamura.com/feature/nebuta2026/"
+        },
+        {
+          "label": "京都官方觀光交叉確認",
+          "url": "https://ja.kyoto.travel/event/single.php?event_id=16101"
+        },
+        {
+          "label": "Lmaga 11/15報導",
+          "url": "https://www.lmaga.jp/news/2026/11/1119894/"
+        },
+        {
+          "label": "品牌11/26詳情稿，不另算獨立採訪",
+          "url": "https://prtimes.jp/main/html/rd/p/000000038.000144842.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "高",
+        "reason": "活動至2月底，有直接購票及京都住宿需求；平台冬季適用未核定，不能推薦舊票。",
+        "products": [
+          "指定日期入園／夜間票",
+          "京都住宿"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Booking.com",
+          "KKday",
+          "Klook"
+        ],
+        "commentOpening": "規劃這段行程前，先確認票券日期、包含內容與取消條件；合適的預訂選項可另放在這則留言。",
+        "checks": "商品使用日期、票種／房型、庫存、包含內容、取消條件及自己的分潤資格均須確認；未驗證佣金或最低價。",
+        "assessedOn": "2026-12-19"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "Trip景點頁返回舊快取，未核定冬季票：https://tw.trip.com/travel-guide/attraction/kyoto/uzumasa-kyoto-village-10758530",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "Booking住宿頁讀取失敗：https://www.booking.com/hotel/jp/travel-in-kyoto.zh-tw.html",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "KKday乾淨頁讀到舊休村日與10～17時時段，未核本期適用，不帶入cid：https://www.kkday.com/zh-tw/product/24831",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "Klook讀到夏季／8月資料，未確認冬祭適用：https://www.klook.com/zh-TW/activity/48327-toei-kyoto-studio-park/",
+          "pages": []
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 19,
+        "社群討論潛力": 12,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 9,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "score": 91,
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "publishDecision": "現在發",
+      "publishAt": "12/19 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）"
+    },
+    {
+      "id": "yokohama-shiroexpo-20261219",
+      "title": "橫濱お城EXPO只辦兩天：普通入城券不含所有講座",
+      "category": "票券",
+      "region": "關東橫濱・Pacifico橫濱North",
+      "announcementDate": "官方消息歷史首則2026/4/14；非今日新公告",
+      "eventDate": "12/19 9:30～17:30，最後入場17:00；12/20 9:30～17:00，最後入場16:30（JST）",
+      "stars": {
+        "viral": 3,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：今天正式開始、明天結束",
+      "lifecycle": "1天",
+      "why": "適合已在關東的城郭迷，票種差異能避免到場才發現不能進指定講座。",
+      "facts": "普通當日入城券成人2500日圓、小中學生1000，未就學免費，擇一天看主題展示。厳選プログラム另購指定券1500～2500並需入城券；未就學者不能參加此講座。普通預售1800不適用今天現場。售票位於North 2F入口附近；未驗證即時餘量。未列外國旅客排除，海外付款未實測。官方連出KKday商品實讀卻為2025年，排除推薦。",
+      "sources": [
+        {
+          "label": "官方概要及公告歷史",
+          "url": "https://www.shiroexpo.jp/"
+        },
+        {
+          "label": "官方票券條件",
+          "url": "https://www.shiroexpo.jp/ticket/"
+        },
+        {
+          "label": "橫濱觀光交叉確認",
+          "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw6151"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "只剩兩天，主要受眾已在關東；需先確認2026票券與節目庫存，不硬推住宿。",
+        "products": [
+          "活動入城券及指定講座票"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Booking.com",
+          "KKday",
+          "Klook"
+        ],
+        "commentOpening": "規劃這段行程前，先確認票券日期、包含內容與取消條件；合適的預訂選項可另放在這則留言。",
+        "checks": "商品使用日期、票種／房型、庫存、包含內容、取消條件及自己的分潤資格均須確認；未驗證佣金或最低價。",
+        "assessedOn": "2026-12-19"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "四平台相關搜尋未找到已確認2026適用的自然商品，不以泛用住宿湊數。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "沒有完成查核且自然銜接的住宿頁。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "乾淨商品頁仍寫2025/12/20～21，排除：https://www.kkday.com/ja/product/146517-himeji-special-edition-castle-expo-admission-ticket-reservation-japan",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未取得本活動2026有效商品，留空。",
+          "pages": []
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 15,
+        "社群討論潛力": 10,
+        "實用性": 14,
+        "稀缺性": 8,
+        "視覺吸引力": 8,
+        "標題吸引力": 4,
+        "延伸內容價值": 4
+      },
+      "score": 81,
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "publishDecision": "現在發",
+      "publishAt": "12/19 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）"
+    },
+    {
+      "id": "matsuyama-christmas-night-20261219",
+      "title": "松山燭光夜今晚開始：夜間泡泡表演在12/20",
+      "category": "季節情報",
+      "region": "四國愛媛・松山城山公園やすらぎ広場",
+      "announcementDate": "已讀地方媒體2026/10/23報導、場地11/21月曆；主辦最初公布日未標",
+      "eventDate": "12/19、20各14:00～20:00；燭光17:00開始，泡泡僅12/20（JST）",
+      "stars": {
+        "viral": 4,
+        "save": 3,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：今天開始，不是今天公布",
+      "lifecycle": "1天",
+      "why": "適合已在松山的旅客，兩天節目差異可避免為泡泡表演挑錯日期。",
+      "facts": "一般入場免費，泡泡前方觀賞區另售票，價格與餘票尚未完全確認。每晚約3000燭光，6000是兩天合計。地點是城山公園やすらぎ広場，不是山上天守。場內無汽車停車場。一般入場無國籍限制資訊；天候及臨時異動出發前查主辦，不保證如期演出。",
+      "sources": [
+        {
+          "label": "主辦官方時間及售票入口",
+          "url": "https://www.christmasnightehime.com/"
+        },
+        {
+          "label": "松山城場地活動月曆",
+          "url": "https://www.matsuyamajo.jp/event/horinouchi/12-1.html"
+        },
+        {
+          "label": "愛媛地方媒體10/23報導",
+          "url": "https://ehime-epuri.jp/82470"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "一般入場免費且只剩兩天，適合已在當地的人；住宿交通商品與短消息關聯薄弱。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "商品使用日期、票種／房型、庫存、包含內容、取消條件及自己的分潤資格均須確認；未驗證佣金或最低價。",
+        "assessedOn": "2026-12-19"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。",
+          "pages": []
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 13,
+        "社群討論潛力": 10,
+        "實用性": 12,
+        "稀缺性": 8,
+        "視覺吸引力": 10,
+        "標題吸引力": 4,
+        "延伸內容價值": 3
+      },
+      "score": 78,
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "publishDecision": "現在發",
+      "publishAt": "12/19 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）"
+    },
+    {
+      "id": "jam-fukui",
+      "title": "JAM福井勝山600m人工雪道開放",
+      "category": "季節情報",
+      "region": "北陸福井",
+      "announcementDate": "12/19 06:51 JST更新",
+      "eventDate": "12/19",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "日期及時效待完成核對",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "不安排發文",
+      "why": "官方已讀600m、寬5～10m部分開放；第二雪況頁返回前季快取，福井電視原頁失敗，當日狀態交叉不足。",
+      "facts": "官方已讀600m、寬5～10m部分開放；第二雪況頁返回前季快取，福井電視原頁失敗，當日狀態交叉不足。",
+      "sources": [
+        {
+          "label": "候選來源，讀取狀態見查核說明",
+          "url": "https://jamresort.jp/activity-white/condition/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "先完成事件查核，不以分潤需求補足事實缺口。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "日期、票種、庫存、包含內容及分潤資格未核。",
+        "assessedOn": "2026-12-19"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "hakone-bakery",
+      "title": "箱根小涌園Christmas Bakery Fes",
+      "category": "美食",
+      "region": "關東箱根",
+      "announcementDate": "12/4品牌公告",
+      "eventDate": "12/19～20",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "日期及時效待完成核對",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "不安排發文",
+      "why": "官方已讀；同集團頁不作獨立採訪，獨立麵包媒體原頁失敗。",
+      "facts": "官方已讀；同集團頁不作獨立採訪，獨立麵包媒體原頁失敗。",
+      "sources": [
+        {
+          "label": "候選來源，讀取狀態見查核說明",
+          "url": "https://www.kowaki-en.com/365festival/bakery-fes/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "先完成事件查核，不以分潤需求補足事實缺口。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "日期、票種、庫存、包含內容及分潤資格未核。",
+        "assessedOn": "2026-12-19"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "asahikawa-yukinowa",
+      "title": "旭川ユキノワChristmas",
+      "category": "活動",
+      "region": "北海道旭川",
+      "announcementDate": "12月，日待核",
+      "eventDate": "12/19～20線索",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "日期及時效待完成核對",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "不安排發文",
+      "why": "PDF原頁讀取失敗，不能將搜尋摘要作完整查證。",
+      "facts": "PDF原頁讀取失敗，不能將搜尋摘要作完整查證。",
+      "sources": [
+        {
+          "label": "候選來源，讀取狀態見查核說明",
+          "url": "https://www.atpress.ne.jp/releases/655725/att_655725_1.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "先完成事件查核，不以分潤需求補足事實缺口。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "日期、票種、庫存、包含內容及分潤資格未核。",
+        "assessedOn": "2026-12-19"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "eboshi",
+      "title": "宮城藏王えぼし石子雪道開放線索",
+      "category": "季節情報",
+      "region": "東北宮城",
+      "announcementDate": "12/16線索",
+      "eventDate": "12/19預定",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "日期及時效待完成核對",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "不安排發文",
+      "why": "原頁失敗，搜尋只見12/18狀態，不能保證今天開放。",
+      "facts": "原頁失敗，搜尋只見12/18狀態，不能保證今天開放。",
+      "sources": [
+        {
+          "label": "候選來源，讀取狀態見查核說明",
+          "url": "https://www.eboshi.co.jp/winter/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "先完成事件查核，不以分潤需求補足事實缺口。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "日期、票種、庫存、包含內容及分潤資格未核。",
+        "assessedOn": "2026-12-19"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "daisen-delay",
+      "title": "大山雪場開場延期",
+      "category": "交通",
+      "region": "中國鳥取",
+      "announcementDate": "12/16官方公告",
+      "eventDate": "原訂12/18、改期未定",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "日期及時效待完成核對",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "不安排發文",
+      "why": "官方延期已讀，第二確認不足，昨日已列候選，尚無已核新日期。",
+      "facts": "官方延期已讀，第二確認不足，昨日已列候選，尚無已核新日期。",
+      "sources": [
+        {
+          "label": "候選來源，讀取狀態見查核說明",
+          "url": "https://daisen-mountain.jp/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "先完成事件查核，不以分潤需求補足事實缺口。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "日期、票種、庫存、包含內容及分潤資格未核。",
+        "assessedOn": "2026-12-19"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "sidem-details",
+      "title": "SideM熊本A列車BAR細節",
+      "category": "活動",
+      "region": "九州熊本",
+      "announcementDate": "12/18網站細節",
+      "eventDate": "2/20、3/20；1/6售票",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "日期及時效待完成核對",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "不安排發文",
+      "why": "官方細節已讀，海外App付款與第二來源未核；與12/17票券題相關，暫不另列精選。",
+      "facts": "官方細節已讀，海外App付款與第二來源未核；與12/17票券題相關，暫不另列精選。",
+      "sources": [
+        {
+          "label": "候選來源，讀取狀態見查核說明",
+          "url": "https://www.jrkyushu.co.jp/webmember/campaign/2702_idolmaster_sidem/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "先完成事件查核，不以分潤需求補足事實缺口。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "日期、票種、庫存、包含內容及分潤資格未核。",
+        "assessedOn": "2026-12-19"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "tokyodome-cinema",
+      "title": "Tokyo Dome Cinema Christmas",
+      "category": "活動",
+      "region": "關東東京",
+      "announcementDate": "12月PDF，原日待核",
+      "eventDate": "12/19～20線索",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "日期及時效待完成核對",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "不安排發文",
+      "why": "PDF文字抽取日期混亂，未完成圖像與第二來源核對。",
+      "facts": "PDF文字抽取日期混亂，未完成圖像與第二來源核對。",
+      "sources": [
+        {
+          "label": "候選來源，讀取狀態見查核說明",
+          "url": "https://www.tokyo-dome.co.jp/files/tdc/event/pdf/event_202612.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "先完成事件查核，不以分潤需求補足事實缺口。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "日期、票種、庫存、包含內容及分潤資格未核。",
+        "assessedOn": "2026-12-19"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "sumida-soyokaze",
+      "title": "隅田そよかぜ冬季2DAYS",
+      "category": "活動",
+      "region": "關東東京",
+      "announcementDate": "未確認",
+      "eventDate": "12/19～20線索",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "日期及時效待完成核對",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "不安排發文",
+      "why": "已讀觀光索引，事件原頁及第二來源未完成，不能充作已核精選。",
+      "facts": "已讀觀光索引，事件原頁及第二來源未完成，不能充作已核精選。",
+      "sources": [
+        {
+          "label": "候選來源，讀取狀態見查核說明",
+          "url": "https://visit-sumida.jp/event/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "先完成事件查核，不以分潤需求補足事實缺口。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "日期、票種、庫存、包含內容及分潤資格未核。",
+        "assessedOn": "2026-12-19"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "sanriku-ueno",
+      "title": "上野三陸なう",
+      "category": "美食",
+      "region": "關東東京",
+      "announcementDate": "未確認",
+      "eventDate": "12/19～20線索",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "日期及時效待完成核對",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "不安排發文",
+      "why": "已讀公園活動索引，完整條件及第二來源未核。",
+      "facts": "已讀公園活動索引，完整條件及第二來源未核。",
+      "sources": [
+        {
+          "label": "候選來源，讀取狀態見查核說明",
+          "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "先完成事件查核，不以分潤需求補足事實缺口。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "日期、票種、庫存、包含內容及分潤資格未核。",
+        "assessedOn": "2026-12-19"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "winghills",
+      "title": "WingHills白鳥開季",
+      "category": "季節情報",
+      "region": "中部岐阜",
+      "announcementDate": "12/17公告",
+      "eventDate": "12/18開季計畫",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "日期及時效待完成核對",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "不安排發文",
+      "why": "官方PDF已讀，今天開放雪道與第二來源未核。",
+      "facts": "官方PDF已讀，今天開放雪道與第二來源未核。",
+      "sources": [
+        {
+          "label": "候選來源，讀取狀態見查核說明",
+          "url": "https://store.alpen-group.jp/corporate/news/files/pdf/1bdc56c6b2132a36af866241c6ec881b.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "先完成事件查核，不以分潤需求補足事實缺口。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "日期、票種、庫存、包含內容及分潤資格未核。",
+        "assessedOn": "2026-12-19"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "kusatao",
+      "title": "子規紀念博物館中村草田男展",
+      "category": "活動",
+      "region": "四國松山",
+      "announcementDate": "未確認",
+      "eventDate": "12/19～2/15線索",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "日期及時效待完成核對",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "不安排發文",
+      "why": "博物館原頁失敗，觀光頁返回舊快取，不以搜尋摘要確認票價。",
+      "facts": "博物館原頁失敗，觀光頁返回舊快取，不以搜尋摘要確認票價。",
+      "sources": [
+        {
+          "label": "候選來源，讀取狀態見查核說明",
+          "url": "https://shiki-museum.com/information/46790/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "先完成事件查核，不以分潤需求補足事實缺口。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "日期、票種、庫存、包含內容及分潤資格未核。",
+        "assessedOn": "2026-12-19"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "shogun-kokusai",
+      "title": "SHOGUN BURGER國際通店開店優惠",
+      "category": "美食",
+      "region": "沖繩那霸",
+      "announcementDate": "12/10品牌稿",
+      "eventDate": "12/19～20線索",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "日期及時效待完成核對",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "不安排發文",
+      "why": "多篇轉述追溯同一品牌稿，未完成充分獨立確認；首批贈品不能假定仍有。",
+      "facts": "多篇轉述追溯同一品牌稿，未完成充分獨立確認；首批贈品不能假定仍有。",
+      "sources": [
+        {
+          "label": "候選來源，讀取狀態見查核說明",
+          "url": "https://prtimes.com/main/html/rd/p/000000162.000087376.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "先完成事件查核，不以分潤需求補足事實缺口。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "日期、票種、庫存、包含內容及分潤資格未核。",
+        "assessedOn": "2026-12-19"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-19T10:12:06+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月19 site:threads.com",
+          "2026年12月19日 旅行 site:ptt.cc",
+          "2026年12月 日本 site:dcard.tw 旅遊",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+          "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+          "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+          "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+          "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+        ]
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "事實未核完，不推薦商品。",
+          "pages": []
+        }
+      ]
+    }
+  ],
+  "socialResearch": {
+    "checkedAt": "2026-12-19T10:12:06+08:00",
+    "windowHours": 48,
+    "methodVersion": "public-sample-v1",
+    "limitation": "分組搜尋15題，未取得48小時內兩作者原文及可核對讚數／留言數。Facebook、TikTok有讀取限制；Instagram官方頁讀取失敗且官方不算自然討論。YouTube舊年異地影片排除。沒有合格樣本不代表沒有人討論，也不是熱度0。",
+    "searchedTopicCount": 15,
+    "qualifiedTopicCount": 0,
+    "platformAccess": {
+      "Threads": "搜尋無合格原文",
+      "Facebook": "索引搜尋與讀取限制，無合格樣本",
+      "Instagram": "官方頁讀取失敗，無合格自然討論",
+      "Dcard": "搜尋無合格樣本",
+      "PTT": "搜尋無合格樣本",
+      "X": "日期與事件搜尋無合格樣本",
+      "TikTok": "robots限制，無合格樣本",
+      "YouTube": "舊年異地影片排除，無合格樣本"
+    }
+  },
+  "searchQueries": [
+    "日本 旅行 2026 12月19 site:threads.com",
+    "2026年12月19日 旅行 site:ptt.cc",
+    "2026年12月 日本 site:dcard.tw 旅遊",
+    "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com",
+    "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17",
+    "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17",
+    "(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17",
+    "(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17",
+    "(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17",
+    "(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17"
+  ],
+  "followups": [
+    {
+      "title": "JAM福井勝山雪道擴區",
+      "why": "24～72小時觀察；只能由新營運公告確認，不能用降雪預測推定開放。",
+      "url": "https://jamresort.jp/activity-white/condition/"
+    },
+    {
+      "title": "大山延期後新開場日",
+      "why": "觀察是否補公告，沒有保證12/25開場。",
+      "url": "https://daisen-mountain.jp/"
+    },
+    {
+      "title": "松山12/20泡泡表演與天候",
+      "why": "節目日期已公布；付費區票量與臨時異動待查。",
+      "url": "https://www.christmasnightehime.com/"
+    },
+    {
+      "title": "京都行列與12/22休村",
+      "why": "觀察主辦臨時節目更新，不以無數據的社群熱度當事實。",
+      "url": "https://www.eigamura.com/feature/nebuta2026/"
+    }
+  ],
+  "researchText": "日本每日內容雷達\n日期：2026-12-19\n截止：2026-12-19 10:12:06 Asia/Taipei（日本11:12:06 Asia/Tokyo）；新聞與社群查核截止，平台頁亦於此前嘗試讀取；非即時庫存或現場監控。\n15個不同事件候選，3題完成可發布核心查核及八項評分、各3串草稿；12題仍待核，不給虛構分數與星等。未達10題，原因為原頁失敗、日期／運行未核或第二來源不足。搜尋涉及北海道、東北、關東、北陸、中部、關西、中國、四國、九州、沖繩，不宣稱完整普查。三個入選題均為今天開始的舊公告例外。已讀12/17、18報告，羽田、Denny’s、新宿改道等無已核新進展不重複入選。\n【今天日本發生什麼】\n已查證：京都冬ねぶた今天開始，行列限指定日期，一般平日節目不同。\n已查證：橫濱お城EXPO今天開幕，普通入城券與指定講座票不同。\n已查證：松山燭光夜今天開始，泡泡表演僅在明天12/20。\n單一官方來源已查：JAM福井勝山僅600m人工雪道開放；第二來源不足留候選。\n編輯觀察：開幕日有提醒價值，但不能把舊公告寫成今天新公布。\n商品頁限制：出現舊年份及舊營業時間，本期不推薦未核定的第三方商品。\n社群限制：15題分組搜尋，0題達原文及互動門檻；無法建立本期社群熱榜。\n【排序說明】無法建立社群熱榜。以下按編輯內容分數91、81、78排列，分潤獨立。\n【全部候選池與評分紀錄】\n京都冬ねぶた今天開幕：想看行列，先選對日期\n分類／地區：活動／關西京都・東映太秦映画村\n公告：已核品牌詳情公告2026/11/26 14:00 JST；至少11/15已有Lmaga報導，最初發布日未完全確認\n活動：2026/12/19～2027/2/28，指定休村日除外；行列僅週末、日本國定假日及12/30～1/3\n查核：活動營業10～21時JST。行列17:30、19:30限週末、日本國定假日及12/30～1/3，一般平日光音節目不同。1DAY成人（國中以上）2800日圓、3歲至小學生1600；17時後夜票2000／1300，未滿3歲免費，遊樂設施另計。休村12/22、29；1/5、12、18～26；2/2、9、16。節目可能因天候調整或取消。官方活動頁有票券入口；未列外國旅客排除，海外支付與即時庫存未實測。\n推薦或未入選原因：仍有兩個多月規劃期；行列日期、夜間票與休村日，對台灣旅客有直接排程價值。\n八項：即時性 18、台灣旅客相關性 19、社群討論潛力 12、實用性 15、稀缺性 8、視覺吸引力 9、標題吸引力 5、延伸內容價值 5；總分91\n爆紅／收藏／分享：4星/5星/5星（編輯預估）\n風險低；時效超過7天例外：今天開始；不是今天新公告；生命週期1個月以上；現在發；12/19 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：高；活動至2月底，有直接購票及京都住宿需求；平台冬季適用未核定，不能推薦舊票。 商品方向：指定日期入園／夜間票、京都住宿；限制：商品使用日期、票種／房型、庫存、包含內容、取消條件及自己的分潤資格均須確認；未驗證佣金或最低價。\n來源：官方活動、票價、休村日 https://www.eigamura.com/feature/nebuta2026/\n京都官方觀光交叉確認 https://ja.kyoto.travel/event/single.php?event_id=16101\nLmaga 11/15報導 https://www.lmaga.jp/news/2026/11/1119894/\n品牌11/26詳情稿，不另算獨立採訪 https://prtimes.jp/main/html/rd/p/000000038.000144842.html\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip Trip景點頁返回舊快取，未核定冬季票：https://tw.trip.com/travel-guide/attraction/kyoto/uzumasa-kyoto-village-10758530\nbooking Booking住宿頁讀取失敗：https://www.booking.com/hotel/jp/travel-in-kyoto.zh-tw.html\nkkday KKday乾淨頁讀到舊休村日與10～17時時段，未核本期適用，不帶入cid：https://www.kkday.com/zh-tw/product/24831\nklook Klook讀到夏季／8月資料，未確認冬祭適用：https://www.klook.com/zh-TW/activity/48327-toei-kyoto-studio-park/\n\n橫濱お城EXPO只辦兩天：普通入城券不含所有講座\n分類／地區：票券／關東橫濱・Pacifico橫濱North\n公告：官方消息歷史首則2026/4/14；非今日新公告\n活動：12/19 9:30～17:30，最後入場17:00；12/20 9:30～17:00，最後入場16:30（JST）\n查核：普通當日入城券成人2500日圓、小中學生1000，未就學免費，擇一天看主題展示。厳選プログラム另購指定券1500～2500並需入城券；未就學者不能參加此講座。普通預售1800不適用今天現場。售票位於North 2F入口附近；未驗證即時餘量。未列外國旅客排除，海外付款未實測。官方連出KKday商品實讀卻為2025年，排除推薦。\n推薦或未入選原因：適合已在關東的城郭迷，票種差異能避免到場才發現不能進指定講座。\n八項：即時性 18、台灣旅客相關性 15、社群討論潛力 10、實用性 14、稀缺性 8、視覺吸引力 8、標題吸引力 4、延伸內容價值 4；總分81\n爆紅／收藏／分享：3星/4星/4星（編輯預估）\n風險低；時效超過7天例外：今天正式開始、明天結束；生命週期1天；現在發；12/19 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：中；只剩兩天，主要受眾已在關東；需先確認2026票券與節目庫存，不硬推住宿。 商品方向：活動入城券及指定講座票；限制：商品使用日期、票種／房型、庫存、包含內容、取消條件及自己的分潤資格均須確認；未驗證佣金或最低價。\n來源：官方概要及公告歷史 https://www.shiroexpo.jp/\n官方票券條件 https://www.shiroexpo.jp/ticket/\n橫濱觀光交叉確認 https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw6151\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 四平台相關搜尋未找到已確認2026適用的自然商品，不以泛用住宿湊數。\nbooking 沒有完成查核且自然銜接的住宿頁。\nkkday 乾淨商品頁仍寫2025/12/20～21，排除：https://www.kkday.com/ja/product/146517-himeji-special-edition-castle-expo-admission-ticket-reservation-japan\nklook 未取得本活動2026有效商品，留空。\n\n松山燭光夜今晚開始：夜間泡泡表演在12/20\n分類／地區：季節情報／四國愛媛・松山城山公園やすらぎ広場\n公告：已讀地方媒體2026/10/23報導、場地11/21月曆；主辦最初公布日未標\n活動：12/19、20各14:00～20:00；燭光17:00開始，泡泡僅12/20（JST）\n查核：一般入場免費，泡泡前方觀賞區另售票，價格與餘票尚未完全確認。每晚約3000燭光，6000是兩天合計。地點是城山公園やすらぎ広場，不是山上天守。場內無汽車停車場。一般入場無國籍限制資訊；天候及臨時異動出發前查主辦，不保證如期演出。\n推薦或未入選原因：適合已在松山的旅客，兩天節目差異可避免為泡泡表演挑錯日期。\n八項：即時性 18、台灣旅客相關性 13、社群討論潛力 10、實用性 12、稀缺性 8、視覺吸引力 10、標題吸引力 4、延伸內容價值 3；總分78\n爆紅／收藏／分享：4星/3星/4星（編輯預估）\n風險低；時效超過7天例外：今天開始，不是今天公布；生命週期1天；現在發；12/19 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：低；一般入場免費且只剩兩天，適合已在當地的人；住宿交通商品與短消息關聯薄弱。 商品方向：無推薦；限制：商品使用日期、票種／房型、庫存、包含內容、取消條件及自己的分潤資格均須確認；未驗證佣金或最低價。\n來源：主辦官方時間及售票入口 https://www.christmasnightehime.com/\n松山城場地活動月曆 https://www.matsuyamajo.jp/event/horinouchi/12-1.html\n愛媛地方媒體10/23報導 https://ehime-epuri.jp/82470\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。\nbooking 四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。\nkkday 四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。\nklook 四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。\n\nJAM福井勝山600m人工雪道開放\n分類／地區：季節情報／北陸福井\n公告：12/19 06:51 JST更新\n活動：12/19\n查核：官方已讀600m、寬5～10m部分開放；第二雪況頁返回前季快取，福井電視原頁失敗，當日狀態交叉不足。\n推薦或未入選原因：官方已讀600m、寬5～10m部分開放；第二雪況頁返回前季快取，福井電視原頁失敗，當日狀態交叉不足。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://jamresort.jp/activity-white/condition/\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\n箱根小涌園Christmas Bakery Fes\n分類／地區：美食／關東箱根\n公告：12/4品牌公告\n活動：12/19～20\n查核：官方已讀；同集團頁不作獨立採訪，獨立麵包媒體原頁失敗。\n推薦或未入選原因：官方已讀；同集團頁不作獨立採訪，獨立麵包媒體原頁失敗。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://www.kowaki-en.com/365festival/bakery-fes/\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\n旭川ユキノワChristmas\n分類／地區：活動／北海道旭川\n公告：12月，日待核\n活動：12/19～20線索\n查核：PDF原頁讀取失敗，不能將搜尋摘要作完整查證。\n推薦或未入選原因：PDF原頁讀取失敗，不能將搜尋摘要作完整查證。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://www.atpress.ne.jp/releases/655725/att_655725_1.pdf\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\n宮城藏王えぼし石子雪道開放線索\n分類／地區：季節情報／東北宮城\n公告：12/16線索\n活動：12/19預定\n查核：原頁失敗，搜尋只見12/18狀態，不能保證今天開放。\n推薦或未入選原因：原頁失敗，搜尋只見12/18狀態，不能保證今天開放。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://www.eboshi.co.jp/winter/\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\n大山雪場開場延期\n分類／地區：交通／中國鳥取\n公告：12/16官方公告\n活動：原訂12/18、改期未定\n查核：官方延期已讀，第二確認不足，昨日已列候選，尚無已核新日期。\n推薦或未入選原因：官方延期已讀，第二確認不足，昨日已列候選，尚無已核新日期。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://daisen-mountain.jp/\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\nSideM熊本A列車BAR細節\n分類／地區：活動／九州熊本\n公告：12/18網站細節\n活動：2/20、3/20；1/6售票\n查核：官方細節已讀，海外App付款與第二來源未核；與12/17票券題相關，暫不另列精選。\n推薦或未入選原因：官方細節已讀，海外App付款與第二來源未核；與12/17票券題相關，暫不另列精選。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://www.jrkyushu.co.jp/webmember/campaign/2702_idolmaster_sidem/\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\nTokyo Dome Cinema Christmas\n分類／地區：活動／關東東京\n公告：12月PDF，原日待核\n活動：12/19～20線索\n查核：PDF文字抽取日期混亂，未完成圖像與第二來源核對。\n推薦或未入選原因：PDF文字抽取日期混亂，未完成圖像與第二來源核對。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://www.tokyo-dome.co.jp/files/tdc/event/pdf/event_202612.pdf\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\n隅田そよかぜ冬季2DAYS\n分類／地區：活動／關東東京\n公告：未確認\n活動：12/19～20線索\n查核：已讀觀光索引，事件原頁及第二來源未完成，不能充作已核精選。\n推薦或未入選原因：已讀觀光索引，事件原頁及第二來源未完成，不能充作已核精選。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://visit-sumida.jp/event/\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\n上野三陸なう\n分類／地區：美食／關東東京\n公告：未確認\n活動：12/19～20線索\n查核：已讀公園活動索引，完整條件及第二來源未核。\n推薦或未入選原因：已讀公園活動索引，完整條件及第二來源未核。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\nWingHills白鳥開季\n分類／地區：季節情報／中部岐阜\n公告：12/17公告\n活動：12/18開季計畫\n查核：官方PDF已讀，今天開放雪道與第二來源未核。\n推薦或未入選原因：官方PDF已讀，今天開放雪道與第二來源未核。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://store.alpen-group.jp/corporate/news/files/pdf/1bdc56c6b2132a36af866241c6ec881b.pdf\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\n子規紀念博物館中村草田男展\n分類／地區：活動／四國松山\n公告：未確認\n活動：12/19～2/15線索\n查核：博物館原頁失敗，觀光頁返回舊快取，不以搜尋摘要確認票價。\n推薦或未入選原因：博物館原頁失敗，觀光頁返回舊快取，不以搜尋摘要確認票價。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://shiki-museum.com/information/46790/\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\nSHOGUN BURGER國際通店開店優惠\n分類／地區：美食／沖繩那霸\n公告：12/10品牌稿\n活動：12/19～20線索\n查核：多篇轉述追溯同一品牌稿，未完成充分獨立確認；首批贈品不能假定仍有。\n推薦或未入選原因：多篇轉述追溯同一品牌稿，未完成充分獨立確認；首批贈品不能假定仍有。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://prtimes.com/main/html/rd/p/000000162.000087376.html\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n【社群搜尋】日本 旅行 2026 12月19 site:threads.com\n2026年12月19日 旅行 site:ptt.cc\n2026年12月 日本 site:dcard.tw 旅遊\n(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com\n(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17\n(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17\n(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17\n(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17\n(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17\n(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17\n分組搜尋15題，未取得48小時內兩作者原文及可核對讚數／留言數。Facebook、TikTok有讀取限制；Instagram官方頁讀取失敗且官方不算自然討論。YouTube舊年異地影片排除。沒有合格樣本不代表沒有人討論，也不是熱度0。\n【明日追蹤】JAM福井勝山雪道擴區：24～72小時觀察；只能由新營運公告確認，不能用降雪預測推定開放。 https://jamresort.jp/activity-white/condition/\n大山延期後新開場日：觀察是否補公告，沒有保證12/25開場。 https://daisen-mountain.jp/\n松山12/20泡泡表演與天候：節目日期已公布；付費區票量與臨時異動待查。 https://www.christmasnightehime.com/\n京都行列與12/22休村：觀察主辦臨時節目更新，不以無數據的社群熱度當事實。 https://www.eigamura.com/feature/nebuta2026/",
+  "fullText": "日本每日內容雷達\n日期：2026-12-19\n截止：2026-12-19 10:12:06 Asia/Taipei（日本11:12:06 Asia/Tokyo）；新聞與社群查核截止，平台頁亦於此前嘗試讀取；非即時庫存或現場監控。\n15個不同事件候選，3題完成可發布核心查核及八項評分、各3串草稿；12題仍待核，不給虛構分數與星等。未達10題，原因為原頁失敗、日期／運行未核或第二來源不足。搜尋涉及北海道、東北、關東、北陸、中部、關西、中國、四國、九州、沖繩，不宣稱完整普查。三個入選題均為今天開始的舊公告例外。已讀12/17、18報告，羽田、Denny’s、新宿改道等無已核新進展不重複入選。\n【今天日本發生什麼】\n已查證：京都冬ねぶた今天開始，行列限指定日期，一般平日節目不同。\n已查證：橫濱お城EXPO今天開幕，普通入城券與指定講座票不同。\n已查證：松山燭光夜今天開始，泡泡表演僅在明天12/20。\n單一官方來源已查：JAM福井勝山僅600m人工雪道開放；第二來源不足留候選。\n編輯觀察：開幕日有提醒價值，但不能把舊公告寫成今天新公布。\n商品頁限制：出現舊年份及舊營業時間，本期不推薦未核定的第三方商品。\n社群限制：15題分組搜尋，0題達原文及互動門檻；無法建立本期社群熱榜。\n【排序說明】無法建立社群熱榜。以下按編輯內容分數91、81、78排列，分潤獨立。\n【全部候選池與評分紀錄】\n京都冬ねぶた今天開幕：想看行列，先選對日期\n分類／地區：活動／關西京都・東映太秦映画村\n公告：已核品牌詳情公告2026/11/26 14:00 JST；至少11/15已有Lmaga報導，最初發布日未完全確認\n活動：2026/12/19～2027/2/28，指定休村日除外；行列僅週末、日本國定假日及12/30～1/3\n查核：活動營業10～21時JST。行列17:30、19:30限週末、日本國定假日及12/30～1/3，一般平日光音節目不同。1DAY成人（國中以上）2800日圓、3歲至小學生1600；17時後夜票2000／1300，未滿3歲免費，遊樂設施另計。休村12/22、29；1/5、12、18～26；2/2、9、16。節目可能因天候調整或取消。官方活動頁有票券入口；未列外國旅客排除，海外支付與即時庫存未實測。\n推薦或未入選原因：仍有兩個多月規劃期；行列日期、夜間票與休村日，對台灣旅客有直接排程價值。\n八項：即時性 18、台灣旅客相關性 19、社群討論潛力 12、實用性 15、稀缺性 8、視覺吸引力 9、標題吸引力 5、延伸內容價值 5；總分91\n爆紅／收藏／分享：4星/5星/5星（編輯預估）\n風險低；時效超過7天例外：今天開始；不是今天新公告；生命週期1個月以上；現在發；12/19 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：高；活動至2月底，有直接購票及京都住宿需求；平台冬季適用未核定，不能推薦舊票。 商品方向：指定日期入園／夜間票、京都住宿；限制：商品使用日期、票種／房型、庫存、包含內容、取消條件及自己的分潤資格均須確認；未驗證佣金或最低價。\n來源：官方活動、票價、休村日 https://www.eigamura.com/feature/nebuta2026/\n京都官方觀光交叉確認 https://ja.kyoto.travel/event/single.php?event_id=16101\nLmaga 11/15報導 https://www.lmaga.jp/news/2026/11/1119894/\n品牌11/26詳情稿，不另算獨立採訪 https://prtimes.jp/main/html/rd/p/000000038.000144842.html\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip Trip景點頁返回舊快取，未核定冬季票：https://tw.trip.com/travel-guide/attraction/kyoto/uzumasa-kyoto-village-10758530\nbooking Booking住宿頁讀取失敗：https://www.booking.com/hotel/jp/travel-in-kyoto.zh-tw.html\nkkday KKday乾淨頁讀到舊休村日與10～17時時段，未核本期適用，不帶入cid：https://www.kkday.com/zh-tw/product/24831\nklook Klook讀到夏季／8月資料，未確認冬祭適用：https://www.klook.com/zh-TW/activity/48327-toei-kyoto-studio-park/\n\n橫濱お城EXPO只辦兩天：普通入城券不含所有講座\n分類／地區：票券／關東橫濱・Pacifico橫濱North\n公告：官方消息歷史首則2026/4/14；非今日新公告\n活動：12/19 9:30～17:30，最後入場17:00；12/20 9:30～17:00，最後入場16:30（JST）\n查核：普通當日入城券成人2500日圓、小中學生1000，未就學免費，擇一天看主題展示。厳選プログラム另購指定券1500～2500並需入城券；未就學者不能參加此講座。普通預售1800不適用今天現場。售票位於North 2F入口附近；未驗證即時餘量。未列外國旅客排除，海外付款未實測。官方連出KKday商品實讀卻為2025年，排除推薦。\n推薦或未入選原因：適合已在關東的城郭迷，票種差異能避免到場才發現不能進指定講座。\n八項：即時性 18、台灣旅客相關性 15、社群討論潛力 10、實用性 14、稀缺性 8、視覺吸引力 8、標題吸引力 4、延伸內容價值 4；總分81\n爆紅／收藏／分享：3星/4星/4星（編輯預估）\n風險低；時效超過7天例外：今天正式開始、明天結束；生命週期1天；現在發；12/19 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：中；只剩兩天，主要受眾已在關東；需先確認2026票券與節目庫存，不硬推住宿。 商品方向：活動入城券及指定講座票；限制：商品使用日期、票種／房型、庫存、包含內容、取消條件及自己的分潤資格均須確認；未驗證佣金或最低價。\n來源：官方概要及公告歷史 https://www.shiroexpo.jp/\n官方票券條件 https://www.shiroexpo.jp/ticket/\n橫濱觀光交叉確認 https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw6151\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 四平台相關搜尋未找到已確認2026適用的自然商品，不以泛用住宿湊數。\nbooking 沒有完成查核且自然銜接的住宿頁。\nkkday 乾淨商品頁仍寫2025/12/20～21，排除：https://www.kkday.com/ja/product/146517-himeji-special-edition-castle-expo-admission-ticket-reservation-japan\nklook 未取得本活動2026有效商品，留空。\n\n松山燭光夜今晚開始：夜間泡泡表演在12/20\n分類／地區：季節情報／四國愛媛・松山城山公園やすらぎ広場\n公告：已讀地方媒體2026/10/23報導、場地11/21月曆；主辦最初公布日未標\n活動：12/19、20各14:00～20:00；燭光17:00開始，泡泡僅12/20（JST）\n查核：一般入場免費，泡泡前方觀賞區另售票，價格與餘票尚未完全確認。每晚約3000燭光，6000是兩天合計。地點是城山公園やすらぎ広場，不是山上天守。場內無汽車停車場。一般入場無國籍限制資訊；天候及臨時異動出發前查主辦，不保證如期演出。\n推薦或未入選原因：適合已在松山的旅客，兩天節目差異可避免為泡泡表演挑錯日期。\n八項：即時性 18、台灣旅客相關性 13、社群討論潛力 10、實用性 12、稀缺性 8、視覺吸引力 10、標題吸引力 4、延伸內容價值 3；總分78\n爆紅／收藏／分享：4星/3星/4星（編輯預估）\n風險低；時效超過7天例外：今天開始，不是今天公布；生命週期1天；現在發；12/19 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：低；一般入場免費且只剩兩天，適合已在當地的人；住宿交通商品與短消息關聯薄弱。 商品方向：無推薦；限制：商品使用日期、票種／房型、庫存、包含內容、取消條件及自己的分潤資格均須確認；未驗證佣金或最低價。\n來源：主辦官方時間及售票入口 https://www.christmasnightehime.com/\n松山城場地活動月曆 https://www.matsuyamajo.jp/event/horinouchi/12-1.html\n愛媛地方媒體10/23報導 https://ehime-epuri.jp/82470\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。\nbooking 四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。\nkkday 四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。\nklook 四平台相關搜尋未取得必要且已核適用的商品；免費兩日活動不硬推住宿。\n\nJAM福井勝山600m人工雪道開放\n分類／地區：季節情報／北陸福井\n公告：12/19 06:51 JST更新\n活動：12/19\n查核：官方已讀600m、寬5～10m部分開放；第二雪況頁返回前季快取，福井電視原頁失敗，當日狀態交叉不足。\n推薦或未入選原因：官方已讀600m、寬5～10m部分開放；第二雪況頁返回前季快取，福井電視原頁失敗，當日狀態交叉不足。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://jamresort.jp/activity-white/condition/\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\n箱根小涌園Christmas Bakery Fes\n分類／地區：美食／關東箱根\n公告：12/4品牌公告\n活動：12/19～20\n查核：官方已讀；同集團頁不作獨立採訪，獨立麵包媒體原頁失敗。\n推薦或未入選原因：官方已讀；同集團頁不作獨立採訪，獨立麵包媒體原頁失敗。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://www.kowaki-en.com/365festival/bakery-fes/\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\n旭川ユキノワChristmas\n分類／地區：活動／北海道旭川\n公告：12月，日待核\n活動：12/19～20線索\n查核：PDF原頁讀取失敗，不能將搜尋摘要作完整查證。\n推薦或未入選原因：PDF原頁讀取失敗，不能將搜尋摘要作完整查證。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://www.atpress.ne.jp/releases/655725/att_655725_1.pdf\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\n宮城藏王えぼし石子雪道開放線索\n分類／地區：季節情報／東北宮城\n公告：12/16線索\n活動：12/19預定\n查核：原頁失敗，搜尋只見12/18狀態，不能保證今天開放。\n推薦或未入選原因：原頁失敗，搜尋只見12/18狀態，不能保證今天開放。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://www.eboshi.co.jp/winter/\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\n大山雪場開場延期\n分類／地區：交通／中國鳥取\n公告：12/16官方公告\n活動：原訂12/18、改期未定\n查核：官方延期已讀，第二確認不足，昨日已列候選，尚無已核新日期。\n推薦或未入選原因：官方延期已讀，第二確認不足，昨日已列候選，尚無已核新日期。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://daisen-mountain.jp/\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\nSideM熊本A列車BAR細節\n分類／地區：活動／九州熊本\n公告：12/18網站細節\n活動：2/20、3/20；1/6售票\n查核：官方細節已讀，海外App付款與第二來源未核；與12/17票券題相關，暫不另列精選。\n推薦或未入選原因：官方細節已讀，海外App付款與第二來源未核；與12/17票券題相關，暫不另列精選。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://www.jrkyushu.co.jp/webmember/campaign/2702_idolmaster_sidem/\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\nTokyo Dome Cinema Christmas\n分類／地區：活動／關東東京\n公告：12月PDF，原日待核\n活動：12/19～20線索\n查核：PDF文字抽取日期混亂，未完成圖像與第二來源核對。\n推薦或未入選原因：PDF文字抽取日期混亂，未完成圖像與第二來源核對。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://www.tokyo-dome.co.jp/files/tdc/event/pdf/event_202612.pdf\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\n隅田そよかぜ冬季2DAYS\n分類／地區：活動／關東東京\n公告：未確認\n活動：12/19～20線索\n查核：已讀觀光索引，事件原頁及第二來源未完成，不能充作已核精選。\n推薦或未入選原因：已讀觀光索引，事件原頁及第二來源未完成，不能充作已核精選。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://visit-sumida.jp/event/\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\n上野三陸なう\n分類／地區：美食／關東東京\n公告：未確認\n活動：12/19～20線索\n查核：已讀公園活動索引，完整條件及第二來源未核。\n推薦或未入選原因：已讀公園活動索引，完整條件及第二來源未核。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\nWingHills白鳥開季\n分類／地區：季節情報／中部岐阜\n公告：12/17公告\n活動：12/18開季計畫\n查核：官方PDF已讀，今天開放雪道與第二來源未核。\n推薦或未入選原因：官方PDF已讀，今天開放雪道與第二來源未核。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://store.alpen-group.jp/corporate/news/files/pdf/1bdc56c6b2132a36af866241c6ec881b.pdf\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\n子規紀念博物館中村草田男展\n分類／地區：活動／四國松山\n公告：未確認\n活動：12/19～2/15線索\n查核：博物館原頁失敗，觀光頁返回舊快取，不以搜尋摘要確認票價。\n推薦或未入選原因：博物館原頁失敗，觀光頁返回舊快取，不以搜尋摘要確認票價。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://shiki-museum.com/information/46790/\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n\nSHOGUN BURGER國際通店開店優惠\n分類／地區：美食／沖繩那霸\n公告：12/10品牌稿\n活動：12/19～20線索\n查核：多篇轉述追溯同一品牌稿，未完成充分獨立確認；首批贈品不能假定仍有。\n推薦或未入選原因：多篇轉述追溯同一品牌稿，未完成充分獨立確認；首批贈品不能假定仍有。\n八項：即時性 未評估、台灣旅客相關性 未評估、社群討論潛力 未評估、實用性 未評估、稀缺性 未評估、視覺吸引力 未評估、標題吸引力 未評估、延伸內容價值 未評估；總分未評估\n爆紅／收藏／分享：未評估/未評估/未評估（編輯預估）\n風險未評估；時效日期及時效待完成核對；生命週期未評估；先收藏觀察；不安排發文\n社群：熱度未確認；未取得48小時內兩位不同作者原文與可核對讚數、留言數。分數和星等為編輯預估。 截止2026-12-19T10:12:06+08:00，合格樣本0，沒有可列互動數據。\n分潤：未評估；先完成事件查核，不以分潤需求補足事實缺口。 商品方向：無推薦；限制：日期、票種、庫存、包含內容及分潤資格未核。\n來源：候選來源，讀取狀態見查核說明 https://prtimes.com/main/html/rd/p/000000162.000087376.html\n平台查核截至2026-12-19T10:12:06+08:00（不是庫存保證）：trip 事實未核完，不推薦商品。\nbooking 事實未核完，不推薦商品。\nkkday 事實未核完，不推薦商品。\nklook 事實未核完，不推薦商品。\n【社群搜尋】日本 旅行 2026 12月19 site:threads.com\n2026年12月19日 旅行 site:ptt.cc\n2026年12月 日本 site:dcard.tw 旅遊\n(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:tiktok.com\n(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:x.com after:2026-12-17\n(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:facebook.com after:2026-12-17\n(\"冬ねぶた\" OR \"お城EXPO2026\" OR \"クリスマスナイト2026\") site:youtube.com after:2026-12-17\n(\"箱根 ベーカリーフェス\" OR \"ユキノワクリスマス\" OR \"えぼし\" OR \"大山マウンテン\") (site:threads.com OR site:instagram.com OR site:x.com) after:2026-12-17\n(\"SideM 熊本\" OR \"CINEMA CHRISTMAS\" OR \"三陸なう\" OR \"すみだそよかぜ\") (site:threads.com OR site:facebook.com OR site:x.com) after:2026-12-17\n(\"ウイングヒルズ\" OR \"中村草田男\" OR \"JAM福井勝山\" OR \"SHOGUN BURGER 国際通り\") (site:x.com OR site:threads.com OR site:instagram.com) after:2026-12-17\n分組搜尋15題，未取得48小時內兩作者原文及可核對讚數／留言數。Facebook、TikTok有讀取限制；Instagram官方頁讀取失敗且官方不算自然討論。YouTube舊年異地影片排除。沒有合格樣本不代表沒有人討論，也不是熱度0。\n【明日追蹤】JAM福井勝山雪道擴區：24～72小時觀察；只能由新營運公告確認，不能用降雪預測推定開放。 https://jamresort.jp/activity-white/condition/\n大山延期後新開場日：觀察是否補公告，沒有保證12/25開場。 https://daisen-mountain.jp/\n松山12/20泡泡表演與天候：節目日期已公布；付費區票量與臨時異動待查。 https://www.christmasnightehime.com/\n京都行列與12/22休村：觀察主辦臨時節目更新，不以無數據的社群熱度當事實。 https://www.eigamura.com/feature/nebuta2026/\n【編輯推薦】{\"id\":\"kyoto-winter-nebuta-20261219\",\"title\":\"京都冬ねぶた今天開幕：想看行列，先選對日期\",\"score\":91,\"reason\":\"編輯推薦標籤，不預先代使用者選題。日期與夜票條件有保存及行程規劃價值。\",\"versusSecond\":\"比只剩兩天的橫濱展會有更長規劃期，赴京都受眾也更廣；已在關東的城郭迷可優先第二題。\",\"publishAt\":\"12/19 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\",\"audience\":\"冬季赴京都、想安排夜遊的台灣旅客\",\"angle\":\"先挑有行列的日子，再比較夜票和全天票\",\"lifecycle\":\"1個月以上\"}\n【各題預備串文、切角及配圖】\n京都冬ねぶた今天開幕：想看行列，先選對日期\n1/3\n冬天去京都想看ねぶた行列，日期要先選對。\n\n東映太秦映画村的「冬ねぶた祭」從今天12/19辦到2027/2/28，但行列只在週末、日本國定假日，以及12/30～1/3演出，時間是17:30、19:30（日本時間）。一般平日有其他光音節目，不能直接當成同一場行列。\n\n2/3\n只想安排晚上的人，可以比較17:00後入園的夜間票：國中以上2,000日圓、3歲至小學生1,300日圓；1DAY則為2,800／1,600日圓。未滿3歲免費，遊樂設施另計。\n\n活動營業時間為10:00～21:00，不代表每個設施全時段開放。先決定以白天設施還是晚間行列為主，再從官方活動頁的票券入口選票。\n\n3/3\n排程還要避開休村日：12/22、29；1/5、12、18～26；2/2、9、16。尤其1/18～26整段休村，包含週末。\n\n節目可能因天候調整或取消，出發當天再核對公告。這次讀到部分第三方票券頁仍是舊時段，購買前務必確認冬季使用日期與入園時間。\n官方活動、票價與休村表：https://www.eigamura.com/feature/nebuta2026/\n切角與開頭：[{\"name\":\"排程避雷\",\"opening\":\"京都冬ねぶた不是每天都有行列。想看17:30、19:30那兩場，先核對日期。\"},{\"name\":\"票種比較\",\"opening\":\"只排京都晚間行程，可先比較17時後入園票。\"},{\"name\":\"冬季夜遊\",\"opening\":\"12/19起，太秦映画村多了一個冬季夜遊安排，行列演出日要另看。\"},{\"name\":\"休村提醒\",\"opening\":\"1月去太秦，先避開1/18～26整段休村，週末也在其中。\"},{\"name\":\"購票查核\",\"opening\":\"買冬ねぶた相關票券，先看商品是不是仍寫夏季或10～17時營業。\"}]\n圖片：[{\"description\":\"官方主視覺、行列照片與票價表可查找；商用、轉載授權未核，使用前另詢權利人。\",\"url\":\"https://www.eigamura.com/feature/nebuta2026/\"}]\n延伸：可延伸商業內容：京都夜遊住宿動線、全天與夜間票比較；須另核冬季票，住宿不代表含門票。\n\n橫濱お城EXPO只辦兩天：普通入城券不含所有講座\n1/3\n這週末在東京、橫濱，想逛「お城EXPO」的城郭迷，先分清楚門票和講座票。\n\n活動只在12/19、20兩天，地點是Pacifico橫濱North。普通當日入城券成人2,500日圓、小中學生1,000日圓，擇一天參觀主題展示；它不是所有付費講座都能進的通票。\n\n2/3\n想聽「厳選プログラム」，還要另買該場指定券，每場1,500～2,500日圓，並持入城券。小中學生也需要講座指定券，未就學兒童不能參加這類講座。\n\n普通入場的未就學兒童則免費，兩種規則別混在一起。網上看到1,800日圓，是普通預售票價，不能當成今天現場價。\n\n3/3\n今天12/19開到17:30、最後入場17:00；明天12/20開到17:00、最後入場16:30，都是日本時間。現場售票在North 2F入口附近，指定節目可能售罄，先查場次再出發。\n\n這次核對到官方連出的KKday頁仍標2025年，別只看名稱就付款。請從2026官方票券頁確認日期、內容與販售狀態：https://www.shiroexpo.jp/ticket/\n切角與開頭：[{\"name\":\"票種避雷\",\"opening\":\"お城EXPO普通入城券，不等於所有講座都能進。\"},{\"name\":\"週末備案\",\"opening\":\"已在東京橫濱的城郭迷，12/19、20可留意這場兩日展會。\"},{\"name\":\"當日價格\",\"opening\":\"看到お城EXPO 1,800日圓？那是預售價，普通成人當日票是2,500日圓。\"},{\"name\":\"親子條件\",\"opening\":\"未就學兒童普通入場免費，但不能參加厳選プログラム。\"},{\"name\":\"年份確認\",\"opening\":\"買票也要看年份：本次讀到的KKday頁仍寫2025年。\"}]\n圖片：[{\"description\":\"官方票價表、活動主視覺與場地圖；可查找不代表有商用授權。\",\"url\":\"https://www.shiroexpo.jp/ticket/\"}]\n延伸：可延伸商業內容：只有已確認2026日期和節目內容的活動票可自然銜接；不硬推住宿。\n\n松山燭光夜今晚開始：夜間泡泡表演在12/20\n1/3\n今天在松山想找傍晚散步行程，可以留意城山公園的Christmas Night。\n\n活動是12/19、20兩天，14:00～20:00，燭光要到17:00才開始。每晚約3,000個燭光，一般入場免費；看到「6,000個」時別誤會，那是兩天合計。時間均為日本時間。\n\n2/3\n如果你是為了夜間泡泡表演而去，要選12/20。今天12/19有燭光活動，不能把隔天的泡泡節目一起算進來。\n\n泡泡表演的前方觀賞區另售票，免費入場不等於免費進這一區；票價與餘票本次尚未完全確認，請直接查看主辦售票入口。\n\n3/3\n導航請設定「城山公園 やすらぎ広場」，不要排成登上松山城天守。場內沒有汽車停車場，可搭大眾交通，或自行確認附近停車場。\n\n出發前再查天候與活動公告；若只想看燭光，依17:00點燈時間安排即可，不必把14:00開場當成點燈。\n官方時間與付費觀賞區入口：https://www.christmasnightehime.com/\n切角與開頭：[{\"name\":\"時間提醒\",\"opening\":\"松山Christmas Night下午兩點開場，燭光傍晚五點才亮。\"},{\"name\":\"日期差別\",\"opening\":\"想看松山夜間泡泡表演，要選12/20。\"},{\"name\":\"數字查核\",\"opening\":\"松山這場每晚約3,000個燭光，6,000是兩天合計。\"},{\"name\":\"地點提醒\",\"opening\":\"活動在城山公園廣場，不是松山城天守上。\"},{\"name\":\"免費範圍\",\"opening\":\"一般入場免費，泡泡前方觀賞區另售票。\"}]\n圖片：[{\"description\":\"主辦燭光及泡泡照片與主視覺；轉載、商用授權未確認。\",\"url\":\"https://www.christmasnightehime.com/\"}]\n延伸：延伸松山市區傍晚散步動線；本題不硬接分潤商品。"
+}
