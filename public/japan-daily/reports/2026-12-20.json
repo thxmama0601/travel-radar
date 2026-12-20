@@ -1,0 +1,1803 @@
+{
+  "date": "2026-12-20",
+  "cutoff": "2026-12-20 10:06:21 Asia/Taipei（日本11:06:21 Asia/Tokyo）；新聞、社群查核截止。平台頁查閱時刻另列，不代表即時庫存。",
+  "scopeNote": "15個不同事件候選；3題完成可發布核心交叉查核，1題已核但時效未入選，11題尚有查核缺口。未達10題，原因為原頁受阻、特殊票價／資格／運行未核、來源不足或缺乏今天新進展。不以未完成題目湊數，未完成的八項分數與星等用null（未評估），不是0分。廣泛檢視北海道、東北、關東、北陸、中部、關西、中國、四國、九州、沖繩，並非完整普查。已讀近期報告；昨日京都冬ねぶた、橫濱お城EXPO、松山燭光夜不因日期改變重發。",
+  "trends": [
+    "已查證：關西T1國際線PSFC於2027/4/1以後發券且搭乘適用新費率，非今天加收。",
+    "已查證：廣島PSFC核准上限分國內／國際，公告以2027/4/1以後發券為條件。",
+    "已查證：成田直達萬座冬季巴士12/18開行，表定到飯店23:30，晚到接待須預先安排。",
+    "待核：ANA行動電源新上限已見兩家媒體報導，但官方原頁回應異常，本期不列已完成官方確認。",
+    "已讀單一官方資訊：沖繩秧雞觀察活動免費，卻遇特別營業期，不能據此說入園免費。",
+    "編輯觀察：促銷、雪場與新店候選很多，但舊公告、條件式開場與未核庫存容易被誤包裝成今日消息。",
+    "社群限制：15題以事件關鍵字分組搜尋，0題達可計分門檻；無法建立本期社群熱榜，以下是編輯內容順序。"
+  ],
+  "choice": {
+    "id": "kix-t1-psfc-20270401",
+    "title": "關西機場T1國際線設施費將增至3,680日圓：發券日、搭乘日都要看",
+    "score": 88,
+    "reason": "編輯推薦，不預先代選。發券／搭乘兩個條件能解決春季赴關西旅客常見誤讀；讀者可停下核對自己的票、分享同行者並收藏費率表。",
+    "versusSecond": "比萬座巴士受眾更廣，且公告在48小時內；萬座則適合正在安排雪季住宿的人，其留言分潤適合度較高。",
+    "publishAt": "12/20 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+    "audience": "準備2027年春季後赴關西、已訂或正比價機票的台灣旅客",
+    "angle": "兩個日期都要看，別把T1費用套到T2",
+    "lifecycle": "1個月以上"
+  },
+  "top10": [
+    {
+      "id": "kix-t1-psfc-20270401",
+      "title": "關西機場T1國際線設施費將增至3,680日圓：發券日、搭乘日都要看",
+      "category": "交通",
+      "region": "關西・大阪關西國際機場T1",
+      "announcementDate": "2026/12/18（官方僅日期）；獨立報導12/18 14:58 JST",
+      "eventDate": "2027/4/1以後發券且同日以後搭乘的T1國際線",
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 13,
+        "實用性": 15,
+        "稀缺性": 7,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "score": 88,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "48小時（B；以12/18 14:58 JST報導計，官方未提供時刻）",
+      "lifecycle": "1個月以上",
+      "publishDecision": "現在發",
+      "publishAt": "12/20 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "台灣赴關西客群廣，購票日期與搭乘日期容易被混淆；適合分享給同行者確認機票費用。",
+      "facts": "國交省12/18核准T1國際線PSFC上限，Aviation Wire同日報導機場宣布採用新費率：出發成人3310→3680、兒童1660→1840日圓；國際線轉機成人660→740、兒童330→370，均含稅。2027/4/1以後發券且搭乘才適用；3/31以前發券原則舊費。由航空券與票款一併收取。本題非T2、非全日本機場或全部稅費；不另推導PSSC。成人／兒童按票種；未滿2歲原則免費，持成人或兒童票則按票種。外國旅客沒有因國籍免除條款；改票重開的個案須向航空公司確認。",
+      "sources": [
+        {
+          "label": "國交省12/18上限認可與發券／搭乘條件",
+          "url": "https://www.mlit.go.jp/report/press/kouku18_hh_000064.html"
+        },
+        {
+          "label": "Aviation Wire 12/18：機場宣布調整、前後票價",
+          "url": "https://www.aviationwire.jp/archives/356922"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "這是機票內費用提醒；讀者不需要額外買一張設施費票，硬接訂房連結不自然。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "沒有自然對應的預訂商品；不把費用解說接成住宿或交通業配。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認：未取得2位不同作者、48小時內原文及可核對讚／留言數；無法建立社群排名。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "明年從關西機場 T1 搭國際線離境，設施費成人將從 3,310 漲到 3,680 日圓。\n\n先看適用條件：2027/4/1 以後「發券」，而且同日以後「搭乘」才適用。不是今天就加收，也不能只看出發日期。\n\n12/18 國交省已核准上限，機場同日宣布調整。這次針對 T1 國際線的 PSFC，別直接套到 T2。",
+          "出發旅客的新費率是成人 3,680、兒童 1,840 日圓；國際線轉機則是成人 740、兒童 370 日圓，均含稅。\n\n費用會併入航空券收取，不是到機場另外排隊繳一筆。成人、兒童的區分按所用航空券；未滿 2 歲原則免費，但若使用成人票或兒童票，仍依票種計費。",
+          "已經買好明年春天機票的人，先查的是「發券日期」：3/31 以前發券原則適用舊費，不要只看到漲價就以為自己一定要補差額。若之後改票、重新開票，請航空公司核對你的個案。\n\n這裡比較的是一項設施費，不是整張機票或所有機場稅的總額。\n\n官方條件：https://www.mlit.go.jp/report/press/kouku18_hh_000064.html"
+        ],
+        "angles": [
+          {
+            "name": "購票條件",
+            "opening": "明年4月飛關西，不一定用新設施費；發券日也算在條件裡。"
+          },
+          {
+            "name": "家庭費用",
+            "opening": "關西T1新設施費，成人3,680、兒童1,840日圓；先確認你買的是哪種票。"
+          },
+          {
+            "name": "防誤讀",
+            "opening": "關西機場這次調整的是T1國際線，別把T2也一起算進去。"
+          },
+          {
+            "name": "已購票提醒",
+            "opening": "已買好春天機票？先查發券日期，再判斷這次關西設施費調整。"
+          },
+          {
+            "name": "轉機提醒",
+            "opening": "在關西T1國際線轉機，也有另一組設施費；不要套用離境旅客金額。"
+          }
+        ],
+        "images": [
+          {
+            "description": "依國交省官方數字自製新費率表，並並列發券／搭乘條件。原頁可查；官方頁面及照片的商用轉載授權未查核。",
+            "url": "https://www.mlit.go.jp/report/press/kouku18_hh_000064.html"
+          }
+        ],
+        "extensions": [
+          "可延伸關西T1／T2與機票稅費閱讀攻略；本題不建議硬加分潤商品。"
+        ]
+      }
+    },
+    {
+      "id": "narita-manza-winter-bus-20261218",
+      "title": "成田直達萬座巴士已開行：成人單程8,500日圓，預定23:30才到飯店",
+      "category": "交通",
+      "region": "關東・千葉成田空港→群馬嬬戀萬座王子飯店",
+      "announcementDate": "營運商2026/12/16 11:00 JST；獨立分析12/17",
+      "eventDate": "2026/12/18～2027/3/14；首日僅萬座方向、末日僅成田方向，日本時間",
+      "score": 86,
+      "scoreBreakdown": {
+        "即時性": 16,
+        "台灣旅客相關性": 18,
+        "社群討論潛力": 12,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 8,
+        "標題吸引力": 4,
+        "延伸內容價值": 5
+      },
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 4
+      },
+      "risk": "中",
+      "freshness": "7天內；未證實今天大量討論，不列C級熱題。行前例外：12/18新運行進入首個週末，冬季跨區新路線直接影響近期住宿與航班銜接。",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/20 20:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "減少拖雪具轉車，且冬季仍有規劃期；但23:30到站、回程機場到達時刻比『直達』更需要先知道。",
+      "facts": "冬季每日1往返。成田T3 18:10、T2 18:15、T1 18:20發，萬座王子飯店23:30預定到。返程10:15發，品川王子飯店14:15僅下車，成田T3/T2/T1預定15:25/15:30/15:35到。機場段單程成人8500、兒童4250日圓；不是住宿、雪票或裝備套票。國內外旅客可用，事先預約並備妥QR車票，當日只限有空位。官方路線入口選萬座線。首末日單向例外已核；即時空位、今天逐班運行、雪場全線開放、兒童年齡門檻及大型雪具限制未即時確認。應先確認晚到入住、航班銜接緩衝及天候。",
+      "sources": [
+        {
+          "label": "五稜巴士原始品牌公告12/16",
+          "url": "https://www.atpress.ne.jp/news/658457"
+        },
+        {
+          "label": "タビリス12/17獨立分析及首末日例外",
+          "url": "https://tabiris.com/archives/narita-manzabus/"
+        },
+        {
+          "label": "五稜巴士現行路線及預約入口（頁內有萬座線公告）",
+          "url": "https://www.goryobus.co.jp/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "高",
+        "reason": "新冬季直達車仍有整季規劃時間，到站已23:30，住宿安排與內容直接相關。高適合度不代表已有空房、佣金資格或套票。",
+        "products": [
+          "萬座王子飯店住宿"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Klook",
+          "Booking.com"
+        ],
+        "commentOpening": "如果打算搭這班車住萬座，訂房前先確認23:30後抵達的接待安排，也看清餐食與取消條件；住宿預訂不等於含巴士或雪票。",
+        "checks": "指定住宿日空房、晚到接待、餐食時段、入湯稅、兒童與雪具條件、交通另購、取消及分潤資格均須確認。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀住宿頁並核對飯店、群馬嬬戀地點；頁面快取4個月前，只作住宿查詢入口，不引用價格／即時預訂字樣。",
+          "pages": [
+            {
+              "title": "萬座王子飯店住宿頁",
+              "url": "https://us.trip.com/hotels/tsumagoi-hotel-detail-1646296/manza-prince-hotel/",
+              "kind": "商品頁",
+              "reason": "直達車終點住宿；可選自己的入住日期。",
+              "checks": "不含已核實巴士票或雪票；庫存、冬季條件、晚到接待、稅費及佣金未核。",
+              "checkedAt": "2026-12-20T10:05:14+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "booking",
+          "note": "已開啟萬座王子飯店頁，但遇JavaScript／機器人檢查，未推薦未讀內容。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已查萬座＋成田商品，未取得可核對的新直達車票；不造商品，不觸發cid自動帶入。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已讀同名同地住宿頁；頁面為2025快取，只作住宿查詢入口，不保證2026/27政策或庫存。",
+          "pages": [
+            {
+              "title": "萬座王子飯店住宿頁",
+              "url": "https://www.klook.com/zh-TW/hotels/detail/340796-manza-prince-hotel/",
+              "kind": "商品頁",
+              "reason": "與巴士終點同飯店，可另查日期房型。",
+              "checks": "舊快取入住政策不能當本季保證；晚到接待、餐食、稅費、取消、空房及分潤資格待核，住宿不代表含交通。",
+              "checkedAt": "2026-12-20T10:05:14+08:00",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認：未取得2位不同作者、48小時內原文及可核對讚／留言數；無法建立社群排名。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "從成田機場直達萬座溫泉，現在多了一班冬季巴士；成人單程 8,500 日圓，但預定晚上 23:30 才到萬座王子飯店。\n\n五稜巴士這條新線自 2026/12/18 開始，運行到 2027/3/14。對想少搬行李、少轉車的人很實用；訂之前，先確認飯店能接待你晚到。它是交通票，沒有因此包含住宿或雪票。",
+          "去程每天成田 T3 18:10、T2 18:15、T1 18:20 出發，預定 23:30 到萬座王子飯店，時間都是日本時間。\n\n機場到飯店單程：成人 8,500、兒童 4,250 日圓。請預先訂位，乘車時備妥 QR 車票；當日能不能搭，要看剩餘空位。\n\n兒童票年齡、雪具尺寸與件數，這次未完整確認，帶孩子或大型裝備時要先問營運商。",
+          "回程從萬座王子飯店 10:15 出發，預定抵達成田 T3／T2／T1 分別是 15:25／15:30／15:35。\n\n中途品川王子飯店是下車站，不能把它當成已確認可上車前往成田的路線。\n\n到機場時間不等於可以報到的最後時間。排回台班機時，還要留報到、安檢與冬季道路延誤的空間，別用表定到站時間緊接航班。",
+          "預約可從五稜巴士網站選「萬座線」：先核對日期與方向，再買車票、確認住宿晚到安排。\n\n首日只往萬座，最後一天只往成田；今天空位、逐班運行與雪場開放範圍仍須出發前再查，不能把季節公告當即時保證。\n\n官方路線／預約入口：https://www.goryobus.co.jp/\n公告與時刻：https://www.atpress.ne.jp/news/658457"
+        ],
+        "angles": [
+          {
+            "name": "少轉車",
+            "opening": "成田可以一車到萬座，但你能接受晚上23:30才到飯店嗎？"
+          },
+          {
+            "name": "晚到住宿",
+            "opening": "訂萬座新直達巴士前，先問飯店能不能接待23:30後抵達。"
+          },
+          {
+            "name": "回程航班",
+            "opening": "萬座回成田預定下午才到，回台航班別只看巴士發車時間。"
+          },
+          {
+            "name": "家庭行程",
+            "opening": "成田到萬座成人8,500、兒童4,250日圓；住宿與雪票還要分開算。"
+          },
+          {
+            "name": "路線防誤讀",
+            "opening": "萬座回程有停品川，但品川是下車站，別把方向看反。"
+          }
+        ],
+        "images": [
+          {
+            "description": "營運商原始公告含巴士、飯店與雪場照片；可找到素材不代表可商用，轉載授權未確認。可依時刻自製去回程圖，標明預定到站及首末日例外。",
+            "url": "https://www.atpress.ne.jp/news/658457"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：萬座王子飯店住宿比較與晚到接待檢查；已讀Trip.com與Klook住宿頁，但不保證本季庫存、政策或佣金。",
+          "行程攻略：去程入境緩衝與返程航班選時；不把住宿當成含巴士票、雪票或租裝備。"
+        ]
+      }
+    },
+    {
+      "id": "hiroshima-psfc-cap-20270401",
+      "title": "廣島機場設施費上限獲准調整：國內線成人500、國際線2,540日圓",
+      "category": "政策",
+      "region": "中國地方・廣島機場",
+      "announcementDate": "2026/12/18（官方僅日期）；獨立報導12/18 16:34 JST",
+      "eventDate": "2027/4/1以後發券起，包含在航空券內收取",
+      "score": 78,
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 16,
+        "社群討論潛力": 10,
+        "實用性": 14,
+        "稀缺性": 6,
+        "視覺吸引力": 5,
+        "標題吸引力": 4,
+        "延伸內容價值": 5
+      },
+      "stars": {
+        "viral": 3,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "中",
+      "freshness": "48小時（B；媒體16:34 JST可核，官方未提供時刻）",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/20 19:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "直接飛廣島與日本國內轉機客看到不同金額；可釐清國內／國際及兒童門檻，避免將500日圓誤當國際線費用。",
+      "facts": "國交省12/18核准PSFC上限：國內成人500／兒童250、國際成人2540／兒童1270日圓，均含稅。成人滿12歲；國內兒童滿3至未滿12、國際滿2至未滿12。更小幼兒若使用兒童航空券仍收兒童費。2027/4/1後發券，與票款併收。這是核准上限的消息；不自行擴寫每一方向、來回加倍或所有航空公司售票總額。外國旅客適用航班票種條件；業者最終票款、重開票例外仍須核對。",
+      "sources": [
+        {
+          "label": "國交省：上限、年齡及發券條件",
+          "url": "https://www.mlit.go.jp/report/press/kouku05_hh_000257.html"
+        },
+        {
+          "label": "Aviation Wire 12/18：廣島PSFC上限調整",
+          "url": "https://www.aviationwire.jp/archives/356927"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "費用核准是資訊解說，沒有獨立要預訂的門票；接住宿商品關聯薄弱。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "沒有自然對應的預訂商品；不把費用解說接成住宿或交通業配。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認：未取得2位不同作者、48小時內原文及可核對讚／留言數；無法建立社群排名。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=qX8arGiRbaE",
+            "label": "廣島機場飛機起飛影片",
+            "reason": "搜尋命中同機場但非設施費事件；未核原始指標，不計分。"
+          }
+        ],
+        "queries": [
+          "(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "看到「廣島機場設施費500日圓」，先別拿來算台灣直飛廣島的費用：500是國內線成人上限。\n\n12/18 國交省核准的新上限，國際線成人是2,540日圓。公告列明2027/4/1以後發券起，費用包含在航空券內收取。\n\n這是上限核准消息；你的實際票款仍要看航空公司的售票明細。",
+          "新上限都是含稅金額：\n・國內線：成人500、兒童250日圓。\n・國際線：成人2,540、兒童1,270日圓。\n\n兩者成人都是滿12歲，但兒童起算不同：國內線滿3歲、國際線滿2歲，皆到未滿12歲。更小的孩子若使用兒童航空券，仍適用兒童費用。\n\n帶孩子轉機時，別用同一個年齡門檻直接套所有航段。",
+          "買明年機票時，先確認是否經廣島、航段是國內還是國際，再檢查發券日與票價明細。\n\n公告寫的是4/1以後發券，不能只用旅行日期判斷；也不能把核准上限自行乘二，說所有來回行程都一定收這個總額。改票重開或其他特殊情況，請售票航空公司確認。\n\n官方上限與適用條件：https://www.mlit.go.jp/report/press/kouku05_hh_000257.html"
+        ],
+        "angles": [
+          {
+            "name": "國內國際",
+            "opening": "廣島機場500日圓是哪一種航段？台灣直飛要看另一欄。"
+          },
+          {
+            "name": "兒童門檻",
+            "opening": "同樣是廣島機場，國內線與國際線的兒童起算年齡不同。"
+          },
+          {
+            "name": "發券日期",
+            "opening": "廣島新設施費公告看的是4/1以後發券，別只看旅遊日期。"
+          },
+          {
+            "name": "費用閱讀",
+            "opening": "設施費會含在機票內，讀明細比到機場才找繳費櫃台有用。"
+          },
+          {
+            "name": "核准上限",
+            "opening": "廣島機場核准新費用上限；這不等於你的來回機票總額已經確定。"
+          }
+        ],
+        "images": [
+          {
+            "description": "按國交省公告自製國內／國際成人兒童對照表，標示『核准上限』與發券日。原頁照片或版面商用轉載權未確認。",
+            "url": "https://www.mlit.go.jp/report/press/kouku05_hh_000257.html"
+          }
+        ],
+        "extensions": [
+          "可延伸廣島直飛與國內轉機的票價明細解讀；不為分潤硬推住宿或機場巴士。"
+        ]
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "kix-t1-psfc-20270401",
+      "title": "關西機場T1國際線設施費將增至3,680日圓：發券日、搭乘日都要看",
+      "category": "交通",
+      "region": "關西・大阪關西國際機場T1",
+      "announcementDate": "2026/12/18（官方僅日期）；獨立報導12/18 14:58 JST",
+      "eventDate": "2027/4/1以後發券且同日以後搭乘的T1國際線",
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 13,
+        "實用性": 15,
+        "稀缺性": 7,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "score": 88,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "48小時（B；以12/18 14:58 JST報導計，官方未提供時刻）",
+      "lifecycle": "1個月以上",
+      "publishDecision": "現在發",
+      "publishAt": "12/20 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "台灣赴關西客群廣，購票日期與搭乘日期容易被混淆；適合分享給同行者確認機票費用。",
+      "facts": "國交省12/18核准T1國際線PSFC上限，Aviation Wire同日報導機場宣布採用新費率：出發成人3310→3680、兒童1660→1840日圓；國際線轉機成人660→740、兒童330→370，均含稅。2027/4/1以後發券且搭乘才適用；3/31以前發券原則舊費。由航空券與票款一併收取。本題非T2、非全日本機場或全部稅費；不另推導PSSC。成人／兒童按票種；未滿2歲原則免費，持成人或兒童票則按票種。外國旅客沒有因國籍免除條款；改票重開的個案須向航空公司確認。",
+      "sources": [
+        {
+          "label": "國交省12/18上限認可與發券／搭乘條件",
+          "url": "https://www.mlit.go.jp/report/press/kouku18_hh_000064.html"
+        },
+        {
+          "label": "Aviation Wire 12/18：機場宣布調整、前後票價",
+          "url": "https://www.aviationwire.jp/archives/356922"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "這是機票內費用提醒；讀者不需要額外買一張設施費票，硬接訂房連結不自然。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "沒有自然對應的預訂商品；不把費用解說接成住宿或交通業配。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認：未取得2位不同作者、48小時內原文及可核對讚／留言數；無法建立社群排名。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18"
+        ]
+      },
+      "status": "入選",
+      "notSelectedReason": ""
+    },
+    {
+      "id": "narita-manza-winter-bus-20261218",
+      "title": "成田直達萬座巴士已開行：成人單程8,500日圓，預定23:30才到飯店",
+      "category": "交通",
+      "region": "關東・千葉成田空港→群馬嬬戀萬座王子飯店",
+      "announcementDate": "營運商2026/12/16 11:00 JST；獨立分析12/17",
+      "eventDate": "2026/12/18～2027/3/14；首日僅萬座方向、末日僅成田方向，日本時間",
+      "score": 86,
+      "scoreBreakdown": {
+        "即時性": 16,
+        "台灣旅客相關性": 18,
+        "社群討論潛力": 12,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 8,
+        "標題吸引力": 4,
+        "延伸內容價值": 5
+      },
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 4
+      },
+      "risk": "中",
+      "freshness": "7天內；未證實今天大量討論，不列C級熱題。行前例外：12/18新運行進入首個週末，冬季跨區新路線直接影響近期住宿與航班銜接。",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/20 20:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "減少拖雪具轉車，且冬季仍有規劃期；但23:30到站、回程機場到達時刻比『直達』更需要先知道。",
+      "facts": "冬季每日1往返。成田T3 18:10、T2 18:15、T1 18:20發，萬座王子飯店23:30預定到。返程10:15發，品川王子飯店14:15僅下車，成田T3/T2/T1預定15:25/15:30/15:35到。機場段單程成人8500、兒童4250日圓；不是住宿、雪票或裝備套票。國內外旅客可用，事先預約並備妥QR車票，當日只限有空位。官方路線入口選萬座線。首末日單向例外已核；即時空位、今天逐班運行、雪場全線開放、兒童年齡門檻及大型雪具限制未即時確認。應先確認晚到入住、航班銜接緩衝及天候。",
+      "sources": [
+        {
+          "label": "五稜巴士原始品牌公告12/16",
+          "url": "https://www.atpress.ne.jp/news/658457"
+        },
+        {
+          "label": "タビリス12/17獨立分析及首末日例外",
+          "url": "https://tabiris.com/archives/narita-manzabus/"
+        },
+        {
+          "label": "五稜巴士現行路線及預約入口（頁內有萬座線公告）",
+          "url": "https://www.goryobus.co.jp/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "高",
+        "reason": "新冬季直達車仍有整季規劃時間，到站已23:30，住宿安排與內容直接相關。高適合度不代表已有空房、佣金資格或套票。",
+        "products": [
+          "萬座王子飯店住宿"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Klook",
+          "Booking.com"
+        ],
+        "commentOpening": "如果打算搭這班車住萬座，訂房前先確認23:30後抵達的接待安排，也看清餐食與取消條件；住宿預訂不等於含巴士或雪票。",
+        "checks": "指定住宿日空房、晚到接待、餐食時段、入湯稅、兒童與雪具條件、交通另購、取消及分潤資格均須確認。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀住宿頁並核對飯店、群馬嬬戀地點；頁面快取4個月前，只作住宿查詢入口，不引用價格／即時預訂字樣。",
+          "pages": [
+            {
+              "title": "萬座王子飯店住宿頁",
+              "url": "https://us.trip.com/hotels/tsumagoi-hotel-detail-1646296/manza-prince-hotel/",
+              "kind": "商品頁",
+              "reason": "直達車終點住宿；可選自己的入住日期。",
+              "checks": "不含已核實巴士票或雪票；庫存、冬季條件、晚到接待、稅費及佣金未核。",
+              "checkedAt": "2026-12-20T10:05:14+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "booking",
+          "note": "已開啟萬座王子飯店頁，但遇JavaScript／機器人檢查，未推薦未讀內容。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已查萬座＋成田商品，未取得可核對的新直達車票；不造商品，不觸發cid自動帶入。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已讀同名同地住宿頁；頁面為2025快取，只作住宿查詢入口，不保證2026/27政策或庫存。",
+          "pages": [
+            {
+              "title": "萬座王子飯店住宿頁",
+              "url": "https://www.klook.com/zh-TW/hotels/detail/340796-manza-prince-hotel/",
+              "kind": "商品頁",
+              "reason": "與巴士終點同飯店，可另查日期房型。",
+              "checks": "舊快取入住政策不能當本季保證；晚到接待、餐食、稅費、取消、空房及分潤資格待核，住宿不代表含交通。",
+              "checkedAt": "2026-12-20T10:05:14+08:00",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認：未取得2位不同作者、48小時內原文及可核對讚／留言數；無法建立社群排名。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18"
+        ]
+      },
+      "status": "入選",
+      "notSelectedReason": ""
+    },
+    {
+      "id": "hiroshima-psfc-cap-20270401",
+      "title": "廣島機場設施費上限獲准調整：國內線成人500、國際線2,540日圓",
+      "category": "政策",
+      "region": "中國地方・廣島機場",
+      "announcementDate": "2026/12/18（官方僅日期）；獨立報導12/18 16:34 JST",
+      "eventDate": "2027/4/1以後發券起，包含在航空券內收取",
+      "score": 78,
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 16,
+        "社群討論潛力": 10,
+        "實用性": 14,
+        "稀缺性": 6,
+        "視覺吸引力": 5,
+        "標題吸引力": 4,
+        "延伸內容價值": 5
+      },
+      "stars": {
+        "viral": 3,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "中",
+      "freshness": "48小時（B；媒體16:34 JST可核，官方未提供時刻）",
+      "lifecycle": "1個月以上",
+      "publishDecision": "晚上發",
+      "publishAt": "12/20 19:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "直接飛廣島與日本國內轉機客看到不同金額；可釐清國內／國際及兒童門檻，避免將500日圓誤當國際線費用。",
+      "facts": "國交省12/18核准PSFC上限：國內成人500／兒童250、國際成人2540／兒童1270日圓，均含稅。成人滿12歲；國內兒童滿3至未滿12、國際滿2至未滿12。更小幼兒若使用兒童航空券仍收兒童費。2027/4/1後發券，與票款併收。這是核准上限的消息；不自行擴寫每一方向、來回加倍或所有航空公司售票總額。外國旅客適用航班票種條件；業者最終票款、重開票例外仍須核對。",
+      "sources": [
+        {
+          "label": "國交省：上限、年齡及發券條件",
+          "url": "https://www.mlit.go.jp/report/press/kouku05_hh_000257.html"
+        },
+        {
+          "label": "Aviation Wire 12/18：廣島PSFC上限調整",
+          "url": "https://www.aviationwire.jp/archives/356927"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "費用核准是資訊解說，沒有獨立要預訂的門票；接住宿商品關聯薄弱。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "沒有自然對應的預訂商品；不把費用解說接成住宿或交通業配。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認：未取得2位不同作者、48小時內原文及可核對讚／留言數；無法建立社群排名。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=qX8arGiRbaE",
+            "label": "廣島機場飛機起飛影片",
+            "reason": "搜尋命中同機場但非設施費事件；未核原始指標，不計分。"
+          }
+        ],
+        "queries": [
+          "(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18"
+        ]
+      },
+      "status": "入選",
+      "notSelectedReason": ""
+    },
+    {
+      "id": "ana-powerbank-20270101",
+      "title": "ANA行動電源100Wh新上限",
+      "category": "政策",
+      "region": "全日本・ANA國內國際線",
+      "announcementDate": "2026/12/16官方索引日期；12/19 18:06 JST媒體新報導",
+      "eventDate": "2027/1/1搭乘起",
+      "why": "官方公告原頁與備援均無法正常讀取；媒體報導已讀，不能將12/19報導日冒充公告日。容量／適用承運人須補官方核對。",
+      "facts": "官方公告原頁與備援均無法正常讀取；媒體報導已讀，不能將12/19報導日冒充公告日。容量／適用承運人須補官方核對。",
+      "status": "未入選",
+      "notSelectedReason": "官方公告原頁與備援均無法正常讀取；媒體報導已讀，不能將12/19報導日冒充公告日。容量／適用承運人須補官方核對。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "尚未完全確認",
+      "freshness": "7天；重大行前提醒待補核",
+      "lifecycle": "1個月以上",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "補核後再決定；今天不建議直接發布",
+      "sources": [
+        {
+          "label": "主要查核頁（讀取狀態見本題說明）",
+          "url": "https://www.ana.co.jp/ja/jp/special-notice/001379.html"
+        },
+        {
+          "label": "交叉來源或待讀線索（未完成者不算驗證）",
+          "url": "https://www.aviationwire.jp/archives/356992"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "規則解說不宜硬接訂房或一般商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認；候選分組查詢未取得合格原始互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18"
+        ]
+      }
+    },
+    {
+      "id": "courtyard-shinyokohama-20261218",
+      "title": "新橫濱站Courtyard由Associa改品牌開業",
+      "category": "住宿",
+      "region": "關東・新橫濱站",
+      "announcementDate": "2026/11/27概要公告；12/18開業報導",
+      "eventDate": "2026/12/18開業",
+      "why": "已核原公告與RailLab，屬舊飯店改品牌，非新蓋飯店。今天無已核的新進展或社群熱度，不把前天開業當今天新聞。",
+      "facts": "已核原公告與RailLab，屬舊飯店改品牌，非新蓋飯店。今天無已核的新進展或社群熱度，不把前天開業當今天新聞。",
+      "status": "未入選",
+      "notSelectedReason": "已核原公告與RailLab，屬舊飯店改品牌，非新蓋飯店。今天無已核的新進展或社群熱度，不把前天開業當今天新聞。",
+      "score": 72,
+      "scoreBreakdown": {
+        "即時性": 9,
+        "台灣旅客相關性": 17,
+        "社群討論潛力": 10,
+        "實用性": 12,
+        "稀缺性": 6,
+        "視覺吸引力": 9,
+        "標題吸引力": 4,
+        "延伸內容價值": 5
+      },
+      "stars": {
+        "viral": 3,
+        "save": 4,
+        "share": 3
+      },
+      "risk": "低",
+      "freshness": "超過7天；未採例外",
+      "lifecycle": "1個月以上",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "補核後再決定；今天不建議直接發布",
+      "sources": [
+        {
+          "label": "主要查核頁（讀取狀態見本題說明）",
+          "url": "https://www.associa.com/news/c0lnbg00000001vj-att/20261127.pdf"
+        },
+        {
+          "label": "交叉來源或待讀線索（未完成者不算驗證）",
+          "url": "https://raillab.jp/news/article/35973"
+        }
+      ],
+      "affiliateFit": {
+        "level": "高",
+        "reason": "仍有訂房規劃價值，但時效不符今日入選；未查平台房況，不代表已能分潤。",
+        "products": [
+          "新橫濱站住宿"
+        ],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認；候選分組查詢未取得合格原始互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"新横浜\" \"コートヤード\" OR \"HUMAN MADE NAGOYA\" OR \"IBEX\" \"セール\" OR \"三井アウトレット\" \"SALE\") (site:x.com OR site:instagram.com OR site:facebook.com) after:2026-12-18"
+        ]
+      }
+    },
+    {
+      "id": "humanmade-nagoya-20261219",
+      "title": "HUMAN MADE NAGOYA新店與土鍋聯名",
+      "category": "購物",
+      "region": "中部・名古屋栄",
+      "announcementDate": "2026/12/13",
+      "eventDate": "2026/12/19開店；首日入店抽選12/13～15",
+      "why": "品牌原頁已讀；首日11～16抽選規定不能套到今天。庫存與今天入店方式、獨立第二來源尚未完整核對，無已驗證今日熱度。",
+      "facts": "品牌原頁已讀；首日11～16抽選規定不能套到今天。庫存與今天入店方式、獨立第二來源尚未完整核對，無已驗證今日熱度。",
+      "status": "未入選",
+      "notSelectedReason": "品牌原頁已讀；首日11～16抽選規定不能套到今天。庫存與今天入店方式、獨立第二來源尚未完整核對，無已驗證今日熱度。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "尚未完全確認",
+      "freshness": "7天；無已驗證今日大量討論",
+      "lifecycle": "1週",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "補核後再決定；今天不建議直接發布",
+      "sources": [
+        {
+          "label": "主要查核頁（讀取狀態見本題說明）",
+          "url": "https://humanmade.co.jp/news/261213/"
+        },
+        {
+          "label": "交叉來源或待讀線索（未完成者不算驗證）",
+          "url": "https://snkrdunk.com/articles/33930/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "門市限定購物資訊，沒有自然銜接的旅遊預訂商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認；候選分組查詢未取得合格原始互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"新横浜\" \"コートヤード\" OR \"HUMAN MADE NAGOYA\" OR \"IBEX\" \"セール\" OR \"三井アウトレット\" \"SALE\") (site:x.com OR site:instagram.com OR site:facebook.com) after:2026-12-18"
+        ]
+      }
+    },
+    {
+      "id": "ibex-sale-20261218",
+      "title": "IBEX十二條日本國內線限時促銷",
+      "category": "交通",
+      "region": "北海道・東北・中部・關西・中國・四國・九州",
+      "announcementDate": "2026/12/15",
+      "eventDate": "販售12/18～24；搭乘2027/1/4～3/27",
+      "why": "官方PDF已讀，另收各機場設施費、當日付款、座位有限。退改條件、海外旅客購買操作與獨立交叉查核未完成，不寫成全航班低價。",
+      "facts": "官方PDF已讀，另收各機場設施費、當日付款、座位有限。退改條件、海外旅客購買操作與獨立交叉查核未完成，不寫成全航班低價。",
+      "status": "未入選",
+      "notSelectedReason": "官方PDF已讀，另收各機場設施費、當日付款、座位有限。退改條件、海外旅客購買操作與獨立交叉查核未完成，不寫成全航班低價。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "尚未完全確認",
+      "freshness": "7天；無已驗證今日大量討論",
+      "lifecycle": "3天",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "補核後再決定；今天不建議直接發布",
+      "sources": [
+        {
+          "label": "主要查核頁（讀取狀態見本題說明）",
+          "url": "https://www.ibexair.co.jp/assets/20261215_saleinfo.pdf"
+        },
+        {
+          "label": "交叉來源或待讀線索（未完成者不算驗證）",
+          "url": "https://www.ibexair.co.jp/event/ibex-time-sale-dec2026.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "有購票需求，但必須先查票規及可訂席位，不能拿其他平台航班當同價促銷。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認；候選分組查詢未取得合格原始互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"新横浜\" \"コートヤード\" OR \"HUMAN MADE NAGOYA\" OR \"IBEX\" \"セール\" OR \"三井アウトレット\" \"SALE\") (site:x.com OR site:instagram.com OR site:facebook.com) after:2026-12-18"
+        ]
+      }
+    },
+    {
+      "id": "mitsui-sale-20261226",
+      "title": "三井14座Outlet年末折扣",
+      "category": "購物",
+      "region": "北海道至中國地方・14座Outlet",
+      "announcementDate": "官方PDF僅2026年12月吉日，檔名12/10不可當精確公告日",
+      "eventDate": "2026/12/26～2027/1/17",
+      "why": "官方PDF已讀，最大80%並非所有商品。活動尚未開始、首發日不確定，本期不包裝新公布；店別折扣／福袋與庫存仍需分店核對。",
+      "facts": "官方PDF已讀，最大80%並非所有商品。活動尚未開始、首發日不確定，本期不包裝新公布；店別折扣／福袋與庫存仍需分店核對。",
+      "status": "未入選",
+      "notSelectedReason": "官方PDF已讀，最大80%並非所有商品。活動尚未開始、首發日不確定，本期不包裝新公布；店別折扣／福袋與庫存仍需分店核對。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "尚未完全確認",
+      "freshness": "超過7天可能；原始日期未完全確認",
+      "lifecycle": "1個月以上",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "補核後再決定；今天不建議直接發布",
+      "sources": [
+        {
+          "label": "主要查核頁（讀取狀態見本題說明）",
+          "url": "https://www.mf-shogyo.co.jp/pdf/newsrelease-20261210-1073.pdf"
+        },
+        {
+          "label": "交叉來源或待讀線索（未完成者不算驗證）",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2164086.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "可搭購物交通攻略，但未核對各地適用車票，不先推商品。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認；候選分組查詢未取得合格原始互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"新横浜\" \"コートヤード\" OR \"HUMAN MADE NAGOYA\" OR \"IBEX\" \"セール\" OR \"三井アウトレット\" \"SALE\") (site:x.com OR site:instagram.com OR site:facebook.com) after:2026-12-18"
+        ]
+      }
+    },
+    {
+      "id": "okuradake-ski-20261220",
+      "title": "大倉岳滑雪場12/20後待積雪開放",
+      "category": "季節情報",
+      "region": "北陸・石川小松",
+      "announcementDate": "2026/12月市刊；精確公告日待核",
+      "eventDate": "12/20以後積雪充足才開，不是保證今天開",
+      "why": "搜尋索引只支持有條件預定開場，官方PDF工具讀取失敗，未確認今天積雪與運行；不可寫已開放。",
+      "facts": "搜尋索引只支持有條件預定開場，官方PDF工具讀取失敗，未確認今天積雪與運行；不可寫已開放。",
+      "status": "未入選",
+      "notSelectedReason": "搜尋索引只支持有條件預定開場，官方PDF工具讀取失敗，未確認今天積雪與運行；不可寫已開放。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "尚未完全確認",
+      "freshness": "今天預定／運行未核",
+      "lifecycle": "1天",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "補核後再決定；今天不建議直接發布",
+      "sources": [
+        {
+          "label": "主要查核頁（讀取狀態見本題說明）",
+          "url": "https://www.city.komatsu.lg.jp/material/files/group/6/20261201_16.pdf"
+        },
+        {
+          "label": "交叉來源或待讀線索（未完成者不算驗證）",
+          "url": "https://www.city.komatsu.lg.jp/soshiki/1006/koho/kouhoukomatsu/2/r8/19191.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "開場狀態未核，暫不評分潤。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認；候選分組查詢未取得合格原始互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18"
+        ]
+      }
+    },
+    {
+      "id": "okinawa-rail-observation-20261220",
+      "title": "沖繩秧雞限定觀察日",
+      "category": "活動",
+      "region": "沖繩・沖繩兒童王國",
+      "announcementDate": "官方事件頁未標原公布日",
+      "eventDate": "2026/12/20 13～16 JST；導覽15時",
+      "why": "官方已讀：須參加問答取得限定觀察券，活動免費不等於入園免費；12/19～31特殊營業票價未完整查核，第三方為整理而非獨立現場確認，不列可發布題。",
+      "facts": "官方已讀：須參加問答取得限定觀察券，活動免費不等於入園免費；12/19～31特殊營業票價未完整查核，第三方為整理而非獨立現場確認，不列可發布題。",
+      "status": "未入選",
+      "notSelectedReason": "官方已讀：須參加問答取得限定觀察券，活動免費不等於入園免費；12/19～31特殊營業票價未完整查核，第三方為整理而非獨立現場確認，不列可發布題。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "尚未完全確認",
+      "freshness": "今天活動；原公告日未明",
+      "lifecycle": "1天",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "補核後再決定；今天不建議直接發布",
+      "sources": [
+        {
+          "label": "主要查核頁（讀取狀態見本題說明）",
+          "url": "https://www.okzm.jp/event/5500/"
+        },
+        {
+          "label": "交叉來源或待讀線索（未完成者不算驗證）",
+          "url": "https://event.museumpick.com/events/p-4825-yanbarukuina"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "只剩當日幾小時，讀者規劃期短且特別門票未核，不能推普通日票。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認；候選分組查詢未取得合格原始互動樣本。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=UKnkmR1vFBc",
+            "label": "野生秧雞影片",
+            "reason": "5月舊影片且非本次觀察活動，主題不符，排除。"
+          }
+        ],
+        "queries": [
+          "(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18"
+        ]
+      }
+    },
+    {
+      "id": "fukuoka-weekday-20261216",
+      "title": "福岡平日住宿補助第二期",
+      "category": "住宿",
+      "region": "九州・福岡縣，排除福岡市及北九州市",
+      "announcementDate": "縣府索引2026/11/13；非12/19新公告",
+      "eventDate": "12/16～25及2027/1/4～2/26指定住宿日",
+      "why": "已讀官方旅遊頁：20%、每人每夜上限3000，預算用完即止；直接訂房現付與指定網路渠道規定不同。海外旅客資格及各渠道庫存未核，不說台灣旅客一定能用。",
+      "facts": "已讀官方旅遊頁：20%、每人每夜上限3000，預算用完即止；直接訂房現付與指定網路渠道規定不同。海外旅客資格及各渠道庫存未核，不說台灣旅客一定能用。",
+      "status": "未入選",
+      "notSelectedReason": "已讀官方旅遊頁：20%、每人每夜上限3000，預算用完即止；直接訂房現付與指定網路渠道規定不同。海外旅客資格及各渠道庫存未核，不說台灣旅客一定能用。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "尚未完全確認",
+      "freshness": "超過7天；無今天新進展",
+      "lifecycle": "1個月以上",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "補核後再決定；今天不建議直接發布",
+      "sources": [
+        {
+          "label": "主要查核頁（讀取狀態見本題說明）",
+          "url": "https://www.crossroadfukuoka.jp/feature/weekday-special"
+        },
+        {
+          "label": "交叉來源或待讀線索（未完成者不算驗證）",
+          "url": "https://www.pref.fukuoka.lg.jp/press-release/heijitsuotokutabi1216.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "先核台灣旅客適用資格及指定渠道；不能把任意OTA訂房視為享補助。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認；候選分組查詢未取得合格原始互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18"
+        ]
+      }
+    },
+    {
+      "id": "nozomi-reserved-20261225",
+      "title": "年末年始Nozomi全車指定席",
+      "category": "交通",
+      "region": "關東至九州・東海道山陽新幹線",
+      "announcementDate": "2026/1/7",
+      "eventDate": "2026/12/25～2027/1/5（原PDF日期表需完整核對）",
+      "why": "已開啟JR原PDF，尚未完成日期表與第二來源逐項交叉查核；是舊規則近期行前提醒候選，不能當今天新公告或保證有座。",
+      "facts": "已開啟JR原PDF，尚未完成日期表與第二來源逐項交叉查核；是舊規則近期行前提醒候選，不能當今天新公告或保證有座。",
+      "status": "未入選",
+      "notSelectedReason": "已開啟JR原PDF，尚未完成日期表與第二來源逐項交叉查核；是舊規則近期行前提醒候選，不能當今天新公告或保證有座。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "尚未完全確認",
+      "freshness": "超過7天；近期重大交通提醒待補核",
+      "lifecycle": "1週",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "補核後再決定；今天不建議直接發布",
+      "sources": [
+        {
+          "label": "主要查核頁（讀取狀態見本題說明）",
+          "url": "https://jr-central.co.jp/news/release/_pdf/000044849.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "指定席預訂需求直接，但外國旅客平台、車種、日期與出票方式須先確認。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認；候選分組查詢未取得合格原始互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18"
+        ]
+      }
+    },
+    {
+      "id": "jr-skiski-20261215",
+      "title": "JR SKISKI 2026–27冬季企劃",
+      "category": "季節情報",
+      "region": "東北・關東・上信越",
+      "announcementDate": "2026/12/15",
+      "eventDate": "企劃12/15～2027/3/31，個別旅遊商品另定",
+      "why": "JR公告已開啟；各套票售價、滑雪場當日開場與海外購買條件未完整查核。無已驗證今天熱度，暫作後續研究。",
+      "facts": "JR公告已開啟；各套票售價、滑雪場當日開場與海外購買條件未完整查核。無已驗證今天熱度，暫作後續研究。",
+      "status": "未入選",
+      "notSelectedReason": "JR公告已開啟；各套票售價、滑雪場當日開場與海外購買條件未完整查核。無已驗證今天熱度，暫作後續研究。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "尚未完全確認",
+      "freshness": "7天；無已驗證今日大量討論",
+      "lifecycle": "1個月以上",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "補核後再決定；今天不建議直接發布",
+      "sources": [
+        {
+          "label": "主要查核頁（讀取狀態見本題說明）",
+          "url": "https://www.jreast.co.jp/press/2026/20261215_ho1.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "滑雪交通住宿有需求，但不能把宣傳企劃當作一張通用票。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認；候選分組查詢未取得合格原始互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18"
+        ]
+      }
+    },
+    {
+      "id": "lawson-tirol-godiva-20261222",
+      "title": "LAWSON GODIVA監修チロル兩款12/22上市",
+      "category": "美食",
+      "region": "全日本・適用LAWSON門市",
+      "announcementDate": "品牌索引2026/11/27 11:00 JST，原發稿頁讀取失敗",
+      "eventDate": "2026/12/22販售預定",
+      "why": "已讀LAWSON12/22新品頁，兩款各108日圓標準含稅價；品牌頁目前只取到索引，尚未完成第二原頁確認。先留兩日後上市追蹤，不說今天開賣或已爆紅。",
+      "facts": "已讀LAWSON12/22新品頁，兩款各108日圓標準含稅價；品牌頁目前只取到索引，尚未完成第二原頁確認。先留兩日後上市追蹤，不說今天開賣或已爆紅。",
+      "status": "未入選",
+      "notSelectedReason": "已讀LAWSON12/22新品頁，兩款各108日圓標準含稅價；品牌頁目前只取到索引，尚未完成第二原頁確認。先留兩日後上市追蹤，不說今天開賣或已爆紅。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "尚未完全確認",
+      "freshness": "超過7天；即將上市待補核",
+      "lifecycle": "1週",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "補核後再決定；今天不建議直接發布",
+      "sources": [
+        {
+          "label": "主要查核頁（讀取狀態見本題說明）",
+          "url": "https://www.lawson.co.jp/sp/recommend/new/list/1535583_5163.html"
+        },
+        {
+          "label": "交叉來源或待讀線索（未完成者不算驗證）",
+          "url": "https://prtimes.jp/main/html/rd/p/000000844.000003467.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "便利商店小額新品與旅遊預訂關聯弱，不接訂房分潤。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認；候選分組查詢未取得合格原始互動樣本。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=G9SC07uGlXU",
+            "label": "LAWSON GODIVA新品影片搜尋線索",
+            "reason": "搜尋索引顯示較早發布，未讀原文及核對互動，不計分。"
+          }
+        ],
+        "queries": [
+          "(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18"
+        ]
+      }
+    },
+    {
+      "id": "kochi-tuna-market-20261220",
+      "title": "高知聖誕市集同場鮪魚直販今日末日",
+      "category": "美食",
+      "region": "四國・高知中央公園",
+      "announcementDate": "市集公告11/26更新；直販最初公布日未確認",
+      "eventDate": "直販12/19～20 9時起售完為止；聖誕市集至12/25",
+      "why": "主辦topics及市府頁已開啟，地方電視報導仍僅索引。今天鮪魚剩餘量不明、採買時窗短，不推廣成能保證買到的遊程；與持續至25日的市集區分。",
+      "facts": "主辦topics及市府頁已開啟，地方電視報導仍僅索引。今天鮪魚剩餘量不明、採買時窗短，不推廣成能保證買到的遊程；與持續至25日的市集區分。",
+      "status": "未入選",
+      "notSelectedReason": "主辦topics及市府頁已開啟，地方電視報導仍僅索引。今天鮪魚剩餘量不明、採買時窗短，不推廣成能保證買到的遊程；與持續至25日的市集區分。",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "尚未完全確認",
+      "freshness": "今天截止例外；原公告日待核",
+      "lifecycle": "1天",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "補核後再決定；今天不建議直接發布",
+      "sources": [
+        {
+          "label": "主要查核頁（讀取狀態見本題說明）",
+          "url": "https://christmas-kochi.com/topics/"
+        },
+        {
+          "label": "交叉來源或待讀線索（未完成者不算驗證）",
+          "url": "https://news.livedoor.com/article/detail/33104085/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "末日現場買魚，讀者多已在當地；不適合為此推長途票券或住宿。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。",
+        "assessedOn": "2026-12-20"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未查閱對應商品，不提供確定推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-20T10:06:21+08:00",
+        "summary": "熱度未確認；候選分組查詢未取得合格原始互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "\"高知\" \"まぐろ\" (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-18"
+        ]
+      }
+    }
+  ],
+  "followups": [
+    {
+      "title": "ANA行動電源100Wh公告原頁",
+      "next": "未來24～72小時重新查官方原頁及適用承運人；原文讀取成功才完成查核，不保證明天一定可讀。",
+      "sources": [
+        {
+          "label": "ANA公告（本次讀取受阻）",
+          "url": "https://www.ana.co.jp/ja/jp/special-notice/001379.html"
+        }
+      ]
+    },
+    {
+      "title": "LAWSON兩款GODIVAチロル12/22上架",
+      "next": "明後天核對門市排除與品牌原頁；108日圓為已讀官方標準價，不保證每店庫存。是否引發討論仍是觀察。",
+      "sources": [
+        {
+          "label": "LAWSON12/22新品",
+          "url": "https://www.lawson.co.jp/sp/recommend/new/list/1535583_5163.html"
+        }
+      ]
+    },
+    {
+      "title": "IBEX促銷12/24截止",
+      "next": "補查退改規則、外國旅客操作及含機場費總價，再決定是否值得提醒；不把起價當所有班次。",
+      "sources": [
+        {
+          "label": "IBEX12/15公告",
+          "url": "https://www.ibexair.co.jp/assets/20261215_saleinfo.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Nozomi年末全車指定席",
+      "next": "補讀日期表及近期JR運行／訂位說明，準備12/25前行前提醒；有指定席設定不等於仍有空位。",
+      "sources": [
+        {
+          "label": "JR東海原公告",
+          "url": "https://jr-central.co.jp/news/release/_pdf/000044849.pdf"
+        }
+      ]
+    }
+  ],
+  "socialResearch": {
+    "checkedAt": "2026-12-20T10:06:21+08:00",
+    "windowHours": 48,
+    "methodVersion": "public-sample-v1",
+    "limitation": "搜尋涵蓋8平台但未取得能核對原始內容、時間及讚／留言的雙作者樣本；索引、官方宣傳及不相干同機場／動物影片不計分。TikTok工具回報robots封鎖；其他平台本次搜尋不足不代表平台沒有討論。不能宣稱台灣Threads熱榜、全網爆紅或聲量加速。",
+    "searchedTopicCount": 15,
+    "qualifiedTopicCount": 0,
+    "platformAccess": [
+      {
+        "platform": "Threads",
+        "status": "搜尋未取得合格原始樣本"
+      },
+      {
+        "platform": "Facebook",
+        "status": "搜尋未取得合格原始樣本"
+      },
+      {
+        "platform": "Instagram",
+        "status": "搜尋未取得合格原始樣本"
+      },
+      {
+        "platform": "Dcard",
+        "status": "搜尋未取得合格原始樣本"
+      },
+      {
+        "platform": "PTT",
+        "status": "搜尋未取得合格原始樣本"
+      },
+      {
+        "platform": "X",
+        "status": "搜尋未取得合格原始樣本"
+      },
+      {
+        "platform": "TikTok",
+        "status": "robots限制；無合格樣本"
+      },
+      {
+        "platform": "YouTube",
+        "status": "出現索引線索，但主題不符／較舊／缺原始互動核對，均不計分"
+      }
+    ]
+  },
+  "searchQueries": [
+    "(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18",
+    "(\"新横浜\" \"コートヤード\" OR \"HUMAN MADE NAGOYA\" OR \"IBEX\" \"セール\" OR \"三井アウトレット\" \"SALE\") (site:x.com OR site:instagram.com OR site:facebook.com) after:2026-12-18",
+    "(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18",
+    "\"高知\" \"まぐろ\" (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-18"
+  ],
+  "researchText": "日本每日內容雷達\n日期：2026-12-20\n搜尋截止：2026-12-20 10:06:21 Asia/Taipei（日本11:06:21 Asia/Tokyo）；新聞、社群查核截止。平台頁查閱時刻另列，不代表即時庫存。\n15個不同事件候選；3題完成可發布核心交叉查核，1題已核但時效未入選，11題尚有查核缺口。未達10題，原因為原頁受阻、特殊票價／資格／運行未核、來源不足或缺乏今天新進展。不以未完成題目湊數，未完成的八項分數與星等用null（未評估），不是0分。廣泛檢視北海道、東北、關東、北陸、中部、關西、中國、四國、九州、沖繩，並非完整普查。已讀近期報告；昨日京都冬ねぶた、橫濱お城EXPO、松山燭光夜不因日期改變重發。\n\n【今天日本發生什麼？】\n已查證：關西T1國際線PSFC於2027/4/1以後發券且搭乘適用新費率，非今天加收。\n已查證：廣島PSFC核准上限分國內／國際，公告以2027/4/1以後發券為條件。\n已查證：成田直達萬座冬季巴士12/18開行，表定到飯店23:30，晚到接待須預先安排。\n待核：ANA行動電源新上限已見兩家媒體報導，但官方原頁回應異常，本期不列已完成官方確認。\n已讀單一官方資訊：沖繩秧雞觀察活動免費，卻遇特別營業期，不能據此說入園免費。\n編輯觀察：促銷、雪場與新店候選很多，但舊公告、條件式開場與未核庫存容易被誤包裝成今日消息。\n社群限制：15題以事件關鍵字分組搜尋，0題達可計分門檻；無法建立本期社群熱榜，以下是編輯內容順序。\n\n【評分說明】\n八項順序：即時性／台灣旅客相關性／社群討論潛力／實用性／稀缺性／視覺吸引力／標題吸引力／延伸內容價值；上限20/20/15/15/10/10/5/5。分數及爆紅／收藏／分享星等為編輯預估，非已驗證熱度與流量保證。先檢查候選資格再比較分數；入選順序與分數一致。待核題未評估，不以0分或假星等補齊。\n\n【今日TOP與候選池完整紀錄】\n\n1. 關西機場T1國際線設施費將增至3,680日圓：發券日、搭乘日都要看｜入選\n分類：交通；地區：關西・大阪關西國際機場T1\n公布：2026/12/18（官方僅日期）；獨立報導12/18 14:58 JST\n事件／販售：2027/4/1以後發券且同日以後搭乘的T1國際線\n查核與限制：國交省12/18核准T1國際線PSFC上限，Aviation Wire同日報導機場宣布採用新費率：出發成人3310→3680、兒童1660→1840日圓；國際線轉機成人660→740、兒童330→370，均含稅。2027/4/1以後發券且搭乘才適用；3/31以前發券原則舊費。由航空券與票款一併收取。本題非T2、非全日本機場或全部稅費；不另推導PSSC。成人／兒童按票種；未滿2歲原則免費，持成人或兒童票則按票種。外國旅客沒有因國籍免除條款；改票重開的個案須向航空公司確認。\n發文價值／未入選原因：台灣赴關西客群廣，購票日期與搭乘日期容易被混淆；適合分享給同行者確認機票費用。\n八項：18/20/13/15/7/5/5/5；總分88/100\n爆紅／收藏／分享：4/5星／5/5星／5/5星（編輯預估）\n爭議風險：中；時效：48小時（B；以12/18 14:58 JST報導計，官方未提供時刻）；生命週期：1個月以上\n發布：現在發；建議時間：12/20 12:00 Asia/Taipei（編輯建議，非帳號實測）\n分潤：低；這是機票內費用提醒；讀者不需要額外買一張設施費票，硬接訂房連結不自然。 可搭商品：暫不推薦；限制：沒有自然對應的預訂商品；不把費用解說接成住宿或交通業配。\n社群：熱度未確認：未取得2位不同作者、48小時內原文及可核對讚／留言數；無法建立社群排名。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18\n\n來源：[國交省12/18上限認可與發券／搭乘條件](https://www.mlit.go.jp/report/press/kouku18_hh_000064.html)；[Aviation Wire 12/18：機場宣布調整、前後票價](https://www.aviationwire.jp/archives/356922)\n平台頁：trip：已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。 \nbooking：已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。 \nkkday：已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。 \nklook：已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。 \n\n2. 成田直達萬座巴士已開行：成人單程8,500日圓，預定23:30才到飯店｜入選\n分類：交通；地區：關東・千葉成田空港→群馬嬬戀萬座王子飯店\n公布：營運商2026/12/16 11:00 JST；獨立分析12/17\n事件／販售：2026/12/18～2027/3/14；首日僅萬座方向、末日僅成田方向，日本時間\n查核與限制：冬季每日1往返。成田T3 18:10、T2 18:15、T1 18:20發，萬座王子飯店23:30預定到。返程10:15發，品川王子飯店14:15僅下車，成田T3/T2/T1預定15:25/15:30/15:35到。機場段單程成人8500、兒童4250日圓；不是住宿、雪票或裝備套票。國內外旅客可用，事先預約並備妥QR車票，當日只限有空位。官方路線入口選萬座線。首末日單向例外已核；即時空位、今天逐班運行、雪場全線開放、兒童年齡門檻及大型雪具限制未即時確認。應先確認晚到入住、航班銜接緩衝及天候。\n發文價值／未入選原因：減少拖雪具轉車，且冬季仍有規劃期；但23:30到站、回程機場到達時刻比『直達』更需要先知道。\n八項：16/18/12/15/8/8/4/5；總分86/100\n爆紅／收藏／分享：4/5星／5/5星／4/5星（編輯預估）\n爭議風險：中；時效：7天內；未證實今天大量討論，不列C級熱題。行前例外：12/18新運行進入首個週末，冬季跨區新路線直接影響近期住宿與航班銜接。；生命週期：1個月以上\n發布：晚上發；建議時間：12/20 20:00 Asia/Taipei（編輯建議，非帳號實測）\n分潤：高；新冬季直達車仍有整季規劃時間，到站已23:30，住宿安排與內容直接相關。高適合度不代表已有空房、佣金資格或套票。 可搭商品：萬座王子飯店住宿；限制：指定住宿日空房、晚到接待、餐食時段、入湯稅、兒童與雪具條件、交通另購、取消及分潤資格均須確認。\n社群：熱度未確認：未取得2位不同作者、48小時內原文及可核對讚／留言數；無法建立社群排名。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18\n\n來源：[五稜巴士原始品牌公告12/16](https://www.atpress.ne.jp/news/658457)；[タビリス12/17獨立分析及首末日例外](https://tabiris.com/archives/narita-manzabus/)；[五稜巴士現行路線及預約入口（頁內有萬座線公告）](https://www.goryobus.co.jp/)\n平台頁：trip：已讀住宿頁並核對飯店、群馬嬬戀地點；頁面快取4個月前，只作住宿查詢入口，不引用價格／即時預訂字樣。 [萬座王子飯店住宿頁](https://us.trip.com/hotels/tsumagoi-hotel-detail-1646296/manza-prince-hotel/)｜商品頁；直達車終點住宿；可選自己的入住日期。；不含已核實巴士票或雪票；庫存、冬季條件、晚到接待、稅費及佣金未核。；查閱2026-12-20T10:05:14+08:00\nbooking：已開啟萬座王子飯店頁，但遇JavaScript／機器人檢查，未推薦未讀內容。 \nkkday：已查萬座＋成田商品，未取得可核對的新直達車票；不造商品，不觸發cid自動帶入。 \nklook：已讀同名同地住宿頁；頁面為2025快取，只作住宿查詢入口，不保證2026/27政策或庫存。 [萬座王子飯店住宿頁](https://www.klook.com/zh-TW/hotels/detail/340796-manza-prince-hotel/)｜商品頁；與巴士終點同飯店，可另查日期房型。；舊快取入住政策不能當本季保證；晚到接待、餐食、稅費、取消、空房及分潤資格待核，住宿不代表含交通。；查閱2026-12-20T10:05:14+08:00\n\n3. 廣島機場設施費上限獲准調整：國內線成人500、國際線2,540日圓｜入選\n分類：政策；地區：中國地方・廣島機場\n公布：2026/12/18（官方僅日期）；獨立報導12/18 16:34 JST\n事件／販售：2027/4/1以後發券起，包含在航空券內收取\n查核與限制：國交省12/18核准PSFC上限：國內成人500／兒童250、國際成人2540／兒童1270日圓，均含稅。成人滿12歲；國內兒童滿3至未滿12、國際滿2至未滿12。更小幼兒若使用兒童航空券仍收兒童費。2027/4/1後發券，與票款併收。這是核准上限的消息；不自行擴寫每一方向、來回加倍或所有航空公司售票總額。外國旅客適用航班票種條件；業者最終票款、重開票例外仍須核對。\n發文價值／未入選原因：直接飛廣島與日本國內轉機客看到不同金額；可釐清國內／國際及兒童門檻，避免將500日圓誤當國際線費用。\n八項：18/16/10/14/6/5/4/5；總分78/100\n爆紅／收藏／分享：3/5星／4/5星／4/5星（編輯預估）\n爭議風險：中；時效：48小時（B；媒體16:34 JST可核，官方未提供時刻）；生命週期：1個月以上\n發布：晚上發；建議時間：12/20 19:00 Asia/Taipei（編輯建議，非帳號實測）\n分潤：低；費用核准是資訊解說，沒有獨立要預訂的門票；接住宿商品關聯薄弱。 可搭商品：暫不推薦；限制：沒有自然對應的預訂商品；不把費用解說接成住宿或交通業配。\n社群：熱度未確認：未取得2位不同作者、48小時內原文及可核對讚／留言數；無法建立社群排名。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18\n排除線索：[廣島機場飛機起飛影片](https://www.youtube.com/watch?v=qX8arGiRbaE)；搜尋命中同機場但非設施費事件；未核原始指標，不計分。\n來源：[國交省：上限、年齡及發券條件](https://www.mlit.go.jp/report/press/kouku05_hh_000257.html)；[Aviation Wire 12/18：廣島PSFC上限調整](https://www.aviationwire.jp/archives/356927)\n平台頁：trip：已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。 \nbooking：已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。 \nkkday：已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。 \nklook：已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。 \n\n4. ANA行動電源100Wh新上限｜未入選\n分類：政策；地區：全日本・ANA國內國際線\n公布：2026/12/16官方索引日期；12/19 18:06 JST媒體新報導\n事件／販售：2027/1/1搭乘起\n查核與限制：官方公告原頁與備援均無法正常讀取；媒體報導已讀，不能將12/19報導日冒充公告日。容量／適用承運人須補官方核對。\n發文價值／未入選原因：官方公告原頁與備援均無法正常讀取；媒體報導已讀，不能將12/19報導日冒充公告日。容量／適用承運人須補官方核對。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：7天；重大行前提醒待補核；生命週期：1個月以上\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：低；規則解說不宜硬接訂房或一般商品。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.ana.co.jp/ja/jp/special-notice/001379.html)；[交叉來源或待讀線索（未完成者不算驗證）](https://www.aviationwire.jp/archives/356992)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n5. 新橫濱站Courtyard由Associa改品牌開業｜未入選\n分類：住宿；地區：關東・新橫濱站\n公布：2026/11/27概要公告；12/18開業報導\n事件／販售：2026/12/18開業\n查核與限制：已核原公告與RailLab，屬舊飯店改品牌，非新蓋飯店。今天無已核的新進展或社群熱度，不把前天開業當今天新聞。\n發文價值／未入選原因：已核原公告與RailLab，屬舊飯店改品牌，非新蓋飯店。今天無已核的新進展或社群熱度，不把前天開業當今天新聞。\n八項：9/17/10/12/6/9/4/5；總分72/100\n爆紅／收藏／分享：3/5星／4/5星／3/5星（編輯預估）\n爭議風險：低；時效：超過7天；未採例外；生命週期：1個月以上\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：高；仍有訂房規劃價值，但時效不符今日入選；未查平台房況，不代表已能分潤。 可搭商品：新橫濱站住宿；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"新横浜\" \"コートヤード\" OR \"HUMAN MADE NAGOYA\" OR \"IBEX\" \"セール\" OR \"三井アウトレット\" \"SALE\") (site:x.com OR site:instagram.com OR site:facebook.com) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.associa.com/news/c0lnbg00000001vj-att/20261127.pdf)；[交叉來源或待讀線索（未完成者不算驗證）](https://raillab.jp/news/article/35973)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n6. HUMAN MADE NAGOYA新店與土鍋聯名｜未入選\n分類：購物；地區：中部・名古屋栄\n公布：2026/12/13\n事件／販售：2026/12/19開店；首日入店抽選12/13～15\n查核與限制：品牌原頁已讀；首日11～16抽選規定不能套到今天。庫存與今天入店方式、獨立第二來源尚未完整核對，無已驗證今日熱度。\n發文價值／未入選原因：品牌原頁已讀；首日11～16抽選規定不能套到今天。庫存與今天入店方式、獨立第二來源尚未完整核對，無已驗證今日熱度。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：7天；無已驗證今日大量討論；生命週期：1週\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：低；門市限定購物資訊，沒有自然銜接的旅遊預訂商品。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"新横浜\" \"コートヤード\" OR \"HUMAN MADE NAGOYA\" OR \"IBEX\" \"セール\" OR \"三井アウトレット\" \"SALE\") (site:x.com OR site:instagram.com OR site:facebook.com) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://humanmade.co.jp/news/261213/)；[交叉來源或待讀線索（未完成者不算驗證）](https://snkrdunk.com/articles/33930/)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n7. IBEX十二條日本國內線限時促銷｜未入選\n分類：交通；地區：北海道・東北・中部・關西・中國・四國・九州\n公布：2026/12/15\n事件／販售：販售12/18～24；搭乘2027/1/4～3/27\n查核與限制：官方PDF已讀，另收各機場設施費、當日付款、座位有限。退改條件、海外旅客購買操作與獨立交叉查核未完成，不寫成全航班低價。\n發文價值／未入選原因：官方PDF已讀，另收各機場設施費、當日付款、座位有限。退改條件、海外旅客購買操作與獨立交叉查核未完成，不寫成全航班低價。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：7天；無已驗證今日大量討論；生命週期：3天\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：中；有購票需求，但必須先查票規及可訂席位，不能拿其他平台航班當同價促銷。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"新横浜\" \"コートヤード\" OR \"HUMAN MADE NAGOYA\" OR \"IBEX\" \"セール\" OR \"三井アウトレット\" \"SALE\") (site:x.com OR site:instagram.com OR site:facebook.com) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.ibexair.co.jp/assets/20261215_saleinfo.pdf)；[交叉來源或待讀線索（未完成者不算驗證）](https://www.ibexair.co.jp/event/ibex-time-sale-dec2026.html)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n8. 三井14座Outlet年末折扣｜未入選\n分類：購物；地區：北海道至中國地方・14座Outlet\n公布：官方PDF僅2026年12月吉日，檔名12/10不可當精確公告日\n事件／販售：2026/12/26～2027/1/17\n查核與限制：官方PDF已讀，最大80%並非所有商品。活動尚未開始、首發日不確定，本期不包裝新公布；店別折扣／福袋與庫存仍需分店核對。\n發文價值／未入選原因：官方PDF已讀，最大80%並非所有商品。活動尚未開始、首發日不確定，本期不包裝新公布；店別折扣／福袋與庫存仍需分店核對。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：超過7天可能；原始日期未完全確認；生命週期：1個月以上\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：中；可搭購物交通攻略，但未核對各地適用車票，不先推商品。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"新横浜\" \"コートヤード\" OR \"HUMAN MADE NAGOYA\" OR \"IBEX\" \"セール\" OR \"三井アウトレット\" \"SALE\") (site:x.com OR site:instagram.com OR site:facebook.com) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.mf-shogyo.co.jp/pdf/newsrelease-20261210-1073.pdf)；[交叉來源或待讀線索（未完成者不算驗證）](https://travel.watch.impress.co.jp/docs/news/2164086.html)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n9. 大倉岳滑雪場12/20後待積雪開放｜未入選\n分類：季節情報；地區：北陸・石川小松\n公布：2026/12月市刊；精確公告日待核\n事件／販售：12/20以後積雪充足才開，不是保證今天開\n查核與限制：搜尋索引只支持有條件預定開場，官方PDF工具讀取失敗，未確認今天積雪與運行；不可寫已開放。\n發文價值／未入選原因：搜尋索引只支持有條件預定開場，官方PDF工具讀取失敗，未確認今天積雪與運行；不可寫已開放。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：今天預定／運行未核；生命週期：1天\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：未評估；開場狀態未核，暫不評分潤。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.city.komatsu.lg.jp/material/files/group/6/20261201_16.pdf)；[交叉來源或待讀線索（未完成者不算驗證）](https://www.city.komatsu.lg.jp/soshiki/1006/koho/kouhoukomatsu/2/r8/19191.html)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n10. 沖繩秧雞限定觀察日｜未入選\n分類：活動；地區：沖繩・沖繩兒童王國\n公布：官方事件頁未標原公布日\n事件／販售：2026/12/20 13～16 JST；導覽15時\n查核與限制：官方已讀：須參加問答取得限定觀察券，活動免費不等於入園免費；12/19～31特殊營業票價未完整查核，第三方為整理而非獨立現場確認，不列可發布題。\n發文價值／未入選原因：官方已讀：須參加問答取得限定觀察券，活動免費不等於入園免費；12/19～31特殊營業票價未完整查核，第三方為整理而非獨立現場確認，不列可發布題。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：今天活動；原公告日未明；生命週期：1天\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：低；只剩當日幾小時，讀者規劃期短且特別門票未核，不能推普通日票。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18\n排除線索：[野生秧雞影片](https://www.youtube.com/watch?v=UKnkmR1vFBc)；5月舊影片且非本次觀察活動，主題不符，排除。\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.okzm.jp/event/5500/)；[交叉來源或待讀線索（未完成者不算驗證）](https://event.museumpick.com/events/p-4825-yanbarukuina)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n11. 福岡平日住宿補助第二期｜未入選\n分類：住宿；地區：九州・福岡縣，排除福岡市及北九州市\n公布：縣府索引2026/11/13；非12/19新公告\n事件／販售：12/16～25及2027/1/4～2/26指定住宿日\n查核與限制：已讀官方旅遊頁：20%、每人每夜上限3000，預算用完即止；直接訂房現付與指定網路渠道規定不同。海外旅客資格及各渠道庫存未核，不說台灣旅客一定能用。\n發文價值／未入選原因：已讀官方旅遊頁：20%、每人每夜上限3000，預算用完即止；直接訂房現付與指定網路渠道規定不同。海外旅客資格及各渠道庫存未核，不說台灣旅客一定能用。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：超過7天；無今天新進展；生命週期：1個月以上\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：未評估；先核台灣旅客適用資格及指定渠道；不能把任意OTA訂房視為享補助。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.crossroadfukuoka.jp/feature/weekday-special)；[交叉來源或待讀線索（未完成者不算驗證）](https://www.pref.fukuoka.lg.jp/press-release/heijitsuotokutabi1216.html)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n12. 年末年始Nozomi全車指定席｜未入選\n分類：交通；地區：關東至九州・東海道山陽新幹線\n公布：2026/1/7\n事件／販售：2026/12/25～2027/1/5（原PDF日期表需完整核對）\n查核與限制：已開啟JR原PDF，尚未完成日期表與第二來源逐項交叉查核；是舊規則近期行前提醒候選，不能當今天新公告或保證有座。\n發文價值／未入選原因：已開啟JR原PDF，尚未完成日期表與第二來源逐項交叉查核；是舊規則近期行前提醒候選，不能當今天新公告或保證有座。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：超過7天；近期重大交通提醒待補核；生命週期：1週\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：中；指定席預訂需求直接，但外國旅客平台、車種、日期與出票方式須先確認。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://jr-central.co.jp/news/release/_pdf/000044849.pdf)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n13. JR SKISKI 2026–27冬季企劃｜未入選\n分類：季節情報；地區：東北・關東・上信越\n公布：2026/12/15\n事件／販售：企劃12/15～2027/3/31，個別旅遊商品另定\n查核與限制：JR公告已開啟；各套票售價、滑雪場當日開場與海外購買條件未完整查核。無已驗證今天熱度，暫作後續研究。\n發文價值／未入選原因：JR公告已開啟；各套票售價、滑雪場當日開場與海外購買條件未完整查核。無已驗證今天熱度，暫作後續研究。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：7天；無已驗證今日大量討論；生命週期：1個月以上\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：中；滑雪交通住宿有需求，但不能把宣傳企劃當作一張通用票。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.jreast.co.jp/press/2026/20261215_ho1.pdf)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n14. LAWSON GODIVA監修チロル兩款12/22上市｜未入選\n分類：美食；地區：全日本・適用LAWSON門市\n公布：品牌索引2026/11/27 11:00 JST，原發稿頁讀取失敗\n事件／販售：2026/12/22販售預定\n查核與限制：已讀LAWSON12/22新品頁，兩款各108日圓標準含稅價；品牌頁目前只取到索引，尚未完成第二原頁確認。先留兩日後上市追蹤，不說今天開賣或已爆紅。\n發文價值／未入選原因：已讀LAWSON12/22新品頁，兩款各108日圓標準含稅價；品牌頁目前只取到索引，尚未完成第二原頁確認。先留兩日後上市追蹤，不說今天開賣或已爆紅。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：超過7天；即將上市待補核；生命週期：1週\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：低；便利商店小額新品與旅遊預訂關聯弱，不接訂房分潤。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18\n排除線索：[LAWSON GODIVA新品影片搜尋線索](https://www.youtube.com/watch?v=G9SC07uGlXU)；搜尋索引顯示較早發布，未讀原文及核對互動，不計分。\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.lawson.co.jp/sp/recommend/new/list/1535583_5163.html)；[交叉來源或待讀線索（未完成者不算驗證）](https://prtimes.jp/main/html/rd/p/000000844.000003467.html)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n15. 高知聖誕市集同場鮪魚直販今日末日｜未入選\n分類：美食；地區：四國・高知中央公園\n公布：市集公告11/26更新；直販最初公布日未確認\n事件／販售：直販12/19～20 9時起售完為止；聖誕市集至12/25\n查核與限制：主辦topics及市府頁已開啟，地方電視報導仍僅索引。今天鮪魚剩餘量不明、採買時窗短，不推廣成能保證買到的遊程；與持續至25日的市集區分。\n發文價值／未入選原因：主辦topics及市府頁已開啟，地方電視報導仍僅索引。今天鮪魚剩餘量不明、採買時窗短，不推廣成能保證買到的遊程；與持續至25日的市集區分。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：今天截止例外；原公告日待核；生命週期：1天\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：低；末日現場買魚，讀者多已在當地；不適合為此推長途票券或住宿。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：\"高知\" \"まぐろ\" (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://christmas-kochi.com/topics/)；[交叉來源或待讀線索（未完成者不算驗證）](https://news.livedoor.com/article/detail/33104085/)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n【編輯推薦】關西機場T1國際線設施費將增至3,680日圓：發券日、搭乘日都要看\n編輯推薦，不預先代選。發券／搭乘兩個條件能解決春季赴關西旅客常見誤讀；讀者可停下核對自己的票、分享同行者並收藏費率表。\n與第二名比較：比萬座巴士受眾更廣，且公告在48小時內；萬座則適合正在安排雪季住宿的人，其留言分潤適合度較高。\n對象：準備2027年春季後赴關西、已訂或正比價機票的台灣旅客；切角：兩個日期都要看，別把T1費用套到T2；12/20 12:00 Asia/Taipei（編輯建議，非帳號實測）；生命週期1個月以上。\n\n【社群限制】搜尋涵蓋8平台但未取得能核對原始內容、時間及讚／留言的雙作者樣本；索引、官方宣傳及不相干同機場／動物影片不計分。TikTok工具回報robots封鎖；其他平台本次搜尋不足不代表平台沒有討論。不能宣稱台灣Threads熱榜、全網爆紅或聲量加速。\n\n【明天值得追蹤】\nANA行動電源100Wh公告原頁：未來24～72小時重新查官方原頁及適用承運人；原文讀取成功才完成查核，不保證明天一定可讀。 [ANA公告（本次讀取受阻）](https://www.ana.co.jp/ja/jp/special-notice/001379.html)\nLAWSON兩款GODIVAチロル12/22上架：明後天核對門市排除與品牌原頁；108日圓為已讀官方標準價，不保證每店庫存。是否引發討論仍是觀察。 [LAWSON12/22新品](https://www.lawson.co.jp/sp/recommend/new/list/1535583_5163.html)\nIBEX促銷12/24截止：補查退改規則、外國旅客操作及含機場費總價，再決定是否值得提醒；不把起價當所有班次。 [IBEX12/15公告](https://www.ibexair.co.jp/assets/20261215_saleinfo.pdf)\nNozomi年末全車指定席：補讀日期表及近期JR運行／訂位說明，準備12/25前行前提醒；有指定席設定不等於仍有空位。 [JR東海原公告](https://jr-central.co.jp/news/release/_pdf/000044849.pdf)",
+  "fullText": "日本每日內容雷達\n日期：2026-12-20\n搜尋截止：2026-12-20 10:06:21 Asia/Taipei（日本11:06:21 Asia/Tokyo）；新聞、社群查核截止。平台頁查閱時刻另列，不代表即時庫存。\n15個不同事件候選；3題完成可發布核心交叉查核，1題已核但時效未入選，11題尚有查核缺口。未達10題，原因為原頁受阻、特殊票價／資格／運行未核、來源不足或缺乏今天新進展。不以未完成題目湊數，未完成的八項分數與星等用null（未評估），不是0分。廣泛檢視北海道、東北、關東、北陸、中部、關西、中國、四國、九州、沖繩，並非完整普查。已讀近期報告；昨日京都冬ねぶた、橫濱お城EXPO、松山燭光夜不因日期改變重發。\n\n【今天日本發生什麼？】\n已查證：關西T1國際線PSFC於2027/4/1以後發券且搭乘適用新費率，非今天加收。\n已查證：廣島PSFC核准上限分國內／國際，公告以2027/4/1以後發券為條件。\n已查證：成田直達萬座冬季巴士12/18開行，表定到飯店23:30，晚到接待須預先安排。\n待核：ANA行動電源新上限已見兩家媒體報導，但官方原頁回應異常，本期不列已完成官方確認。\n已讀單一官方資訊：沖繩秧雞觀察活動免費，卻遇特別營業期，不能據此說入園免費。\n編輯觀察：促銷、雪場與新店候選很多，但舊公告、條件式開場與未核庫存容易被誤包裝成今日消息。\n社群限制：15題以事件關鍵字分組搜尋，0題達可計分門檻；無法建立本期社群熱榜，以下是編輯內容順序。\n\n【評分說明】\n八項順序：即時性／台灣旅客相關性／社群討論潛力／實用性／稀缺性／視覺吸引力／標題吸引力／延伸內容價值；上限20/20/15/15/10/10/5/5。分數及爆紅／收藏／分享星等為編輯預估，非已驗證熱度與流量保證。先檢查候選資格再比較分數；入選順序與分數一致。待核題未評估，不以0分或假星等補齊。\n\n【今日TOP與候選池完整紀錄】\n\n1. 關西機場T1國際線設施費將增至3,680日圓：發券日、搭乘日都要看｜入選\n分類：交通；地區：關西・大阪關西國際機場T1\n公布：2026/12/18（官方僅日期）；獨立報導12/18 14:58 JST\n事件／販售：2027/4/1以後發券且同日以後搭乘的T1國際線\n查核與限制：國交省12/18核准T1國際線PSFC上限，Aviation Wire同日報導機場宣布採用新費率：出發成人3310→3680、兒童1660→1840日圓；國際線轉機成人660→740、兒童330→370，均含稅。2027/4/1以後發券且搭乘才適用；3/31以前發券原則舊費。由航空券與票款一併收取。本題非T2、非全日本機場或全部稅費；不另推導PSSC。成人／兒童按票種；未滿2歲原則免費，持成人或兒童票則按票種。外國旅客沒有因國籍免除條款；改票重開的個案須向航空公司確認。\n發文價值／未入選原因：台灣赴關西客群廣，購票日期與搭乘日期容易被混淆；適合分享給同行者確認機票費用。\n八項：18/20/13/15/7/5/5/5；總分88/100\n爆紅／收藏／分享：4/5星／5/5星／5/5星（編輯預估）\n爭議風險：中；時效：48小時（B；以12/18 14:58 JST報導計，官方未提供時刻）；生命週期：1個月以上\n發布：現在發；建議時間：12/20 12:00 Asia/Taipei（編輯建議，非帳號實測）\n分潤：低；這是機票內費用提醒；讀者不需要額外買一張設施費票，硬接訂房連結不自然。 可搭商品：暫不推薦；限制：沒有自然對應的預訂商品；不把費用解說接成住宿或交通業配。\n社群：熱度未確認：未取得2位不同作者、48小時內原文及可核對讚／留言數；無法建立社群排名。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18\n\n來源：[國交省12/18上限認可與發券／搭乘條件](https://www.mlit.go.jp/report/press/kouku18_hh_000064.html)；[Aviation Wire 12/18：機場宣布調整、前後票價](https://www.aviationwire.jp/archives/356922)\n平台頁：trip：已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。 \nbooking：已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。 \nkkday：已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。 \nklook：已以機場名＋PSFC查找四平台，未找到適合獨立購買的本題商品；低適合度不硬推。 \n\n2. 成田直達萬座巴士已開行：成人單程8,500日圓，預定23:30才到飯店｜入選\n分類：交通；地區：關東・千葉成田空港→群馬嬬戀萬座王子飯店\n公布：營運商2026/12/16 11:00 JST；獨立分析12/17\n事件／販售：2026/12/18～2027/3/14；首日僅萬座方向、末日僅成田方向，日本時間\n查核與限制：冬季每日1往返。成田T3 18:10、T2 18:15、T1 18:20發，萬座王子飯店23:30預定到。返程10:15發，品川王子飯店14:15僅下車，成田T3/T2/T1預定15:25/15:30/15:35到。機場段單程成人8500、兒童4250日圓；不是住宿、雪票或裝備套票。國內外旅客可用，事先預約並備妥QR車票，當日只限有空位。官方路線入口選萬座線。首末日單向例外已核；即時空位、今天逐班運行、雪場全線開放、兒童年齡門檻及大型雪具限制未即時確認。應先確認晚到入住、航班銜接緩衝及天候。\n發文價值／未入選原因：減少拖雪具轉車，且冬季仍有規劃期；但23:30到站、回程機場到達時刻比『直達』更需要先知道。\n八項：16/18/12/15/8/8/4/5；總分86/100\n爆紅／收藏／分享：4/5星／5/5星／4/5星（編輯預估）\n爭議風險：中；時效：7天內；未證實今天大量討論，不列C級熱題。行前例外：12/18新運行進入首個週末，冬季跨區新路線直接影響近期住宿與航班銜接。；生命週期：1個月以上\n發布：晚上發；建議時間：12/20 20:00 Asia/Taipei（編輯建議，非帳號實測）\n分潤：高；新冬季直達車仍有整季規劃時間，到站已23:30，住宿安排與內容直接相關。高適合度不代表已有空房、佣金資格或套票。 可搭商品：萬座王子飯店住宿；限制：指定住宿日空房、晚到接待、餐食時段、入湯稅、兒童與雪具條件、交通另購、取消及分潤資格均須確認。\n社群：熱度未確認：未取得2位不同作者、48小時內原文及可核對讚／留言數；無法建立社群排名。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18\n\n來源：[五稜巴士原始品牌公告12/16](https://www.atpress.ne.jp/news/658457)；[タビリス12/17獨立分析及首末日例外](https://tabiris.com/archives/narita-manzabus/)；[五稜巴士現行路線及預約入口（頁內有萬座線公告）](https://www.goryobus.co.jp/)\n平台頁：trip：已讀住宿頁並核對飯店、群馬嬬戀地點；頁面快取4個月前，只作住宿查詢入口，不引用價格／即時預訂字樣。 [萬座王子飯店住宿頁](https://us.trip.com/hotels/tsumagoi-hotel-detail-1646296/manza-prince-hotel/)｜商品頁；直達車終點住宿；可選自己的入住日期。；不含已核實巴士票或雪票；庫存、冬季條件、晚到接待、稅費及佣金未核。；查閱2026-12-20T10:05:14+08:00\nbooking：已開啟萬座王子飯店頁，但遇JavaScript／機器人檢查，未推薦未讀內容。 \nkkday：已查萬座＋成田商品，未取得可核對的新直達車票；不造商品，不觸發cid自動帶入。 \nklook：已讀同名同地住宿頁；頁面為2025快取，只作住宿查詢入口，不保證2026/27政策或庫存。 [萬座王子飯店住宿頁](https://www.klook.com/zh-TW/hotels/detail/340796-manza-prince-hotel/)｜商品頁；與巴士終點同飯店，可另查日期房型。；舊快取入住政策不能當本季保證；晚到接待、餐食、稅費、取消、空房及分潤資格待核，住宿不代表含交通。；查閱2026-12-20T10:05:14+08:00\n\n3. 廣島機場設施費上限獲准調整：國內線成人500、國際線2,540日圓｜入選\n分類：政策；地區：中國地方・廣島機場\n公布：2026/12/18（官方僅日期）；獨立報導12/18 16:34 JST\n事件／販售：2027/4/1以後發券起，包含在航空券內收取\n查核與限制：國交省12/18核准PSFC上限：國內成人500／兒童250、國際成人2540／兒童1270日圓，均含稅。成人滿12歲；國內兒童滿3至未滿12、國際滿2至未滿12。更小幼兒若使用兒童航空券仍收兒童費。2027/4/1後發券，與票款併收。這是核准上限的消息；不自行擴寫每一方向、來回加倍或所有航空公司售票總額。外國旅客適用航班票種條件；業者最終票款、重開票例外仍須核對。\n發文價值／未入選原因：直接飛廣島與日本國內轉機客看到不同金額；可釐清國內／國際及兒童門檻，避免將500日圓誤當國際線費用。\n八項：18/16/10/14/6/5/4/5；總分78/100\n爆紅／收藏／分享：3/5星／4/5星／4/5星（編輯預估）\n爭議風險：中；時效：48小時（B；媒體16:34 JST可核，官方未提供時刻）；生命週期：1個月以上\n發布：晚上發；建議時間：12/20 19:00 Asia/Taipei（編輯建議，非帳號實測）\n分潤：低；費用核准是資訊解說，沒有獨立要預訂的門票；接住宿商品關聯薄弱。 可搭商品：暫不推薦；限制：沒有自然對應的預訂商品；不把費用解說接成住宿或交通業配。\n社群：熱度未確認：未取得2位不同作者、48小時內原文及可核對讚／留言數；無法建立社群排名。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18\n排除線索：[廣島機場飛機起飛影片](https://www.youtube.com/watch?v=qX8arGiRbaE)；搜尋命中同機場但非設施費事件；未核原始指標，不計分。\n來源：[國交省：上限、年齡及發券條件](https://www.mlit.go.jp/report/press/kouku05_hh_000257.html)；[Aviation Wire 12/18：廣島PSFC上限調整](https://www.aviationwire.jp/archives/356927)\n平台頁：trip：已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。 \nbooking：已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。 \nkkday：已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。 \nklook：已以廣島機場＋PSFC查找四平台，無適合本費用核准題的獨立商品，不硬接其他交通票。 \n\n4. ANA行動電源100Wh新上限｜未入選\n分類：政策；地區：全日本・ANA國內國際線\n公布：2026/12/16官方索引日期；12/19 18:06 JST媒體新報導\n事件／販售：2027/1/1搭乘起\n查核與限制：官方公告原頁與備援均無法正常讀取；媒體報導已讀，不能將12/19報導日冒充公告日。容量／適用承運人須補官方核對。\n發文價值／未入選原因：官方公告原頁與備援均無法正常讀取；媒體報導已讀，不能將12/19報導日冒充公告日。容量／適用承運人須補官方核對。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：7天；重大行前提醒待補核；生命週期：1個月以上\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：低；規則解說不宜硬接訂房或一般商品。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"ANA\" \"100Wh\" OR \"万座\" \"成田\" OR \"広島空港\" \"500円\" OR \"関空\" \"3680\") (site:threads.com OR site:dcard.tw OR site:ptt.cc) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.ana.co.jp/ja/jp/special-notice/001379.html)；[交叉來源或待讀線索（未完成者不算驗證）](https://www.aviationwire.jp/archives/356992)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n5. 新橫濱站Courtyard由Associa改品牌開業｜未入選\n分類：住宿；地區：關東・新橫濱站\n公布：2026/11/27概要公告；12/18開業報導\n事件／販售：2026/12/18開業\n查核與限制：已核原公告與RailLab，屬舊飯店改品牌，非新蓋飯店。今天無已核的新進展或社群熱度，不把前天開業當今天新聞。\n發文價值／未入選原因：已核原公告與RailLab，屬舊飯店改品牌，非新蓋飯店。今天無已核的新進展或社群熱度，不把前天開業當今天新聞。\n八項：9/17/10/12/6/9/4/5；總分72/100\n爆紅／收藏／分享：3/5星／4/5星／3/5星（編輯預估）\n爭議風險：低；時效：超過7天；未採例外；生命週期：1個月以上\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：高；仍有訂房規劃價值，但時效不符今日入選；未查平台房況，不代表已能分潤。 可搭商品：新橫濱站住宿；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"新横浜\" \"コートヤード\" OR \"HUMAN MADE NAGOYA\" OR \"IBEX\" \"セール\" OR \"三井アウトレット\" \"SALE\") (site:x.com OR site:instagram.com OR site:facebook.com) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.associa.com/news/c0lnbg00000001vj-att/20261127.pdf)；[交叉來源或待讀線索（未完成者不算驗證）](https://raillab.jp/news/article/35973)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n6. HUMAN MADE NAGOYA新店與土鍋聯名｜未入選\n分類：購物；地區：中部・名古屋栄\n公布：2026/12/13\n事件／販售：2026/12/19開店；首日入店抽選12/13～15\n查核與限制：品牌原頁已讀；首日11～16抽選規定不能套到今天。庫存與今天入店方式、獨立第二來源尚未完整核對，無已驗證今日熱度。\n發文價值／未入選原因：品牌原頁已讀；首日11～16抽選規定不能套到今天。庫存與今天入店方式、獨立第二來源尚未完整核對，無已驗證今日熱度。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：7天；無已驗證今日大量討論；生命週期：1週\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：低；門市限定購物資訊，沒有自然銜接的旅遊預訂商品。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"新横浜\" \"コートヤード\" OR \"HUMAN MADE NAGOYA\" OR \"IBEX\" \"セール\" OR \"三井アウトレット\" \"SALE\") (site:x.com OR site:instagram.com OR site:facebook.com) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://humanmade.co.jp/news/261213/)；[交叉來源或待讀線索（未完成者不算驗證）](https://snkrdunk.com/articles/33930/)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n7. IBEX十二條日本國內線限時促銷｜未入選\n分類：交通；地區：北海道・東北・中部・關西・中國・四國・九州\n公布：2026/12/15\n事件／販售：販售12/18～24；搭乘2027/1/4～3/27\n查核與限制：官方PDF已讀，另收各機場設施費、當日付款、座位有限。退改條件、海外旅客購買操作與獨立交叉查核未完成，不寫成全航班低價。\n發文價值／未入選原因：官方PDF已讀，另收各機場設施費、當日付款、座位有限。退改條件、海外旅客購買操作與獨立交叉查核未完成，不寫成全航班低價。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：7天；無已驗證今日大量討論；生命週期：3天\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：中；有購票需求，但必須先查票規及可訂席位，不能拿其他平台航班當同價促銷。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"新横浜\" \"コートヤード\" OR \"HUMAN MADE NAGOYA\" OR \"IBEX\" \"セール\" OR \"三井アウトレット\" \"SALE\") (site:x.com OR site:instagram.com OR site:facebook.com) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.ibexair.co.jp/assets/20261215_saleinfo.pdf)；[交叉來源或待讀線索（未完成者不算驗證）](https://www.ibexair.co.jp/event/ibex-time-sale-dec2026.html)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n8. 三井14座Outlet年末折扣｜未入選\n分類：購物；地區：北海道至中國地方・14座Outlet\n公布：官方PDF僅2026年12月吉日，檔名12/10不可當精確公告日\n事件／販售：2026/12/26～2027/1/17\n查核與限制：官方PDF已讀，最大80%並非所有商品。活動尚未開始、首發日不確定，本期不包裝新公布；店別折扣／福袋與庫存仍需分店核對。\n發文價值／未入選原因：官方PDF已讀，最大80%並非所有商品。活動尚未開始、首發日不確定，本期不包裝新公布；店別折扣／福袋與庫存仍需分店核對。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：超過7天可能；原始日期未完全確認；生命週期：1個月以上\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：中；可搭購物交通攻略，但未核對各地適用車票，不先推商品。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"新横浜\" \"コートヤード\" OR \"HUMAN MADE NAGOYA\" OR \"IBEX\" \"セール\" OR \"三井アウトレット\" \"SALE\") (site:x.com OR site:instagram.com OR site:facebook.com) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.mf-shogyo.co.jp/pdf/newsrelease-20261210-1073.pdf)；[交叉來源或待讀線索（未完成者不算驗證）](https://travel.watch.impress.co.jp/docs/news/2164086.html)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n9. 大倉岳滑雪場12/20後待積雪開放｜未入選\n分類：季節情報；地區：北陸・石川小松\n公布：2026/12月市刊；精確公告日待核\n事件／販售：12/20以後積雪充足才開，不是保證今天開\n查核與限制：搜尋索引只支持有條件預定開場，官方PDF工具讀取失敗，未確認今天積雪與運行；不可寫已開放。\n發文價值／未入選原因：搜尋索引只支持有條件預定開場，官方PDF工具讀取失敗，未確認今天積雪與運行；不可寫已開放。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：今天預定／運行未核；生命週期：1天\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：未評估；開場狀態未核，暫不評分潤。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.city.komatsu.lg.jp/material/files/group/6/20261201_16.pdf)；[交叉來源或待讀線索（未完成者不算驗證）](https://www.city.komatsu.lg.jp/soshiki/1006/koho/kouhoukomatsu/2/r8/19191.html)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n10. 沖繩秧雞限定觀察日｜未入選\n分類：活動；地區：沖繩・沖繩兒童王國\n公布：官方事件頁未標原公布日\n事件／販售：2026/12/20 13～16 JST；導覽15時\n查核與限制：官方已讀：須參加問答取得限定觀察券，活動免費不等於入園免費；12/19～31特殊營業票價未完整查核，第三方為整理而非獨立現場確認，不列可發布題。\n發文價值／未入選原因：官方已讀：須參加問答取得限定觀察券，活動免費不等於入園免費；12/19～31特殊營業票價未完整查核，第三方為整理而非獨立現場確認，不列可發布題。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：今天活動；原公告日未明；生命週期：1天\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：低；只剩當日幾小時，讀者規劃期短且特別門票未核，不能推普通日票。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18\n排除線索：[野生秧雞影片](https://www.youtube.com/watch?v=UKnkmR1vFBc)；5月舊影片且非本次觀察活動，主題不符，排除。\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.okzm.jp/event/5500/)；[交叉來源或待讀線索（未完成者不算驗證）](https://event.museumpick.com/events/p-4825-yanbarukuina)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n11. 福岡平日住宿補助第二期｜未入選\n分類：住宿；地區：九州・福岡縣，排除福岡市及北九州市\n公布：縣府索引2026/11/13；非12/19新公告\n事件／販售：12/16～25及2027/1/4～2/26指定住宿日\n查核與限制：已讀官方旅遊頁：20%、每人每夜上限3000，預算用完即止；直接訂房現付與指定網路渠道規定不同。海外旅客資格及各渠道庫存未核，不說台灣旅客一定能用。\n發文價值／未入選原因：已讀官方旅遊頁：20%、每人每夜上限3000，預算用完即止；直接訂房現付與指定網路渠道規定不同。海外旅客資格及各渠道庫存未核，不說台灣旅客一定能用。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：超過7天；無今天新進展；生命週期：1個月以上\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：未評估；先核台灣旅客適用資格及指定渠道；不能把任意OTA訂房視為享補助。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.crossroadfukuoka.jp/feature/weekday-special)；[交叉來源或待讀線索（未完成者不算驗證）](https://www.pref.fukuoka.lg.jp/press-release/heijitsuotokutabi1216.html)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n12. 年末年始Nozomi全車指定席｜未入選\n分類：交通；地區：關東至九州・東海道山陽新幹線\n公布：2026/1/7\n事件／販售：2026/12/25～2027/1/5（原PDF日期表需完整核對）\n查核與限制：已開啟JR原PDF，尚未完成日期表與第二來源逐項交叉查核；是舊規則近期行前提醒候選，不能當今天新公告或保證有座。\n發文價值／未入選原因：已開啟JR原PDF，尚未完成日期表與第二來源逐項交叉查核；是舊規則近期行前提醒候選，不能當今天新公告或保證有座。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：超過7天；近期重大交通提醒待補核；生命週期：1週\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：中；指定席預訂需求直接，但外國旅客平台、車種、日期與出票方式須先確認。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://jr-central.co.jp/news/release/_pdf/000044849.pdf)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n13. JR SKISKI 2026–27冬季企劃｜未入選\n分類：季節情報；地區：東北・關東・上信越\n公布：2026/12/15\n事件／販售：企劃12/15～2027/3/31，個別旅遊商品另定\n查核與限制：JR公告已開啟；各套票售價、滑雪場當日開場與海外購買條件未完整查核。無已驗證今天熱度，暫作後續研究。\n發文價值／未入選原因：JR公告已開啟；各套票售價、滑雪場當日開場與海外購買條件未完整查核。無已驗證今天熱度，暫作後續研究。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：7天；無已驗證今日大量討論；生命週期：1個月以上\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：中；滑雪交通住宿有需求，但不能把宣傳企劃當作一張通用票。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.jreast.co.jp/press/2026/20261215_ho1.pdf)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n14. LAWSON GODIVA監修チロル兩款12/22上市｜未入選\n分類：美食；地區：全日本・適用LAWSON門市\n公布：品牌索引2026/11/27 11:00 JST，原發稿頁讀取失敗\n事件／販售：2026/12/22販售預定\n查核與限制：已讀LAWSON12/22新品頁，兩款各108日圓標準含稅價；品牌頁目前只取到索引，尚未完成第二原頁確認。先留兩日後上市追蹤，不說今天開賣或已爆紅。\n發文價值／未入選原因：已讀LAWSON12/22新品頁，兩款各108日圓標準含稅價；品牌頁目前只取到索引，尚未完成第二原頁確認。先留兩日後上市追蹤，不說今天開賣或已爆紅。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：超過7天；即將上市待補核；生命週期：1週\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：低；便利商店小額新品與旅遊預訂關聯弱，不接訂房分潤。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：(\"大倉岳\" OR \"ヤンバルクイナ\" OR \"福岡\" \"平日\" OR \"のぞみ\" \"全席指定\" OR \"JR SKISKI\" OR \"ゴディバ\" \"チロル\" OR \"こびとの暮らし\") (site:threads.com OR site:tiktok.com OR site:youtube.com OR site:ptt.cc OR site:dcard.tw) after:2026-12-18\n排除線索：[LAWSON GODIVA新品影片搜尋線索](https://www.youtube.com/watch?v=G9SC07uGlXU)；搜尋索引顯示較早發布，未讀原文及核對互動，不計分。\n來源：[主要查核頁（讀取狀態見本題說明）](https://www.lawson.co.jp/sp/recommend/new/list/1535583_5163.html)；[交叉來源或待讀線索（未完成者不算驗證）](https://prtimes.jp/main/html/rd/p/000000844.000003467.html)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n15. 高知聖誕市集同場鮪魚直販今日末日｜未入選\n分類：美食；地區：四國・高知中央公園\n公布：市集公告11/26更新；直販最初公布日未確認\n事件／販售：直販12/19～20 9時起售完為止；聖誕市集至12/25\n查核與限制：主辦topics及市府頁已開啟，地方電視報導仍僅索引。今天鮪魚剩餘量不明、採買時窗短，不推廣成能保證買到的遊程；與持續至25日的市集區分。\n發文價值／未入選原因：主辦topics及市府頁已開啟，地方電視報導仍僅索引。今天鮪魚剩餘量不明、採買時窗短，不推廣成能保證買到的遊程；與持續至25日的市集區分。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估）\n爭議風險：尚未完全確認；時效：今天截止例外；原公告日待核；生命週期：1天\n發布：先收藏觀察；建議時間：補核後再決定；今天不建議直接發布\n分潤：低；末日現場買魚，讀者多已在當地；不適合為此推長途票券或住宿。 可搭商品：暫不推薦；限制：未入選題尚未完成商品頁、庫存、適用日期與分潤資格確認，不產生商品連結。\n社群：熱度未確認；候選分組查詢未取得合格原始互動樣本。 觀測2026-12-20T10:06:21+08:00；合格證據0，互動數未知，不補0。\n查詢：\"高知\" \"まぐろ\" (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-18\n\n來源：[主要查核頁（讀取狀態見本題說明）](https://christmas-kochi.com/topics/)；[交叉來源或待讀線索（未完成者不算驗證）](https://news.livedoor.com/article/detail/33104085/)\n平台頁：trip：未入選；未查閱對應商品，不提供確定推薦。 \nbooking：未入選；未查閱對應商品，不提供確定推薦。 \nkkday：未入選；未查閱對應商品，不提供確定推薦。 \nklook：未入選；未查閱對應商品，不提供確定推薦。 \n\n【編輯推薦】關西機場T1國際線設施費將增至3,680日圓：發券日、搭乘日都要看\n編輯推薦，不預先代選。發券／搭乘兩個條件能解決春季赴關西旅客常見誤讀；讀者可停下核對自己的票、分享同行者並收藏費率表。\n與第二名比較：比萬座巴士受眾更廣，且公告在48小時內；萬座則適合正在安排雪季住宿的人，其留言分潤適合度較高。\n對象：準備2027年春季後赴關西、已訂或正比價機票的台灣旅客；切角：兩個日期都要看，別把T1費用套到T2；12/20 12:00 Asia/Taipei（編輯建議，非帳號實測）；生命週期1個月以上。\n\n【社群限制】搜尋涵蓋8平台但未取得能核對原始內容、時間及讚／留言的雙作者樣本；索引、官方宣傳及不相干同機場／動物影片不計分。TikTok工具回報robots封鎖；其他平台本次搜尋不足不代表平台沒有討論。不能宣稱台灣Threads熱榜、全網爆紅或聲量加速。\n\n【明天值得追蹤】\nANA行動電源100Wh公告原頁：未來24～72小時重新查官方原頁及適用承運人；原文讀取成功才完成查核，不保證明天一定可讀。 [ANA公告（本次讀取受阻）](https://www.ana.co.jp/ja/jp/special-notice/001379.html)\nLAWSON兩款GODIVAチロル12/22上架：明後天核對門市排除與品牌原頁；108日圓為已讀官方標準價，不保證每店庫存。是否引發討論仍是觀察。 [LAWSON12/22新品](https://www.lawson.co.jp/sp/recommend/new/list/1535583_5163.html)\nIBEX促銷12/24截止：補查退改規則、外國旅客操作及含機場費總價，再決定是否值得提醒；不把起價當所有班次。 [IBEX12/15公告](https://www.ibexair.co.jp/assets/20261215_saleinfo.pdf)\nNozomi年末全車指定席：補讀日期表及近期JR運行／訂位說明，準備12/25前行前提醒；有指定席設定不等於仍有空位。 [JR東海原公告](https://jr-central.co.jp/news/release/_pdf/000044849.pdf)\n\n【各題Threads預備草稿，僅使用者選題後顯示】\n關西機場T1國際線設施費將增至3,680日圓：發券日、搭乘日都要看\n1/3\n明年從關西機場 T1 搭國際線離境，設施費成人將從 3,310 漲到 3,680 日圓。\n\n先看適用條件：2027/4/1 以後「發券」，而且同日以後「搭乘」才適用。不是今天就加收，也不能只看出發日期。\n\n12/18 國交省已核准上限，機場同日宣布調整。這次針對 T1 國際線的 PSFC，別直接套到 T2。\n\n2/3\n出發旅客的新費率是成人 3,680、兒童 1,840 日圓；國際線轉機則是成人 740、兒童 370 日圓，均含稅。\n\n費用會併入航空券收取，不是到機場另外排隊繳一筆。成人、兒童的區分按所用航空券；未滿 2 歲原則免費，但若使用成人票或兒童票，仍依票種計費。\n\n3/3\n已經買好明年春天機票的人，先查的是「發券日期」：3/31 以前發券原則適用舊費，不要只看到漲價就以為自己一定要補差額。若之後改票、重新開票，請航空公司核對你的個案。\n\n這裡比較的是一項設施費，不是整張機票或所有機場稅的總額。\n\n官方條件：https://www.mlit.go.jp/report/press/kouku18_hh_000064.html\n推薦切角與開頭：\n購票條件：明年4月飛關西，不一定用新設施費；發券日也算在條件裡。\n家庭費用：關西T1新設施費，成人3,680、兒童1,840日圓；先確認你買的是哪種票。\n防誤讀：關西機場這次調整的是T1國際線，別把T2也一起算進去。\n已購票提醒：已買好春天機票？先查發券日期，再判斷這次關西設施費調整。\n轉機提醒：在關西T1國際線轉機，也有另一組設施費；不要套用離境旅客金額。\n可搭配圖片：\n依國交省官方數字自製新費率表，並並列發券／搭乘條件。原頁可查；官方頁面及照片的商用轉載授權未查核。 https://www.mlit.go.jp/report/press/kouku18_hh_000064.html\n延伸：可延伸關西T1／T2與機票稅費閱讀攻略；本題不建議硬加分潤商品。\n獨立留言開頭（範本／待填網址，未代發）：本題不推薦分潤留言\n\n\n成田直達萬座巴士已開行：成人單程8,500日圓，預定23:30才到飯店\n1/4\n從成田機場直達萬座溫泉，現在多了一班冬季巴士；成人單程 8,500 日圓，但預定晚上 23:30 才到萬座王子飯店。\n\n五稜巴士這條新線自 2026/12/18 開始，運行到 2027/3/14。對想少搬行李、少轉車的人很實用；訂之前，先確認飯店能接待你晚到。它是交通票，沒有因此包含住宿或雪票。\n\n2/4\n去程每天成田 T3 18:10、T2 18:15、T1 18:20 出發，預定 23:30 到萬座王子飯店，時間都是日本時間。\n\n機場到飯店單程：成人 8,500、兒童 4,250 日圓。請預先訂位，乘車時備妥 QR 車票；當日能不能搭，要看剩餘空位。\n\n兒童票年齡、雪具尺寸與件數，這次未完整確認，帶孩子或大型裝備時要先問營運商。\n\n3/4\n回程從萬座王子飯店 10:15 出發，預定抵達成田 T3／T2／T1 分別是 15:25／15:30／15:35。\n\n中途品川王子飯店是下車站，不能把它當成已確認可上車前往成田的路線。\n\n到機場時間不等於可以報到的最後時間。排回台班機時，還要留報到、安檢與冬季道路延誤的空間，別用表定到站時間緊接航班。\n\n4/4\n預約可從五稜巴士網站選「萬座線」：先核對日期與方向，再買車票、確認住宿晚到安排。\n\n首日只往萬座，最後一天只往成田；今天空位、逐班運行與雪場開放範圍仍須出發前再查，不能把季節公告當即時保證。\n\n官方路線／預約入口：https://www.goryobus.co.jp/\n公告與時刻：https://www.atpress.ne.jp/news/658457\n推薦切角與開頭：\n少轉車：成田可以一車到萬座，但你能接受晚上23:30才到飯店嗎？\n晚到住宿：訂萬座新直達巴士前，先問飯店能不能接待23:30後抵達。\n回程航班：萬座回成田預定下午才到，回台航班別只看巴士發車時間。\n家庭行程：成田到萬座成人8,500、兒童4,250日圓；住宿與雪票還要分開算。\n路線防誤讀：萬座回程有停品川，但品川是下車站，別把方向看反。\n可搭配圖片：\n營運商原始公告含巴士、飯店與雪場照片；可找到素材不代表可商用，轉載授權未確認。可依時刻自製去回程圖，標明預定到站及首末日例外。 https://www.atpress.ne.jp/news/658457\n延伸：可延伸商業內容：萬座王子飯店住宿比較與晚到接待檢查；已讀Trip.com與Klook住宿頁，但不保證本季庫存、政策或佣金。；行程攻略：去程入境緩衝與返程航班選時；不把住宿當成含巴士票、雪票或租裝備。\n獨立留言開頭（範本／待填網址，未代發）：如果打算搭這班車住萬座，訂房前先確認23:30後抵達的接待安排，也看清餐食與取消條件；住宿預訂不等於含巴士或雪票。\n\n\n廣島機場設施費上限獲准調整：國內線成人500、國際線2,540日圓\n1/3\n看到「廣島機場設施費500日圓」，先別拿來算台灣直飛廣島的費用：500是國內線成人上限。\n\n12/18 國交省核准的新上限，國際線成人是2,540日圓。公告列明2027/4/1以後發券起，費用包含在航空券內收取。\n\n這是上限核准消息；你的實際票款仍要看航空公司的售票明細。\n\n2/3\n新上限都是含稅金額：\n・國內線：成人500、兒童250日圓。\n・國際線：成人2,540、兒童1,270日圓。\n\n兩者成人都是滿12歲，但兒童起算不同：國內線滿3歲、國際線滿2歲，皆到未滿12歲。更小的孩子若使用兒童航空券，仍適用兒童費用。\n\n帶孩子轉機時，別用同一個年齡門檻直接套所有航段。\n\n3/3\n買明年機票時，先確認是否經廣島、航段是國內還是國際，再檢查發券日與票價明細。\n\n公告寫的是4/1以後發券，不能只用旅行日期判斷；也不能把核准上限自行乘二，說所有來回行程都一定收這個總額。改票重開或其他特殊情況，請售票航空公司確認。\n\n官方上限與適用條件：https://www.mlit.go.jp/report/press/kouku05_hh_000257.html\n推薦切角與開頭：\n國內國際：廣島機場500日圓是哪一種航段？台灣直飛要看另一欄。\n兒童門檻：同樣是廣島機場，國內線與國際線的兒童起算年齡不同。\n發券日期：廣島新設施費公告看的是4/1以後發券，別只看旅遊日期。\n費用閱讀：設施費會含在機票內，讀明細比到機場才找繳費櫃台有用。\n核准上限：廣島機場核准新費用上限；這不等於你的來回機票總額已經確定。\n可搭配圖片：\n按國交省公告自製國內／國際成人兒童對照表，標示『核准上限』與發券日。原頁照片或版面商用轉載權未確認。 https://www.mlit.go.jp/report/press/kouku05_hh_000257.html\n延伸：可延伸廣島直飛與國內轉機的票價明細解讀；不為分潤硬推住宿或機場巴士。\n獨立留言開頭（範本／待填網址，未代發）：本題不推薦分潤留言\n"
+}
