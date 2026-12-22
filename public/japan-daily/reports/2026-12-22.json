@@ -1,0 +1,1881 @@
+{
+  "date": "2026-12-22",
+  "cutoff": "2026-12-22 10:06:48 Asia/Taipei（日本11:06:48 Asia/Tokyo）",
+  "scopeNote": "15個不同事件候選，4題完成核心交叉查核，11題待查或時效不足，不湊10題。未完成新聞查核者八項分數與星等null＝未評估，非0分。先建立候選及排除原因，再比較合格4題。全國區域掃描包含北海道、東北、關東、北陸、中部與名古屋、關西、中國、四國、九州及沖繩；不代表普查或每區都有合格新聞。已對照12/20–21報告：難波動物園、民泊、機場費未重選；史萊姆今天補到原廠網店頁與新的受理節點，上越休業有新進展但只列待查。排名依89/88/86/84編輯內容潛力，無合格社群熱度，不能稱社群榜。推薦標籤給第2題GODIVA，並不預先代使用者選取。",
+  "trends": [
+    "已交叉查證：Lawson四款GODIVA聯名今天發售；兩款Tirol各108日圓是單顆含稅價。",
+    "已交叉查證：史萊姆軟糖網店預定今天11:00 JST受理；實際商品列表仍標預約、12/26發售，不能保證今天出貨。",
+    "已交叉查證的預測：HBC與Weathernews皆提醒聖誕後風雪風險；各自地區與時間不同，不能寫成已確定全面停駛。",
+    "已交叉查證：函館仍提醒北海道・三陸沖後發地震備災，地方列至12/25 22:00 JST；不是今天新發布，也不是地震預言。",
+    "單一官方新進展：上越國際12/22 08:00公告至12/24休業；12/25以後未定，尚缺第二來源，列待查。",
+    "編輯觀察：今天最容易誤讀的是商品上市／預約／到貨，以及天氣預報／實際運行；草稿優先拆清楚。",
+    "社群查核限制：15題分組搜尋，沒有題目達兩位作者的近期原文與讚／留言數門檻，無法建立本期熱榜。"
+  ],
+  "choice": {
+    "id": "lawson-godiva-four-20261222",
+    "title": "Lawson今天上架GODIVA四款：108日圓是單顆Tirol，不是一整袋",
+    "score": 88,
+    "reason": "編輯推薦標籤，非替使用者選題。今天發售、108日圓單顆與排除店型都具體，近期在日旅客容易停下核對、分享同行者並保存品項表；不需要假設社群爆紅。",
+    "versusSecond": "內容總分第一的風雪提醒有更高行前實用性，仍優先列出；日常發文推薦GODIVA，因今天上市節點明確、四款價格可直接比較，資訊比未來天氣預測穩定。",
+    "publishAt": "12/22 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）",
+    "audience": "正在日本或本週赴日、會逛Lawson的台灣旅客",
+    "angle": "108日圓是單顆；四品項價格與店型限制",
+    "lifecycle": "1週"
+  },
+  "top10": [
+    {
+      "id": "christmas-snow-forecast-20261221",
+      "title": "聖誕赴北海道：12/25晚起留意風雪，預報不等於已停駛",
+      "category": "季節情報",
+      "region": "北海道及日本海側；各地影響須分別確認",
+      "announcementDate": "Weathernews 12/21（無時刻）；HBC 12/21 14:30 JST",
+      "eventDate": "預測12/25晚–26北海道風雪增強；12/26–27日本海側留意雪與暴風雪",
+      "scoreBreakdown": {
+        "即時性": 19,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 13,
+        "實用性": 15,
+        "稀缺性": 7,
+        "視覺吸引力": 6,
+        "標題吸引力": 4,
+        "延伸內容價值": 5
+      },
+      "score": 89,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "48小時內報導；官方日期無時刻，不宣稱精確24小時",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "12/22 11:30 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "聖誕移動旅客可以提早調整轉乘緩衝；分享給同行者比單看全國雪圖更實用。",
+      "facts": "Weathernews 12/21年末年始預測指出12/26–27冬型氣壓與強冷空氣，日本海側有雪／暴風雪風險；HBC氣象預報員12/21指出北海道12/25晚至26日雪風增強。兩份預報範圍不同，只交叉支持聖誕後風雪風險，不能說每個城市同時大雪。本期沒有查證到與此預報對應的特定航班取消或JR停駛公告；12/28轉平穩仍是預測，不能保證。無門票、價格或外國人資格問題。建議出發前重查本人班次及所在地警報。",
+      "sources": [
+        {
+          "label": "Weathernews原始預測",
+          "url": "https://jp.weathernews.com/news/58472/"
+        },
+        {
+          "label": "原始預測PDF",
+          "url": "https://jp.weathernews.com/wp-content/uploads/2026/12/20261221_nenmatsunenshi.pdf"
+        },
+        {
+          "label": "HBC氣象預報員獨立地區預報",
+          "url": "https://newsdig.tbs.co.jp/articles/hbc/3172013?display=1"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"後発地震\" OR \"年末年始\" \"寒波\" OR \"スライムグミ\") (site:threads.com OR site:facebook.com OR site:instagram.com OR site:x.com OR site:dcard.tw OR site:ptt.cc OR site:tiktok.com OR site:youtube.com) after:2026-12-20",
+          "日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "聖誕節在北海道移動，先替 12/25 晚上到 12/26 的交通留一點緩衝。\n\nHBC 12/21 的北海道預報指出，這段時間雪和風可能增強；Weathernews 同日也提醒，12/26～27 日本海側要留意降雪及暴風雪。這是天氣預測，目前不能直接寫成「你的航班或列車已取消」。",
+          "兩份預報看的範圍不同：HBC 談北海道，Weathernews 談全國年末年始天氣。不要把日本海側的風雪風險，套成東京、大阪或每個滑雪場都會停擺。\n\n排跨城市移動時，可以先確認轉乘間隔、住宿取消期限，以及錯過原班次後的替代路線；這些是行程準備建議，不是業者已公布的停駛安排。",
+          "出發前按自己的路線重查：航空公司航班狀態、鐵路營運資訊，再看目的地當地預報。不要只憑一張全國雪圖決定取消整趟旅行。\n\n這份資訊依 12/21 預報整理，後續位置與強度仍可能調整，12/28 轉穩也不是保證。原始預測與地區報導：\nhttps://jp.weathernews.com/news/58472/\nhttps://newsdig.tbs.co.jp/articles/hbc/3172013?display=1"
+        ],
+        "angles": [
+          {
+            "name": "交通緩衝",
+            "opening": "12/25 晚上要在北海道轉車或搭飛機，先替行程留點緩衝。"
+          },
+          {
+            "name": "預報辨識",
+            "opening": "看到聖誕風雪預報，先別把它讀成「列車已停駛」。"
+          },
+          {
+            "name": "區域差異",
+            "opening": "北海道與日本海側的風雪提醒，不能直接套用全日本。"
+          },
+          {
+            "name": "同行提醒",
+            "opening": "聖誕行程最先要確認的，可能是轉乘間隔。"
+          },
+          {
+            "name": "更新節奏",
+            "opening": "12/21 的預報能拿來準備，不能當成 12/26 當天的運行狀態。"
+          }
+        ],
+        "images": [
+          {
+            "description": "Weathernews原始預測圖；須保留預測發布日與區域圖例。可找到素材，不代表已取得商用授權。",
+            "url": "https://jp.weathernews.com/news/58472/"
+          }
+        ],
+        "extensions": [
+          "可延伸冬季轉乘與班次查詢攻略；本題不建議分潤商品。"
+        ]
+      }
+    },
+    {
+      "id": "lawson-godiva-four-20261222",
+      "title": "Lawson今天上架GODIVA四款：108日圓是單顆Tirol，不是一整袋",
+      "category": "美食",
+      "region": "日本Lawson；Tirol不含Natural Lawson與Lawson Store 100",
+      "announcementDate": "Tirol原始公告11/27 11:00 JST；Gourmet Watch 12/21 16:07 JST",
+      "eventDate": "12/22發售；門市進貨及庫存不同",
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 19,
+        "社群討論潛力": 13,
+        "實用性": 13,
+        "稀缺性": 7,
+        "視覺吸引力": 9,
+        "標題吸引力": 4,
+        "延伸內容價值": 3
+      },
+      "score": 88,
+      "stars": {
+        "viral": 4,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "今天上市例外；11/27原公告超過7天，非今天新公布",
+      "lifecycle": "1週",
+      "publishDecision": "現在發",
+      "publishAt": "12/22 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "金額、包裝單位與門市限制具體，適合近期在日旅客分享採買；視覺可由官方產品圖支持。",
+      "facts": "Lawson官方與Gourmet Watch確認12/22四款：ショコラ・ラテ375日圓、じゃがチョコプレミアム48g 498日圓、Tirol生もちきなこ與生チョコ仕立て各單顆108日圓，均含稅。Tirol原廠11/27公告明列Natural Lawson及Lawson Store 100除外，部分門市不販售，售完結束；不宣稱已售罄或全店有貨。飲品所用巧克力的比利時來源描述不能誤寫整杯100%巧克力。無旅客國籍限定資訊；門市購買，不需要旅遊票券。",
+      "sources": [
+        {
+          "label": "Lawson官方四款與價格",
+          "url": "https://www.lawson.co.jp/lab/uchicafe/art/1534958_4787.html"
+        },
+        {
+          "label": "Gourmet Watch 12/21獨立編輯報導",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2166585.html"
+        },
+        {
+          "label": "Tirol原廠11/27公告",
+          "url": "https://prtimes.com/main/html/rd/p/000000844.000003467.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "\"ゴディバ\" \"チロル\" \"12月22日\" site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com",
+          "日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "在日本逛 Lawson，今天可以留意 108 日圓的 GODIVA 聯名 Tirol——價格是「一顆」，不是一袋。\n\n12/22 上市的是生もちきなこ、生チョコ仕立て兩款，各含稅 108 日圓。同一天還有巧克力拿鐵與じゃがチョコ，共四款可以按口味挑，不用把不同包裝的價格混在一起。",
+          "四款含稅價格先對好：\n• ショコラ・ラテ：375 日圓\n• じゃがチョコプレミアム：48g，498 日圓\n• Tirol 生もちきなこ：單顆108 日圓\n• Tirol 生チョコ仕立て：單顆108 日圓\n\n拿鐵、盒裝零食和單顆巧克力是不同品項；想找小份量伴手小物，可以先看最後兩款，口味與過敏原仍以包裝標示為準。",
+          "找 Tirol 時記得看店型：原廠公告排除 Natural Lawson、Lawson Store 100，部分一般門市也可能沒有販售。12/22 是發售日，不代表每間店同時進貨或現在仍有貨。\n\n先把商品日文名稱留在手機，到店直接對包裝；不用為了未確認的庫存特地繞遠路。官方四款與價目：\nhttps://www.lawson.co.jp/lab/uchicafe/art/1534958_4787.html"
+        ],
+        "angles": [
+          {
+            "name": "單位澄清",
+            "opening": "GODIVA 聯名108日圓，先看清楚：這次是單顆Tirol。"
+          },
+          {
+            "name": "四款比較",
+            "opening": "今天 Lawson 四款 GODIVA 新品，108～498日圓怎麼分？"
+          },
+          {
+            "name": "門市避雷",
+            "opening": "找這兩款聯名Tirol，Natural Lawson和Lawson Store 100不在販售範圍。"
+          },
+          {
+            "name": "上市與庫存",
+            "opening": "12/22上市，不等於每一家Lawson現在都有貨。"
+          },
+          {
+            "name": "小份量採買",
+            "opening": "想少量試口味，今天的新聯名有兩款單顆108日圓。"
+          }
+        ],
+        "images": [
+          {
+            "description": "Lawson四款商品官方圖片，搭配自製價格與單位表；素材可找到，商用／轉載授權未確認。",
+            "url": "https://www.lawson.co.jp/lab/uchicafe/art/1534958_4787.html"
+          }
+        ],
+        "extensions": [
+          "可延伸便利商店小份量伴手禮比較；本題不建議旅遊商品分潤。"
+        ]
+      }
+    },
+    {
+      "id": "hokkaido-sanriku-advisory-20261219",
+      "title": "北海道、三陸沿岸行前提醒：後發地震注意資訊仍在備災窗口",
+      "category": "重大時事",
+      "region": "北海道、三陸相關地區；函館地方公告另列期限",
+      "announcementDate": "氣象廳12/19 00:15 JST發布；函館12/19公開、12/21更新",
+      "eventDate": "12/18地震後約一週；函館列至12/25 22:00 JST",
+      "scoreBreakdown": {
+        "即時性": 17,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 12,
+        "實用性": 15,
+        "稀缺性": 7,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "score": 86,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "7天內重要行前提醒例外；不是今天新發布，無今日大量討論證據",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "12/22 11:30 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "近期沿海旅客須知道住宿避難路線與地方指示；適合同行分享，避免把風險提醒誤傳成必定發震。",
+      "facts": "氣象廳專頁與函館市確認注意資訊；函館明列至12/25 22:00 JST加強備災。岩沼市說明仍持續日常社會經濟活動、重新確認備災。資訊表示相對風險升高，不是預測必有更大地震，不等於所有地區同等風險或一律停止旅行；期限過後也不表示風險歸零。旅客應依住宿地政府避難指示；本期沒有據此確認所有交通／景點正常，也沒有確認全面停駛。",
+      "sources": [
+        {
+          "label": "氣象廳本次地震專頁",
+          "url": "https://www.jma.go.jp/jma/menu/20261218_hokkaido_touhouoki_jishin.html"
+        },
+        {
+          "label": "函館市期限與備災提醒",
+          "url": "https://www.city.hakodate.hokkaido.jp/docs/2026121900010/"
+        },
+        {
+          "label": "岩沼市日常活動與準備說明",
+          "url": "https://www.city.iwanuma.miyagi.jp/bosai/bosai-bohan/bosai/2022-1124-1915-39.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"後発地震\" OR \"年末年始\" \"寒波\" OR \"スライムグミ\") (site:threads.com OR site:facebook.com OR site:instagram.com OR site:x.com OR site:dcard.tw OR site:ptt.cc OR site:tiktok.com OR site:youtube.com) after:2026-12-20",
+          "日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "這幾天前往北海道、三陸相關地區，先確認住宿附近的避難路線。\n\n12/19發布的「北海道・三陸沖後發地震注意資訊」仍須留意；函館市列出的加強備災時間到12/25 22:00（日本時間）。這代表需提高準備，不是預測某一天一定發生更大地震，也不是全日本一律停下旅行。",
+          "地方政府的說明是：持續日常活動，同時重新確認地震準備。對旅客來說，可以先問住宿方最近的避難地點、離開房間與建築物的路線，並確認同行者的聯絡方式。\n\n這些是依備災原則整理的行前步驟；實際避難行動仍以所在地政府、警報與現場指示為準，不能拿別座城市的安排直接套用。",
+          "不要把12/25 22:00讀成「過了就完全安全」，也別把注意資訊當作某班飛機或火車已取消的證據。要確認行程，請分開查地方防災公告與交通業者運行狀態。\n\n出發前重新看這兩個原始頁面，確認有沒有後續更新：\nhttps://www.city.hakodate.hokkaido.jp/docs/2026121900010/\nhttps://www.jma.go.jp/jma/menu/20261218_hokkaido_touhouoki_jishin.html"
+        ],
+        "angles": [
+          {
+            "name": "住宿準備",
+            "opening": "去北海道、三陸相關地區前，先問清楚住宿附近怎麼避難。"
+          },
+          {
+            "name": "期限辨識",
+            "opening": "函館列出12/25 22:00備災窗口，不代表之後風險歸零。"
+          },
+          {
+            "name": "資訊澄清",
+            "opening": "後發地震注意資訊，不是「某天一定大地震」的預言。"
+          },
+          {
+            "name": "同行分享",
+            "opening": "行程表之外，這幾天也把避難地點傳給同行者。"
+          },
+          {
+            "name": "分開查核",
+            "opening": "地震注意資訊與列車停駛，是兩件要分開確認的事。"
+          }
+        ],
+        "images": [
+          {
+            "description": "可自製『發布日／地方備災期限／查詢入口』資訊卡；勿用舊災損照片暗示今日現況。政府頁素材轉載授權另查。",
+            "url": "https://www.city.hakodate.hokkaido.jp/docs/2026121900010/"
+          }
+        ],
+        "extensions": [
+          "可延伸住宿避難路線與地方防災資訊查詢教學；不建議分潤。"
+        ]
+      }
+    },
+    {
+      "id": "dragonquest-slime-gummy-estore-20261222",
+      "title": "史萊姆軟糖網店今天受理：頁面標12/26發售，別當作今天寄到",
+      "category": "購物",
+      "region": "日本全國通路及Square Enix e-STORE",
+      "announcementDate": "原廠12/18 11:56 JST；Gourmet Watch 12/18 20:05 JST",
+      "eventDate": "實體12/21起陸續；e-STORE 12/22 11:00 JST開始，頁面預約商品發售日12/26",
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 17,
+        "社群討論潛力": 12,
+        "實用性": 12,
+        "稀缺性": 7,
+        "視覺吸引力": 9,
+        "標題吸引力": 4,
+        "延伸內容價值": 3
+      },
+      "score": 84,
+      "stars": {
+        "viral": 4,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "今天網店受理例外；12/18原公告，沒有今日大量討論證據",
+      "lifecycle": "1週",
+      "publishDecision": "晚上發",
+      "publishAt": "12/22 20:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "IP辨識度高，預約與發售日落差、口味不保證全入袋是有用的購買限制；比只轉貼新品圖更值得收藏。",
+      "facts": "原廠與Gourmet Watch確認40g史萊姆軟糖建議含稅238日圓、實體12/21陸續上市、e-STORE預定12/22 11:00 JST開始。實際讀取e-STORE原始HTML商品列表：單包238日圓、10個BOX 2376日圓，均標預約商品、發售日2026/12/26；不可把10盒價自行算成2380。三種造型口味有汽水、哈密瓜、可樂，但原廠明列一袋可能只有一種，非保證集齊。未操作結帳，不確認當下庫存、出貨日、抵達日、海外配送或台灣地址可用；外國旅客不能假定能寄飯店，須先確認收件條件。",
+      "sources": [
+        {
+          "label": "e-STORE原始商品列表；直接HTTP讀取核對預約／發售日",
+          "url": "https://store.jp.square-enix.com/estore/e/ef-DQ-SGM-2612/"
+        },
+        {
+          "label": "原廠公告",
+          "url": "https://prtimes.com/main/html/rd/p/000000480.000128734.html"
+        },
+        {
+          "label": "Gourmet Watch原始報導",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2166217.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"後発地震\" OR \"年末年始\" \"寒波\" OR \"スライムグミ\") (site:threads.com OR site:facebook.com OR site:instagram.com OR site:x.com OR site:dcard.tw OR site:ptt.cc OR site:tiktok.com OR site:youtube.com) after:2026-12-20",
+          "日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "想買史萊姆軟糖，先把三個日期分開：日本實體通路12/21起陸續上市；Square Enix e-STORE預定今天12/22 11:00開始受理，但商品頁標的是「預約商品、12/26發售」。\n\n所以今天能看到商品頁，不代表今天就出貨或寄到飯店。短期赴日、很快要退房的人，尤其要先確認收件安排。",
+          "這款是40g軟糖，單包建議含稅238日圓。e-STORE本次讀到的價格是單包238日圓、10個BOX 2376日圓；不要直接把單包價乘十當成官方盒價。\n\n造型口味有汽水史萊姆、哈密瓜泡沫史萊姆、可樂金屬史萊姆，但原廠說明一袋可能只有一種。買一包不等於保證收齊三種，也沒有查到可保證抽中特定造型的方式。",
+          "要走網購，先在商品頁核對發售日、配送及收件條件，再決定是否下單；本次沒有完成結帳，也未確認即時庫存、海外配送或到貨日。\n\n若只在日本短住，可以到實體通路看當店進貨情形，別把「陸續上市」讀成每店都有。原廠網店：\nhttps://store.jp.square-enix.com/estore/e/ef-DQ-SGM-2612/"
+        ],
+        "angles": [
+          {
+            "name": "日期陷阱",
+            "opening": "今天受理史萊姆軟糖，商品頁卻標12/26發售：短住旅客先別急著寄飯店。"
+          },
+          {
+            "name": "包裝價格",
+            "opening": "單包238日圓、10個BOX 2376日圓，以商品頁各自標價為準。"
+          },
+          {
+            "name": "造型限制",
+            "opening": "史萊姆軟糖有三種造型，但買一袋不保證三種都有。"
+          },
+          {
+            "name": "實體與網店",
+            "opening": "12/21實體陸續上市、12/22網店受理，是不同購買節奏。"
+          },
+          {
+            "name": "收件攻略",
+            "opening": "退房前收不收得到，不能只看網店開始受理的日期。"
+          }
+        ],
+        "images": [
+          {
+            "description": "原廠公告包裝與造型圖，可搭配自製三日期比較；素材可找到，商用與轉載授權未確認。",
+            "url": "https://prtimes.com/main/html/rd/p/000000480.000128734.html"
+          }
+        ],
+        "extensions": [
+          "可延伸日本限定食品採買與飯店收件條件；本期不建議旅遊分潤。"
+        ]
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "christmas-snow-forecast-20261221",
+      "title": "聖誕赴北海道：12/25晚起留意風雪，預報不等於已停駛",
+      "category": "季節情報",
+      "region": "北海道及日本海側；各地影響須分別確認",
+      "announcementDate": "Weathernews 12/21（無時刻）；HBC 12/21 14:30 JST",
+      "eventDate": "預測12/25晚–26北海道風雪增強；12/26–27日本海側留意雪與暴風雪",
+      "scoreBreakdown": {
+        "即時性": 19,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 13,
+        "實用性": 15,
+        "稀缺性": 7,
+        "視覺吸引力": 6,
+        "標題吸引力": 4,
+        "延伸內容價值": 5
+      },
+      "score": 89,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "48小時內報導；官方日期無時刻，不宣稱精確24小時",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "12/22 11:30 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "聖誕移動旅客可以提早調整轉乘緩衝；分享給同行者比單看全國雪圖更實用。",
+      "facts": "Weathernews 12/21年末年始預測指出12/26–27冬型氣壓與強冷空氣，日本海側有雪／暴風雪風險；HBC氣象預報員12/21指出北海道12/25晚至26日雪風增強。兩份預報範圍不同，只交叉支持聖誕後風雪風險，不能說每個城市同時大雪。本期沒有查證到與此預報對應的特定航班取消或JR停駛公告；12/28轉平穩仍是預測，不能保證。無門票、價格或外國人資格問題。建議出發前重查本人班次及所在地警報。",
+      "sources": [
+        {
+          "label": "Weathernews原始預測",
+          "url": "https://jp.weathernews.com/news/58472/"
+        },
+        {
+          "label": "原始預測PDF",
+          "url": "https://jp.weathernews.com/wp-content/uploads/2026/12/20261221_nenmatsunenshi.pdf"
+        },
+        {
+          "label": "HBC氣象預報員獨立地區預報",
+          "url": "https://newsdig.tbs.co.jp/articles/hbc/3172013?display=1"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"後発地震\" OR \"年末年始\" \"寒波\" OR \"スライムグミ\") (site:threads.com OR site:facebook.com OR site:instagram.com OR site:x.com OR site:dcard.tw OR site:ptt.cc OR site:tiktok.com OR site:youtube.com) after:2026-12-20",
+          "日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20"
+        ]
+      },
+      "status": "入選",
+      "notSelectedReason": "—"
+    },
+    {
+      "id": "lawson-godiva-four-20261222",
+      "title": "Lawson今天上架GODIVA四款：108日圓是單顆Tirol，不是一整袋",
+      "category": "美食",
+      "region": "日本Lawson；Tirol不含Natural Lawson與Lawson Store 100",
+      "announcementDate": "Tirol原始公告11/27 11:00 JST；Gourmet Watch 12/21 16:07 JST",
+      "eventDate": "12/22發售；門市進貨及庫存不同",
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 19,
+        "社群討論潛力": 13,
+        "實用性": 13,
+        "稀缺性": 7,
+        "視覺吸引力": 9,
+        "標題吸引力": 4,
+        "延伸內容價值": 3
+      },
+      "score": 88,
+      "stars": {
+        "viral": 4,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "今天上市例外；11/27原公告超過7天，非今天新公布",
+      "lifecycle": "1週",
+      "publishDecision": "現在發",
+      "publishAt": "12/22 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "金額、包裝單位與門市限制具體，適合近期在日旅客分享採買；視覺可由官方產品圖支持。",
+      "facts": "Lawson官方與Gourmet Watch確認12/22四款：ショコラ・ラテ375日圓、じゃがチョコプレミアム48g 498日圓、Tirol生もちきなこ與生チョコ仕立て各單顆108日圓，均含稅。Tirol原廠11/27公告明列Natural Lawson及Lawson Store 100除外，部分門市不販售，售完結束；不宣稱已售罄或全店有貨。飲品所用巧克力的比利時來源描述不能誤寫整杯100%巧克力。無旅客國籍限定資訊；門市購買，不需要旅遊票券。",
+      "sources": [
+        {
+          "label": "Lawson官方四款與價格",
+          "url": "https://www.lawson.co.jp/lab/uchicafe/art/1534958_4787.html"
+        },
+        {
+          "label": "Gourmet Watch 12/21獨立編輯報導",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2166585.html"
+        },
+        {
+          "label": "Tirol原廠11/27公告",
+          "url": "https://prtimes.com/main/html/rd/p/000000844.000003467.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "\"ゴディバ\" \"チロル\" \"12月22日\" site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com",
+          "日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20"
+        ]
+      },
+      "status": "入選",
+      "notSelectedReason": "—"
+    },
+    {
+      "id": "hokkaido-sanriku-advisory-20261219",
+      "title": "北海道、三陸沿岸行前提醒：後發地震注意資訊仍在備災窗口",
+      "category": "重大時事",
+      "region": "北海道、三陸相關地區；函館地方公告另列期限",
+      "announcementDate": "氣象廳12/19 00:15 JST發布；函館12/19公開、12/21更新",
+      "eventDate": "12/18地震後約一週；函館列至12/25 22:00 JST",
+      "scoreBreakdown": {
+        "即時性": 17,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 12,
+        "實用性": 15,
+        "稀缺性": 7,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "score": 86,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "7天內重要行前提醒例外；不是今天新發布，無今日大量討論證據",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "12/22 11:30 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "近期沿海旅客須知道住宿避難路線與地方指示；適合同行分享，避免把風險提醒誤傳成必定發震。",
+      "facts": "氣象廳專頁與函館市確認注意資訊；函館明列至12/25 22:00 JST加強備災。岩沼市說明仍持續日常社會經濟活動、重新確認備災。資訊表示相對風險升高，不是預測必有更大地震，不等於所有地區同等風險或一律停止旅行；期限過後也不表示風險歸零。旅客應依住宿地政府避難指示；本期沒有據此確認所有交通／景點正常，也沒有確認全面停駛。",
+      "sources": [
+        {
+          "label": "氣象廳本次地震專頁",
+          "url": "https://www.jma.go.jp/jma/menu/20261218_hokkaido_touhouoki_jishin.html"
+        },
+        {
+          "label": "函館市期限與備災提醒",
+          "url": "https://www.city.hakodate.hokkaido.jp/docs/2026121900010/"
+        },
+        {
+          "label": "岩沼市日常活動與準備說明",
+          "url": "https://www.city.iwanuma.miyagi.jp/bosai/bosai-bohan/bosai/2022-1124-1915-39.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"後発地震\" OR \"年末年始\" \"寒波\" OR \"スライムグミ\") (site:threads.com OR site:facebook.com OR site:instagram.com OR site:x.com OR site:dcard.tw OR site:ptt.cc OR site:tiktok.com OR site:youtube.com) after:2026-12-20",
+          "日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20"
+        ]
+      },
+      "status": "入選",
+      "notSelectedReason": "—"
+    },
+    {
+      "id": "dragonquest-slime-gummy-estore-20261222",
+      "title": "史萊姆軟糖網店今天受理：頁面標12/26發售，別當作今天寄到",
+      "category": "購物",
+      "region": "日本全國通路及Square Enix e-STORE",
+      "announcementDate": "原廠12/18 11:56 JST；Gourmet Watch 12/18 20:05 JST",
+      "eventDate": "實體12/21起陸續；e-STORE 12/22 11:00 JST開始，頁面預約商品發售日12/26",
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 17,
+        "社群討論潛力": 12,
+        "實用性": 12,
+        "稀缺性": 7,
+        "視覺吸引力": 9,
+        "標題吸引力": 4,
+        "延伸內容價值": 3
+      },
+      "score": 84,
+      "stars": {
+        "viral": 4,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "今天網店受理例外；12/18原公告，沒有今日大量討論證據",
+      "lifecycle": "1週",
+      "publishDecision": "晚上發",
+      "publishAt": "12/22 20:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "IP辨識度高，預約與發售日落差、口味不保證全入袋是有用的購買限制；比只轉貼新品圖更值得收藏。",
+      "facts": "原廠與Gourmet Watch確認40g史萊姆軟糖建議含稅238日圓、實體12/21陸續上市、e-STORE預定12/22 11:00 JST開始。實際讀取e-STORE原始HTML商品列表：單包238日圓、10個BOX 2376日圓，均標預約商品、發售日2026/12/26；不可把10盒價自行算成2380。三種造型口味有汽水、哈密瓜、可樂，但原廠明列一袋可能只有一種，非保證集齊。未操作結帳，不確認當下庫存、出貨日、抵達日、海外配送或台灣地址可用；外國旅客不能假定能寄飯店，須先確認收件條件。",
+      "sources": [
+        {
+          "label": "e-STORE原始商品列表；直接HTTP讀取核對預約／發售日",
+          "url": "https://store.jp.square-enix.com/estore/e/ef-DQ-SGM-2612/"
+        },
+        {
+          "label": "原廠公告",
+          "url": "https://prtimes.com/main/html/rd/p/000000480.000128734.html"
+        },
+        {
+          "label": "Gourmet Watch原始報導",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2166217.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"後発地震\" OR \"年末年始\" \"寒波\" OR \"スライムグミ\") (site:threads.com OR site:facebook.com OR site:instagram.com OR site:x.com OR site:dcard.tw OR site:ptt.cc OR site:tiktok.com OR site:youtube.com) after:2026-12-20",
+          "日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20"
+        ]
+      },
+      "status": "入選",
+      "notSelectedReason": "—"
+    },
+    {
+      "id": "hankyu-fukutabi-20261222",
+      "title": "阪急福たびフェア",
+      "category": "票券",
+      "region": "全國出發商品",
+      "announcementDate": "12/16",
+      "eventDate": "12/22–2027/1/12",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "尚未完全確認；詳見公告日期與未入選原因",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "未建議",
+      "why": "已讀官方PDF；優惠限指定條件，外國旅客資格與適用商品未齊，未取得獨立交叉查核。",
+      "facts": "已讀官方PDF；優惠限指定條件，外國旅客資格與適用商品未齊，未取得獨立交叉查核。",
+      "sources": [
+        {
+          "label": "原始候選來源；讀取狀態見查核註記",
+          "url": "https://www.hankyu-hanshin.co.jp/release/2026/12/00bbe18388cd519f2b78c6aa8618300d72d5fed8.pdf"
+        }
+      ],
+      "status": "未入選",
+      "notSelectedReason": "已讀官方PDF；優惠限指定條件，外國旅客資格與適用商品未齊，未取得獨立交叉查核。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "新聞核心條件尚未齊，不先以商業需求推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已讀官方PDF；優惠限指定條件，外國旅客資格與適用商品未齊，未取得獨立交叉查核。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"福たび\" OR \"Imperial HOURS\" OR \"BnA noie\" OR \"セボンスター\") (site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com) after:2026-12-20"
+        ]
+      }
+    },
+    {
+      "id": "imperial-hours-20261221",
+      "title": "京都帝國飯店Imperial HOURS",
+      "category": "住宿",
+      "region": "京都",
+      "announcementDate": "12/18",
+      "eventDate": "12/21起預約；入住條件待確認",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "尚未完全確認；詳見公告日期與未入選原因",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "未建議",
+      "why": "已讀官方發布PDF；2晚最長57小時方案，價格／適用入住日期與第二來源未完整確認。",
+      "facts": "已讀官方發布PDF；2晚最長57小時方案，價格／適用入住日期與第二來源未完整確認。",
+      "sources": [
+        {
+          "label": "原始候選來源；讀取狀態見查核註記",
+          "url": "https://cdn.kyodonewsprwire.jp/prwfile/release/M100588/202612172584/_prw_OR1fl_qOm7Qs45.pdf"
+        }
+      ],
+      "status": "未入選",
+      "notSelectedReason": "已讀官方發布PDF；2晚最長57小時方案，價格／適用入住日期與第二來源未完整確認。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "新聞核心條件尚未齊，不先以商業需求推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已讀官方發布PDF；2晚最長57小時方案，價格／適用入住日期與第二來源未完整確認。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"福たび\" OR \"Imperial HOURS\" OR \"BnA noie\" OR \"セボンスター\") (site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com) after:2026-12-20"
+        ]
+      }
+    },
+    {
+      "id": "bna-maebashi-20261221",
+      "title": "BnA noie Maebashi全面開幕",
+      "category": "住宿",
+      "region": "群馬・前橋",
+      "announcementDate": "原公告日期未確認",
+      "eventDate": "12/21",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "尚未完全確認；詳見公告日期與未入選原因",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "未建議",
+      "why": "已開啟官方頁；住宿價格及獨立第二來源不足，不把品牌公告與其轉載算兩次確認。",
+      "facts": "已開啟官方頁；住宿價格及獨立第二來源不足，不把品牌公告與其轉載算兩次確認。",
+      "sources": [
+        {
+          "label": "原始候選來源；讀取狀態見查核註記",
+          "url": "https://www.bna-hotel.com/noie-maebashi"
+        }
+      ],
+      "status": "未入選",
+      "notSelectedReason": "已開啟官方頁；住宿價格及獨立第二來源不足，不把品牌公告與其轉載算兩次確認。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "新聞核心條件尚未齊，不先以商業需求推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已開啟官方頁；住宿價格及獨立第二來源不足，不把品牌公告與其轉載算兩次確認。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"福たび\" OR \"Imperial HOURS\" OR \"BnA noie\" OR \"セボンスター\") (site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com) after:2026-12-20"
+        ]
+      }
+    },
+    {
+      "id": "sanx-sebonstar-20261222",
+      "title": "San-X聯名Sebonstar全國上市",
+      "category": "購物",
+      "region": "全國",
+      "announcementDate": "11/10",
+      "eventDate": "12/22；部分先行11/24",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "尚未完全確認；詳見公告日期與未入選原因",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "未建議",
+      "why": "已讀官方PDF；今天上市可作舊公告例外，但價格及第二來源不足。",
+      "facts": "已讀官方PDF；今天上市可作舊公告例外，但價格及第二來源不足。",
+      "sources": [
+        {
+          "label": "原始候選來源；讀取狀態見查核註記",
+          "url": "https://www.san-x.co.jp/release/26.11-10_SXU_sebonstar.pdf"
+        }
+      ],
+      "status": "未入選",
+      "notSelectedReason": "已讀官方PDF；今天上市可作舊公告例外，但價格及第二來源不足。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "新聞核心條件尚未齊，不先以商業需求推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已讀官方PDF；今天上市可作舊公告例外，但價格及第二來源不足。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"福たび\" OR \"Imperial HOURS\" OR \"BnA noie\" OR \"セボンスター\") (site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com) after:2026-12-20"
+        ]
+      }
+    },
+    {
+      "id": "fukuyama-moriya-20261222",
+      "title": "守屋壽收藏：西洋傳達的近世日本",
+      "category": "活動",
+      "region": "中國地方・福山",
+      "announcementDate": "未確認",
+      "eventDate": "索引指12/22–2027/2/14，未完全確認",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "尚未完全確認；詳見公告日期與未入選原因",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "未建議",
+      "why": "官方PDF讀取失敗；僅索引線索，票價、日期及展覽實際狀態未完成查核。",
+      "facts": "官方PDF讀取失敗；僅索引線索，票價、日期及展覽實際狀態未完成查核。",
+      "sources": [
+        {
+          "label": "原始候選來源；讀取狀態見查核註記",
+          "url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/351528.pdf"
+        }
+      ],
+      "status": "未入選",
+      "notSelectedReason": "官方PDF讀取失敗；僅索引線索，票價、日期及展覽實際狀態未完成查核。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "新聞核心條件尚未齊，不先以商業需求推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "官方PDF讀取失敗；僅索引線索，票價、日期及展覽實際狀態未完成查核。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20"
+        ]
+      }
+    },
+    {
+      "id": "nta-maintenance-20261222",
+      "title": "日本旅行JR預約維護線索",
+      "category": "交通",
+      "region": "日本旅行訂購服務",
+      "announcementDate": "未確認",
+      "eventDate": "12/22深夜至23日清晨線索；時段待完整核對",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "尚未完全確認；詳見公告日期與未入選原因",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "未建議",
+      "why": "已開啟官方頁，但本期未完整核對受影響功能、時段與第二來源；不是JR全線停止運行。",
+      "facts": "已開啟官方頁，但本期未完整核對受影響功能、時段與第二來源；不是JR全線停止運行。",
+      "sources": [
+        {
+          "label": "原始候選來源；讀取狀態見查核註記",
+          "url": "https://www.nta.co.jp/calendar.htm"
+        }
+      ],
+      "status": "未入選",
+      "notSelectedReason": "已開啟官方頁，但本期未完整核對受影響功能、時段與第二來源；不是JR全線停止運行。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "新聞核心條件尚未齊，不先以商業需求推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已開啟官方頁，但本期未完整核對受影響功能、時段與第二來源；不是JR全線停止運行。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20"
+        ]
+      }
+    },
+    {
+      "id": "alice-matsuyama-20261222",
+      "title": "ALICE松山音樂劇",
+      "category": "活動",
+      "region": "四國・松山",
+      "announcementDate": "未確認",
+      "eventDate": "12/22演出線索",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "尚未完全確認；詳見公告日期與未入選原因",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "未建議",
+      "why": "原PDF讀取失敗，場次及剩餘票未確認；不能推薦已可能截止的購票。",
+      "facts": "原PDF讀取失敗，場次及剩餘票未確認；不能推薦已可能截止的購票。",
+      "sources": [
+        {
+          "label": "原始候選來源；讀取狀態見查核註記",
+          "url": "https://www.rnb.co.jp/files/img/alice2026/event-20261222-01.pdf"
+        }
+      ],
+      "status": "未入選",
+      "notSelectedReason": "原PDF讀取失敗，場次及剩餘票未確認；不能推薦已可能截止的購票。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "新聞核心條件尚未齊，不先以商業需求推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "原PDF讀取失敗，場次及剩餘票未確認；不能推薦已可能截止的購票。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20"
+        ]
+      }
+    },
+    {
+      "id": "r9-kasumigaura-20261221",
+      "title": "HOTEL R9 The Yard霞浦開幕",
+      "category": "住宿",
+      "region": "茨城・霞浦",
+      "announcementDate": "12/21",
+      "eventDate": "12/21開幕公告",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "尚未完全確認；詳見公告日期與未入選原因",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "未建議",
+      "why": "已讀官方開幕公告；缺獨立第二來源，過去優惠至12/21已結束，不當成今日折扣。",
+      "facts": "已讀官方開幕公告；缺獨立第二來源，過去優惠至12/21已結束，不當成今日折扣。",
+      "sources": [
+        {
+          "label": "原始候選來源；讀取狀態見查核註記",
+          "url": "https://develop-group.jp/news/2026/detail/20261221001.html"
+        }
+      ],
+      "status": "未入選",
+      "notSelectedReason": "已讀官方開幕公告；缺獨立第二來源，過去優惠至12/21已結束，不當成今日折扣。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "新聞核心條件尚未齊，不先以商業需求推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已讀官方開幕公告；缺獨立第二來源，過去優惠至12/21已結束，不當成今日折扣。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20"
+        ]
+      }
+    },
+    {
+      "id": "livemax-izumigatake-20261221",
+      "title": "泉ヶ岳溫泉Livemax改裝開幕",
+      "category": "住宿",
+      "region": "東北・仙台",
+      "announcementDate": "未確認",
+      "eventDate": "12/21線索",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "尚未完全確認；詳見公告日期與未入選原因",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "未建議",
+      "why": "已讀訂房平台飯店公告，屬飯店提供內容；未找到獨立交叉來源及完整方案限制。",
+      "facts": "已讀訂房平台飯店公告，屬飯店提供內容；未找到獨立交叉來源及完整方案限制。",
+      "sources": [
+        {
+          "label": "原始候選來源；讀取狀態見查核註記",
+          "url": "https://hotel.travel.rakuten.co.jp/hinfo/?f_no=202888"
+        }
+      ],
+      "status": "未入選",
+      "notSelectedReason": "已讀訂房平台飯店公告，屬飯店提供內容；未找到獨立交叉來源及完整方案限制。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "新聞核心條件尚未齊，不先以商業需求推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已讀訂房平台飯店公告，屬飯店提供內容；未找到獨立交叉來源及完整方案限制。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20"
+        ]
+      }
+    },
+    {
+      "id": "joetsu-closure-20261222",
+      "title": "上越國際延後開放至12/24仍休業",
+      "category": "季節情報",
+      "region": "新潟・南魚沼",
+      "announcementDate": "12/22 08:00 JST",
+      "eventDate": "至12/24休業；12/25後待定",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "尚未完全確認；詳見公告日期與未入選原因",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "未建議",
+      "why": "已讀當日官方公告，較昨日至12/23有新進展；缺同時段第二來源，列單一官方提醒，不進精選。住宿取消條件不能套到所有平台訂單。",
+      "facts": "已讀當日官方公告，較昨日至12/23有新進展；缺同時段第二來源，列單一官方提醒，不進精選。住宿取消條件不能套到所有平台訂單。",
+      "sources": [
+        {
+          "label": "原始候選來源；讀取狀態見查核註記",
+          "url": "https://jkokusai.co.jp/ski/news/"
+        }
+      ],
+      "status": "未入選",
+      "notSelectedReason": "已讀當日官方公告，較昨日至12/23有新進展；缺同時段第二來源，列單一官方提醒，不進精選。住宿取消條件不能套到所有平台訂單。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "新聞核心條件尚未齊，不先以商業需求推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已讀當日官方公告，較昨日至12/23有新進展；缺同時段第二來源，列單一官方提醒，不進精選。住宿取消條件不能套到所有平台訂單。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20"
+        ]
+      }
+    },
+    {
+      "id": "jal-winter-package",
+      "title": "JAL冬旅套裝",
+      "category": "旅遊",
+      "region": "全國",
+      "announcementDate": "未確認",
+      "eventDate": "既存冬季方案",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "尚未完全確認；詳見公告日期與未入選原因",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "未建議",
+      "why": "已開啟原頁；缺本期新公告或新開賣依據，舊價格範例不能當今天售價，排除舊聞。",
+      "facts": "已開啟原頁；缺本期新公告或新開賣依據，舊價格範例不能當今天售價，排除舊聞。",
+      "sources": [
+        {
+          "label": "原始候選來源；讀取狀態見查核註記",
+          "url": "https://www.jal.co.jp/jp/ja/dom/theme/winter/index.html"
+        }
+      ],
+      "status": "未入選",
+      "notSelectedReason": "已開啟原頁；缺本期新公告或新開賣依據，舊價格範例不能當今天售價，排除舊聞。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "新聞核心條件尚未齊，不先以商業需求推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已開啟原頁；缺本期新公告或新開賣依據，舊價格範例不能當今天售價，排除舊聞。",
+        "assessedOn": "2026-12-22"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選，未進行適用商品頁核對，不推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-22T10:06:48+08:00",
+        "summary": "熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20"
+        ]
+      }
+    }
+  ],
+  "followups": [
+    {
+      "title": "12/25–27風雪預報與運行公告",
+      "next": "未來24–72小時追蹤區域強度及業者是否公布取消；觀察，不保證會停駛。",
+      "sources": [
+        {
+          "label": "Weathernews原始預測",
+          "url": "https://jp.weathernews.com/news/58472/"
+        },
+        {
+          "label": "原始預測PDF",
+          "url": "https://jp.weathernews.com/wp-content/uploads/2026/12/20261221_nenmatsunenshi.pdf"
+        },
+        {
+          "label": "HBC氣象預報員獨立地區預報",
+          "url": "https://newsdig.tbs.co.jp/articles/hbc/3172013?display=1"
+        }
+      ]
+    },
+    {
+      "title": "上越國際12/25以後能否開放",
+      "next": "追蹤雪況及下一次官方公告，未定不能當成確定開幕。",
+      "sources": [
+        {
+          "label": "原始候選來源；讀取狀態見查核註記",
+          "url": "https://jkokusai.co.jp/ski/news/"
+        }
+      ]
+    },
+    {
+      "title": "史萊姆e-STORE預約與配送條件",
+      "next": "確認頁面後續庫存、出貨與收件規則，不把12/26發售當成到貨保證。",
+      "sources": [
+        {
+          "label": "e-STORE原始商品列表；直接HTTP讀取核對預約／發售日",
+          "url": "https://store.jp.square-enix.com/estore/e/ef-DQ-SGM-2612/"
+        },
+        {
+          "label": "原廠公告",
+          "url": "https://prtimes.com/main/html/rd/p/000000480.000128734.html"
+        },
+        {
+          "label": "Gourmet Watch原始報導",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2166217.html"
+        }
+      ]
+    },
+    {
+      "title": "北海道・三陸沖注意資訊後續",
+      "next": "追蹤氣象廳及地方政府更新；不預測新地震，不將窗口結束解讀成零風險。",
+      "sources": [
+        {
+          "label": "氣象廳本次地震專頁",
+          "url": "https://www.jma.go.jp/jma/menu/20261218_hokkaido_touhouoki_jishin.html"
+        },
+        {
+          "label": "函館市期限與備災提醒",
+          "url": "https://www.city.hakodate.hokkaido.jp/docs/2026121900010/"
+        },
+        {
+          "label": "岩沼市日常活動與準備說明",
+          "url": "https://www.city.iwanuma.miyagi.jp/bosai/bosai-bohan/bosai/2022-1124-1915-39.html"
+        }
+      ]
+    }
+  ],
+  "socialResearch": {
+    "checkedAt": "2026-12-22T10:06:48+08:00",
+    "windowHours": 48,
+    "methodVersion": "public-sample-v1",
+    "limitation": "沒有取得雙作者48小時內原始自然貼文及可核對讚／留言數。Facebook、TikTok索引／機器人限制；其他平台結果為空、舊文或不匹配。搜尋摘要與爬取日期不作發文日，未觀測到的數字不補0。不可建立熱榜，保留編輯內容順序。",
+    "searchedTopicCount": 15,
+    "qualifiedTopicCount": 0,
+    "platformAccess": [
+      {
+        "platform": "Threads",
+        "status": "未取得合格原始樣本",
+        "note": "已納入分組查詢；沒有完成雙作者原文與互動數核對。"
+      },
+      {
+        "platform": "Facebook",
+        "status": "未取得合格原始樣本",
+        "note": "已納入分組查詢；沒有完成雙作者原文與互動數核對。"
+      },
+      {
+        "platform": "Instagram",
+        "status": "未取得合格原始樣本",
+        "note": "已納入分組查詢；沒有完成雙作者原文與互動數核對。"
+      },
+      {
+        "platform": "Dcard",
+        "status": "未取得合格原始樣本",
+        "note": "補查出現2024大阪下雪、2025京都遊記等舊文，排除；爬取昨天不是昨天發文。"
+      },
+      {
+        "platform": "PTT",
+        "status": "未取得合格原始樣本",
+        "note": "已納入分組查詢；沒有完成雙作者原文與互動數核對。"
+      },
+      {
+        "platform": "X",
+        "status": "未取得合格原始樣本",
+        "note": "已納入分組查詢；沒有完成雙作者原文與互動數核對。"
+      },
+      {
+        "platform": "TikTok",
+        "status": "未取得合格原始樣本",
+        "note": "已納入分組查詢；沒有完成雙作者原文與互動數核對。"
+      },
+      {
+        "platform": "YouTube",
+        "status": "未取得合格原始樣本",
+        "note": "已納入分組查詢；沒有完成雙作者原文與互動數核對。"
+      }
+    ]
+  },
+  "searchQueries": [
+    "日本 旅行 12月21日 2026 site:threads.com OR site:dcard.tw OR site:ptt.cc",
+    "\"ゴディバ\" \"チロル\" \"12月22日\" site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com",
+    "(\"後発地震\" OR \"年末年始\" \"寒波\" OR \"スライムグミ\") (site:threads.com OR site:facebook.com OR site:instagram.com OR site:x.com OR site:dcard.tw OR site:ptt.cc OR site:tiktok.com OR site:youtube.com) after:2026-12-20",
+    "(\"福たび\" OR \"Imperial HOURS\" OR \"BnA noie\" OR \"セボンスター\") (site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com) after:2026-12-20",
+    "(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20",
+    "日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20",
+    "日本 旅遊 12月22日 site:dcard.tw OR site:ptt.cc after:2026-12-20"
+  ],
+  "platformResearch": {
+    "checkedAt": "2026-12-22T10:06:48+08:00",
+    "queries": [
+      "(\"ゴディバ\" \"12月22\" OR \"スライム\" \"グミ\") (site:trip.com OR site:booking.com OR site:kkday.com OR site:klook.com)",
+      "(\"後発地震注意情報\" OR \"年末年始\" \"寒波\") (site:trip.com OR site:booking.com OR site:kkday.com OR site:klook.com)"
+    ],
+    "result": "四題皆低分潤；未找到自然適用的商品頁，未聲稱已閱讀／驗證商品。四平台推薦均空，不造連結，沒有可自動帶入的KKday推薦。"
+  },
+  "researchText": "日本每日內容雷達\n日期：2026-12-22\n搜尋截止：2026-12-22 10:06:48 Asia/Taipei（日本11:06:48 Asia/Tokyo）\n15個不同事件候選，4題完成核心交叉查核，11題待查或時效不足，不湊10題。未完成新聞查核者八項分數與星等null＝未評估，非0分。先建立候選及排除原因，再比較合格4題。全國區域掃描包含北海道、東北、關東、北陸、中部與名古屋、關西、中國、四國、九州及沖繩；不代表普查或每區都有合格新聞。已對照12/20–21報告：難波動物園、民泊、機場費未重選；史萊姆今天補到原廠網店頁與新的受理節點，上越休業有新進展但只列待查。排名依89/88/86/84編輯內容潛力，無合格社群熱度，不能稱社群榜。推薦標籤給第2題GODIVA，並不預先代使用者選取。\n\n【今天日本發生什麼？】\n已交叉查證：Lawson四款GODIVA聯名今天發售；兩款Tirol各108日圓是單顆含稅價。\n已交叉查證：史萊姆軟糖網店預定今天11:00 JST受理；實際商品列表仍標預約、12/26發售，不能保證今天出貨。\n已交叉查證的預測：HBC與Weathernews皆提醒聖誕後風雪風險；各自地區與時間不同，不能寫成已確定全面停駛。\n已交叉查證：函館仍提醒北海道・三陸沖後發地震備災，地方列至12/25 22:00 JST；不是今天新發布，也不是地震預言。\n單一官方新進展：上越國際12/22 08:00公告至12/24休業；12/25以後未定，尚缺第二來源，列待查。\n編輯觀察：今天最容易誤讀的是商品上市／預約／到貨，以及天氣預報／實際運行；草稿優先拆清楚。\n社群查核限制：15題分組搜尋，沒有題目達兩位作者的近期原文與讚／留言數門檻，無法建立本期熱榜。\n\n【編輯推薦】\n{\n  \"id\": \"lawson-godiva-four-20261222\",\n  \"title\": \"Lawson今天上架GODIVA四款：108日圓是單顆Tirol，不是一整袋\",\n  \"score\": 88,\n  \"reason\": \"編輯推薦標籤，非替使用者選題。今天發售、108日圓單顆與排除店型都具體，近期在日旅客容易停下核對、分享同行者並保存品項表；不需要假設社群爆紅。\",\n  \"versusSecond\": \"內容總分第一的風雪提醒有更高行前實用性，仍優先列出；日常發文推薦GODIVA，因今天上市節點明確、四款價格可直接比較，資訊比未來天氣預測穩定。\",\n  \"publishAt\": \"12/22 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\",\n  \"audience\": \"正在日本或本週赴日、會逛Lawson的台灣旅客\",\n  \"angle\": \"108日圓是單顆；四品項價格與店型限制\",\n  \"lifecycle\": \"1週\"\n}\n\n【候選池與評分紀錄】\n八項次序：即時性20／台灣旅客相關性20／社群討論潛力15／實用性15／稀缺性10／視覺吸引力10／標題吸引力5／延伸內容價值5。分數與星等為編輯預估，非已驗證熱度或流量保證。未評估不作假分。\n\n1. 聖誕赴北海道：12/25晚起留意風雪，預報不等於已停駛【入選】\n分類／地點：季節情報／北海道及日本海側；各地影響須分別確認\n公告：Weathernews 12/21（無時刻）；HBC 12/21 14:30 JST\n活動／販售：預測12/25晚–26北海道風雪增強；12/26–27日本海側留意雪與暴風雪\n查核：Weathernews 12/21年末年始預測指出12/26–27冬型氣壓與強冷空氣，日本海側有雪／暴風雪風險；HBC氣象預報員12/21指出北海道12/25晚至26日雪風增強。兩份預報範圍不同，只交叉支持聖誕後風雪風險，不能說每個城市同時大雪。本期沒有查證到與此預報對應的特定航班取消或JR停駛公告；12/28轉平穩仍是預測，不能保證。無門票、價格或外國人資格問題。建議出發前重查本人班次及所在地警報。\n值得發／限制：聖誕移動旅客可以提早調整轉乘緩衝；分享給同行者比單看全國雪圖更實用。\n八項：19/20/13/15/7/6/4/5；總分89/100\n爆紅／收藏／分享：4星/5星/5星；風險中；時效48小時內報導；官方日期無時刻，不宣稱精確24小時；生命週期3天\n發布：現在發 12/22 11:30 Asia/Taipei（編輯建議，非帳號實測）\n未入選原因：—\n分潤：低；安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。；商品：無推薦；限制：本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。\n平台頁：trip：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。；booking：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。；kkday：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。；klook：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。\n社群：熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"後発地震\" OR \"年末年始\" \"寒波\" OR \"スライムグミ\") (site:threads.com OR site:facebook.com OR site:instagram.com OR site:x.com OR site:dcard.tw OR site:ptt.cc OR site:tiktok.com OR site:youtube.com) after:2026-12-20 | 日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20\n來源：[Weathernews原始預測](https://jp.weathernews.com/news/58472/)\n[原始預測PDF](https://jp.weathernews.com/wp-content/uploads/2026/12/20261221_nenmatsunenshi.pdf)\n[HBC氣象預報員獨立地區預報](https://newsdig.tbs.co.jp/articles/hbc/3172013?display=1)\n\n2. Lawson今天上架GODIVA四款：108日圓是單顆Tirol，不是一整袋【入選】\n分類／地點：美食／日本Lawson；Tirol不含Natural Lawson與Lawson Store 100\n公告：Tirol原始公告11/27 11:00 JST；Gourmet Watch 12/21 16:07 JST\n活動／販售：12/22發售；門市進貨及庫存不同\n查核：Lawson官方與Gourmet Watch確認12/22四款：ショコラ・ラテ375日圓、じゃがチョコプレミアム48g 498日圓、Tirol生もちきなこ與生チョコ仕立て各單顆108日圓，均含稅。Tirol原廠11/27公告明列Natural Lawson及Lawson Store 100除外，部分門市不販售，售完結束；不宣稱已售罄或全店有貨。飲品所用巧克力的比利時來源描述不能誤寫整杯100%巧克力。無旅客國籍限定資訊；門市購買，不需要旅遊票券。\n值得發／限制：金額、包裝單位與門市限制具體，適合近期在日旅客分享採買；視覺可由官方產品圖支持。\n八項：20/19/13/13/7/9/4/3；總分88/100\n爆紅／收藏／分享：4星/4星/4星；風險低；時效今天上市例外；11/27原公告超過7天，非今天新公布；生命週期1週\n發布：現在發 12/22 12:00 Asia/Taipei（編輯建議，非帳號實測）\n未入選原因：—\n分潤：低；門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。；商品：無推薦；限制：本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。\n平台頁：trip：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。；booking：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。；kkday：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。；klook：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。\n社群：熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢\"ゴディバ\" \"チロル\" \"12月22日\" site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com | 日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20\n來源：[Lawson官方四款與價格](https://www.lawson.co.jp/lab/uchicafe/art/1534958_4787.html)\n[Gourmet Watch 12/21獨立編輯報導](https://gourmet.watch.impress.co.jp/docs/news/2166585.html)\n[Tirol原廠11/27公告](https://prtimes.com/main/html/rd/p/000000844.000003467.html)\n\n3. 北海道、三陸沿岸行前提醒：後發地震注意資訊仍在備災窗口【入選】\n分類／地點：重大時事／北海道、三陸相關地區；函館地方公告另列期限\n公告：氣象廳12/19 00:15 JST發布；函館12/19公開、12/21更新\n活動／販售：12/18地震後約一週；函館列至12/25 22:00 JST\n查核：氣象廳專頁與函館市確認注意資訊；函館明列至12/25 22:00 JST加強備災。岩沼市說明仍持續日常社會經濟活動、重新確認備災。資訊表示相對風險升高，不是預測必有更大地震，不等於所有地區同等風險或一律停止旅行；期限過後也不表示風險歸零。旅客應依住宿地政府避難指示；本期沒有據此確認所有交通／景點正常，也沒有確認全面停駛。\n值得發／限制：近期沿海旅客須知道住宿避難路線與地方指示；適合同行分享，避免把風險提醒誤傳成必定發震。\n八項：17/20/12/15/7/5/5/5；總分86/100\n爆紅／收藏／分享：4星/5星/5星；風險中；時效7天內重要行前提醒例外；不是今天新發布，無今日大量討論證據；生命週期3天\n發布：現在發 12/22 11:30 Asia/Taipei（編輯建議，非帳號實測）\n未入選原因：—\n分潤：低；防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。；商品：無推薦；限制：本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。\n平台頁：trip：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。；booking：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。；kkday：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。；klook：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。\n社群：熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"後発地震\" OR \"年末年始\" \"寒波\" OR \"スライムグミ\") (site:threads.com OR site:facebook.com OR site:instagram.com OR site:x.com OR site:dcard.tw OR site:ptt.cc OR site:tiktok.com OR site:youtube.com) after:2026-12-20 | 日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20\n來源：[氣象廳本次地震專頁](https://www.jma.go.jp/jma/menu/20261218_hokkaido_touhouoki_jishin.html)\n[函館市期限與備災提醒](https://www.city.hakodate.hokkaido.jp/docs/2026121900010/)\n[岩沼市日常活動與準備說明](https://www.city.iwanuma.miyagi.jp/bosai/bosai-bohan/bosai/2022-1124-1915-39.html)\n\n4. 史萊姆軟糖網店今天受理：頁面標12/26發售，別當作今天寄到【入選】\n分類／地點：購物／日本全國通路及Square Enix e-STORE\n公告：原廠12/18 11:56 JST；Gourmet Watch 12/18 20:05 JST\n活動／販售：實體12/21起陸續；e-STORE 12/22 11:00 JST開始，頁面預約商品發售日12/26\n查核：原廠與Gourmet Watch確認40g史萊姆軟糖建議含稅238日圓、實體12/21陸續上市、e-STORE預定12/22 11:00 JST開始。實際讀取e-STORE原始HTML商品列表：單包238日圓、10個BOX 2376日圓，均標預約商品、發售日2026/12/26；不可把10盒價自行算成2380。三種造型口味有汽水、哈密瓜、可樂，但原廠明列一袋可能只有一種，非保證集齊。未操作結帳，不確認當下庫存、出貨日、抵達日、海外配送或台灣地址可用；外國旅客不能假定能寄飯店，須先確認收件條件。\n值得發／限制：IP辨識度高，預約與發售日落差、口味不保證全入袋是有用的購買限制；比只轉貼新品圖更值得收藏。\n八項：20/17/12/12/7/9/4/3；總分84/100\n爆紅／收藏／分享：4星/4星/4星；風險低；時效今天網店受理例外；12/18原公告，沒有今日大量討論證據；生命週期1週\n發布：晚上發 12/22 20:00 Asia/Taipei（編輯建議，非帳號實測）\n未入選原因：—\n分潤：低；零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。；商品：無推薦；限制：本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。\n平台頁：trip：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。；booking：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。；kkday：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。；klook：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。\n社群：熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"後発地震\" OR \"年末年始\" \"寒波\" OR \"スライムグミ\") (site:threads.com OR site:facebook.com OR site:instagram.com OR site:x.com OR site:dcard.tw OR site:ptt.cc OR site:tiktok.com OR site:youtube.com) after:2026-12-20 | 日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20\n來源：[e-STORE原始商品列表；直接HTTP讀取核對預約／發售日](https://store.jp.square-enix.com/estore/e/ef-DQ-SGM-2612/)\n[原廠公告](https://prtimes.com/main/html/rd/p/000000480.000128734.html)\n[Gourmet Watch原始報導](https://gourmet.watch.impress.co.jp/docs/news/2166217.html)\n\n5. 阪急福たびフェア【未入選】\n分類／地點：票券／全國出發商品\n公告：12/16\n活動／販售：12/22–2027/1/12\n查核：已讀官方PDF；優惠限指定條件，外國旅客資格與適用商品未齊，未取得獨立交叉查核。\n值得發／限制：已讀官方PDF；優惠限指定條件，外國旅客資格與適用商品未齊，未取得獨立交叉查核。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已讀官方PDF；優惠限指定條件，外國旅客資格與適用商品未齊，未取得獨立交叉查核。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已讀官方PDF；優惠限指定條件，外國旅客資格與適用商品未齊，未取得獨立交叉查核。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"福たび\" OR \"Imperial HOURS\" OR \"BnA noie\" OR \"セボンスター\") (site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://www.hankyu-hanshin.co.jp/release/2026/12/00bbe18388cd519f2b78c6aa8618300d72d5fed8.pdf)\n\n6. 京都帝國飯店Imperial HOURS【未入選】\n分類／地點：住宿／京都\n公告：12/18\n活動／販售：12/21起預約；入住條件待確認\n查核：已讀官方發布PDF；2晚最長57小時方案，價格／適用入住日期與第二來源未完整確認。\n值得發／限制：已讀官方發布PDF；2晚最長57小時方案，價格／適用入住日期與第二來源未完整確認。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已讀官方發布PDF；2晚最長57小時方案，價格／適用入住日期與第二來源未完整確認。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已讀官方發布PDF；2晚最長57小時方案，價格／適用入住日期與第二來源未完整確認。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"福たび\" OR \"Imperial HOURS\" OR \"BnA noie\" OR \"セボンスター\") (site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://cdn.kyodonewsprwire.jp/prwfile/release/M100588/202612172584/_prw_OR1fl_qOm7Qs45.pdf)\n\n7. BnA noie Maebashi全面開幕【未入選】\n分類／地點：住宿／群馬・前橋\n公告：原公告日期未確認\n活動／販售：12/21\n查核：已開啟官方頁；住宿價格及獨立第二來源不足，不把品牌公告與其轉載算兩次確認。\n值得發／限制：已開啟官方頁；住宿價格及獨立第二來源不足，不把品牌公告與其轉載算兩次確認。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已開啟官方頁；住宿價格及獨立第二來源不足，不把品牌公告與其轉載算兩次確認。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已開啟官方頁；住宿價格及獨立第二來源不足，不把品牌公告與其轉載算兩次確認。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"福たび\" OR \"Imperial HOURS\" OR \"BnA noie\" OR \"セボンスター\") (site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://www.bna-hotel.com/noie-maebashi)\n\n8. San-X聯名Sebonstar全國上市【未入選】\n分類／地點：購物／全國\n公告：11/10\n活動／販售：12/22；部分先行11/24\n查核：已讀官方PDF；今天上市可作舊公告例外，但價格及第二來源不足。\n值得發／限制：已讀官方PDF；今天上市可作舊公告例外，但價格及第二來源不足。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已讀官方PDF；今天上市可作舊公告例外，但價格及第二來源不足。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已讀官方PDF；今天上市可作舊公告例外，但價格及第二來源不足。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"福たび\" OR \"Imperial HOURS\" OR \"BnA noie\" OR \"セボンスター\") (site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://www.san-x.co.jp/release/26.11-10_SXU_sebonstar.pdf)\n\n9. 守屋壽收藏：西洋傳達的近世日本【未入選】\n分類／地點：活動／中國地方・福山\n公告：未確認\n活動／販售：索引指12/22–2027/2/14，未完全確認\n查核：官方PDF讀取失敗；僅索引線索，票價、日期及展覽實際狀態未完成查核。\n值得發／限制：官方PDF讀取失敗；僅索引線索，票價、日期及展覽實際狀態未完成查核。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：官方PDF讀取失敗；僅索引線索，票價、日期及展覽實際狀態未完成查核。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：官方PDF讀取失敗；僅索引線索，票價、日期及展覽實際狀態未完成查核。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/351528.pdf)\n\n10. 日本旅行JR預約維護線索【未入選】\n分類／地點：交通／日本旅行訂購服務\n公告：未確認\n活動／販售：12/22深夜至23日清晨線索；時段待完整核對\n查核：已開啟官方頁，但本期未完整核對受影響功能、時段與第二來源；不是JR全線停止運行。\n值得發／限制：已開啟官方頁，但本期未完整核對受影響功能、時段與第二來源；不是JR全線停止運行。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已開啟官方頁，但本期未完整核對受影響功能、時段與第二來源；不是JR全線停止運行。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已開啟官方頁，但本期未完整核對受影響功能、時段與第二來源；不是JR全線停止運行。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://www.nta.co.jp/calendar.htm)\n\n11. ALICE松山音樂劇【未入選】\n分類／地點：活動／四國・松山\n公告：未確認\n活動／販售：12/22演出線索\n查核：原PDF讀取失敗，場次及剩餘票未確認；不能推薦已可能截止的購票。\n值得發／限制：原PDF讀取失敗，場次及剩餘票未確認；不能推薦已可能截止的購票。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：原PDF讀取失敗，場次及剩餘票未確認；不能推薦已可能截止的購票。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：原PDF讀取失敗，場次及剩餘票未確認；不能推薦已可能截止的購票。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://www.rnb.co.jp/files/img/alice2026/event-20261222-01.pdf)\n\n12. HOTEL R9 The Yard霞浦開幕【未入選】\n分類／地點：住宿／茨城・霞浦\n公告：12/21\n活動／販售：12/21開幕公告\n查核：已讀官方開幕公告；缺獨立第二來源，過去優惠至12/21已結束，不當成今日折扣。\n值得發／限制：已讀官方開幕公告；缺獨立第二來源，過去優惠至12/21已結束，不當成今日折扣。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已讀官方開幕公告；缺獨立第二來源，過去優惠至12/21已結束，不當成今日折扣。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已讀官方開幕公告；缺獨立第二來源，過去優惠至12/21已結束，不當成今日折扣。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://develop-group.jp/news/2026/detail/20261221001.html)\n\n13. 泉ヶ岳溫泉Livemax改裝開幕【未入選】\n分類／地點：住宿／東北・仙台\n公告：未確認\n活動／販售：12/21線索\n查核：已讀訂房平台飯店公告，屬飯店提供內容；未找到獨立交叉來源及完整方案限制。\n值得發／限制：已讀訂房平台飯店公告，屬飯店提供內容；未找到獨立交叉來源及完整方案限制。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已讀訂房平台飯店公告，屬飯店提供內容；未找到獨立交叉來源及完整方案限制。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已讀訂房平台飯店公告，屬飯店提供內容；未找到獨立交叉來源及完整方案限制。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://hotel.travel.rakuten.co.jp/hinfo/?f_no=202888)\n\n14. 上越國際延後開放至12/24仍休業【未入選】\n分類／地點：季節情報／新潟・南魚沼\n公告：12/22 08:00 JST\n活動／販售：至12/24休業；12/25後待定\n查核：已讀當日官方公告，較昨日至12/23有新進展；缺同時段第二來源，列單一官方提醒，不進精選。住宿取消條件不能套到所有平台訂單。\n值得發／限制：已讀當日官方公告，較昨日至12/23有新進展；缺同時段第二來源，列單一官方提醒，不進精選。住宿取消條件不能套到所有平台訂單。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已讀當日官方公告，較昨日至12/23有新進展；缺同時段第二來源，列單一官方提醒，不進精選。住宿取消條件不能套到所有平台訂單。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已讀當日官方公告，較昨日至12/23有新進展；缺同時段第二來源，列單一官方提醒，不進精選。住宿取消條件不能套到所有平台訂單。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://jkokusai.co.jp/ski/news/)\n\n15. JAL冬旅套裝【未入選】\n分類／地點：旅遊／全國\n公告：未確認\n活動／販售：既存冬季方案\n查核：已開啟原頁；缺本期新公告或新開賣依據，舊價格範例不能當今天售價，排除舊聞。\n值得發／限制：已開啟原頁；缺本期新公告或新開賣依據，舊價格範例不能當今天售價，排除舊聞。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已開啟原頁；缺本期新公告或新開賣依據，舊價格範例不能當今天售價，排除舊聞。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已開啟原頁；缺本期新公告或新開賣依據，舊價格範例不能當今天售價，排除舊聞。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://www.jal.co.jp/jp/ja/dom/theme/winter/index.html)\n\n【社群研究】\n{\n  \"checkedAt\": \"2026-12-22T10:06:48+08:00\",\n  \"windowHours\": 48,\n  \"methodVersion\": \"public-sample-v1\",\n  \"limitation\": \"沒有取得雙作者48小時內原始自然貼文及可核對讚／留言數。Facebook、TikTok索引／機器人限制；其他平台結果為空、舊文或不匹配。搜尋摘要與爬取日期不作發文日，未觀測到的數字不補0。不可建立熱榜，保留編輯內容順序。\",\n  \"searchedTopicCount\": 15,\n  \"qualifiedTopicCount\": 0,\n  \"platformAccess\": [\n    {\n      \"platform\": \"Threads\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"已納入分組查詢；沒有完成雙作者原文與互動數核對。\"\n    },\n    {\n      \"platform\": \"Facebook\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"已納入分組查詢；沒有完成雙作者原文與互動數核對。\"\n    },\n    {\n      \"platform\": \"Instagram\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"已納入分組查詢；沒有完成雙作者原文與互動數核對。\"\n    },\n    {\n      \"platform\": \"Dcard\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"補查出現2024大阪下雪、2025京都遊記等舊文，排除；爬取昨天不是昨天發文。\"\n    },\n    {\n      \"platform\": \"PTT\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"已納入分組查詢；沒有完成雙作者原文與互動數核對。\"\n    },\n    {\n      \"platform\": \"X\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"已納入分組查詢；沒有完成雙作者原文與互動數核對。\"\n    },\n    {\n      \"platform\": \"TikTok\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"已納入分組查詢；沒有完成雙作者原文與互動數核對。\"\n    },\n    {\n      \"platform\": \"YouTube\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"已納入分組查詢；沒有完成雙作者原文與互動數核對。\"\n    }\n  ]\n}\n排除線索：https://www.dcard.tw/f/japan_travel/p/257303213 為舊大阪下雪討論；https://www.dcard.tw/f/japan_travel/p/260522255 為2025遊記，皆僅索引線索，不當本期證據。\n【推薦平台查找】\n{\n  \"checkedAt\": \"2026-12-22T10:06:48+08:00\",\n  \"queries\": [\n    \"(\\\"ゴディバ\\\" \\\"12月22\\\" OR \\\"スライム\\\" \\\"グミ\\\") (site:trip.com OR site:booking.com OR site:kkday.com OR site:klook.com)\",\n    \"(\\\"後発地震注意情報\\\" OR \\\"年末年始\\\" \\\"寒波\\\") (site:trip.com OR site:booking.com OR site:kkday.com OR site:klook.com)\"\n  ],\n  \"result\": \"四題皆低分潤；未找到自然適用的商品頁，未聲稱已閱讀／驗證商品。四平台推薦均空，不造連結，沒有可自動帶入的KKday推薦。\"\n}\n【明天值得追蹤】\n[\n  {\n    \"title\": \"12/25–27風雪預報與運行公告\",\n    \"next\": \"未來24–72小時追蹤區域強度及業者是否公布取消；觀察，不保證會停駛。\",\n    \"sources\": [\n      {\n        \"label\": \"Weathernews原始預測\",\n        \"url\": \"https://jp.weathernews.com/news/58472/\"\n      },\n      {\n        \"label\": \"原始預測PDF\",\n        \"url\": \"https://jp.weathernews.com/wp-content/uploads/2026/12/20261221_nenmatsunenshi.pdf\"\n      },\n      {\n        \"label\": \"HBC氣象預報員獨立地區預報\",\n        \"url\": \"https://newsdig.tbs.co.jp/articles/hbc/3172013?display=1\"\n      }\n    ]\n  },\n  {\n    \"title\": \"上越國際12/25以後能否開放\",\n    \"next\": \"追蹤雪況及下一次官方公告，未定不能當成確定開幕。\",\n    \"sources\": [\n      {\n        \"label\": \"原始候選來源；讀取狀態見查核註記\",\n        \"url\": \"https://jkokusai.co.jp/ski/news/\"\n      }\n    ]\n  },\n  {\n    \"title\": \"史萊姆e-STORE預約與配送條件\",\n    \"next\": \"確認頁面後續庫存、出貨與收件規則，不把12/26發售當成到貨保證。\",\n    \"sources\": [\n      {\n        \"label\": \"e-STORE原始商品列表；直接HTTP讀取核對預約／發售日\",\n        \"url\": \"https://store.jp.square-enix.com/estore/e/ef-DQ-SGM-2612/\"\n      },\n      {\n        \"label\": \"原廠公告\",\n        \"url\": \"https://prtimes.com/main/html/rd/p/000000480.000128734.html\"\n      },\n      {\n        \"label\": \"Gourmet Watch原始報導\",\n        \"url\": \"https://gourmet.watch.impress.co.jp/docs/news/2166217.html\"\n      }\n    ]\n  },\n  {\n    \"title\": \"北海道・三陸沖注意資訊後續\",\n    \"next\": \"追蹤氣象廳及地方政府更新；不預測新地震，不將窗口結束解讀成零風險。\",\n    \"sources\": [\n      {\n        \"label\": \"氣象廳本次地震專頁\",\n        \"url\": \"https://www.jma.go.jp/jma/menu/20261218_hokkaido_touhouoki_jishin.html\"\n      },\n      {\n        \"label\": \"函館市期限與備災提醒\",\n        \"url\": \"https://www.city.hakodate.hokkaido.jp/docs/2026121900010/\"\n      },\n      {\n        \"label\": \"岩沼市日常活動與準備說明\",\n        \"url\": \"https://www.city.iwanuma.miyagi.jp/bosai/bosai-bohan/bosai/2022-1124-1915-39.html\"\n      }\n    ]\n  }\n]",
+  "fullText": "日本每日內容雷達\n日期：2026-12-22\n搜尋截止：2026-12-22 10:06:48 Asia/Taipei（日本11:06:48 Asia/Tokyo）\n15個不同事件候選，4題完成核心交叉查核，11題待查或時效不足，不湊10題。未完成新聞查核者八項分數與星等null＝未評估，非0分。先建立候選及排除原因，再比較合格4題。全國區域掃描包含北海道、東北、關東、北陸、中部與名古屋、關西、中國、四國、九州及沖繩；不代表普查或每區都有合格新聞。已對照12/20–21報告：難波動物園、民泊、機場費未重選；史萊姆今天補到原廠網店頁與新的受理節點，上越休業有新進展但只列待查。排名依89/88/86/84編輯內容潛力，無合格社群熱度，不能稱社群榜。推薦標籤給第2題GODIVA，並不預先代使用者選取。\n\n【今天日本發生什麼？】\n已交叉查證：Lawson四款GODIVA聯名今天發售；兩款Tirol各108日圓是單顆含稅價。\n已交叉查證：史萊姆軟糖網店預定今天11:00 JST受理；實際商品列表仍標預約、12/26發售，不能保證今天出貨。\n已交叉查證的預測：HBC與Weathernews皆提醒聖誕後風雪風險；各自地區與時間不同，不能寫成已確定全面停駛。\n已交叉查證：函館仍提醒北海道・三陸沖後發地震備災，地方列至12/25 22:00 JST；不是今天新發布，也不是地震預言。\n單一官方新進展：上越國際12/22 08:00公告至12/24休業；12/25以後未定，尚缺第二來源，列待查。\n編輯觀察：今天最容易誤讀的是商品上市／預約／到貨，以及天氣預報／實際運行；草稿優先拆清楚。\n社群查核限制：15題分組搜尋，沒有題目達兩位作者的近期原文與讚／留言數門檻，無法建立本期熱榜。\n\n【編輯推薦】\n{\n  \"id\": \"lawson-godiva-four-20261222\",\n  \"title\": \"Lawson今天上架GODIVA四款：108日圓是單顆Tirol，不是一整袋\",\n  \"score\": 88,\n  \"reason\": \"編輯推薦標籤，非替使用者選題。今天發售、108日圓單顆與排除店型都具體，近期在日旅客容易停下核對、分享同行者並保存品項表；不需要假設社群爆紅。\",\n  \"versusSecond\": \"內容總分第一的風雪提醒有更高行前實用性，仍優先列出；日常發文推薦GODIVA，因今天上市節點明確、四款價格可直接比較，資訊比未來天氣預測穩定。\",\n  \"publishAt\": \"12/22 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\",\n  \"audience\": \"正在日本或本週赴日、會逛Lawson的台灣旅客\",\n  \"angle\": \"108日圓是單顆；四品項價格與店型限制\",\n  \"lifecycle\": \"1週\"\n}\n\n【候選池與評分紀錄】\n八項次序：即時性20／台灣旅客相關性20／社群討論潛力15／實用性15／稀缺性10／視覺吸引力10／標題吸引力5／延伸內容價值5。分數與星等為編輯預估，非已驗證熱度或流量保證。未評估不作假分。\n\n1. 聖誕赴北海道：12/25晚起留意風雪，預報不等於已停駛【入選】\n分類／地點：季節情報／北海道及日本海側；各地影響須分別確認\n公告：Weathernews 12/21（無時刻）；HBC 12/21 14:30 JST\n活動／販售：預測12/25晚–26北海道風雪增強；12/26–27日本海側留意雪與暴風雪\n查核：Weathernews 12/21年末年始預測指出12/26–27冬型氣壓與強冷空氣，日本海側有雪／暴風雪風險；HBC氣象預報員12/21指出北海道12/25晚至26日雪風增強。兩份預報範圍不同，只交叉支持聖誕後風雪風險，不能說每個城市同時大雪。本期沒有查證到與此預報對應的特定航班取消或JR停駛公告；12/28轉平穩仍是預測，不能保證。無門票、價格或外國人資格問題。建議出發前重查本人班次及所在地警報。\n值得發／限制：聖誕移動旅客可以提早調整轉乘緩衝；分享給同行者比單看全國雪圖更實用。\n八項：19/20/13/15/7/6/4/5；總分89/100\n爆紅／收藏／分享：4星/5星/5星；風險中；時效48小時內報導；官方日期無時刻，不宣稱精確24小時；生命週期3天\n發布：現在發 12/22 11:30 Asia/Taipei（編輯建議，非帳號實測）\n未入選原因：—\n分潤：低；安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。；商品：無推薦；限制：本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。\n平台頁：trip：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。；booking：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。；kkday：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。；klook：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。安全及運行提醒，讀者需要查班次，不宜用尚未發生的風雪推銷訂房或套票。\n社群：熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"後発地震\" OR \"年末年始\" \"寒波\" OR \"スライムグミ\") (site:threads.com OR site:facebook.com OR site:instagram.com OR site:x.com OR site:dcard.tw OR site:ptt.cc OR site:tiktok.com OR site:youtube.com) after:2026-12-20 | 日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20\n來源：[Weathernews原始預測](https://jp.weathernews.com/news/58472/)\n[原始預測PDF](https://jp.weathernews.com/wp-content/uploads/2026/12/20261221_nenmatsunenshi.pdf)\n[HBC氣象預報員獨立地區預報](https://newsdig.tbs.co.jp/articles/hbc/3172013?display=1)\n\n2. Lawson今天上架GODIVA四款：108日圓是單顆Tirol，不是一整袋【入選】\n分類／地點：美食／日本Lawson；Tirol不含Natural Lawson與Lawson Store 100\n公告：Tirol原始公告11/27 11:00 JST；Gourmet Watch 12/21 16:07 JST\n活動／販售：12/22發售；門市進貨及庫存不同\n查核：Lawson官方與Gourmet Watch確認12/22四款：ショコラ・ラテ375日圓、じゃがチョコプレミアム48g 498日圓、Tirol生もちきなこ與生チョコ仕立て各單顆108日圓，均含稅。Tirol原廠11/27公告明列Natural Lawson及Lawson Store 100除外，部分門市不販售，售完結束；不宣稱已售罄或全店有貨。飲品所用巧克力的比利時來源描述不能誤寫整杯100%巧克力。無旅客國籍限定資訊；門市購買，不需要旅遊票券。\n值得發／限制：金額、包裝單位與門市限制具體，適合近期在日旅客分享採買；視覺可由官方產品圖支持。\n八項：20/19/13/13/7/9/4/3；總分88/100\n爆紅／收藏／分享：4星/4星/4星；風險低；時效今天上市例外；11/27原公告超過7天，非今天新公布；生命週期1週\n發布：現在發 12/22 12:00 Asia/Taipei（編輯建議，非帳號實測）\n未入選原因：—\n分潤：低；門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。；商品：無推薦；限制：本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。\n平台頁：trip：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。；booking：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。；kkday：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。；klook：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。門市零食採買與訂房、交通票沒有直接關聯；不硬加住宿分潤。\n社群：熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢\"ゴディバ\" \"チロル\" \"12月22日\" site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com | 日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20\n來源：[Lawson官方四款與價格](https://www.lawson.co.jp/lab/uchicafe/art/1534958_4787.html)\n[Gourmet Watch 12/21獨立編輯報導](https://gourmet.watch.impress.co.jp/docs/news/2166585.html)\n[Tirol原廠11/27公告](https://prtimes.com/main/html/rd/p/000000844.000003467.html)\n\n3. 北海道、三陸沿岸行前提醒：後發地震注意資訊仍在備災窗口【入選】\n分類／地點：重大時事／北海道、三陸相關地區；函館地方公告另列期限\n公告：氣象廳12/19 00:15 JST發布；函館12/19公開、12/21更新\n活動／販售：12/18地震後約一週；函館列至12/25 22:00 JST\n查核：氣象廳專頁與函館市確認注意資訊；函館明列至12/25 22:00 JST加強備災。岩沼市說明仍持續日常社會經濟活動、重新確認備災。資訊表示相對風險升高，不是預測必有更大地震，不等於所有地區同等風險或一律停止旅行；期限過後也不表示風險歸零。旅客應依住宿地政府避難指示；本期沒有據此確認所有交通／景點正常，也沒有確認全面停駛。\n值得發／限制：近期沿海旅客須知道住宿避難路線與地方指示；適合同行分享，避免把風險提醒誤傳成必定發震。\n八項：17/20/12/15/7/5/5/5；總分86/100\n爆紅／收藏／分享：4星/5星/5星；風險中；時效7天內重要行前提醒例外；不是今天新發布，無今日大量討論證據；生命週期3天\n發布：現在發 12/22 11:30 Asia/Taipei（編輯建議，非帳號實測）\n未入選原因：—\n分潤：低；防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。；商品：無推薦；限制：本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。\n平台頁：trip：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。；booking：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。；kkday：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。；klook：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。防災資訊應直接連到政府；不把風險提醒銜接成購票或訂房推銷。\n社群：熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"後発地震\" OR \"年末年始\" \"寒波\" OR \"スライムグミ\") (site:threads.com OR site:facebook.com OR site:instagram.com OR site:x.com OR site:dcard.tw OR site:ptt.cc OR site:tiktok.com OR site:youtube.com) after:2026-12-20 | 日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20\n來源：[氣象廳本次地震專頁](https://www.jma.go.jp/jma/menu/20261218_hokkaido_touhouoki_jishin.html)\n[函館市期限與備災提醒](https://www.city.hakodate.hokkaido.jp/docs/2026121900010/)\n[岩沼市日常活動與準備說明](https://www.city.iwanuma.miyagi.jp/bosai/bosai-bohan/bosai/2022-1124-1915-39.html)\n\n4. 史萊姆軟糖網店今天受理：頁面標12/26發售，別當作今天寄到【入選】\n分類／地點：購物／日本全國通路及Square Enix e-STORE\n公告：原廠12/18 11:56 JST；Gourmet Watch 12/18 20:05 JST\n活動／販售：實體12/21起陸續；e-STORE 12/22 11:00 JST開始，頁面預約商品發售日12/26\n查核：原廠與Gourmet Watch確認40g史萊姆軟糖建議含稅238日圓、實體12/21陸續上市、e-STORE預定12/22 11:00 JST開始。實際讀取e-STORE原始HTML商品列表：單包238日圓、10個BOX 2376日圓，均標預約商品、發售日2026/12/26；不可把10盒價自行算成2380。三種造型口味有汽水、哈密瓜、可樂，但原廠明列一袋可能只有一種，非保證集齊。未操作結帳，不確認當下庫存、出貨日、抵達日、海外配送或台灣地址可用；外國旅客不能假定能寄飯店，須先確認收件條件。\n值得發／限制：IP辨識度高，預約與發售日落差、口味不保證全入袋是有用的購買限制；比只轉貼新品圖更值得收藏。\n八項：20/17/12/12/7/9/4/3；總分84/100\n爆紅／收藏／分享：4星/4星/4星；風險低；時效今天網店受理例外；12/18原公告，沒有今日大量討論證據；生命週期1週\n發布：晚上發 12/22 20:00 Asia/Taipei（編輯建議，非帳號實測）\n未入選原因：—\n分潤：低；零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。；商品：無推薦；限制：本題沒有自然銜接的旅遊商品，不提供假連結、不保證庫存或分潤資格。\n平台頁：trip：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。；booking：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。；kkday：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。；klook：本期已以本題關鍵字查找四平台，未找到自然且可核對的商品；未開啟適用商品頁，推薦留空。零食及原廠網店預約不直接需要旅遊票券；海外配送亦未確認，不配旅遊分潤連結。\n社群：熱度未確認；未取得近期雙作者原文、時間及讚／留言數的合格樣本，非0分。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"後発地震\" OR \"年末年始\" \"寒波\" OR \"スライムグミ\") (site:threads.com OR site:facebook.com OR site:instagram.com OR site:x.com OR site:dcard.tw OR site:ptt.cc OR site:tiktok.com OR site:youtube.com) after:2026-12-20 | 日本 地震 羅森 史萊姆 寒波 site:threads.com after:2026-12-20\n來源：[e-STORE原始商品列表；直接HTTP讀取核對預約／發售日](https://store.jp.square-enix.com/estore/e/ef-DQ-SGM-2612/)\n[原廠公告](https://prtimes.com/main/html/rd/p/000000480.000128734.html)\n[Gourmet Watch原始報導](https://gourmet.watch.impress.co.jp/docs/news/2166217.html)\n\n5. 阪急福たびフェア【未入選】\n分類／地點：票券／全國出發商品\n公告：12/16\n活動／販售：12/22–2027/1/12\n查核：已讀官方PDF；優惠限指定條件，外國旅客資格與適用商品未齊，未取得獨立交叉查核。\n值得發／限制：已讀官方PDF；優惠限指定條件，外國旅客資格與適用商品未齊，未取得獨立交叉查核。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已讀官方PDF；優惠限指定條件，外國旅客資格與適用商品未齊，未取得獨立交叉查核。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已讀官方PDF；優惠限指定條件，外國旅客資格與適用商品未齊，未取得獨立交叉查核。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"福たび\" OR \"Imperial HOURS\" OR \"BnA noie\" OR \"セボンスター\") (site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://www.hankyu-hanshin.co.jp/release/2026/12/00bbe18388cd519f2b78c6aa8618300d72d5fed8.pdf)\n\n6. 京都帝國飯店Imperial HOURS【未入選】\n分類／地點：住宿／京都\n公告：12/18\n活動／販售：12/21起預約；入住條件待確認\n查核：已讀官方發布PDF；2晚最長57小時方案，價格／適用入住日期與第二來源未完整確認。\n值得發／限制：已讀官方發布PDF；2晚最長57小時方案，價格／適用入住日期與第二來源未完整確認。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已讀官方發布PDF；2晚最長57小時方案，價格／適用入住日期與第二來源未完整確認。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已讀官方發布PDF；2晚最長57小時方案，價格／適用入住日期與第二來源未完整確認。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"福たび\" OR \"Imperial HOURS\" OR \"BnA noie\" OR \"セボンスター\") (site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://cdn.kyodonewsprwire.jp/prwfile/release/M100588/202612172584/_prw_OR1fl_qOm7Qs45.pdf)\n\n7. BnA noie Maebashi全面開幕【未入選】\n分類／地點：住宿／群馬・前橋\n公告：原公告日期未確認\n活動／販售：12/21\n查核：已開啟官方頁；住宿價格及獨立第二來源不足，不把品牌公告與其轉載算兩次確認。\n值得發／限制：已開啟官方頁；住宿價格及獨立第二來源不足，不把品牌公告與其轉載算兩次確認。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已開啟官方頁；住宿價格及獨立第二來源不足，不把品牌公告與其轉載算兩次確認。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已開啟官方頁；住宿價格及獨立第二來源不足，不把品牌公告與其轉載算兩次確認。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"福たび\" OR \"Imperial HOURS\" OR \"BnA noie\" OR \"セボンスター\") (site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://www.bna-hotel.com/noie-maebashi)\n\n8. San-X聯名Sebonstar全國上市【未入選】\n分類／地點：購物／全國\n公告：11/10\n活動／販售：12/22；部分先行11/24\n查核：已讀官方PDF；今天上市可作舊公告例外，但價格及第二來源不足。\n值得發／限制：已讀官方PDF；今天上市可作舊公告例外，但價格及第二來源不足。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已讀官方PDF；今天上市可作舊公告例外，但價格及第二來源不足。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已讀官方PDF；今天上市可作舊公告例外，但價格及第二來源不足。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"福たび\" OR \"Imperial HOURS\" OR \"BnA noie\" OR \"セボンスター\") (site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://www.san-x.co.jp/release/26.11-10_SXU_sebonstar.pdf)\n\n9. 守屋壽收藏：西洋傳達的近世日本【未入選】\n分類／地點：活動／中國地方・福山\n公告：未確認\n活動／販售：索引指12/22–2027/2/14，未完全確認\n查核：官方PDF讀取失敗；僅索引線索，票價、日期及展覽實際狀態未完成查核。\n值得發／限制：官方PDF讀取失敗；僅索引線索，票價、日期及展覽實際狀態未完成查核。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：官方PDF讀取失敗；僅索引線索，票價、日期及展覽實際狀態未完成查核。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：官方PDF讀取失敗；僅索引線索，票價、日期及展覽實際狀態未完成查核。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/351528.pdf)\n\n10. 日本旅行JR預約維護線索【未入選】\n分類／地點：交通／日本旅行訂購服務\n公告：未確認\n活動／販售：12/22深夜至23日清晨線索；時段待完整核對\n查核：已開啟官方頁，但本期未完整核對受影響功能、時段與第二來源；不是JR全線停止運行。\n值得發／限制：已開啟官方頁，但本期未完整核對受影響功能、時段與第二來源；不是JR全線停止運行。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已開啟官方頁，但本期未完整核對受影響功能、時段與第二來源；不是JR全線停止運行。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已開啟官方頁，但本期未完整核對受影響功能、時段與第二來源；不是JR全線停止運行。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://www.nta.co.jp/calendar.htm)\n\n11. ALICE松山音樂劇【未入選】\n分類／地點：活動／四國・松山\n公告：未確認\n活動／販售：12/22演出線索\n查核：原PDF讀取失敗，場次及剩餘票未確認；不能推薦已可能截止的購票。\n值得發／限制：原PDF讀取失敗，場次及剩餘票未確認；不能推薦已可能截止的購票。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：原PDF讀取失敗，場次及剩餘票未確認；不能推薦已可能截止的購票。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：原PDF讀取失敗，場次及剩餘票未確認；不能推薦已可能截止的購票。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://www.rnb.co.jp/files/img/alice2026/event-20261222-01.pdf)\n\n12. HOTEL R9 The Yard霞浦開幕【未入選】\n分類／地點：住宿／茨城・霞浦\n公告：12/21\n活動／販售：12/21開幕公告\n查核：已讀官方開幕公告；缺獨立第二來源，過去優惠至12/21已結束，不當成今日折扣。\n值得發／限制：已讀官方開幕公告；缺獨立第二來源，過去優惠至12/21已結束，不當成今日折扣。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已讀官方開幕公告；缺獨立第二來源，過去優惠至12/21已結束，不當成今日折扣。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已讀官方開幕公告；缺獨立第二來源，過去優惠至12/21已結束，不當成今日折扣。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://develop-group.jp/news/2026/detail/20261221001.html)\n\n13. 泉ヶ岳溫泉Livemax改裝開幕【未入選】\n分類／地點：住宿／東北・仙台\n公告：未確認\n活動／販售：12/21線索\n查核：已讀訂房平台飯店公告，屬飯店提供內容；未找到獨立交叉來源及完整方案限制。\n值得發／限制：已讀訂房平台飯店公告，屬飯店提供內容；未找到獨立交叉來源及完整方案限制。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已讀訂房平台飯店公告，屬飯店提供內容；未找到獨立交叉來源及完整方案限制。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已讀訂房平台飯店公告，屬飯店提供內容；未找到獨立交叉來源及完整方案限制。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://hotel.travel.rakuten.co.jp/hinfo/?f_no=202888)\n\n14. 上越國際延後開放至12/24仍休業【未入選】\n分類／地點：季節情報／新潟・南魚沼\n公告：12/22 08:00 JST\n活動／販售：至12/24休業；12/25後待定\n查核：已讀當日官方公告，較昨日至12/23有新進展；缺同時段第二來源，列單一官方提醒，不進精選。住宿取消條件不能套到所有平台訂單。\n值得發／限制：已讀當日官方公告，較昨日至12/23有新進展；缺同時段第二來源，列單一官方提醒，不進精選。住宿取消條件不能套到所有平台訂單。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已讀當日官方公告，較昨日至12/23有新進展；缺同時段第二來源，列單一官方提醒，不進精選。住宿取消條件不能套到所有平台訂單。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已讀當日官方公告，較昨日至12/23有新進展；缺同時段第二來源，列單一官方提醒，不進精選。住宿取消條件不能套到所有平台訂單。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://jkokusai.co.jp/ski/news/)\n\n15. JAL冬旅套裝【未入選】\n分類／地點：旅遊／全國\n公告：未確認\n活動／販售：既存冬季方案\n查核：已開啟原頁；缺本期新公告或新開賣依據，舊價格範例不能當今天售價，排除舊聞。\n值得發／限制：已開啟原頁；缺本期新公告或新開賣依據，舊價格範例不能當今天售價，排除舊聞。\n八項：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分未評估/100\n爆紅／收藏／分享：未評估/未評估/未評估；風險未評估；時效尚未完全確認；詳見公告日期與未入選原因；生命週期未評估\n發布：先收藏觀察 未建議\n未入選原因：已開啟原頁；缺本期新公告或新開賣依據，舊價格範例不能當今天售價，排除舊聞。\n分潤：未評估；新聞核心條件尚未齊，不先以商業需求推薦。；商品：無推薦；限制：已開啟原頁；缺本期新公告或新開賣依據，舊價格範例不能當今天售價，排除舊聞。\n平台頁：trip：未入選，未進行適用商品頁核對，不推薦。；booking：未入選，未進行適用商品頁核對，不推薦。；kkday：未入選，未進行適用商品頁核對，不推薦。；klook：未入選，未進行適用商品頁核對，不推薦。\n社群：熱度未確認；分組搜尋未取得本事件符合門檻的原始樣本。 觀測截止2026-12-22T10:06:48+08:00；互動數未取得，證據0筆；查詢(\"泉ヶ岳温泉\" OR \"R9\" \"かすみがうら\" OR \"上越国際\" OR \"ALICE\" \"松山\" OR \"守屋壽\" OR \"日本旅行\" \"メンテナンス\" OR \"JAL\" \"冬旅\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-20\n來源：[原始候選來源；讀取狀態見查核註記](https://www.jal.co.jp/jp/ja/dom/theme/winter/index.html)\n\n【社群研究】\n{\n  \"checkedAt\": \"2026-12-22T10:06:48+08:00\",\n  \"windowHours\": 48,\n  \"methodVersion\": \"public-sample-v1\",\n  \"limitation\": \"沒有取得雙作者48小時內原始自然貼文及可核對讚／留言數。Facebook、TikTok索引／機器人限制；其他平台結果為空、舊文或不匹配。搜尋摘要與爬取日期不作發文日，未觀測到的數字不補0。不可建立熱榜，保留編輯內容順序。\",\n  \"searchedTopicCount\": 15,\n  \"qualifiedTopicCount\": 0,\n  \"platformAccess\": [\n    {\n      \"platform\": \"Threads\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"已納入分組查詢；沒有完成雙作者原文與互動數核對。\"\n    },\n    {\n      \"platform\": \"Facebook\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"已納入分組查詢；沒有完成雙作者原文與互動數核對。\"\n    },\n    {\n      \"platform\": \"Instagram\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"已納入分組查詢；沒有完成雙作者原文與互動數核對。\"\n    },\n    {\n      \"platform\": \"Dcard\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"補查出現2024大阪下雪、2025京都遊記等舊文，排除；爬取昨天不是昨天發文。\"\n    },\n    {\n      \"platform\": \"PTT\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"已納入分組查詢；沒有完成雙作者原文與互動數核對。\"\n    },\n    {\n      \"platform\": \"X\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"已納入分組查詢；沒有完成雙作者原文與互動數核對。\"\n    },\n    {\n      \"platform\": \"TikTok\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"已納入分組查詢；沒有完成雙作者原文與互動數核對。\"\n    },\n    {\n      \"platform\": \"YouTube\",\n      \"status\": \"未取得合格原始樣本\",\n      \"note\": \"已納入分組查詢；沒有完成雙作者原文與互動數核對。\"\n    }\n  ]\n}\n排除線索：https://www.dcard.tw/f/japan_travel/p/257303213 為舊大阪下雪討論；https://www.dcard.tw/f/japan_travel/p/260522255 為2025遊記，皆僅索引線索，不當本期證據。\n【推薦平台查找】\n{\n  \"checkedAt\": \"2026-12-22T10:06:48+08:00\",\n  \"queries\": [\n    \"(\\\"ゴディバ\\\" \\\"12月22\\\" OR \\\"スライム\\\" \\\"グミ\\\") (site:trip.com OR site:booking.com OR site:kkday.com OR site:klook.com)\",\n    \"(\\\"後発地震注意情報\\\" OR \\\"年末年始\\\" \\\"寒波\\\") (site:trip.com OR site:booking.com OR site:kkday.com OR site:klook.com)\"\n  ],\n  \"result\": \"四題皆低分潤；未找到自然適用的商品頁，未聲稱已閱讀／驗證商品。四平台推薦均空，不造連結，沒有可自動帶入的KKday推薦。\"\n}\n【明天值得追蹤】\n[\n  {\n    \"title\": \"12/25–27風雪預報與運行公告\",\n    \"next\": \"未來24–72小時追蹤區域強度及業者是否公布取消；觀察，不保證會停駛。\",\n    \"sources\": [\n      {\n        \"label\": \"Weathernews原始預測\",\n        \"url\": \"https://jp.weathernews.com/news/58472/\"\n      },\n      {\n        \"label\": \"原始預測PDF\",\n        \"url\": \"https://jp.weathernews.com/wp-content/uploads/2026/12/20261221_nenmatsunenshi.pdf\"\n      },\n      {\n        \"label\": \"HBC氣象預報員獨立地區預報\",\n        \"url\": \"https://newsdig.tbs.co.jp/articles/hbc/3172013?display=1\"\n      }\n    ]\n  },\n  {\n    \"title\": \"上越國際12/25以後能否開放\",\n    \"next\": \"追蹤雪況及下一次官方公告，未定不能當成確定開幕。\",\n    \"sources\": [\n      {\n        \"label\": \"原始候選來源；讀取狀態見查核註記\",\n        \"url\": \"https://jkokusai.co.jp/ski/news/\"\n      }\n    ]\n  },\n  {\n    \"title\": \"史萊姆e-STORE預約與配送條件\",\n    \"next\": \"確認頁面後續庫存、出貨與收件規則，不把12/26發售當成到貨保證。\",\n    \"sources\": [\n      {\n        \"label\": \"e-STORE原始商品列表；直接HTTP讀取核對預約／發售日\",\n        \"url\": \"https://store.jp.square-enix.com/estore/e/ef-DQ-SGM-2612/\"\n      },\n      {\n        \"label\": \"原廠公告\",\n        \"url\": \"https://prtimes.com/main/html/rd/p/000000480.000128734.html\"\n      },\n      {\n        \"label\": \"Gourmet Watch原始報導\",\n        \"url\": \"https://gourmet.watch.impress.co.jp/docs/news/2166217.html\"\n      }\n    ]\n  },\n  {\n    \"title\": \"北海道・三陸沖注意資訊後續\",\n    \"next\": \"追蹤氣象廳及地方政府更新；不預測新地震，不將窗口結束解讀成零風險。\",\n    \"sources\": [\n      {\n        \"label\": \"氣象廳本次地震專頁\",\n        \"url\": \"https://www.jma.go.jp/jma/menu/20261218_hokkaido_touhouoki_jishin.html\"\n      },\n      {\n        \"label\": \"函館市期限與備災提醒\",\n        \"url\": \"https://www.city.hakodate.hokkaido.jp/docs/2026121900010/\"\n      },\n      {\n        \"label\": \"岩沼市日常活動與準備說明\",\n        \"url\": \"https://www.city.iwanuma.miyagi.jp/bosai/bosai-bohan/bosai/2022-1124-1915-39.html\"\n      }\n    ]\n  }\n]\n\n【各題完整草稿／切角開頭／配圖／延伸】\n聖誕赴北海道：12/25晚起留意風雪，預報不等於已停駛\n{\n  \"threads\": [\n    \"聖誕節在北海道移動，先替 12/25 晚上到 12/26 的交通留一點緩衝。\\n\\nHBC 12/21 的北海道預報指出，這段時間雪和風可能增強；Weathernews 同日也提醒，12/26～27 日本海側要留意降雪及暴風雪。這是天氣預測，目前不能直接寫成「你的航班或列車已取消」。\",\n    \"兩份預報看的範圍不同：HBC 談北海道，Weathernews 談全國年末年始天氣。不要把日本海側的風雪風險，套成東京、大阪或每個滑雪場都會停擺。\\n\\n排跨城市移動時，可以先確認轉乘間隔、住宿取消期限，以及錯過原班次後的替代路線；這些是行程準備建議，不是業者已公布的停駛安排。\",\n    \"出發前按自己的路線重查：航空公司航班狀態、鐵路營運資訊，再看目的地當地預報。不要只憑一張全國雪圖決定取消整趟旅行。\\n\\n這份資訊依 12/21 預報整理，後續位置與強度仍可能調整，12/28 轉穩也不是保證。原始預測與地區報導：\\nhttps://jp.weathernews.com/news/58472/\\nhttps://newsdig.tbs.co.jp/articles/hbc/3172013?display=1\"\n  ],\n  \"angles\": [\n    {\n      \"name\": \"交通緩衝\",\n      \"opening\": \"12/25 晚上要在北海道轉車或搭飛機，先替行程留點緩衝。\"\n    },\n    {\n      \"name\": \"預報辨識\",\n      \"opening\": \"看到聖誕風雪預報，先別把它讀成「列車已停駛」。\"\n    },\n    {\n      \"name\": \"區域差異\",\n      \"opening\": \"北海道與日本海側的風雪提醒，不能直接套用全日本。\"\n    },\n    {\n      \"name\": \"同行提醒\",\n      \"opening\": \"聖誕行程最先要確認的，可能是轉乘間隔。\"\n    },\n    {\n      \"name\": \"更新節奏\",\n      \"opening\": \"12/21 的預報能拿來準備，不能當成 12/26 當天的運行狀態。\"\n    }\n  ],\n  \"images\": [\n    {\n      \"description\": \"Weathernews原始預測圖；須保留預測發布日與區域圖例。可找到素材，不代表已取得商用授權。\",\n      \"url\": \"https://jp.weathernews.com/news/58472/\"\n    }\n  ],\n  \"extensions\": [\n    \"可延伸冬季轉乘與班次查詢攻略；本題不建議分潤商品。\"\n  ]\n}\n\nLawson今天上架GODIVA四款：108日圓是單顆Tirol，不是一整袋\n{\n  \"threads\": [\n    \"在日本逛 Lawson，今天可以留意 108 日圓的 GODIVA 聯名 Tirol——價格是「一顆」，不是一袋。\\n\\n12/22 上市的是生もちきなこ、生チョコ仕立て兩款，各含稅 108 日圓。同一天還有巧克力拿鐵與じゃがチョコ，共四款可以按口味挑，不用把不同包裝的價格混在一起。\",\n    \"四款含稅價格先對好：\\n• ショコラ・ラテ：375 日圓\\n• じゃがチョコプレミアム：48g，498 日圓\\n• Tirol 生もちきなこ：單顆108 日圓\\n• Tirol 生チョコ仕立て：單顆108 日圓\\n\\n拿鐵、盒裝零食和單顆巧克力是不同品項；想找小份量伴手小物，可以先看最後兩款，口味與過敏原仍以包裝標示為準。\",\n    \"找 Tirol 時記得看店型：原廠公告排除 Natural Lawson、Lawson Store 100，部分一般門市也可能沒有販售。12/22 是發售日，不代表每間店同時進貨或現在仍有貨。\\n\\n先把商品日文名稱留在手機，到店直接對包裝；不用為了未確認的庫存特地繞遠路。官方四款與價目：\\nhttps://www.lawson.co.jp/lab/uchicafe/art/1534958_4787.html\"\n  ],\n  \"angles\": [\n    {\n      \"name\": \"單位澄清\",\n      \"opening\": \"GODIVA 聯名108日圓，先看清楚：這次是單顆Tirol。\"\n    },\n    {\n      \"name\": \"四款比較\",\n      \"opening\": \"今天 Lawson 四款 GODIVA 新品，108～498日圓怎麼分？\"\n    },\n    {\n      \"name\": \"門市避雷\",\n      \"opening\": \"找這兩款聯名Tirol，Natural Lawson和Lawson Store 100不在販售範圍。\"\n    },\n    {\n      \"name\": \"上市與庫存\",\n      \"opening\": \"12/22上市，不等於每一家Lawson現在都有貨。\"\n    },\n    {\n      \"name\": \"小份量採買\",\n      \"opening\": \"想少量試口味，今天的新聯名有兩款單顆108日圓。\"\n    }\n  ],\n  \"images\": [\n    {\n      \"description\": \"Lawson四款商品官方圖片，搭配自製價格與單位表；素材可找到，商用／轉載授權未確認。\",\n      \"url\": \"https://www.lawson.co.jp/lab/uchicafe/art/1534958_4787.html\"\n    }\n  ],\n  \"extensions\": [\n    \"可延伸便利商店小份量伴手禮比較；本題不建議旅遊商品分潤。\"\n  ]\n}\n\n北海道、三陸沿岸行前提醒：後發地震注意資訊仍在備災窗口\n{\n  \"threads\": [\n    \"這幾天前往北海道、三陸相關地區，先確認住宿附近的避難路線。\\n\\n12/19發布的「北海道・三陸沖後發地震注意資訊」仍須留意；函館市列出的加強備災時間到12/25 22:00（日本時間）。這代表需提高準備，不是預測某一天一定發生更大地震，也不是全日本一律停下旅行。\",\n    \"地方政府的說明是：持續日常活動，同時重新確認地震準備。對旅客來說，可以先問住宿方最近的避難地點、離開房間與建築物的路線，並確認同行者的聯絡方式。\\n\\n這些是依備災原則整理的行前步驟；實際避難行動仍以所在地政府、警報與現場指示為準，不能拿別座城市的安排直接套用。\",\n    \"不要把12/25 22:00讀成「過了就完全安全」，也別把注意資訊當作某班飛機或火車已取消的證據。要確認行程，請分開查地方防災公告與交通業者運行狀態。\\n\\n出發前重新看這兩個原始頁面，確認有沒有後續更新：\\nhttps://www.city.hakodate.hokkaido.jp/docs/2026121900010/\\nhttps://www.jma.go.jp/jma/menu/20261218_hokkaido_touhouoki_jishin.html\"\n  ],\n  \"angles\": [\n    {\n      \"name\": \"住宿準備\",\n      \"opening\": \"去北海道、三陸相關地區前，先問清楚住宿附近怎麼避難。\"\n    },\n    {\n      \"name\": \"期限辨識\",\n      \"opening\": \"函館列出12/25 22:00備災窗口，不代表之後風險歸零。\"\n    },\n    {\n      \"name\": \"資訊澄清\",\n      \"opening\": \"後發地震注意資訊，不是「某天一定大地震」的預言。\"\n    },\n    {\n      \"name\": \"同行分享\",\n      \"opening\": \"行程表之外，這幾天也把避難地點傳給同行者。\"\n    },\n    {\n      \"name\": \"分開查核\",\n      \"opening\": \"地震注意資訊與列車停駛，是兩件要分開確認的事。\"\n    }\n  ],\n  \"images\": [\n    {\n      \"description\": \"可自製『發布日／地方備災期限／查詢入口』資訊卡；勿用舊災損照片暗示今日現況。政府頁素材轉載授權另查。\",\n      \"url\": \"https://www.city.hakodate.hokkaido.jp/docs/2026121900010/\"\n    }\n  ],\n  \"extensions\": [\n    \"可延伸住宿避難路線與地方防災資訊查詢教學；不建議分潤。\"\n  ]\n}\n\n史萊姆軟糖網店今天受理：頁面標12/26發售，別當作今天寄到\n{\n  \"threads\": [\n    \"想買史萊姆軟糖，先把三個日期分開：日本實體通路12/21起陸續上市；Square Enix e-STORE預定今天12/22 11:00開始受理，但商品頁標的是「預約商品、12/26發售」。\\n\\n所以今天能看到商品頁，不代表今天就出貨或寄到飯店。短期赴日、很快要退房的人，尤其要先確認收件安排。\",\n    \"這款是40g軟糖，單包建議含稅238日圓。e-STORE本次讀到的價格是單包238日圓、10個BOX 2376日圓；不要直接把單包價乘十當成官方盒價。\\n\\n造型口味有汽水史萊姆、哈密瓜泡沫史萊姆、可樂金屬史萊姆，但原廠說明一袋可能只有一種。買一包不等於保證收齊三種，也沒有查到可保證抽中特定造型的方式。\",\n    \"要走網購，先在商品頁核對發售日、配送及收件條件，再決定是否下單；本次沒有完成結帳，也未確認即時庫存、海外配送或到貨日。\\n\\n若只在日本短住，可以到實體通路看當店進貨情形，別把「陸續上市」讀成每店都有。原廠網店：\\nhttps://store.jp.square-enix.com/estore/e/ef-DQ-SGM-2612/\"\n  ],\n  \"angles\": [\n    {\n      \"name\": \"日期陷阱\",\n      \"opening\": \"今天受理史萊姆軟糖，商品頁卻標12/26發售：短住旅客先別急著寄飯店。\"\n    },\n    {\n      \"name\": \"包裝價格\",\n      \"opening\": \"單包238日圓、10個BOX 2376日圓，以商品頁各自標價為準。\"\n    },\n    {\n      \"name\": \"造型限制\",\n      \"opening\": \"史萊姆軟糖有三種造型，但買一袋不保證三種都有。\"\n    },\n    {\n      \"name\": \"實體與網店\",\n      \"opening\": \"12/21實體陸續上市、12/22網店受理，是不同購買節奏。\"\n    },\n    {\n      \"name\": \"收件攻略\",\n      \"opening\": \"退房前收不收得到，不能只看網店開始受理的日期。\"\n    }\n  ],\n  \"images\": [\n    {\n      \"description\": \"原廠公告包裝與造型圖，可搭配自製三日期比較；素材可找到，商用與轉載授權未確認。\",\n      \"url\": \"https://prtimes.com/main/html/rd/p/000000480.000128734.html\"\n    }\n  ],\n  \"extensions\": [\n    \"可延伸日本限定食品採買與飯店收件條件；本期不建議旅遊分潤。\"\n  ]\n}"
+}
