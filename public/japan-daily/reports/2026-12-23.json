@@ -1,0 +1,1884 @@
+{
+  "date": "2026-12-23",
+  "cutoff": "2026-12-23T09:59:28+08:00",
+  "scopeNote": "本期15個不同事件候選，3題完成可發布查核，12題待查或排除；不足10題不湊數。八項分數與星等均為編輯評估，非觀看量保證。未查核候選用null標未評估，不以0冒充低分。原始資料有日期無時刻時不宣稱精確24小時。已比對12/22報告：不重複GODIVA、史萊姆及未有新進展的預報；JR題聚焦已讀退改條件，並明示不是新公告。",
+  "trends": [
+    "已交叉查證：しゃぶ葉12/23起至27日有9折優惠；最多6人同組，需App條碼，截圖不能使用。",
+    "已交叉查證：海之中道燭光夜只剩12/24、25兩晚，今天12/23不舉辦；最後入場20:15 JST。",
+    "已交叉查證：JR北海道特別退改的12/26是適用乘車日上限；退款期限與線上操作期限須分開看。",
+    "單一官方來源：SEA SPICA公布2027航線，已讀原始PDF；票價與預約條件尚未完成交叉核對。",
+    "編輯觀察：聖誕前夕最實用的資訊是優惠使用條件、限定場次與回程安排；不把昨天上市產品硬包裝成今天新公告。",
+    "社群查核限制：15題以分組關鍵字補查，沒有取得雙作者48小時內自然貼文與可核對讚／留言數；無法建立本期熱榜。"
+  ],
+  "choice": {
+    "id": "uminaka-final-nights-20261224",
+    "title": "海之中道燭光夜只剩12/24、25：今晚沒有，大人450日圓",
+    "score": 93,
+    "reason": "編輯推薦標籤，並未替使用者選題。明後兩晚即結束，日期與入場費容易誤讀；適合已在福岡的旅客轉給同行者，收藏入口與天氣規則。",
+    "versusSecond": "しゃぶ葉今天開始、涵蓋全日本，但外國旅客App下載及驗證仍有個別限制；海之中道場次、票價與免預約已由園方及市觀光頁互核，視覺資訊與兩晚期限更適合今天做完整提醒。",
+    "publishAt": "12/23 12:00 Asia/Taipei（編輯建議，沒有帳號歷史數據）",
+    "audience": "12/24、25在福岡、正在安排夜間行程的台灣旅客",
+    "angle": "今晚沒有；剩兩晚、450日圓與20:15最後入場",
+    "lifecycle": "3天"
+  },
+  "top10": [
+    {
+      "id": "uminaka-final-nights-20261224",
+      "title": "海之中道燭光夜只剩12/24、25：今晚沒有，大人450日圓",
+      "category": "活動",
+      "region": "福岡市東區・海之中道海濱公園",
+      "announcementDate": "可核對觀光局頁11/24更新；官方新聞稿11/25；最初募集公告更早",
+      "eventDate": "全期12/12、13、19、20、24、25；剩12/24、25 17:30–20:45，最後入園20:15 JST",
+      "scoreBreakdown": {
+        "即時性": 19,
+        "台灣旅客相關性": 19,
+        "社群討論潛力": 13,
+        "實用性": 14,
+        "稀缺性": 9,
+        "視覺吸引力": 10,
+        "標題吸引力": 5,
+        "延伸內容價值": 4
+      },
+      "score": 93,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：最後兩場明天起、12/25結束；非新公告",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "12/23 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "對已在福岡的旅客，場次、最後入場及門票包含內容比泛泛聖誕推薦更有用；視覺與同行分享潛力高。",
+      "facts": "已讀活動官網完整FAQ、福岡市觀光頁及官方PDF。只剩12/24、25；今天12/23不是活動日。17:30–20:45，最後入園20:15日本時間；大人15歲以上450、65歲以上210、中學生以下免費，15歲中學生依中學生規則。看燭光不另加活動費，遊具／體驗另收；觀光局標預約不要但需入園票。國籍限制未列，銀髮資格證明接受方式未核對。當日13:00前公告荒天取消，活動中也可能停辦，途中中止入園及停車費不退。夜間可用海之中道站口入園，但該站口停車場17:30後不能用；不能把入口與停車場混為一談。回程班次與最末船未查核，不推薦僅憑日間船班安排行程。",
+      "sources": [
+        {
+          "label": "活動官方場次／票價／FAQ",
+          "url": "https://uminaka-park.jp/candle-night2026/"
+        },
+        {
+          "label": "福岡市觀光：場次、交通、票價與免預約",
+          "url": "https://yokanavi.com/events/274573"
+        },
+        {
+          "label": "官方11/25新聞稿PDF（檔案標題殘留舊字樣，採內文）",
+          "url": "https://uminaka-park.jp/news/images/51cd268887399869138a997a849c0c687647d384.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "只剩明後兩晚，多數赴日旅客已訂住宿；僅對仍需住海之中道附近者可自然銜接住宿比較，不把所有看燈需求都當成訂房需求。",
+        "products": [
+          "海之中道周邊住宿"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Booking.com"
+        ],
+        "commentOpening": "如果你還在找海之中道附近的住宿，可以再比較住宿位置與晚間回程；房價和空房要依自己的日期確認。",
+        "checks": "住宿不代表含公園門票或接駁；確認12/24–25空房、取消條款、實際入口距離、夜間交通及分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已開啟海之中道公園住宿列表，但頁面含8月參考價及明顯異常距離數字；本期不列推薦，避免誤導夜間步行可達。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已讀精準地標住宿列表；只供自行指定日期比較，讀取頁含舊日曆，未核對聖誕空房。",
+          "pages": [
+            {
+              "title": "海之中道海濱公園周邊住宿列表",
+              "url": "https://www.booking.com/landmark/jp/uminonakamichi-seaside-park.ja.html",
+              "kind": "住宿列表",
+              "reason": "供尚未訂房者比較福岡海之中道附近住宿；沒有選定飯店。",
+              "checks": "請重新指定12/24或25日期；核對實際夜間入口路線、取消條件；不含門票／接駁保證，不保證庫存、最低價或分潤資格。",
+              "checkedAt": "2026-12-23T09:59:28+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "kkday",
+          "note": "查找只找到2023–2024舊活動文章，不能當2026商品或當年門票；無有效推薦，不帶入cid。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未找到本期燭光夜適用商品；不能把鄰近水族館票當公園活動票。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；未取得至少兩位作者的近期原始貼文及可核對讚／留言數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "\"うみなかキャンドルナイト2026\" site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com after:2026-12-20",
+          "(\"しゃぶ葉\" OR \"海之中道\" OR \"JR北海道\" \"退票\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:instagram.com) after:2026-12-21",
+          "(\"仙台\" \"冬こそ博物館\" OR \"SEA SPICA\" OR \"しゃぶ葉\" OR \"うみなかキャンドルナイト\") (site:youtube.com OR site:tiktok.com OR site:facebook.com) after:2026-12-21"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "福岡的海之中道燭光夜，今年剩12/24、12/25兩場，今晚12/23沒有。\n\n想看1萬支蠟燭排成的光之地上畫，不用另外買燭光活動票：大人入園450日圓，中學生以下免費。先對日期，再安排晚上去，才不會把整段聖誕期間都當成每天舉辦。",
+          "兩晚都是日本時間17:30～20:45，最後入園20:15；不是20:45前到都進得去。\n\n一般成人票450日圓、65歲以上210日圓，中學生以下免費。觀光局標示不用預約，但仍須取得入園票。燭光與燈飾包含在入園費內，遊具、餐飲與體驗另外計費；銀髮票證明方式可先向園方確認。",
+          "交通要把「入口」和「停車場」分開看：夜間開放西口、ワンダーワールド口、海之中道站口；但海之中道站口停車場在17:30後不能使用。\n\n搭大眾運輸的話，先查當晚回程班次，別直接把白天的渡船資訊當成晚上也有船。這次尚未核對末班車船，不能保證看完20:45再出園一定接得上。",
+          "出門前再看官方公告：荒天取消會在當天13:00前通知；強風可能讓蠟燭無法點燃，開始後天氣變差也可能中止。官方寫明，途中中止不退入園與停車費。\n\n行程可以先排好，也替雨天留替代安排。官方場次、費用與入口圖：\nhttps://uminaka-park.jp/candle-night2026/"
+        ],
+        "angles": [
+          {
+            "name": "日期避雷",
+            "opening": "海之中道燭光夜今晚沒有，今年剩12/24、25兩晚。"
+          },
+          {
+            "name": "門票包含",
+            "opening": "450日圓看燭光地上畫，但不是所有遊具都包在門票裡。"
+          },
+          {
+            "name": "最後入場",
+            "opening": "20:45結束不代表20:45前都能入園，最後入場是20:15。"
+          },
+          {
+            "name": "入口停車",
+            "opening": "海之中道站口能進園，不代表旁邊停車場晚上也能用。"
+          },
+          {
+            "name": "天氣備案",
+            "opening": "明後晚要去海之中道，先把當日13:00的官方通知排進提醒。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方活動主視覺、夜間入口地圖與光之地上畫；圖像可找到，商用轉載需另確認。避免把往年照片標為今年現場。",
+            "url": "https://uminaka-park.jp/candle-night2026/"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：只對尚未訂房且確實要住附近者提供住宿比較；住宿不含活動入場或回程交通的保證。",
+          "可延伸福岡聖誕夜間回程規劃，須另查實際末班車船。"
+        ]
+      }
+    },
+    {
+      "id": "shabuyo-christmas-coupon-20261223",
+      "title": "しゃぶ葉今天起五天9折：最多6人，優惠券截圖不能用",
+      "category": "美食",
+      "region": "日本しゃぶ葉全店；店內飲食",
+      "announcementDate": "原廠2026/12/21 11:00 JST；財經新聞12/22 00:23；ネタフル12/22",
+      "eventDate": "2026/12/23–27（日本日期）；可能提前結束",
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 13,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 7,
+        "標題吸引力": 5,
+        "延伸內容價值": 4
+      },
+      "score": 92,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "今天開始；非今日新公告",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "12/23 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "在日旅客可直接檢查用餐預算；不接受截圖、最多6人及排除兩種方案，是可操作的同行提醒。",
+      "facts": "已讀原廠PR TIMES、財經新聞於Livedoor刊登的報導、ネタフル編輯整理及官方App入口。12/23–27しゃぶ葉全店，午晚餐適用但排除宴會、學生限定吃到飽方案；每張券一組最多6人，限內用。結帳出示App券碼，截圖不可，不能併用其他百分比、股東／業主或家族折扣券。不是每項食品單價固定便宜10%，本文不列未核對的套餐價。原公告未列國籍限定；台灣App商店下載、帳號／手機認證及旅客實機領券未完成測試，不能保證每位台灣旅客都能領到。先確認App顯示有效券並向門市確認，再消費。二次報導多依原公告，不當作多次獨立實測。",
+      "sources": [
+        {
+          "label": "原廠12/21完整條件",
+          "url": "https://prtimes.com/main/html/rd/p/000000778.000017486.html"
+        },
+        {
+          "label": "財經新聞12/22報導（Livedoor刊載，僅計一個來源）",
+          "url": "https://news.livedoor.com/article/detail/33121080/"
+        },
+        {
+          "label": "ネタフル12/22編輯整理，非獨立實測",
+          "url": "https://netaful.jp/neta-eat/0220201.html"
+        },
+        {
+          "label": "官方App下載與功能",
+          "url": "https://www.skylark.co.jp/cross_brand/coupon/index.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "官方App內用折扣與第三方旅遊預訂沒有直接關係；不為分潤引導改買未核對餐券。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未推薦商品；不保證平台銷售、庫存或分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；未取得至少兩位作者的近期原始貼文及可核對讚／留言數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "\"しゃぶ葉\" \"クリスマス\" site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com after:2026-12-21",
+          "\"日本\" \"優惠\" \"しゃぶ葉\" site:dcard.tw OR site:ptt.cc OR site:facebook.com OR site:tiktok.com",
+          "(\"しゃぶ葉\" OR \"海之中道\" OR \"JR北海道\" \"退票\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:instagram.com) after:2026-12-21"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "今天在日本吃しゃぶ葉，先別拿優惠券截圖去結帳。\n\n12/23～27的聖誕9折券，要出示すかいらーく官方App裡的條碼；每張券一組最多6人，午餐、晚餐都適用，但宴會方案和學生限定吃到飽方案不在範圍內。",
+          "用之前先核對三件事：\n• 限店內飲食，不是外帶優惠。\n• 不能併用其他百分比折扣券、オーナー様割引券或家族割引券。\n• 結帳時開啟App出示有效券，不能用截圖。\n\n原公告的活動期到12/27，但也寫明可能提前結束。餐費依你選的門市、時段和方案計算，這裡沒有把未核對的套餐價當成全店統一價格。",
+          "準備出發前，先確認自己的手機能下載官方App、開出這張有效券；本次沒有實測台灣商店帳號、認證及領券流程，不能保證每位旅客都能直接取得。若顯示不出來，先詢問門市再決定用餐。\n\n官方App入口：\nhttps://www.skylark.co.jp/cross_brand/coupon/index.html\n完整活動條件：\nhttps://prtimes.com/main/html/rd/p/000000778.000017486.html"
+        ],
+        "angles": [
+          {
+            "name": "截圖限制",
+            "opening": "しゃぶ葉今天開始9折，但手機裡只有截圖還不能用。"
+          },
+          {
+            "name": "同行省錢",
+            "opening": "一張券最多6人：12/23～27吃しゃぶ葉，先核對這兩種排除方案。"
+          },
+          {
+            "name": "午晚餐",
+            "opening": "這次9折不只午餐，晚餐也適用，但要用官方App券。"
+          },
+          {
+            "name": "旅客領券",
+            "opening": "看到9折先別急著排隊，先確認自己的手機開得出有效券。"
+          },
+          {
+            "name": "折扣併用",
+            "opening": "拿到しゃぶ葉聖誕券後，先看它不能跟哪些折扣一起用。"
+          }
+        ],
+        "images": [
+          {
+            "description": "以自製日期／6人／排除方案資訊卡搭配原廠餐點圖；不可轉貼券碼或教讀者用截圖。餐點素材可查找，商用授權未確認。",
+            "url": "https://prtimes.com/main/html/rd/p/000000778.000017486.html"
+          }
+        ],
+        "extensions": [
+          "延伸官方App使用條件與門市用餐攻略；本題不建議旅遊餐券分潤。"
+        ]
+      }
+    },
+    {
+      "id": "jrhokkaido-earthquake-refund-20261219",
+      "title": "JR北海道特別退改票：12/26是適用乘車日上限，不是全部退票期限",
+      "category": "交通",
+      "region": "JR北海道相關乘車券；其他JR及旅行社另查",
+      "announcementDate": "JR北海道12/19；えきねっとFAQ12/19 09:59公開、11:05更新 JST",
+      "eventDate": "對象乘車日12/19–26；JR北海道公告退票期限按預定乘車翌日起1年內",
+      "scoreBreakdown": {
+        "即時性": 17,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 12,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "score": 87,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "7天內重大近期行前影響例外；12/19公告，非今天更新",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "12/23 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "補足昨日防災題沒有涵蓋的退款操作，不把注意資訊當成必須取消旅行；對已購票者直接有用。",
+      "facts": "JR北海道公告：因本次後發地震注意資訊等取消或變更12/19–26乘車，可依規則免退票手續費／變更。站購票至窗口，優惠票種另詢售票處；えきねっと未領票且原定發車前先看網頁指示、已領票至窗口，特急トクだ値／新幹線eチケット等限定商品需向JR北海道或JR東日本窗口確認。旅行社購票詢原旅行社。JR北海道公告所列退票期限為預定乘車翌日起1年內，不等於網上操作也能等1年；FAQ說網上期限過後退票按鈕不顯示。FAQ原文已直接HTTP讀取，但適用列車表為圖像、本期未完整讀取，不列出未核定列車清單，不宣稱全部JR票／JR PASS／套裝適用。已領票與旅行商品處理不同；國籍未列作本次條件，實際依票種、購票通路、行程判定。",
+      "sources": [
+        {
+          "label": "JR北海道原始完整條件PDF",
+          "url": "https://www.jrhokkaido.co.jp/CM/Info/news/pdf/20261219_KO_earthquake.pdf.pdf"
+        },
+        {
+          "label": "えきねっと原始FAQ；直接HTTP讀取正文",
+          "url": "https://secure.okbiz.jp/eki-net/faq/show/12621?site_domain=default"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "既有訂單售後處理，應回原售票管道；不把退票需求轉成新票券分潤。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未推薦商品；不保證平台銷售、庫存或分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；未取得至少兩位作者的近期原始貼文及可核對讚／留言數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "\"後発地震\" \"払戻\" site:x.com OR site:threads.com after:2026-12-20",
+          "(\"しゃぶ葉\" OR \"海之中道\" OR \"JR北海道\" \"退票\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:instagram.com) after:2026-12-21"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "已買12/19～26的JR北海道相關車票、因本次後發地震注意資訊想改行程，先別把12/26讀成「所有退票都必須在那天辦完」。\n\nJR北海道公告把它列為適用乘車日上限；符合條件的票券可免退票手續費或辦理變更。這是既有訂單的特別處理，不是要求旅客取消旅行，也不是所有JR商品自動適用。",
+          "先看車票在哪裡買、是否已領票：\n• 車站買的票：向車站窗口詢問；優惠票種另問原售票處。\n• えきねっと：未領票且原定發車前，先依網站的特別處理指示；已領票則帶票到窗口。\n• 旅行社買的票：找原旅行社。\n\n特急トクだ値、新幹線eチケット等限定商品也有窗口規則，不要把一種票的步驟套用全部訂單。",
+          "JR北海道PDF列的退票期限，是從預定乘車日翌日起算1年內；但這不代表えきねっと網頁操作也能等一年。FAQ明確說，超過網上操作期限，退票按鈕就不會顯示。\n\n準備好票種、訂單、乘車日和是否領票，再照原售票管道確認。JR PASS、旅行套裝及FAQ圖像內的個別列車，本次未逐項核定，不能保證適用。",
+          "要辦理時，直接看這次專用公告，別只依一般取消畫面判斷是否免手續費；其他JR公司的票，也要分別查該公司規定。\n\nJR北海道完整條件：\nhttps://www.jrhokkaido.co.jp/CM/Info/news/pdf/20261219_KO_earthquake.pdf.pdf\nえきねっとFAQ：\nhttps://secure.okbiz.jp/eki-net/faq/show/12621?site_domain=default"
+        ],
+        "angles": [
+          {
+            "name": "日期辨識",
+            "opening": "12/26是這次特別處理的乘車日上限，別直接當作所有退票截止日。"
+          },
+          {
+            "name": "購票通路",
+            "opening": "想退JR北海道車票，第一步是看你在哪裡買。"
+          },
+          {
+            "name": "領票差異",
+            "opening": "同樣在えきねっと買票，領過票和還沒領票，辦理方式不同。"
+          },
+          {
+            "name": "網路期限",
+            "opening": "公告寫1年內，不代表網站退票按鈕會一直留一年。"
+          },
+          {
+            "name": "商品限制",
+            "opening": "免手續費不等於全部JR商品都能照同一套步驟辦理。"
+          }
+        ],
+        "images": [
+          {
+            "description": "自製購票通路／是否領票流程圖；以原公告為查核依據，不使用災損圖暗示今日狀態。官方PDF再利用授權另查。",
+            "url": "https://www.jrhokkaido.co.jp/CM/Info/news/pdf/20261219_KO_earthquake.pdf.pdf"
+          }
+        ],
+        "extensions": [
+          "可延伸JR購票通路與售後流程說明；不建議售後內容附新票券分潤。"
+        ]
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "uminaka-final-nights-20261224",
+      "title": "海之中道燭光夜只剩12/24、25：今晚沒有，大人450日圓",
+      "category": "活動",
+      "region": "福岡市東區・海之中道海濱公園",
+      "announcementDate": "可核對觀光局頁11/24更新；官方新聞稿11/25；最初募集公告更早",
+      "eventDate": "全期12/12、13、19、20、24、25；剩12/24、25 17:30–20:45，最後入園20:15 JST",
+      "scoreBreakdown": {
+        "即時性": 19,
+        "台灣旅客相關性": 19,
+        "社群討論潛力": 13,
+        "實用性": 14,
+        "稀缺性": 9,
+        "視覺吸引力": 10,
+        "標題吸引力": 5,
+        "延伸內容價值": 4
+      },
+      "score": 93,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：最後兩場明天起、12/25結束；非新公告",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "12/23 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "對已在福岡的旅客，場次、最後入場及門票包含內容比泛泛聖誕推薦更有用；視覺與同行分享潛力高。",
+      "facts": "已讀活動官網完整FAQ、福岡市觀光頁及官方PDF。只剩12/24、25；今天12/23不是活動日。17:30–20:45，最後入園20:15日本時間；大人15歲以上450、65歲以上210、中學生以下免費，15歲中學生依中學生規則。看燭光不另加活動費，遊具／體驗另收；觀光局標預約不要但需入園票。國籍限制未列，銀髮資格證明接受方式未核對。當日13:00前公告荒天取消，活動中也可能停辦，途中中止入園及停車費不退。夜間可用海之中道站口入園，但該站口停車場17:30後不能用；不能把入口與停車場混為一談。回程班次與最末船未查核，不推薦僅憑日間船班安排行程。",
+      "sources": [
+        {
+          "label": "活動官方場次／票價／FAQ",
+          "url": "https://uminaka-park.jp/candle-night2026/"
+        },
+        {
+          "label": "福岡市觀光：場次、交通、票價與免預約",
+          "url": "https://yokanavi.com/events/274573"
+        },
+        {
+          "label": "官方11/25新聞稿PDF（檔案標題殘留舊字樣，採內文）",
+          "url": "https://uminaka-park.jp/news/images/51cd268887399869138a997a849c0c687647d384.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "中",
+        "reason": "只剩明後兩晚，多數赴日旅客已訂住宿；僅對仍需住海之中道附近者可自然銜接住宿比較，不把所有看燈需求都當成訂房需求。",
+        "products": [
+          "海之中道周邊住宿"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Booking.com"
+        ],
+        "commentOpening": "如果你還在找海之中道附近的住宿，可以再比較住宿位置與晚間回程；房價和空房要依自己的日期確認。",
+        "checks": "住宿不代表含公園門票或接駁；確認12/24–25空房、取消條款、實際入口距離、夜間交通及分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已開啟海之中道公園住宿列表，但頁面含8月參考價及明顯異常距離數字；本期不列推薦，避免誤導夜間步行可達。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已讀精準地標住宿列表；只供自行指定日期比較，讀取頁含舊日曆，未核對聖誕空房。",
+          "pages": [
+            {
+              "title": "海之中道海濱公園周邊住宿列表",
+              "url": "https://www.booking.com/landmark/jp/uminonakamichi-seaside-park.ja.html",
+              "kind": "住宿列表",
+              "reason": "供尚未訂房者比較福岡海之中道附近住宿；沒有選定飯店。",
+              "checks": "請重新指定12/24或25日期；核對實際夜間入口路線、取消條件；不含門票／接駁保證，不保證庫存、最低價或分潤資格。",
+              "checkedAt": "2026-12-23T09:59:28+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "kkday",
+          "note": "查找只找到2023–2024舊活動文章，不能當2026商品或當年門票；無有效推薦，不帶入cid。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未找到本期燭光夜適用商品；不能把鄰近水族館票當公園活動票。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；未取得至少兩位作者的近期原始貼文及可核對讚／留言數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "\"うみなかキャンドルナイト2026\" site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com after:2026-12-20",
+          "(\"しゃぶ葉\" OR \"海之中道\" OR \"JR北海道\" \"退票\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:instagram.com) after:2026-12-21",
+          "(\"仙台\" \"冬こそ博物館\" OR \"SEA SPICA\" OR \"しゃぶ葉\" OR \"うみなかキャンドルナイト\") (site:youtube.com OR site:tiktok.com OR site:facebook.com) after:2026-12-21"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "福岡的海之中道燭光夜，今年剩12/24、12/25兩場，今晚12/23沒有。\n\n想看1萬支蠟燭排成的光之地上畫，不用另外買燭光活動票：大人入園450日圓，中學生以下免費。先對日期，再安排晚上去，才不會把整段聖誕期間都當成每天舉辦。",
+          "兩晚都是日本時間17:30～20:45，最後入園20:15；不是20:45前到都進得去。\n\n一般成人票450日圓、65歲以上210日圓，中學生以下免費。觀光局標示不用預約，但仍須取得入園票。燭光與燈飾包含在入園費內，遊具、餐飲與體驗另外計費；銀髮票證明方式可先向園方確認。",
+          "交通要把「入口」和「停車場」分開看：夜間開放西口、ワンダーワールド口、海之中道站口；但海之中道站口停車場在17:30後不能使用。\n\n搭大眾運輸的話，先查當晚回程班次，別直接把白天的渡船資訊當成晚上也有船。這次尚未核對末班車船，不能保證看完20:45再出園一定接得上。",
+          "出門前再看官方公告：荒天取消會在當天13:00前通知；強風可能讓蠟燭無法點燃，開始後天氣變差也可能中止。官方寫明，途中中止不退入園與停車費。\n\n行程可以先排好，也替雨天留替代安排。官方場次、費用與入口圖：\nhttps://uminaka-park.jp/candle-night2026/"
+        ],
+        "angles": [
+          {
+            "name": "日期避雷",
+            "opening": "海之中道燭光夜今晚沒有，今年剩12/24、25兩晚。"
+          },
+          {
+            "name": "門票包含",
+            "opening": "450日圓看燭光地上畫，但不是所有遊具都包在門票裡。"
+          },
+          {
+            "name": "最後入場",
+            "opening": "20:45結束不代表20:45前都能入園，最後入場是20:15。"
+          },
+          {
+            "name": "入口停車",
+            "opening": "海之中道站口能進園，不代表旁邊停車場晚上也能用。"
+          },
+          {
+            "name": "天氣備案",
+            "opening": "明後晚要去海之中道，先把當日13:00的官方通知排進提醒。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方活動主視覺、夜間入口地圖與光之地上畫；圖像可找到，商用轉載需另確認。避免把往年照片標為今年現場。",
+            "url": "https://uminaka-park.jp/candle-night2026/"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：只對尚未訂房且確實要住附近者提供住宿比較；住宿不含活動入場或回程交通的保證。",
+          "可延伸福岡聖誕夜間回程規劃，須另查實際末班車船。"
+        ]
+      }
+    },
+    {
+      "id": "shabuyo-christmas-coupon-20261223",
+      "title": "しゃぶ葉今天起五天9折：最多6人，優惠券截圖不能用",
+      "category": "美食",
+      "region": "日本しゃぶ葉全店；店內飲食",
+      "announcementDate": "原廠2026/12/21 11:00 JST；財經新聞12/22 00:23；ネタフル12/22",
+      "eventDate": "2026/12/23–27（日本日期）；可能提前結束",
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 13,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 7,
+        "標題吸引力": 5,
+        "延伸內容價值": 4
+      },
+      "score": 92,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "今天開始；非今日新公告",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "12/23 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "在日旅客可直接檢查用餐預算；不接受截圖、最多6人及排除兩種方案，是可操作的同行提醒。",
+      "facts": "已讀原廠PR TIMES、財經新聞於Livedoor刊登的報導、ネタフル編輯整理及官方App入口。12/23–27しゃぶ葉全店，午晚餐適用但排除宴會、學生限定吃到飽方案；每張券一組最多6人，限內用。結帳出示App券碼，截圖不可，不能併用其他百分比、股東／業主或家族折扣券。不是每項食品單價固定便宜10%，本文不列未核對的套餐價。原公告未列國籍限定；台灣App商店下載、帳號／手機認證及旅客實機領券未完成測試，不能保證每位台灣旅客都能領到。先確認App顯示有效券並向門市確認，再消費。二次報導多依原公告，不當作多次獨立實測。",
+      "sources": [
+        {
+          "label": "原廠12/21完整條件",
+          "url": "https://prtimes.com/main/html/rd/p/000000778.000017486.html"
+        },
+        {
+          "label": "財經新聞12/22報導（Livedoor刊載，僅計一個來源）",
+          "url": "https://news.livedoor.com/article/detail/33121080/"
+        },
+        {
+          "label": "ネタフル12/22編輯整理，非獨立實測",
+          "url": "https://netaful.jp/neta-eat/0220201.html"
+        },
+        {
+          "label": "官方App下載與功能",
+          "url": "https://www.skylark.co.jp/cross_brand/coupon/index.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "官方App內用折扣與第三方旅遊預訂沒有直接關係；不為分潤引導改買未核對餐券。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未推薦商品；不保證平台銷售、庫存或分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；未取得至少兩位作者的近期原始貼文及可核對讚／留言數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "\"しゃぶ葉\" \"クリスマス\" site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com after:2026-12-21",
+          "\"日本\" \"優惠\" \"しゃぶ葉\" site:dcard.tw OR site:ptt.cc OR site:facebook.com OR site:tiktok.com",
+          "(\"しゃぶ葉\" OR \"海之中道\" OR \"JR北海道\" \"退票\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:instagram.com) after:2026-12-21"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "今天在日本吃しゃぶ葉，先別拿優惠券截圖去結帳。\n\n12/23～27的聖誕9折券，要出示すかいらーく官方App裡的條碼；每張券一組最多6人，午餐、晚餐都適用，但宴會方案和學生限定吃到飽方案不在範圍內。",
+          "用之前先核對三件事：\n• 限店內飲食，不是外帶優惠。\n• 不能併用其他百分比折扣券、オーナー様割引券或家族割引券。\n• 結帳時開啟App出示有效券，不能用截圖。\n\n原公告的活動期到12/27，但也寫明可能提前結束。餐費依你選的門市、時段和方案計算，這裡沒有把未核對的套餐價當成全店統一價格。",
+          "準備出發前，先確認自己的手機能下載官方App、開出這張有效券；本次沒有實測台灣商店帳號、認證及領券流程，不能保證每位旅客都能直接取得。若顯示不出來，先詢問門市再決定用餐。\n\n官方App入口：\nhttps://www.skylark.co.jp/cross_brand/coupon/index.html\n完整活動條件：\nhttps://prtimes.com/main/html/rd/p/000000778.000017486.html"
+        ],
+        "angles": [
+          {
+            "name": "截圖限制",
+            "opening": "しゃぶ葉今天開始9折，但手機裡只有截圖還不能用。"
+          },
+          {
+            "name": "同行省錢",
+            "opening": "一張券最多6人：12/23～27吃しゃぶ葉，先核對這兩種排除方案。"
+          },
+          {
+            "name": "午晚餐",
+            "opening": "這次9折不只午餐，晚餐也適用，但要用官方App券。"
+          },
+          {
+            "name": "旅客領券",
+            "opening": "看到9折先別急著排隊，先確認自己的手機開得出有效券。"
+          },
+          {
+            "name": "折扣併用",
+            "opening": "拿到しゃぶ葉聖誕券後，先看它不能跟哪些折扣一起用。"
+          }
+        ],
+        "images": [
+          {
+            "description": "以自製日期／6人／排除方案資訊卡搭配原廠餐點圖；不可轉貼券碼或教讀者用截圖。餐點素材可查找，商用授權未確認。",
+            "url": "https://prtimes.com/main/html/rd/p/000000778.000017486.html"
+          }
+        ],
+        "extensions": [
+          "延伸官方App使用條件與門市用餐攻略；本題不建議旅遊餐券分潤。"
+        ]
+      }
+    },
+    {
+      "id": "jrhokkaido-earthquake-refund-20261219",
+      "title": "JR北海道特別退改票：12/26是適用乘車日上限，不是全部退票期限",
+      "category": "交通",
+      "region": "JR北海道相關乘車券；其他JR及旅行社另查",
+      "announcementDate": "JR北海道12/19；えきねっとFAQ12/19 09:59公開、11:05更新 JST",
+      "eventDate": "對象乘車日12/19–26；JR北海道公告退票期限按預定乘車翌日起1年內",
+      "scoreBreakdown": {
+        "即時性": 17,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 12,
+        "實用性": 15,
+        "稀缺性": 8,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "score": 87,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "7天內重大近期行前影響例外；12/19公告，非今天更新",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "12/23 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "補足昨日防災題沒有涵蓋的退款操作，不把注意資訊當成必須取消旅行；對已購票者直接有用。",
+      "facts": "JR北海道公告：因本次後發地震注意資訊等取消或變更12/19–26乘車，可依規則免退票手續費／變更。站購票至窗口，優惠票種另詢售票處；えきねっと未領票且原定發車前先看網頁指示、已領票至窗口，特急トクだ値／新幹線eチケット等限定商品需向JR北海道或JR東日本窗口確認。旅行社購票詢原旅行社。JR北海道公告所列退票期限為預定乘車翌日起1年內，不等於網上操作也能等1年；FAQ說網上期限過後退票按鈕不顯示。FAQ原文已直接HTTP讀取，但適用列車表為圖像、本期未完整讀取，不列出未核定列車清單，不宣稱全部JR票／JR PASS／套裝適用。已領票與旅行商品處理不同；國籍未列作本次條件，實際依票種、購票通路、行程判定。",
+      "sources": [
+        {
+          "label": "JR北海道原始完整條件PDF",
+          "url": "https://www.jrhokkaido.co.jp/CM/Info/news/pdf/20261219_KO_earthquake.pdf.pdf"
+        },
+        {
+          "label": "えきねっと原始FAQ；直接HTTP讀取正文",
+          "url": "https://secure.okbiz.jp/eki-net/faq/show/12621?site_domain=default"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "既有訂單售後處理，應回原售票管道；不把退票需求轉成新票券分潤。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未推薦商品；不保證平台銷售、庫存或分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；未取得至少兩位作者的近期原始貼文及可核對讚／留言數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "\"後発地震\" \"払戻\" site:x.com OR site:threads.com after:2026-12-20",
+          "(\"しゃぶ葉\" OR \"海之中道\" OR \"JR北海道\" \"退票\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:instagram.com) after:2026-12-21"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "已買12/19～26的JR北海道相關車票、因本次後發地震注意資訊想改行程，先別把12/26讀成「所有退票都必須在那天辦完」。\n\nJR北海道公告把它列為適用乘車日上限；符合條件的票券可免退票手續費或辦理變更。這是既有訂單的特別處理，不是要求旅客取消旅行，也不是所有JR商品自動適用。",
+          "先看車票在哪裡買、是否已領票：\n• 車站買的票：向車站窗口詢問；優惠票種另問原售票處。\n• えきねっと：未領票且原定發車前，先依網站的特別處理指示；已領票則帶票到窗口。\n• 旅行社買的票：找原旅行社。\n\n特急トクだ値、新幹線eチケット等限定商品也有窗口規則，不要把一種票的步驟套用全部訂單。",
+          "JR北海道PDF列的退票期限，是從預定乘車日翌日起算1年內；但這不代表えきねっと網頁操作也能等一年。FAQ明確說，超過網上操作期限，退票按鈕就不會顯示。\n\n準備好票種、訂單、乘車日和是否領票，再照原售票管道確認。JR PASS、旅行套裝及FAQ圖像內的個別列車，本次未逐項核定，不能保證適用。",
+          "要辦理時，直接看這次專用公告，別只依一般取消畫面判斷是否免手續費；其他JR公司的票，也要分別查該公司規定。\n\nJR北海道完整條件：\nhttps://www.jrhokkaido.co.jp/CM/Info/news/pdf/20261219_KO_earthquake.pdf.pdf\nえきねっとFAQ：\nhttps://secure.okbiz.jp/eki-net/faq/show/12621?site_domain=default"
+        ],
+        "angles": [
+          {
+            "name": "日期辨識",
+            "opening": "12/26是這次特別處理的乘車日上限，別直接當作所有退票截止日。"
+          },
+          {
+            "name": "購票通路",
+            "opening": "想退JR北海道車票，第一步是看你在哪裡買。"
+          },
+          {
+            "name": "領票差異",
+            "opening": "同樣在えきねっと買票，領過票和還沒領票，辦理方式不同。"
+          },
+          {
+            "name": "網路期限",
+            "opening": "公告寫1年內，不代表網站退票按鈕會一直留一年。"
+          },
+          {
+            "name": "商品限制",
+            "opening": "免手續費不等於全部JR商品都能照同一套步驟辦理。"
+          }
+        ],
+        "images": [
+          {
+            "description": "自製購票通路／是否領票流程圖；以原公告為查核依據，不使用災損圖暗示今日狀態。官方PDF再利用授權另查。",
+            "url": "https://www.jrhokkaido.co.jp/CM/Info/news/pdf/20261219_KO_earthquake.pdf.pdf"
+          }
+        ],
+        "extensions": [
+          "可延伸JR購票通路與售後流程說明；不建議售後內容附新票券分潤。"
+        ]
+      }
+    },
+    {
+      "id": "seaspica-2027",
+      "title": "SEA SPICA 2027新航路",
+      "category": "交通",
+      "region": "廣島／愛媛",
+      "announcementDate": "2026-12-22",
+      "eventDate": "2027/3/1–9/27指定運航日",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "48小時內日期級；無公告時刻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已讀官方3頁PDF；廣島往三原與反向停靠島嶼不同。尚缺第二來源、票價與預約資格，不能直接推薦購買。",
+      "facts": "已讀官方3頁PDF；廣島往三原與反向停靠島嶼不同。尚缺第二來源、票價與預約資格，不能直接推薦購買。",
+      "notSelectedReason": "已讀官方3頁PDF；廣島往三原與反向停靠島嶼不同。尚缺第二來源、票價與預約資格，不能直接推薦購買。",
+      "sources": [
+        {
+          "label": "候選原始來源；讀取狀態見查核註記",
+          "url": "https://www.westjr.co.jp/press/article/2026/12/22/items/261222_00_press_seaspica.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事件或行動條件未完成查核，暫不作分潤推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；沒有符合門檻的原始貼文及互動數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21"
+        ]
+      }
+    },
+    {
+      "id": "apa-shibuya-open-20261224",
+      "title": "APA澀谷站前明日正式開幕",
+      "category": "住宿",
+      "region": "東京・澀谷",
+      "announcementDate": "2026-08-26",
+      "eventDate": "12/22預開幕、12/24正式開幕",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "超過7天候選例外：明日正式開幕",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已開啟官方公告，但住宿條件及獨立交叉來源未齊；12/22預開幕優惠不能當成今天仍可買。",
+      "facts": "已開啟官方公告，但住宿條件及獨立交叉來源未齊；12/22預開幕優惠不能當成今天仍可買。",
+      "notSelectedReason": "已開啟官方公告，但住宿條件及獨立交叉來源未齊；12/22預開幕優惠不能當成今天仍可買。",
+      "sources": [
+        {
+          "label": "候選原始來源；讀取狀態見查核註記",
+          "url": "https://www.apahotel.com/news/detail/38366/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事件或行動條件未完成查核，暫不作分潤推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；沒有符合門檻的原始貼文及互動數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21"
+        ]
+      }
+    },
+    {
+      "id": "fda-tomamu-winter-20261223",
+      "title": "FDA／Tomamu機身色彩冬季旅遊方案",
+      "category": "旅遊",
+      "region": "北海道／山形、新潟、松本、靜岡、福岡出發",
+      "announcementDate": "2026-10-29",
+      "eventDate": "12/23–2027/3/27返程",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "超過7天候選例外：今日適用期開始",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已讀官方PDF；今天起進入適用期，但價格、台灣旅客購買資格及庫存未完成交叉查證。",
+      "facts": "已讀官方PDF；今天起進入適用期，但價格、台灣旅客購買資格及庫存未完成交叉查證。",
+      "notSelectedReason": "已讀官方PDF；今天起進入適用期，但價格、台灣旅客購買資格及庫存未完成交叉查證。",
+      "sources": [
+        {
+          "label": "候選原始來源；讀取狀態見查核註記",
+          "url": "https://www.fujidream.co.jp/wp-content/uploads/2026/10/7929d5b14eee7525720bd5c20e1e70d8.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事件或行動條件未完成查核，暫不作分潤推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；沒有符合門檻的原始貼文及互動數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21"
+        ]
+      }
+    },
+    {
+      "id": "sonia-coffee-anniversary-20261223",
+      "title": "SONIA COFFEE周年活動",
+      "category": "美食",
+      "region": "茨城・鹿島中央飯店",
+      "announcementDate": "2026-12-09",
+      "eventDate": "12/23",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "超過7天候選例外：今日活動",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "官方發稿PDF開啟失敗，只有索引線索；贈券條件未核對，不將其寫成人人免費。",
+      "facts": "官方發稿PDF開啟失敗，只有索引線索；贈券條件未核對，不將其寫成人人免費。",
+      "notSelectedReason": "官方發稿PDF開啟失敗，只有索引線索；贈券條件未核對，不將其寫成人人免費。",
+      "sources": [
+        {
+          "label": "候選原始來源；讀取狀態見查核註記",
+          "url": "https://cdn.kyodonewsprwire.jp/prwfile/release/M105132/202612081873/_prw_PR1fl_E8Y5l2ki.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事件或行動條件未完成查核，暫不作分潤推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；沒有符合門檻的原始貼文及互動數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21"
+        ]
+      }
+    },
+    {
+      "id": "tobu-glamping-winter-20261222",
+      "title": "東武冬季露營住宿方案",
+      "category": "住宿",
+      "region": "埼玉・白岡／栃木・日光",
+      "announcementDate": "2026-12-22",
+      "eventDate": "適用入住日尚未完全確認",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "48小時內日期級；無公告時刻",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "官方檔案開啟失敗，只有索引；房型、寵物限制、價格及適用日尚未完全確認。",
+      "facts": "官方檔案開啟失敗，只有索引；房型、寵物限制、價格及適用日尚未完全確認。",
+      "notSelectedReason": "官方檔案開啟失敗，只有索引；房型、寵物限制、價格及適用日尚未完全確認。",
+      "sources": [
+        {
+          "label": "候選原始來源；讀取狀態見查核註記",
+          "url": "https://www.tobu.co.jp/file.jsp?id=131062"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事件或行動條件未完成查核，暫不作分潤推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；沒有符合門檻的原始貼文及互動數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21"
+        ]
+      }
+    },
+    {
+      "id": "sukiya-wagyu-20261222",
+      "title": "すき家霜降和牛丼上市",
+      "category": "美食",
+      "region": "日本指定すき家門市",
+      "announcementDate": "2026-12-15",
+      "eventDate": "12/22 09:00 JST起",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "超過7天；未符合今日例外",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已讀官方PDF，缺第二來源；原公告已超過7天、昨天上市，沒有今天新進展或已驗證熱度，不包裝成今日新消息。",
+      "facts": "已讀官方PDF，缺第二來源；原公告已超過7天、昨天上市，沒有今天新進展或已驗證熱度，不包裝成今日新消息。",
+      "notSelectedReason": "已讀官方PDF，缺第二來源；原公告已超過7天、昨天上市，沒有今天新進展或已驗證熱度，不包裝成今日新消息。",
+      "sources": [
+        {
+          "label": "候選原始來源；讀取狀態見查核註記",
+          "url": "https://www.sukiya.jp/news/Press_sukiya_20261215_shimohuriwagyu.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事件或行動條件未完成查核，暫不作分潤推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；沒有符合門檻的原始貼文及互動數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21"
+        ]
+      }
+    },
+    {
+      "id": "lawson-candy-20261222",
+      "title": "Lawson跳跳糖新商品",
+      "category": "美食",
+      "region": "日本Lawson；適用店型待核對",
+      "announcementDate": "原始公告日期未確認",
+      "eventDate": "12/22上市線索",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未完全確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "官方頁可開啟但未完成商品內文及第二來源核對；價格、店型與販售範圍不當作已確認。",
+      "facts": "官方頁可開啟但未完成商品內文及第二來源核對；價格、店型與販售範圍不當作已確認。",
+      "notSelectedReason": "官方頁可開啟但未完成商品內文及第二來源核對；價格、店型與販售範圍不當作已確認。",
+      "sources": [
+        {
+          "label": "候選原始來源；讀取狀態見查核註記",
+          "url": "https://mldata.lawson.co.jp/lab/tsuushin/art/1535180_4659.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事件或行動條件未完成查核，暫不作分潤推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；沒有符合門檻的原始貼文及互動數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21"
+        ]
+      }
+    },
+    {
+      "id": "seven-marshmallow-ice-20261222",
+      "title": "7 Premium巧克力棉花糖冰品",
+      "category": "美食",
+      "region": "日本7-Eleven；範圍待核對",
+      "announcementDate": "原始公告日期未確認",
+      "eventDate": "12/22上市線索",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未完全確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已開啟媒體頁但完整商品條件尚未核對，未取得官方商品頁；不發布確定價格或全店供應說法。",
+      "facts": "已開啟媒體頁但完整商品條件尚未核對，未取得官方商品頁；不發布確定價格或全店供應說法。",
+      "notSelectedReason": "已開啟媒體頁但完整商品條件尚未核對，未取得官方商品頁；不發布確定價格或全店供應說法。",
+      "sources": [
+        {
+          "label": "候選原始來源；讀取狀態見查核註記",
+          "url": "https://sweetroad5.com/news/32274/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事件或行動條件未完成查核，暫不作分潤推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；沒有符合門檻的原始貼文及互動數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21"
+        ]
+      }
+    },
+    {
+      "id": "hokuriku-2day-winter-2026",
+      "title": "北陸三縣2Day Pass年末適用期",
+      "category": "票券",
+      "region": "福井／石川／富山",
+      "announcementDate": "原始公告日期未確認；舊公告",
+      "eventDate": "12/21–2027/1/7線索",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "舊聞；今日例外未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "僅官方PDF搜尋索引線索，未讀原文；售票方式、資格及價格未交叉核對，且今天沒有新進展。",
+      "facts": "僅官方PDF搜尋索引線索，未讀原文；售票方式、資格及價格未交叉核對，且今天沒有新進展。",
+      "notSelectedReason": "僅官方PDF搜尋索引線索，未讀原文；售票方式、資格及價格未交叉核對，且今天沒有新進展。",
+      "sources": [
+        {
+          "label": "候選原始來源；讀取狀態見查核註記",
+          "url": "https://www.hapi-line.co.jp/files/uploads/R8%E3%80%90%E5%8C%97%E9%99%B8%EF%BC%93%E7%9C%8C%EF%BC%92%EF%BC%A4%EF%BD%81%EF%BD%99%E3%83%91%E3%82%B9%E3%80%91%E3%83%AA%E3%83%BC%E3%83%95%E3%83%AC%E3%83%83%E3%83%88.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事件或行動條件未完成查核，暫不作分潤推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；沒有符合門檻的原始貼文及互動數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21"
+        ]
+      }
+    },
+    {
+      "id": "kyushu-aou-sales-ended-20261221",
+      "title": "九州であおう Pass已結束販售",
+      "category": "票券",
+      "region": "九州",
+      "announcementDate": "原始公告日期未確認",
+      "eventDate": "販售至12/21；使用至12/24",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "已停售；排除",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已讀官方PDF；販售已於12/21結束，不能推薦今天買。尚缺第二來源，不作精選商品。",
+      "facts": "已讀官方PDF；販售已於12/21結束，不能推薦今天買。尚缺第二來源，不作精選商品。",
+      "notSelectedReason": "已讀官方PDF；販售已於12/21結束，不能推薦今天買。尚缺第二來源，不作精選商品。",
+      "sources": [
+        {
+          "label": "候選原始來源；讀取狀態見查核註記",
+          "url": "https://www.jrkyushu.co.jp/pdf/JR_kippu_036_web.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事件或行動條件未完成查核，暫不作分潤推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；沒有符合門檻的原始貼文及互動數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21"
+        ]
+      }
+    },
+    {
+      "id": "kotoni-service-restored-20261222",
+      "title": "琴似事故後運行恢復消息",
+      "category": "交通",
+      "region": "北海道・札幌",
+      "announcementDate": "2026-12-22",
+      "eventDate": "12/22事故／恢復報導",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "前日事件；今天狀態未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已讀HBC標題及頁面線索；JR索引仍為12/22狀態，沒有取得12/23即時運行核對，不能當成今天仍停駛。",
+      "facts": "已讀HBC標題及頁面線索；JR索引仍為12/22狀態，沒有取得12/23即時運行核對，不能當成今天仍停駛。",
+      "notSelectedReason": "已讀HBC標題及頁面線索；JR索引仍為12/22狀態，沒有取得12/23即時運行核對，不能當成今天仍停駛。",
+      "sources": [
+        {
+          "label": "候選原始來源；讀取狀態見查核註記",
+          "url": "https://newsdig.tbs.co.jp/articles/hbc/3173896"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事件或行動條件未完成查核，暫不作分潤推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；沒有符合門檻的原始貼文及互動數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21"
+        ]
+      }
+    },
+    {
+      "id": "sendai-winter-museum-20261222",
+      "title": "仙台市博物館冬季展示",
+      "category": "活動",
+      "region": "宮城・仙台",
+      "announcementDate": "原始公告日期未確認；12月市政刊",
+      "eventDate": "12/22開始線索；結束日待分辨不同展項",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未完全確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "只有市政PDF索引，原頁未讀；常設冬季展示與個別活動結束日期不同，未釐清前不發布確定展期。",
+      "facts": "只有市政PDF索引，原頁未讀；常設冬季展示與個別活動結束日期不同，未釐清前不發布確定展期。",
+      "notSelectedReason": "只有市政PDF索引，原頁未讀；常設冬季展示與個別活動結束日期不同，未釐清前不發布確定展期。",
+      "sources": [
+        {
+          "label": "候選原始來源；讀取狀態見查核註記",
+          "url": "https://www.city.sendai.jp/shiminkoho/shise/koho/koho/shisedayori/2026-12/documents/2026-12P01-26P30-32.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事件或行動條件未完成查核，暫不作分潤推薦。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。",
+        "assessedOn": "2026-12-23"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "本題未入選，未完成商品頁查閱，不提供推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-23T09:59:28+08:00",
+        "summary": "熱度未確認；沒有符合門檻的原始貼文及互動數。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"仙台\" \"冬こそ博物館\" OR \"SEA SPICA\" OR \"しゃぶ葉\" OR \"うみなかキャンドルナイト\") (site:youtube.com OR site:tiktok.com OR site:facebook.com) after:2026-12-21"
+        ]
+      }
+    }
+  ],
+  "followups": [
+    {
+      "title": "12/24海之中道是否照常點燈",
+      "next": "追蹤當日13:00 JST前荒天公告與夜間入口；屬待觀察，不預測取消。",
+      "sources": [
+        {
+          "label": "活動官方場次／票價／FAQ",
+          "url": "https://uminaka-park.jp/candle-night2026/"
+        },
+        {
+          "label": "福岡市觀光：場次、交通、票價與免預約",
+          "url": "https://yokanavi.com/events/274573"
+        }
+      ]
+    },
+    {
+      "title": "しゃぶ葉App實際兌換條件",
+      "next": "追蹤活動是否提前結束與有效條碼顯示；台灣商店下載／帳號驗證尚未實測，不能承諾人人可用。",
+      "sources": [
+        {
+          "label": "原廠12/21完整條件",
+          "url": "https://prtimes.com/main/html/rd/p/000000778.000017486.html"
+        },
+        {
+          "label": "財經新聞12/22報導（Livedoor刊載，僅計一個來源）",
+          "url": "https://news.livedoor.com/article/detail/33121080/"
+        },
+        {
+          "label": "ネタフル12/22編輯整理，非獨立實測",
+          "url": "https://netaful.jp/neta-eat/0220201.html"
+        },
+        {
+          "label": "官方App下載與功能",
+          "url": "https://www.skylark.co.jp/cross_brand/coupon/index.html"
+        }
+      ]
+    },
+    {
+      "title": "JR北海道特別退改範圍是否更新",
+      "next": "未來24–72小時查看官方公告及Ekinet對象列車表，避免將其他票種或旅行社套票直接套用。",
+      "sources": [
+        {
+          "label": "JR北海道原始完整條件PDF",
+          "url": "https://www.jrhokkaido.co.jp/CM/Info/news/pdf/20261219_KO_earthquake.pdf.pdf"
+        },
+        {
+          "label": "えきねっと原始FAQ；直接HTTP讀取正文",
+          "url": "https://secure.okbiz.jp/eki-net/faq/show/12621?site_domain=default"
+        }
+      ]
+    },
+    {
+      "title": "SEA SPICA售票及預約細節",
+      "next": "追蹤正式票價、可訂日期與方向不同的停靠地；尚未完成第二來源，不先推薦購買。",
+      "sources": [
+        {
+          "label": "候選原始來源；讀取狀態見查核註記",
+          "url": "https://www.westjr.co.jp/press/article/2026/12/22/items/261222_00_press_seaspica.pdf"
+        }
+      ]
+    }
+  ],
+  "socialResearch": {
+    "checkedAt": "2026-12-23T09:59:28+08:00",
+    "windowHours": 48,
+    "methodVersion": "public-sample-v1",
+    "limitation": "本期未取得至少兩位不同作者、48小時內原始自然貼文與可核對讚／留言數。Facebook、TikTok有機器人／索引限制；其他平台空結果、舊內容或主題不符。YouTube舊大阪指南不能代表本期事件熱度。搜尋摘要不是原文，未見數字不補0。全部熱度未確認，保留內容分數順序，不建立熱榜。",
+    "searchedTopicCount": 15,
+    "qualifiedTopicCount": 0,
+    "platformAccess": [
+      {
+        "platform": "Threads",
+        "status": "未取得合格原始樣本",
+        "note": "已納入分組查詢，未取得符合時間、事件及互動數門檻的雙作者原文。"
+      },
+      {
+        "platform": "Facebook",
+        "status": "未取得合格原始樣本",
+        "note": "搜尋受索引／機器人限制，沒有核對雙作者時間與互動數。"
+      },
+      {
+        "platform": "Instagram",
+        "status": "未取得合格原始樣本",
+        "note": "已納入分組查詢，未取得符合時間、事件及互動數門檻的雙作者原文。"
+      },
+      {
+        "platform": "Dcard",
+        "status": "未取得合格原始樣本",
+        "note": "已納入分組查詢，未取得符合時間、事件及互動數門檻的雙作者原文。"
+      },
+      {
+        "platform": "PTT",
+        "status": "未取得合格原始樣本",
+        "note": "已納入分組查詢，未取得符合時間、事件及互動數門檻的雙作者原文。"
+      },
+      {
+        "platform": "X",
+        "status": "未取得合格原始樣本",
+        "note": "已納入分組查詢，未取得符合時間、事件及互動數門檻的雙作者原文。"
+      },
+      {
+        "platform": "TikTok",
+        "status": "未取得合格原始樣本",
+        "note": "搜尋受索引／機器人限制，沒有核對雙作者時間與互動數。"
+      },
+      {
+        "platform": "YouTube",
+        "status": "未取得合格原始樣本",
+        "note": "出現舊大阪指南等不匹配內容；不計入本期事件。"
+      }
+    ]
+  },
+  "searchQueries": [
+    "\"2026\" \"12月22日\" 日本 旅行 site:threads.com OR site:dcard.tw OR site:ptt.cc",
+    "\"うみなかキャンドルナイト2026\" site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com after:2026-12-20",
+    "\"後発地震\" \"払戻\" site:x.com OR site:threads.com after:2026-12-20",
+    "\"しゃぶ葉\" \"クリスマス\" site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com after:2026-12-21",
+    "\"日本\" \"優惠\" \"しゃぶ葉\" site:dcard.tw OR site:ptt.cc OR site:facebook.com OR site:tiktok.com",
+    "(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21",
+    "(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21",
+    "(\"しゃぶ葉\" OR \"海之中道\" OR \"JR北海道\" \"退票\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:instagram.com) after:2026-12-21",
+    "(\"仙台\" \"冬こそ博物館\" OR \"SEA SPICA\" OR \"しゃぶ葉\" OR \"うみなかキャンドルナイト\") (site:youtube.com OR site:tiktok.com OR site:facebook.com) after:2026-12-21"
+  ],
+  "platformResearch": {
+    "checkedAt": "2026-12-23T09:59:28+08:00",
+    "notes": [
+      "已查找四平台與三個入選題的自然對應；しゃぶ葉券為官方App優惠，JR退改為售後提醒，皆不硬推購票商品。",
+      "海之中道Booking地標住宿列表已讀，但須重新輸入入住日；不能保證空房。",
+      "Trip列表可讀但日期及距離資料異常，不列推薦。",
+      "KKday僅找到舊年度文章索引；Klook未取得本期適用商品。無KKday推薦，不產生帶碼商品網址。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.booking.com/landmark/jp/uminonakamichi-seaside-park.ja.html",
+        "status": "已讀地標列表，推薦限制見本題"
+      },
+      {
+        "url": "https://jp.trip.com/hotels/fukuoka-umi-no-nakamichi-seaside-park/hotels-c248m6736444/",
+        "status": "已讀但日期／距離異常，排除"
+      },
+      {
+        "url": "https://www.kkday.com/ja/blog/70112/asia-japan-fukuoka-illumination",
+        "status": "只見舊年索引，未作2026商品核對"
+      }
+    ]
+  },
+  "researchText": "日本每日內容雷達\n日期：2026-12-23\n搜尋截止：2026/12/23 09:59:28 Asia/Taipei；日本10:59:28 Asia/Tokyo。\n本期15個不同事件候選，3題完成可發布查核，12題待查或排除；不足10題不湊數。八項分數與星等均為編輯評估，非觀看量保證。未查核候選用null標未評估，不以0冒充低分。原始資料有日期無時刻時不宣稱精確24小時。已比對12/22報告：不重複GODIVA、史萊姆及未有新進展的預報；JR題聚焦已讀退改條件，並明示不是新公告。\n\n【今天日本發生什麼？】\n已交叉查證：しゃぶ葉12/23起至27日有9折優惠；最多6人同組，需App條碼，截圖不能使用。\n已交叉查證：海之中道燭光夜只剩12/24、25兩晚，今天12/23不舉辦；最後入場20:15 JST。\n已交叉查證：JR北海道特別退改的12/26是適用乘車日上限；退款期限與線上操作期限須分開看。\n單一官方來源：SEA SPICA公布2027航線，已讀原始PDF；票價與預約條件尚未完成交叉核對。\n編輯觀察：聖誕前夕最實用的資訊是優惠使用條件、限定場次與回程安排；不把昨天上市產品硬包裝成今天新公告。\n社群查核限制：15題以分組關鍵字補查，沒有取得雙作者48小時內自然貼文與可核對讚／留言數；無法建立本期熱榜。\n\n【今日精選：3題；未湊TOP 10】\n社群門檻全部不足，以下依編輯內容總分排序，並非社群熱榜。先完成15題比較，再將查核合格3題排序；其餘12題不造分數。\n### 海之中道燭光夜只剩12/24、25：今晚沒有，大人450日圓\n分類／地區：活動／福岡市東區・海之中道海濱公園\n公布日期：可核對觀光局頁11/24更新；官方新聞稿11/25；最初募集公告更早\n發生／活動／販售：全期12/12、13、19、20、24、25；剩12/24、25 17:30–20:45，最後入園20:15 JST\n查核摘要：已讀活動官網完整FAQ、福岡市觀光頁及官方PDF。只剩12/24、25；今天12/23不是活動日。17:30–20:45，最後入園20:15日本時間；大人15歲以上450、65歲以上210、中學生以下免費，15歲中學生依中學生規則。看燭光不另加活動費，遊具／體驗另收；觀光局標預約不要但需入園票。國籍限制未列，銀髮資格證明接受方式未核對。當日13:00前公告荒天取消，活動中也可能停辦，途中中止入園及停車費不退。夜間可用海之中道站口入園，但該站口停車場17:30後不能用；不能把入口與停車場混為一談。回程班次與最末船未查核，不推薦僅憑日間船班安排行程。\n選題判斷：對已在福岡的旅客，場次、最後入場及門票包含內容比泛泛聖誕推薦更有用；視覺與同行分享潛力高。\n八項分數：即時性 19／台灣旅客相關性 19／社群討論潛力 13／實用性 14／稀缺性 9／視覺吸引力 10／標題吸引力 5／延伸內容價值 4；總分 93/100。\n爆紅／收藏／分享：★★★★／★★★★★／★★★★★（編輯預估，非已驗證熱度）。\n風險：低；時效：超過7天例外：最後兩場明天起、12/25結束；非新公告；生命週期：3天；發布：現在發；12/23 12:00 Asia/Taipei（編輯建議，非帳號實測）。\n社群：熱度未確認；未取得至少兩位作者的近期原始貼文及可核對讚／留言數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：\"うみなかキャンドルナイト2026\" site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com after:2026-12-20；(\"しゃぶ葉\" OR \"海之中道\" OR \"JR北海道\" \"退票\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:instagram.com) after:2026-12-21；(\"仙台\" \"冬こそ博物館\" OR \"SEA SPICA\" OR \"しゃぶ葉\" OR \"うみなかキャンドルナイト\") (site:youtube.com OR site:tiktok.com OR site:facebook.com) after:2026-12-21\n留言分潤：中。只剩明後兩晚，多數赴日旅客已訂住宿；僅對仍需住海之中道附近者可自然銜接住宿比較，不把所有看燈需求都當成訂房需求。 商品類型：海之中道周邊住宿；可查找平台：Trip.com、Booking.com（不代表已確認販售／分潤資格）。限制：住宿不代表含公園門票或接駁；確認12/24–25空房、取消條款、實際入口距離、夜間交通及分潤資格。\n推薦頁面：trip：已開啟海之中道公園住宿列表，但頁面含8月參考價及明顯異常距離數字；本期不列推薦，避免誤導夜間步行可達。\nbooking：已讀精準地標住宿列表；只供自行指定日期比較，讀取頁含舊日曆，未核對聖誕空房。 [海之中道海濱公園周邊住宿列表](https://www.booking.com/landmark/jp/uminonakamichi-seaside-park.ja.html)（住宿列表；供尚未訂房者比較福岡海之中道附近住宿；沒有選定飯店。；請重新指定12/24或25日期；核對實際夜間入口路線、取消條件；不含門票／接駁保證，不保證庫存、最低價或分潤資格。；查閱2026-12-23T09:59:28+08:00）\nkkday：查找只找到2023–2024舊活動文章，不能當2026商品或當年門票；無有效推薦，不帶入cid。\nklook：未找到本期燭光夜適用商品；不能把鄰近水族館票當公園活動票。\n來源：[活動官方場次／票價／FAQ](https://uminaka-park.jp/candle-night2026/)；[福岡市觀光：場次、交通、票價與免預約](https://yokanavi.com/events/274573)；[官方11/25新聞稿PDF（檔案標題殘留舊字樣，採內文）](https://uminaka-park.jp/news/images/51cd268887399869138a997a849c0c687647d384.pdf)\n入選：事實已交叉核對，重要未確認條件已明列。\n\n### しゃぶ葉今天起五天9折：最多6人，優惠券截圖不能用\n分類／地區：美食／日本しゃぶ葉全店；店內飲食\n公布日期：原廠2026/12/21 11:00 JST；財經新聞12/22 00:23；ネタフル12/22\n發生／活動／販售：2026/12/23–27（日本日期）；可能提前結束\n查核摘要：已讀原廠PR TIMES、財經新聞於Livedoor刊登的報導、ネタフル編輯整理及官方App入口。12/23–27しゃぶ葉全店，午晚餐適用但排除宴會、學生限定吃到飽方案；每張券一組最多6人，限內用。結帳出示App券碼，截圖不可，不能併用其他百分比、股東／業主或家族折扣券。不是每項食品單價固定便宜10%，本文不列未核對的套餐價。原公告未列國籍限定；台灣App商店下載、帳號／手機認證及旅客實機領券未完成測試，不能保證每位台灣旅客都能領到。先確認App顯示有效券並向門市確認，再消費。二次報導多依原公告，不當作多次獨立實測。\n選題判斷：在日旅客可直接檢查用餐預算；不接受截圖、最多6人及排除兩種方案，是可操作的同行提醒。\n八項分數：即時性 20／台灣旅客相關性 20／社群討論潛力 13／實用性 15／稀缺性 8／視覺吸引力 7／標題吸引力 5／延伸內容價值 4；總分 92/100。\n爆紅／收藏／分享：★★★★／★★★★★／★★★★★（編輯預估，非已驗證熱度）。\n風險：中；時效：今天開始；非今日新公告；生命週期：3天；發布：現在發；12/23 12:00 Asia/Taipei（編輯建議，非帳號實測）。\n社群：熱度未確認；未取得至少兩位作者的近期原始貼文及可核對讚／留言數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：\"しゃぶ葉\" \"クリスマス\" site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com after:2026-12-21；\"日本\" \"優惠\" \"しゃぶ葉\" site:dcard.tw OR site:ptt.cc OR site:facebook.com OR site:tiktok.com；(\"しゃぶ葉\" OR \"海之中道\" OR \"JR北海道\" \"退票\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:instagram.com) after:2026-12-21\n留言分潤：低。官方App內用折扣與第三方旅遊預訂沒有直接關係；不為分潤引導改買未核對餐券。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：未推薦商品；不保證平台銷售、庫存或分潤資格。\n推薦頁面：trip：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\nbooking：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\nkkday：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\nklook：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\n來源：[原廠12/21完整條件](https://prtimes.com/main/html/rd/p/000000778.000017486.html)；[財經新聞12/22報導（Livedoor刊載，僅計一個來源）](https://news.livedoor.com/article/detail/33121080/)；[ネタフル12/22編輯整理，非獨立實測](https://netaful.jp/neta-eat/0220201.html)；[官方App下載與功能](https://www.skylark.co.jp/cross_brand/coupon/index.html)\n入選：事實已交叉核對，重要未確認條件已明列。\n\n### JR北海道特別退改票：12/26是適用乘車日上限，不是全部退票期限\n分類／地區：交通／JR北海道相關乘車券；其他JR及旅行社另查\n公布日期：JR北海道12/19；えきねっとFAQ12/19 09:59公開、11:05更新 JST\n發生／活動／販售：對象乘車日12/19–26；JR北海道公告退票期限按預定乘車翌日起1年內\n查核摘要：JR北海道公告：因本次後發地震注意資訊等取消或變更12/19–26乘車，可依規則免退票手續費／變更。站購票至窗口，優惠票種另詢售票處；えきねっと未領票且原定發車前先看網頁指示、已領票至窗口，特急トクだ値／新幹線eチケット等限定商品需向JR北海道或JR東日本窗口確認。旅行社購票詢原旅行社。JR北海道公告所列退票期限為預定乘車翌日起1年內，不等於網上操作也能等1年；FAQ說網上期限過後退票按鈕不顯示。FAQ原文已直接HTTP讀取，但適用列車表為圖像、本期未完整讀取，不列出未核定列車清單，不宣稱全部JR票／JR PASS／套裝適用。已領票與旅行商品處理不同；國籍未列作本次條件，實際依票種、購票通路、行程判定。\n選題判斷：補足昨日防災題沒有涵蓋的退款操作，不把注意資訊當成必須取消旅行；對已購票者直接有用。\n八項分數：即時性 17／台灣旅客相關性 20／社群討論潛力 12／實用性 15／稀缺性 8／視覺吸引力 5／標題吸引力 5／延伸內容價值 5；總分 87/100。\n爆紅／收藏／分享：★★★★／★★★★★／★★★★★（編輯預估，非已驗證熱度）。\n風險：中；時效：7天內重大近期行前影響例外；12/19公告，非今天更新；生命週期：3天；發布：現在發；12/23 12:00 Asia/Taipei（編輯建議，非帳號實測）。\n社群：熱度未確認；未取得至少兩位作者的近期原始貼文及可核對讚／留言數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：\"後発地震\" \"払戻\" site:x.com OR site:threads.com after:2026-12-20；(\"しゃぶ葉\" OR \"海之中道\" OR \"JR北海道\" \"退票\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:instagram.com) after:2026-12-21\n留言分潤：低。既有訂單售後處理，應回原售票管道；不把退票需求轉成新票券分潤。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：未推薦商品；不保證平台銷售、庫存或分潤資格。\n推薦頁面：trip：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\nbooking：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\nkkday：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\nklook：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\n來源：[JR北海道原始完整條件PDF](https://www.jrhokkaido.co.jp/CM/Info/news/pdf/20261219_KO_earthquake.pdf.pdf)；[えきねっと原始FAQ；直接HTTP讀取正文](https://secure.okbiz.jp/eki-net/faq/show/12621?site_domain=default)\n入選：事實已交叉核對，重要未確認條件已明列。\n\n【編輯推薦】\n海之中道燭光夜只剩12/24、25：今晚沒有，大人450日圓／93/100。\n編輯推薦標籤，並未替使用者選題。明後兩晚即結束，日期與入場費容易誤讀；適合已在福岡的旅客轉給同行者，收藏入口與天氣規則。\n與第二名比較：しゃぶ葉今天開始、涵蓋全日本，但外國旅客App下載及驗證仍有個別限制；海之中道場次、票價與免預約已由園方及市觀光頁互核，視覺資訊與兩晚期限更適合今天做完整提醒。\n建議時間：12/23 12:00 Asia/Taipei（編輯建議，沒有帳號歷史數據）\n目標讀者：12/24、25在福岡、正在安排夜間行程的台灣旅客\n最佳切角：今晚沒有；剩兩晚、450日圓與20:15最後入場；生命週期：3天\n推薦僅為標籤；由使用者自行選題後開啟對應預先編寫草稿。\n\n【明天值得持續追蹤】\n12/24海之中道是否照常點燈：追蹤當日13:00 JST前荒天公告與夜間入口；屬待觀察，不預測取消。\n[活動官方場次／票價／FAQ](https://uminaka-park.jp/candle-night2026/)；[福岡市觀光：場次、交通、票價與免預約](https://yokanavi.com/events/274573)\n\nしゃぶ葉App實際兌換條件：追蹤活動是否提前結束與有效條碼顯示；台灣商店下載／帳號驗證尚未實測，不能承諾人人可用。\n[原廠12/21完整條件](https://prtimes.com/main/html/rd/p/000000778.000017486.html)；[財經新聞12/22報導（Livedoor刊載，僅計一個來源）](https://news.livedoor.com/article/detail/33121080/)；[ネタフル12/22編輯整理，非獨立實測](https://netaful.jp/neta-eat/0220201.html)；[官方App下載與功能](https://www.skylark.co.jp/cross_brand/coupon/index.html)\n\nJR北海道特別退改範圍是否更新：未來24–72小時查看官方公告及Ekinet對象列車表，避免將其他票種或旅行社套票直接套用。\n[JR北海道原始完整條件PDF](https://www.jrhokkaido.co.jp/CM/Info/news/pdf/20261219_KO_earthquake.pdf.pdf)；[えきねっと原始FAQ；直接HTTP讀取正文](https://secure.okbiz.jp/eki-net/faq/show/12621?site_domain=default)\n\nSEA SPICA售票及預約細節：追蹤正式票價、可訂日期與方向不同的停靠地；尚未完成第二來源，不先推薦購買。\n[候選原始來源；讀取狀態見查核註記](https://www.westjr.co.jp/press/article/2026/12/22/items/261222_00_press_seaspica.pdf)\n\n【候選池與評分紀錄】\n全池15題。以上3題完整紀錄可直接引用；以下12題尚未查核合格或時效不合，不提供虛構分數、星等或商業適合度。\n### SEA SPICA 2027新航路\n分類／地區：交通／廣島／愛媛\n公布日期：2026-12-22\n發生／活動／販售：2027/3/1–9/27指定運航日\n查核摘要：已讀官方3頁PDF；廣島往三原與反向停靠島嶼不同。尚缺第二來源、票價與預約資格，不能直接推薦購買。\n選題判斷：已讀官方3頁PDF；廣島往三原與反向停靠島嶼不同。尚缺第二來源、票價與預約資格，不能直接推薦購買。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：48小時內日期級；無公告時刻；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.westjr.co.jp/press/article/2026/12/22/items/261222_00_press_seaspica.pdf)\n未入選原因：已讀官方3頁PDF；廣島往三原與反向停靠島嶼不同。尚缺第二來源、票價與預約資格，不能直接推薦購買。\n\n### APA澀谷站前明日正式開幕\n分類／地區：住宿／東京・澀谷\n公布日期：2026-08-26\n發生／活動／販售：12/22預開幕、12/24正式開幕\n查核摘要：已開啟官方公告，但住宿條件及獨立交叉來源未齊；12/22預開幕優惠不能當成今天仍可買。\n選題判斷：已開啟官方公告，但住宿條件及獨立交叉來源未齊；12/22預開幕優惠不能當成今天仍可買。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：超過7天候選例外：明日正式開幕；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.apahotel.com/news/detail/38366/)\n未入選原因：已開啟官方公告，但住宿條件及獨立交叉來源未齊；12/22預開幕優惠不能當成今天仍可買。\n\n### FDA／Tomamu機身色彩冬季旅遊方案\n分類／地區：旅遊／北海道／山形、新潟、松本、靜岡、福岡出發\n公布日期：2026-10-29\n發生／活動／販售：12/23–2027/3/27返程\n查核摘要：已讀官方PDF；今天起進入適用期，但價格、台灣旅客購買資格及庫存未完成交叉查證。\n選題判斷：已讀官方PDF；今天起進入適用期，但價格、台灣旅客購買資格及庫存未完成交叉查證。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：超過7天候選例外：今日適用期開始；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.fujidream.co.jp/wp-content/uploads/2026/10/7929d5b14eee7525720bd5c20e1e70d8.pdf)\n未入選原因：已讀官方PDF；今天起進入適用期，但價格、台灣旅客購買資格及庫存未完成交叉查證。\n\n### SONIA COFFEE周年活動\n分類／地區：美食／茨城・鹿島中央飯店\n公布日期：2026-12-09\n發生／活動／販售：12/23\n查核摘要：官方發稿PDF開啟失敗，只有索引線索；贈券條件未核對，不將其寫成人人免費。\n選題判斷：官方發稿PDF開啟失敗，只有索引線索；贈券條件未核對，不將其寫成人人免費。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：超過7天候選例外：今日活動；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://cdn.kyodonewsprwire.jp/prwfile/release/M105132/202612081873/_prw_PR1fl_E8Y5l2ki.pdf)\n未入選原因：官方發稿PDF開啟失敗，只有索引線索；贈券條件未核對，不將其寫成人人免費。\n\n### 東武冬季露營住宿方案\n分類／地區：住宿／埼玉・白岡／栃木・日光\n公布日期：2026-12-22\n發生／活動／販售：適用入住日尚未完全確認\n查核摘要：官方檔案開啟失敗，只有索引；房型、寵物限制、價格及適用日尚未完全確認。\n選題判斷：官方檔案開啟失敗，只有索引；房型、寵物限制、價格及適用日尚未完全確認。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：48小時內日期級；無公告時刻；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.tobu.co.jp/file.jsp?id=131062)\n未入選原因：官方檔案開啟失敗，只有索引；房型、寵物限制、價格及適用日尚未完全確認。\n\n### すき家霜降和牛丼上市\n分類／地區：美食／日本指定すき家門市\n公布日期：2026-12-15\n發生／活動／販售：12/22 09:00 JST起\n查核摘要：已讀官方PDF，缺第二來源；原公告已超過7天、昨天上市，沒有今天新進展或已驗證熱度，不包裝成今日新消息。\n選題判斷：已讀官方PDF，缺第二來源；原公告已超過7天、昨天上市，沒有今天新進展或已驗證熱度，不包裝成今日新消息。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：超過7天；未符合今日例外；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.sukiya.jp/news/Press_sukiya_20261215_shimohuriwagyu.pdf)\n未入選原因：已讀官方PDF，缺第二來源；原公告已超過7天、昨天上市，沒有今天新進展或已驗證熱度，不包裝成今日新消息。\n\n### Lawson跳跳糖新商品\n分類／地區：美食／日本Lawson；適用店型待核對\n公布日期：原始公告日期未確認\n發生／活動／販售：12/22上市線索\n查核摘要：官方頁可開啟但未完成商品內文及第二來源核對；價格、店型與販售範圍不當作已確認。\n選題判斷：官方頁可開啟但未完成商品內文及第二來源核對；價格、店型與販售範圍不當作已確認。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：未完全確認；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://mldata.lawson.co.jp/lab/tsuushin/art/1535180_4659.html)\n未入選原因：官方頁可開啟但未完成商品內文及第二來源核對；價格、店型與販售範圍不當作已確認。\n\n### 7 Premium巧克力棉花糖冰品\n分類／地區：美食／日本7-Eleven；範圍待核對\n公布日期：原始公告日期未確認\n發生／活動／販售：12/22上市線索\n查核摘要：已開啟媒體頁但完整商品條件尚未核對，未取得官方商品頁；不發布確定價格或全店供應說法。\n選題判斷：已開啟媒體頁但完整商品條件尚未核對，未取得官方商品頁；不發布確定價格或全店供應說法。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：未完全確認；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://sweetroad5.com/news/32274/)\n未入選原因：已開啟媒體頁但完整商品條件尚未核對，未取得官方商品頁；不發布確定價格或全店供應說法。\n\n### 北陸三縣2Day Pass年末適用期\n分類／地區：票券／福井／石川／富山\n公布日期：原始公告日期未確認；舊公告\n發生／活動／販售：12/21–2027/1/7線索\n查核摘要：僅官方PDF搜尋索引線索，未讀原文；售票方式、資格及價格未交叉核對，且今天沒有新進展。\n選題判斷：僅官方PDF搜尋索引線索，未讀原文；售票方式、資格及價格未交叉核對，且今天沒有新進展。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：舊聞；今日例外未確認；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.hapi-line.co.jp/files/uploads/R8%E3%80%90%E5%8C%97%E9%99%B8%EF%BC%93%E7%9C%8C%EF%BC%92%EF%BC%A4%EF%BD%81%EF%BD%99%E3%83%91%E3%82%B9%E3%80%91%E3%83%AA%E3%83%BC%E3%83%95%E3%83%AC%E3%83%83%E3%83%88.pdf)\n未入選原因：僅官方PDF搜尋索引線索，未讀原文；售票方式、資格及價格未交叉核對，且今天沒有新進展。\n\n### 九州であおう Pass已結束販售\n分類／地區：票券／九州\n公布日期：原始公告日期未確認\n發生／活動／販售：販售至12/21；使用至12/24\n查核摘要：已讀官方PDF；販售已於12/21結束，不能推薦今天買。尚缺第二來源，不作精選商品。\n選題判斷：已讀官方PDF；販售已於12/21結束，不能推薦今天買。尚缺第二來源，不作精選商品。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：已停售；排除；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.jrkyushu.co.jp/pdf/JR_kippu_036_web.pdf)\n未入選原因：已讀官方PDF；販售已於12/21結束，不能推薦今天買。尚缺第二來源，不作精選商品。\n\n### 琴似事故後運行恢復消息\n分類／地區：交通／北海道・札幌\n公布日期：2026-12-22\n發生／活動／販售：12/22事故／恢復報導\n查核摘要：已讀HBC標題及頁面線索；JR索引仍為12/22狀態，沒有取得12/23即時運行核對，不能當成今天仍停駛。\n選題判斷：已讀HBC標題及頁面線索；JR索引仍為12/22狀態，沒有取得12/23即時運行核對，不能當成今天仍停駛。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：前日事件；今天狀態未確認；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://newsdig.tbs.co.jp/articles/hbc/3173896)\n未入選原因：已讀HBC標題及頁面線索；JR索引仍為12/22狀態，沒有取得12/23即時運行核對，不能當成今天仍停駛。\n\n### 仙台市博物館冬季展示\n分類／地區：活動／宮城・仙台\n公布日期：原始公告日期未確認；12月市政刊\n發生／活動／販售：12/22開始線索；結束日待分辨不同展項\n查核摘要：只有市政PDF索引，原頁未讀；常設冬季展示與個別活動結束日期不同，未釐清前不發布確定展期。\n選題判斷：只有市政PDF索引，原頁未讀；常設冬季展示與個別活動結束日期不同，未釐清前不發布確定展期。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：未完全確認；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"仙台\" \"冬こそ博物館\" OR \"SEA SPICA\" OR \"しゃぶ葉\" OR \"うみなかキャンドルナイト\") (site:youtube.com OR site:tiktok.com OR site:facebook.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.city.sendai.jp/shiminkoho/shise/koho/koho/shisedayori/2026-12/documents/2026-12P01-26P30-32.pdf)\n未入選原因：只有市政PDF索引，原頁未讀；常設冬季展示與個別活動結束日期不同，未釐清前不發布確定展期。\n\n【搜尋範圍與限制】\n本期掃描北海道、東北、東京／關東、北陸、中部／名古屋、京都大阪神戶／關西、中國地方、四國、福岡九州、沖繩；沒有為地域湊題。單一官方資訊、只有索引或開啟失敗的候選均保留上述狀態，不視為完成交叉查證。\n社群：本期未取得至少兩位不同作者、48小時內原始自然貼文與可核對讚／留言數。Facebook、TikTok有機器人／索引限制；其他平台空結果、舊內容或主題不符。YouTube舊大阪指南不能代表本期事件熱度。搜尋摘要不是原文，未見數字不補0。全部熱度未確認，保留內容分數順序，不建立熱榜。\n觀測截止：2026-12-23T09:59:28+08:00；48小時窗口；public-sample-v1；15題搜尋、0題達標。\nThreads：未取得合格原始樣本；已納入分組查詢，未取得符合時間、事件及互動數門檻的雙作者原文。\nFacebook：未取得合格原始樣本；搜尋受索引／機器人限制，沒有核對雙作者時間與互動數。\nInstagram：未取得合格原始樣本；已納入分組查詢，未取得符合時間、事件及互動數門檻的雙作者原文。\nDcard：未取得合格原始樣本；已納入分組查詢，未取得符合時間、事件及互動數門檻的雙作者原文。\nPTT：未取得合格原始樣本；已納入分組查詢，未取得符合時間、事件及互動數門檻的雙作者原文。\nX：未取得合格原始樣本；已納入分組查詢，未取得符合時間、事件及互動數門檻的雙作者原文。\nTikTok：未取得合格原始樣本；搜尋受索引／機器人限制，沒有核對雙作者時間與互動數。\nYouTube：未取得合格原始樣本；出現舊大阪指南等不匹配內容；不計入本期事件。\n查詢紀錄：\n\"2026\" \"12月22日\" 日本 旅行 site:threads.com OR site:dcard.tw OR site:ptt.cc\n\"うみなかキャンドルナイト2026\" site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com after:2026-12-20\n\"後発地震\" \"払戻\" site:x.com OR site:threads.com after:2026-12-20\n\"しゃぶ葉\" \"クリスマス\" site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com after:2026-12-21\n\"日本\" \"優惠\" \"しゃぶ葉\" site:dcard.tw OR site:ptt.cc OR site:facebook.com OR site:tiktok.com\n(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21\n(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21\n(\"しゃぶ葉\" OR \"海之中道\" OR \"JR北海道\" \"退票\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:instagram.com) after:2026-12-21\n(\"仙台\" \"冬こそ博物館\" OR \"SEA SPICA\" OR \"しゃぶ葉\" OR \"うみなかキャンドルナイト\") (site:youtube.com OR site:tiktok.com OR site:facebook.com) after:2026-12-21\n平台商品查閱截止：2026-12-23T09:59:28+08:00；此欄不是新的新聞截止或社群觀測。\n已查找四平台與三個入選題的自然對應；しゃぶ葉券為官方App優惠，JR退改為售後提醒，皆不硬推購票商品。\n海之中道Booking地標住宿列表已讀，但須重新輸入入住日；不能保證空房。\nTrip列表可讀但日期及距離資料異常，不列推薦。\nKKday僅找到舊年度文章索引；Klook未取得本期適用商品。無KKday推薦，不產生帶碼商品網址。\nhttps://www.booking.com/landmark/jp/uminonakamichi-seaside-park.ja.html：已讀地標列表，推薦限制見本題\nhttps://jp.trip.com/hotels/fukuoka-umi-no-nakamichi-seaside-park/hotels-c248m6736444/：已讀但日期／距離異常，排除\nhttps://www.kkday.com/ja/blog/70112/asia-japan-fukuoka-illumination：只見舊年索引，未作2026商品核對\n",
+  "fullText": "日本每日內容雷達\n日期：2026-12-23\n搜尋截止：2026/12/23 09:59:28 Asia/Taipei；日本10:59:28 Asia/Tokyo。\n本期15個不同事件候選，3題完成可發布查核，12題待查或排除；不足10題不湊數。八項分數與星等均為編輯評估，非觀看量保證。未查核候選用null標未評估，不以0冒充低分。原始資料有日期無時刻時不宣稱精確24小時。已比對12/22報告：不重複GODIVA、史萊姆及未有新進展的預報；JR題聚焦已讀退改條件，並明示不是新公告。\n\n【今天日本發生什麼？】\n已交叉查證：しゃぶ葉12/23起至27日有9折優惠；最多6人同組，需App條碼，截圖不能使用。\n已交叉查證：海之中道燭光夜只剩12/24、25兩晚，今天12/23不舉辦；最後入場20:15 JST。\n已交叉查證：JR北海道特別退改的12/26是適用乘車日上限；退款期限與線上操作期限須分開看。\n單一官方來源：SEA SPICA公布2027航線，已讀原始PDF；票價與預約條件尚未完成交叉核對。\n編輯觀察：聖誕前夕最實用的資訊是優惠使用條件、限定場次與回程安排；不把昨天上市產品硬包裝成今天新公告。\n社群查核限制：15題以分組關鍵字補查，沒有取得雙作者48小時內自然貼文與可核對讚／留言數；無法建立本期熱榜。\n\n【今日精選：3題；未湊TOP 10】\n社群門檻全部不足，以下依編輯內容總分排序，並非社群熱榜。先完成15題比較，再將查核合格3題排序；其餘12題不造分數。\n### 海之中道燭光夜只剩12/24、25：今晚沒有，大人450日圓\n分類／地區：活動／福岡市東區・海之中道海濱公園\n公布日期：可核對觀光局頁11/24更新；官方新聞稿11/25；最初募集公告更早\n發生／活動／販售：全期12/12、13、19、20、24、25；剩12/24、25 17:30–20:45，最後入園20:15 JST\n查核摘要：已讀活動官網完整FAQ、福岡市觀光頁及官方PDF。只剩12/24、25；今天12/23不是活動日。17:30–20:45，最後入園20:15日本時間；大人15歲以上450、65歲以上210、中學生以下免費，15歲中學生依中學生規則。看燭光不另加活動費，遊具／體驗另收；觀光局標預約不要但需入園票。國籍限制未列，銀髮資格證明接受方式未核對。當日13:00前公告荒天取消，活動中也可能停辦，途中中止入園及停車費不退。夜間可用海之中道站口入園，但該站口停車場17:30後不能用；不能把入口與停車場混為一談。回程班次與最末船未查核，不推薦僅憑日間船班安排行程。\n選題判斷：對已在福岡的旅客，場次、最後入場及門票包含內容比泛泛聖誕推薦更有用；視覺與同行分享潛力高。\n八項分數：即時性 19／台灣旅客相關性 19／社群討論潛力 13／實用性 14／稀缺性 9／視覺吸引力 10／標題吸引力 5／延伸內容價值 4；總分 93/100。\n爆紅／收藏／分享：★★★★／★★★★★／★★★★★（編輯預估，非已驗證熱度）。\n風險：低；時效：超過7天例外：最後兩場明天起、12/25結束；非新公告；生命週期：3天；發布：現在發；12/23 12:00 Asia/Taipei（編輯建議，非帳號實測）。\n社群：熱度未確認；未取得至少兩位作者的近期原始貼文及可核對讚／留言數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：\"うみなかキャンドルナイト2026\" site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com after:2026-12-20；(\"しゃぶ葉\" OR \"海之中道\" OR \"JR北海道\" \"退票\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:instagram.com) after:2026-12-21；(\"仙台\" \"冬こそ博物館\" OR \"SEA SPICA\" OR \"しゃぶ葉\" OR \"うみなかキャンドルナイト\") (site:youtube.com OR site:tiktok.com OR site:facebook.com) after:2026-12-21\n留言分潤：中。只剩明後兩晚，多數赴日旅客已訂住宿；僅對仍需住海之中道附近者可自然銜接住宿比較，不把所有看燈需求都當成訂房需求。 商品類型：海之中道周邊住宿；可查找平台：Trip.com、Booking.com（不代表已確認販售／分潤資格）。限制：住宿不代表含公園門票或接駁；確認12/24–25空房、取消條款、實際入口距離、夜間交通及分潤資格。\n推薦頁面：trip：已開啟海之中道公園住宿列表，但頁面含8月參考價及明顯異常距離數字；本期不列推薦，避免誤導夜間步行可達。\nbooking：已讀精準地標住宿列表；只供自行指定日期比較，讀取頁含舊日曆，未核對聖誕空房。 [海之中道海濱公園周邊住宿列表](https://www.booking.com/landmark/jp/uminonakamichi-seaside-park.ja.html)（住宿列表；供尚未訂房者比較福岡海之中道附近住宿；沒有選定飯店。；請重新指定12/24或25日期；核對實際夜間入口路線、取消條件；不含門票／接駁保證，不保證庫存、最低價或分潤資格。；查閱2026-12-23T09:59:28+08:00）\nkkday：查找只找到2023–2024舊活動文章，不能當2026商品或當年門票；無有效推薦，不帶入cid。\nklook：未找到本期燭光夜適用商品；不能把鄰近水族館票當公園活動票。\n來源：[活動官方場次／票價／FAQ](https://uminaka-park.jp/candle-night2026/)；[福岡市觀光：場次、交通、票價與免預約](https://yokanavi.com/events/274573)；[官方11/25新聞稿PDF（檔案標題殘留舊字樣，採內文）](https://uminaka-park.jp/news/images/51cd268887399869138a997a849c0c687647d384.pdf)\n入選：事實已交叉核對，重要未確認條件已明列。\n\n### しゃぶ葉今天起五天9折：最多6人，優惠券截圖不能用\n分類／地區：美食／日本しゃぶ葉全店；店內飲食\n公布日期：原廠2026/12/21 11:00 JST；財經新聞12/22 00:23；ネタフル12/22\n發生／活動／販售：2026/12/23–27（日本日期）；可能提前結束\n查核摘要：已讀原廠PR TIMES、財經新聞於Livedoor刊登的報導、ネタフル編輯整理及官方App入口。12/23–27しゃぶ葉全店，午晚餐適用但排除宴會、學生限定吃到飽方案；每張券一組最多6人，限內用。結帳出示App券碼，截圖不可，不能併用其他百分比、股東／業主或家族折扣券。不是每項食品單價固定便宜10%，本文不列未核對的套餐價。原公告未列國籍限定；台灣App商店下載、帳號／手機認證及旅客實機領券未完成測試，不能保證每位台灣旅客都能領到。先確認App顯示有效券並向門市確認，再消費。二次報導多依原公告，不當作多次獨立實測。\n選題判斷：在日旅客可直接檢查用餐預算；不接受截圖、最多6人及排除兩種方案，是可操作的同行提醒。\n八項分數：即時性 20／台灣旅客相關性 20／社群討論潛力 13／實用性 15／稀缺性 8／視覺吸引力 7／標題吸引力 5／延伸內容價值 4；總分 92/100。\n爆紅／收藏／分享：★★★★／★★★★★／★★★★★（編輯預估，非已驗證熱度）。\n風險：中；時效：今天開始；非今日新公告；生命週期：3天；發布：現在發；12/23 12:00 Asia/Taipei（編輯建議，非帳號實測）。\n社群：熱度未確認；未取得至少兩位作者的近期原始貼文及可核對讚／留言數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：\"しゃぶ葉\" \"クリスマス\" site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com after:2026-12-21；\"日本\" \"優惠\" \"しゃぶ葉\" site:dcard.tw OR site:ptt.cc OR site:facebook.com OR site:tiktok.com；(\"しゃぶ葉\" OR \"海之中道\" OR \"JR北海道\" \"退票\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:instagram.com) after:2026-12-21\n留言分潤：低。官方App內用折扣與第三方旅遊預訂沒有直接關係；不為分潤引導改買未核對餐券。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：未推薦商品；不保證平台銷售、庫存或分潤資格。\n推薦頁面：trip：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\nbooking：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\nkkday：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\nklook：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\n來源：[原廠12/21完整條件](https://prtimes.com/main/html/rd/p/000000778.000017486.html)；[財經新聞12/22報導（Livedoor刊載，僅計一個來源）](https://news.livedoor.com/article/detail/33121080/)；[ネタフル12/22編輯整理，非獨立實測](https://netaful.jp/neta-eat/0220201.html)；[官方App下載與功能](https://www.skylark.co.jp/cross_brand/coupon/index.html)\n入選：事實已交叉核對，重要未確認條件已明列。\n\n### JR北海道特別退改票：12/26是適用乘車日上限，不是全部退票期限\n分類／地區：交通／JR北海道相關乘車券；其他JR及旅行社另查\n公布日期：JR北海道12/19；えきねっとFAQ12/19 09:59公開、11:05更新 JST\n發生／活動／販售：對象乘車日12/19–26；JR北海道公告退票期限按預定乘車翌日起1年內\n查核摘要：JR北海道公告：因本次後發地震注意資訊等取消或變更12/19–26乘車，可依規則免退票手續費／變更。站購票至窗口，優惠票種另詢售票處；えきねっと未領票且原定發車前先看網頁指示、已領票至窗口，特急トクだ値／新幹線eチケット等限定商品需向JR北海道或JR東日本窗口確認。旅行社購票詢原旅行社。JR北海道公告所列退票期限為預定乘車翌日起1年內，不等於網上操作也能等1年；FAQ說網上期限過後退票按鈕不顯示。FAQ原文已直接HTTP讀取，但適用列車表為圖像、本期未完整讀取，不列出未核定列車清單，不宣稱全部JR票／JR PASS／套裝適用。已領票與旅行商品處理不同；國籍未列作本次條件，實際依票種、購票通路、行程判定。\n選題判斷：補足昨日防災題沒有涵蓋的退款操作，不把注意資訊當成必須取消旅行；對已購票者直接有用。\n八項分數：即時性 17／台灣旅客相關性 20／社群討論潛力 12／實用性 15／稀缺性 8／視覺吸引力 5／標題吸引力 5／延伸內容價值 5；總分 87/100。\n爆紅／收藏／分享：★★★★／★★★★★／★★★★★（編輯預估，非已驗證熱度）。\n風險：中；時效：7天內重大近期行前影響例外；12/19公告，非今天更新；生命週期：3天；發布：現在發；12/23 12:00 Asia/Taipei（編輯建議，非帳號實測）。\n社群：熱度未確認；未取得至少兩位作者的近期原始貼文及可核對讚／留言數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：\"後発地震\" \"払戻\" site:x.com OR site:threads.com after:2026-12-20；(\"しゃぶ葉\" OR \"海之中道\" OR \"JR北海道\" \"退票\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:instagram.com) after:2026-12-21\n留言分潤：低。既有訂單售後處理，應回原售票管道；不把退票需求轉成新票券分潤。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：未推薦商品；不保證平台銷售、庫存或分潤資格。\n推薦頁面：trip：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\nbooking：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\nkkday：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\nklook：已納入本題平台查找，未取得自然適用的商品；不硬推旅遊商品，未聲稱已核對商品頁。\n來源：[JR北海道原始完整條件PDF](https://www.jrhokkaido.co.jp/CM/Info/news/pdf/20261219_KO_earthquake.pdf.pdf)；[えきねっと原始FAQ；直接HTTP讀取正文](https://secure.okbiz.jp/eki-net/faq/show/12621?site_domain=default)\n入選：事實已交叉核對，重要未確認條件已明列。\n\n【編輯推薦】\n海之中道燭光夜只剩12/24、25：今晚沒有，大人450日圓／93/100。\n編輯推薦標籤，並未替使用者選題。明後兩晚即結束，日期與入場費容易誤讀；適合已在福岡的旅客轉給同行者，收藏入口與天氣規則。\n與第二名比較：しゃぶ葉今天開始、涵蓋全日本，但外國旅客App下載及驗證仍有個別限制；海之中道場次、票價與免預約已由園方及市觀光頁互核，視覺資訊與兩晚期限更適合今天做完整提醒。\n建議時間：12/23 12:00 Asia/Taipei（編輯建議，沒有帳號歷史數據）\n目標讀者：12/24、25在福岡、正在安排夜間行程的台灣旅客\n最佳切角：今晚沒有；剩兩晚、450日圓與20:15最後入場；生命週期：3天\n推薦僅為標籤；由使用者自行選題後開啟對應預先編寫草稿。\n\n【明天值得持續追蹤】\n12/24海之中道是否照常點燈：追蹤當日13:00 JST前荒天公告與夜間入口；屬待觀察，不預測取消。\n[活動官方場次／票價／FAQ](https://uminaka-park.jp/candle-night2026/)；[福岡市觀光：場次、交通、票價與免預約](https://yokanavi.com/events/274573)\n\nしゃぶ葉App實際兌換條件：追蹤活動是否提前結束與有效條碼顯示；台灣商店下載／帳號驗證尚未實測，不能承諾人人可用。\n[原廠12/21完整條件](https://prtimes.com/main/html/rd/p/000000778.000017486.html)；[財經新聞12/22報導（Livedoor刊載，僅計一個來源）](https://news.livedoor.com/article/detail/33121080/)；[ネタフル12/22編輯整理，非獨立實測](https://netaful.jp/neta-eat/0220201.html)；[官方App下載與功能](https://www.skylark.co.jp/cross_brand/coupon/index.html)\n\nJR北海道特別退改範圍是否更新：未來24–72小時查看官方公告及Ekinet對象列車表，避免將其他票種或旅行社套票直接套用。\n[JR北海道原始完整條件PDF](https://www.jrhokkaido.co.jp/CM/Info/news/pdf/20261219_KO_earthquake.pdf.pdf)；[えきねっと原始FAQ；直接HTTP讀取正文](https://secure.okbiz.jp/eki-net/faq/show/12621?site_domain=default)\n\nSEA SPICA售票及預約細節：追蹤正式票價、可訂日期與方向不同的停靠地；尚未完成第二來源，不先推薦購買。\n[候選原始來源；讀取狀態見查核註記](https://www.westjr.co.jp/press/article/2026/12/22/items/261222_00_press_seaspica.pdf)\n\n【候選池與評分紀錄】\n全池15題。以上3題完整紀錄可直接引用；以下12題尚未查核合格或時效不合，不提供虛構分數、星等或商業適合度。\n### SEA SPICA 2027新航路\n分類／地區：交通／廣島／愛媛\n公布日期：2026-12-22\n發生／活動／販售：2027/3/1–9/27指定運航日\n查核摘要：已讀官方3頁PDF；廣島往三原與反向停靠島嶼不同。尚缺第二來源、票價與預約資格，不能直接推薦購買。\n選題判斷：已讀官方3頁PDF；廣島往三原與反向停靠島嶼不同。尚缺第二來源、票價與預約資格，不能直接推薦購買。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：48小時內日期級；無公告時刻；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.westjr.co.jp/press/article/2026/12/22/items/261222_00_press_seaspica.pdf)\n未入選原因：已讀官方3頁PDF；廣島往三原與反向停靠島嶼不同。尚缺第二來源、票價與預約資格，不能直接推薦購買。\n\n### APA澀谷站前明日正式開幕\n分類／地區：住宿／東京・澀谷\n公布日期：2026-08-26\n發生／活動／販售：12/22預開幕、12/24正式開幕\n查核摘要：已開啟官方公告，但住宿條件及獨立交叉來源未齊；12/22預開幕優惠不能當成今天仍可買。\n選題判斷：已開啟官方公告，但住宿條件及獨立交叉來源未齊；12/22預開幕優惠不能當成今天仍可買。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：超過7天候選例外：明日正式開幕；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.apahotel.com/news/detail/38366/)\n未入選原因：已開啟官方公告，但住宿條件及獨立交叉來源未齊；12/22預開幕優惠不能當成今天仍可買。\n\n### FDA／Tomamu機身色彩冬季旅遊方案\n分類／地區：旅遊／北海道／山形、新潟、松本、靜岡、福岡出發\n公布日期：2026-10-29\n發生／活動／販售：12/23–2027/3/27返程\n查核摘要：已讀官方PDF；今天起進入適用期，但價格、台灣旅客購買資格及庫存未完成交叉查證。\n選題判斷：已讀官方PDF；今天起進入適用期，但價格、台灣旅客購買資格及庫存未完成交叉查證。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：超過7天候選例外：今日適用期開始；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.fujidream.co.jp/wp-content/uploads/2026/10/7929d5b14eee7525720bd5c20e1e70d8.pdf)\n未入選原因：已讀官方PDF；今天起進入適用期，但價格、台灣旅客購買資格及庫存未完成交叉查證。\n\n### SONIA COFFEE周年活動\n分類／地區：美食／茨城・鹿島中央飯店\n公布日期：2026-12-09\n發生／活動／販售：12/23\n查核摘要：官方發稿PDF開啟失敗，只有索引線索；贈券條件未核對，不將其寫成人人免費。\n選題判斷：官方發稿PDF開啟失敗，只有索引線索；贈券條件未核對，不將其寫成人人免費。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：超過7天候選例外：今日活動；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://cdn.kyodonewsprwire.jp/prwfile/release/M105132/202612081873/_prw_PR1fl_E8Y5l2ki.pdf)\n未入選原因：官方發稿PDF開啟失敗，只有索引線索；贈券條件未核對，不將其寫成人人免費。\n\n### 東武冬季露營住宿方案\n分類／地區：住宿／埼玉・白岡／栃木・日光\n公布日期：2026-12-22\n發生／活動／販售：適用入住日尚未完全確認\n查核摘要：官方檔案開啟失敗，只有索引；房型、寵物限制、價格及適用日尚未完全確認。\n選題判斷：官方檔案開啟失敗，只有索引；房型、寵物限制、價格及適用日尚未完全確認。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：48小時內日期級；無公告時刻；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.tobu.co.jp/file.jsp?id=131062)\n未入選原因：官方檔案開啟失敗，只有索引；房型、寵物限制、價格及適用日尚未完全確認。\n\n### すき家霜降和牛丼上市\n分類／地區：美食／日本指定すき家門市\n公布日期：2026-12-15\n發生／活動／販售：12/22 09:00 JST起\n查核摘要：已讀官方PDF，缺第二來源；原公告已超過7天、昨天上市，沒有今天新進展或已驗證熱度，不包裝成今日新消息。\n選題判斷：已讀官方PDF，缺第二來源；原公告已超過7天、昨天上市，沒有今天新進展或已驗證熱度，不包裝成今日新消息。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：超過7天；未符合今日例外；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.sukiya.jp/news/Press_sukiya_20261215_shimohuriwagyu.pdf)\n未入選原因：已讀官方PDF，缺第二來源；原公告已超過7天、昨天上市，沒有今天新進展或已驗證熱度，不包裝成今日新消息。\n\n### Lawson跳跳糖新商品\n分類／地區：美食／日本Lawson；適用店型待核對\n公布日期：原始公告日期未確認\n發生／活動／販售：12/22上市線索\n查核摘要：官方頁可開啟但未完成商品內文及第二來源核對；價格、店型與販售範圍不當作已確認。\n選題判斷：官方頁可開啟但未完成商品內文及第二來源核對；價格、店型與販售範圍不當作已確認。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：未完全確認；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://mldata.lawson.co.jp/lab/tsuushin/art/1535180_4659.html)\n未入選原因：官方頁可開啟但未完成商品內文及第二來源核對；價格、店型與販售範圍不當作已確認。\n\n### 7 Premium巧克力棉花糖冰品\n分類／地區：美食／日本7-Eleven；範圍待核對\n公布日期：原始公告日期未確認\n發生／活動／販售：12/22上市線索\n查核摘要：已開啟媒體頁但完整商品條件尚未核對，未取得官方商品頁；不發布確定價格或全店供應說法。\n選題判斷：已開啟媒體頁但完整商品條件尚未核對，未取得官方商品頁；不發布確定價格或全店供應說法。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：未完全確認；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://sweetroad5.com/news/32274/)\n未入選原因：已開啟媒體頁但完整商品條件尚未核對，未取得官方商品頁；不發布確定價格或全店供應說法。\n\n### 北陸三縣2Day Pass年末適用期\n分類／地區：票券／福井／石川／富山\n公布日期：原始公告日期未確認；舊公告\n發生／活動／販售：12/21–2027/1/7線索\n查核摘要：僅官方PDF搜尋索引線索，未讀原文；售票方式、資格及價格未交叉核對，且今天沒有新進展。\n選題判斷：僅官方PDF搜尋索引線索，未讀原文；售票方式、資格及價格未交叉核對，且今天沒有新進展。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：舊聞；今日例外未確認；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.hapi-line.co.jp/files/uploads/R8%E3%80%90%E5%8C%97%E9%99%B8%EF%BC%93%E7%9C%8C%EF%BC%92%EF%BC%A4%EF%BD%81%EF%BD%99%E3%83%91%E3%82%B9%E3%80%91%E3%83%AA%E3%83%BC%E3%83%95%E3%83%AC%E3%83%83%E3%83%88.pdf)\n未入選原因：僅官方PDF搜尋索引線索，未讀原文；售票方式、資格及價格未交叉核對，且今天沒有新進展。\n\n### 九州であおう Pass已結束販售\n分類／地區：票券／九州\n公布日期：原始公告日期未確認\n發生／活動／販售：販售至12/21；使用至12/24\n查核摘要：已讀官方PDF；販售已於12/21結束，不能推薦今天買。尚缺第二來源，不作精選商品。\n選題判斷：已讀官方PDF；販售已於12/21結束，不能推薦今天買。尚缺第二來源，不作精選商品。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：已停售；排除；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.jrkyushu.co.jp/pdf/JR_kippu_036_web.pdf)\n未入選原因：已讀官方PDF；販售已於12/21結束，不能推薦今天買。尚缺第二來源，不作精選商品。\n\n### 琴似事故後運行恢復消息\n分類／地區：交通／北海道・札幌\n公布日期：2026-12-22\n發生／活動／販售：12/22事故／恢復報導\n查核摘要：已讀HBC標題及頁面線索；JR索引仍為12/22狀態，沒有取得12/23即時運行核對，不能當成今天仍停駛。\n選題判斷：已讀HBC標題及頁面線索；JR索引仍為12/22狀態，沒有取得12/23即時運行核對，不能當成今天仍停駛。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：前日事件；今天狀態未確認；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://newsdig.tbs.co.jp/articles/hbc/3173896)\n未入選原因：已讀HBC標題及頁面線索；JR索引仍為12/22狀態，沒有取得12/23即時運行核對，不能當成今天仍停駛。\n\n### 仙台市博物館冬季展示\n分類／地區：活動／宮城・仙台\n公布日期：原始公告日期未確認；12月市政刊\n發生／活動／販售：12/22開始線索；結束日待分辨不同展項\n查核摘要：只有市政PDF索引，原頁未讀；常設冬季展示與個別活動結束日期不同，未釐清前不發布確定展期。\n選題判斷：只有市政PDF索引，原頁未讀；常設冬季展示與個別活動結束日期不同，未釐清前不發布確定展期。\n八項分數：即時性 未評估／台灣旅客相關性 未評估／社群討論潛力 未評估／實用性 未評估／稀缺性 未評估／視覺吸引力 未評估／標題吸引力 未評估／延伸內容價值 未評估；總分 未評估。\n爆紅／收藏／分享：未評估／未評估／未評估（編輯預估，非已驗證熱度）。\n風險：未評估；時效：未完全確認；生命週期：未評估；發布：先收藏觀察；建議時間：待查核後再決定。\n社群：熱度未確認；沒有符合門檻的原始貼文及互動數。 查核時間 2026-12-23T09:59:28+08:00。可計分原始貼文0；互動數未取得，不補0。查詢：(\"仙台\" \"冬こそ博物館\" OR \"SEA SPICA\" OR \"しゃぶ葉\" OR \"うみなかキャンドルナイト\") (site:youtube.com OR site:tiktok.com OR site:facebook.com) after:2026-12-21\n留言分潤：未評估。事件或行動條件未完成查核，暫不作分潤推薦。 商品類型：無推薦；可查找平台：無推薦（不代表已確認販售／分潤資格）。限制：先完成原文、獨立來源、適用日期與資格查核；再評估商品及分潤資格。\n推薦頁面：trip：本題未入選，未完成商品頁查閱，不提供推薦。\nbooking：本題未入選，未完成商品頁查閱，不提供推薦。\nkkday：本題未入選，未完成商品頁查閱，不提供推薦。\nklook：本題未入選，未完成商品頁查閱，不提供推薦。\n來源：[候選原始來源；讀取狀態見查核註記](https://www.city.sendai.jp/shiminkoho/shise/koho/koho/shisedayori/2026-12/documents/2026-12P01-26P30-32.pdf)\n未入選原因：只有市政PDF索引，原頁未讀；常設冬季展示與個別活動結束日期不同，未釐清前不發布確定展期。\n\n【搜尋範圍與限制】\n本期掃描北海道、東北、東京／關東、北陸、中部／名古屋、京都大阪神戶／關西、中國地方、四國、福岡九州、沖繩；沒有為地域湊題。單一官方資訊、只有索引或開啟失敗的候選均保留上述狀態，不視為完成交叉查證。\n社群：本期未取得至少兩位不同作者、48小時內原始自然貼文與可核對讚／留言數。Facebook、TikTok有機器人／索引限制；其他平台空結果、舊內容或主題不符。YouTube舊大阪指南不能代表本期事件熱度。搜尋摘要不是原文，未見數字不補0。全部熱度未確認，保留內容分數順序，不建立熱榜。\n觀測截止：2026-12-23T09:59:28+08:00；48小時窗口；public-sample-v1；15題搜尋、0題達標。\nThreads：未取得合格原始樣本；已納入分組查詢，未取得符合時間、事件及互動數門檻的雙作者原文。\nFacebook：未取得合格原始樣本；搜尋受索引／機器人限制，沒有核對雙作者時間與互動數。\nInstagram：未取得合格原始樣本；已納入分組查詢，未取得符合時間、事件及互動數門檻的雙作者原文。\nDcard：未取得合格原始樣本；已納入分組查詢，未取得符合時間、事件及互動數門檻的雙作者原文。\nPTT：未取得合格原始樣本；已納入分組查詢，未取得符合時間、事件及互動數門檻的雙作者原文。\nX：未取得合格原始樣本；已納入分組查詢，未取得符合時間、事件及互動數門檻的雙作者原文。\nTikTok：未取得合格原始樣本；搜尋受索引／機器人限制，沒有核對雙作者時間與互動數。\nYouTube：未取得合格原始樣本；出現舊大阪指南等不匹配內容；不計入本期事件。\n查詢紀錄：\n\"2026\" \"12月22日\" 日本 旅行 site:threads.com OR site:dcard.tw OR site:ptt.cc\n\"うみなかキャンドルナイト2026\" site:threads.com OR site:instagram.com OR site:x.com OR site:facebook.com after:2026-12-20\n\"後発地震\" \"払戻\" site:x.com OR site:threads.com after:2026-12-20\n\"しゃぶ葉\" \"クリスマス\" site:threads.com OR site:instagram.com OR site:x.com OR site:youtube.com after:2026-12-21\n\"日本\" \"優惠\" \"しゃぶ葉\" site:dcard.tw OR site:ptt.cc OR site:facebook.com OR site:tiktok.com\n(\"SEA SPICA\" OR \"アパホテル\" \"渋谷駅前\" OR \"FDA\" \"トマム\" OR \"SONIA COFFEE\" OR \"グランフィル\") (site:x.com OR site:threads.com OR site:instagram.com OR site:youtube.com) after:2026-12-21\n(\"霜降り和牛丼\" OR \"パチパチキャンディ\" OR \"アイスになったチョコっとマシュマロ\" OR \"北陸３県２Dayパス\" OR \"九州であおう\" OR \"琴似\" \"運転再開\") (site:dcard.tw OR site:ptt.cc OR site:x.com OR site:facebook.com OR site:tiktok.com) after:2026-12-21\n(\"しゃぶ葉\" OR \"海之中道\" OR \"JR北海道\" \"退票\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:instagram.com) after:2026-12-21\n(\"仙台\" \"冬こそ博物館\" OR \"SEA SPICA\" OR \"しゃぶ葉\" OR \"うみなかキャンドルナイト\") (site:youtube.com OR site:tiktok.com OR site:facebook.com) after:2026-12-21\n平台商品查閱截止：2026-12-23T09:59:28+08:00；此欄不是新的新聞截止或社群觀測。\n已查找四平台與三個入選題的自然對應；しゃぶ葉券為官方App優惠，JR退改為售後提醒，皆不硬推購票商品。\n海之中道Booking地標住宿列表已讀，但須重新輸入入住日；不能保證空房。\nTrip列表可讀但日期及距離資料異常，不列推薦。\nKKday僅找到舊年度文章索引；Klook未取得本期適用商品。無KKday推薦，不產生帶碼商品網址。\nhttps://www.booking.com/landmark/jp/uminonakamichi-seaside-park.ja.html：已讀地標列表，推薦限制見本題\nhttps://jp.trip.com/hotels/fukuoka-umi-no-nakamichi-seaside-park/hotels-c248m6736444/：已讀但日期／距離異常，排除\nhttps://www.kkday.com/ja/blog/70112/asia-japan-fukuoka-illumination：只見舊年索引，未作2026商品核對\n\n\n【各題預先備妥的Threads串文／切角／配圖／延伸】\n### 海之中道燭光夜只剩12/24、25：今晚沒有，大人450日圓\n1/4\n福岡的海之中道燭光夜，今年剩12/24、12/25兩場，今晚12/23沒有。\n\n想看1萬支蠟燭排成的光之地上畫，不用另外買燭光活動票：大人入園450日圓，中學生以下免費。先對日期，再安排晚上去，才不會把整段聖誕期間都當成每天舉辦。\n\n2/4\n兩晚都是日本時間17:30～20:45，最後入園20:15；不是20:45前到都進得去。\n\n一般成人票450日圓、65歲以上210日圓，中學生以下免費。觀光局標示不用預約，但仍須取得入園票。燭光與燈飾包含在入園費內，遊具、餐飲與體驗另外計費；銀髮票證明方式可先向園方確認。\n\n3/4\n交通要把「入口」和「停車場」分開看：夜間開放西口、ワンダーワールド口、海之中道站口；但海之中道站口停車場在17:30後不能使用。\n\n搭大眾運輸的話，先查當晚回程班次，別直接把白天的渡船資訊當成晚上也有船。這次尚未核對末班車船，不能保證看完20:45再出園一定接得上。\n\n4/4\n出門前再看官方公告：荒天取消會在當天13:00前通知；強風可能讓蠟燭無法點燃，開始後天氣變差也可能中止。官方寫明，途中中止不退入園與停車費。\n\n行程可以先排好，也替雨天留替代安排。官方場次、費用與入口圖：\nhttps://uminaka-park.jp/candle-night2026/\n切角與開頭：\n日期避雷：海之中道燭光夜今晚沒有，今年剩12/24、25兩晚。\n門票包含：450日圓看燭光地上畫，但不是所有遊具都包在門票裡。\n最後入場：20:45結束不代表20:45前都能入園，最後入場是20:15。\n入口停車：海之中道站口能進園，不代表旁邊停車場晚上也能用。\n天氣備案：明後晚要去海之中道，先把當日13:00的官方通知排進提醒。\n圖片素材（可找到不等於已取得商用授權）：\n官方活動主視覺、夜間入口地圖與光之地上畫；圖像可找到，商用轉載需另確認。避免把往年照片標為今年現場。\nhttps://uminaka-park.jp/candle-night2026/\n延伸內容：\n可延伸商業內容：只對尚未訂房且確實要住附近者提供住宿比較；住宿不含活動入場或回程交通的保證。\n可延伸福岡聖誕夜間回程規劃，須另查實際末班車船。\n獨立分潤留言開頭（範本／待填網址，沒有適合商品可略過）：如果你還在找海之中道附近的住宿，可以再比較住宿位置與晚間回程；房價和空房要依自己的日期確認。\n有實際分潤網址且由使用者選用時，另附「透過連結預訂，我可能獲得佣金」。正文沒有分潤連結，沒有代發社群。\n\n\n### しゃぶ葉今天起五天9折：最多6人，優惠券截圖不能用\n1/3\n今天在日本吃しゃぶ葉，先別拿優惠券截圖去結帳。\n\n12/23～27的聖誕9折券，要出示すかいらーく官方App裡的條碼；每張券一組最多6人，午餐、晚餐都適用，但宴會方案和學生限定吃到飽方案不在範圍內。\n\n2/3\n用之前先核對三件事：\n• 限店內飲食，不是外帶優惠。\n• 不能併用其他百分比折扣券、オーナー様割引券或家族割引券。\n• 結帳時開啟App出示有效券，不能用截圖。\n\n原公告的活動期到12/27，但也寫明可能提前結束。餐費依你選的門市、時段和方案計算，這裡沒有把未核對的套餐價當成全店統一價格。\n\n3/3\n準備出發前，先確認自己的手機能下載官方App、開出這張有效券；本次沒有實測台灣商店帳號、認證及領券流程，不能保證每位旅客都能直接取得。若顯示不出來，先詢問門市再決定用餐。\n\n官方App入口：\nhttps://www.skylark.co.jp/cross_brand/coupon/index.html\n完整活動條件：\nhttps://prtimes.com/main/html/rd/p/000000778.000017486.html\n切角與開頭：\n截圖限制：しゃぶ葉今天開始9折，但手機裡只有截圖還不能用。\n同行省錢：一張券最多6人：12/23～27吃しゃぶ葉，先核對這兩種排除方案。\n午晚餐：這次9折不只午餐，晚餐也適用，但要用官方App券。\n旅客領券：看到9折先別急著排隊，先確認自己的手機開得出有效券。\n折扣併用：拿到しゃぶ葉聖誕券後，先看它不能跟哪些折扣一起用。\n圖片素材（可找到不等於已取得商用授權）：\n以自製日期／6人／排除方案資訊卡搭配原廠餐點圖；不可轉貼券碼或教讀者用截圖。餐點素材可查找，商用授權未確認。\nhttps://prtimes.com/main/html/rd/p/000000778.000017486.html\n延伸內容：\n延伸官方App使用條件與門市用餐攻略；本題不建議旅遊餐券分潤。\n獨立分潤留言開頭（範本／待填網址，沒有適合商品可略過）：不提供分潤留言，不硬推商品。\n有實際分潤網址且由使用者選用時，另附「透過連結預訂，我可能獲得佣金」。正文沒有分潤連結，沒有代發社群。\n\n\n### JR北海道特別退改票：12/26是適用乘車日上限，不是全部退票期限\n1/4\n已買12/19～26的JR北海道相關車票、因本次後發地震注意資訊想改行程，先別把12/26讀成「所有退票都必須在那天辦完」。\n\nJR北海道公告把它列為適用乘車日上限；符合條件的票券可免退票手續費或辦理變更。這是既有訂單的特別處理，不是要求旅客取消旅行，也不是所有JR商品自動適用。\n\n2/4\n先看車票在哪裡買、是否已領票：\n• 車站買的票：向車站窗口詢問；優惠票種另問原售票處。\n• えきねっと：未領票且原定發車前，先依網站的特別處理指示；已領票則帶票到窗口。\n• 旅行社買的票：找原旅行社。\n\n特急トクだ値、新幹線eチケット等限定商品也有窗口規則，不要把一種票的步驟套用全部訂單。\n\n3/4\nJR北海道PDF列的退票期限，是從預定乘車日翌日起算1年內；但這不代表えきねっと網頁操作也能等一年。FAQ明確說，超過網上操作期限，退票按鈕就不會顯示。\n\n準備好票種、訂單、乘車日和是否領票，再照原售票管道確認。JR PASS、旅行套裝及FAQ圖像內的個別列車，本次未逐項核定，不能保證適用。\n\n4/4\n要辦理時，直接看這次專用公告，別只依一般取消畫面判斷是否免手續費；其他JR公司的票，也要分別查該公司規定。\n\nJR北海道完整條件：\nhttps://www.jrhokkaido.co.jp/CM/Info/news/pdf/20261219_KO_earthquake.pdf.pdf\nえきねっとFAQ：\nhttps://secure.okbiz.jp/eki-net/faq/show/12621?site_domain=default\n切角與開頭：\n日期辨識：12/26是這次特別處理的乘車日上限，別直接當作所有退票截止日。\n購票通路：想退JR北海道車票，第一步是看你在哪裡買。\n領票差異：同樣在えきねっと買票，領過票和還沒領票，辦理方式不同。\n網路期限：公告寫1年內，不代表網站退票按鈕會一直留一年。\n商品限制：免手續費不等於全部JR商品都能照同一套步驟辦理。\n圖片素材（可找到不等於已取得商用授權）：\n自製購票通路／是否領票流程圖；以原公告為查核依據，不使用災損圖暗示今日狀態。官方PDF再利用授權另查。\nhttps://www.jrhokkaido.co.jp/CM/Info/news/pdf/20261219_KO_earthquake.pdf.pdf\n延伸內容：\n可延伸JR購票通路與售後流程說明；不建議售後內容附新票券分潤。\n獨立分潤留言開頭（範本／待填網址，沒有適合商品可略過）：不提供分潤留言，不硬推商品。\n有實際分潤網址且由使用者選用時，另附「透過連結預訂，我可能獲得佣金」。正文沒有分潤連結，沒有代發社群。\n"
+}
