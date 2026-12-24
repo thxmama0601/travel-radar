@@ -1,0 +1,1663 @@
+{
+  "date": "2026-12-24",
+  "cutoff": "2026-12-24T10:09:23+08:00",
+  "scopeNote": "本期15個不同事件候選，3題達可發布查核標準，12題保留待查／排除；不足10題不湊數。搜尋涵蓋北海道、東北、關東、北陸、中部、關西、中國地方、四國、九州、沖繩。已比對12/23報告，不重複海之中道、しゃぶ葉與北海道退改。3題均為舊公告的近期行動提醒，沒有冒充24小時新消息。八項分數與星等為編輯預估，非已驗證熱度；未查核題以null標未評估，非0分。",
+  "trends": [
+    "已交叉查證：12/25–1/5東京—博多所有のぞみ全席指定，今天是生效前一天。",
+    "已交叉查證：自由席特急券站立搭乘例外仍在，但不保證能搭上希望班次；不能坐指定席。",
+    "已交叉查證：三井14座Outlet促銷12/26開始，最高80%OFF不代表全館兩折。",
+    "已交叉查證：熱海聖誕花火12/25 20:20–20:40日本時間，散場交通與管制區需先安排。",
+    "編輯觀察：聖誕前夕的實用內容以『日期、搭乘條件、散場與促銷限制』優先，並非新消息數量競賽。",
+    "研究限制：富良野與四國市集遇到索引／原文年度差異；部分商品頁有舊日曆或讀取失敗，不採用舊價格。",
+    "社群限制：未取得近期雙作者自然貼文及可核對互動數，無法建立本期社群熱榜；目前排序為編輯內容順序。"
+  ],
+  "choice": {
+    "id": "nozomi-yearend-20261225",
+    "title": "明天起「のぞみ」全席指定：自由席票可站立，但不保證上車",
+    "score": 93,
+    "reason": "編輯推薦標籤，不替使用者選題。明天即生效、跨城影響廣，能解答自由席票是否可搭的實際問題；適合同行分享與行前收藏。",
+    "versusSecond": "三井促銷的購物吸引力高，但後天才開始，且各店條件不同；のぞみ明天即影響移動，今天核對訂單更有行動價值。",
+    "publishAt": "12/24 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+    "audience": "12/25–1/5在東京至博多間搭新幹線的台灣旅客",
+    "angle": "全席指定與可站立例外要一起說清楚",
+    "lifecycle": "1週"
+  },
+  "top10": [
+    {
+      "id": "nozomi-yearend-20261225",
+      "title": "明天起「のぞみ」全席指定：自由席票可站立，但不保證上車",
+      "region": "東京—博多・東海道／山陽新幹線",
+      "category": "交通",
+      "announcementDate": "原始公告2026/1/7；12/10年末預約狀況稿再次說明；非今天新公告",
+      "eventDate": "2026/12/25–2027/1/5（日本日期）",
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 14,
+        "實用性": 15,
+        "稀缺性": 9,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "score": 93,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "超過7天例外：明天生效，影響近期跨城移動",
+      "lifecycle": "1週",
+      "publishDecision": "現在發",
+      "publishAt": "12/24 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "日期範圍與站立例外容易誤讀，直接影響台灣旅客東京、名古屋、京都、大阪與博多間的移動；適合轉給同行者、收藏訂位步驟。",
+      "facts": "東京—博多所有のぞみ於12/25–1/5全席指定，原自由席1、2號車改指定席。自由席特急券旅客可在普通車デッキ等站立，但擁擠時可能無法搭上希望班次，不能坐空著的指定席。ひかり、こだま、みずほ、さくら、つばめ照常設自由席，不等於當班有座位。可用SmartEX、JR網路服務或車站窗口／售票機訂指定席；票價依路線與日期，本次未查即時空位或售罄。一般規則按車種與票種，不是僅限日本籍；周遊券、旅行套裝與特殊票種另核對，不以本文保證適用。12/10文件中的12/9預約統計不是今天庫存。",
+      "sources": [
+        {
+          "label": "JR東海原始1/7公告",
+          "url": "https://jr-central.co.jp/news/release/_pdf/000044849.pdf"
+        },
+        {
+          "label": "JR東海現行規則與FAQ",
+          "url": "https://railway.jr-central.co.jp/nozomi/"
+        },
+        {
+          "label": "Travel Watch 1/7報導",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2076256.html"
+        },
+        {
+          "label": "JR西日本12/10年末說明",
+          "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_nenmatsunenshi_shiteisekiyoyaku.pdf"
+        }
+      ],
+      "status": "已交叉查核",
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；沒有取得兩位不同作者於48小時內的原始自然貼文及可核對讚／留言數，不能建立本期社群熱榜。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月23日 site:threads.com OR site:dcard.tw OR site:ptt.cc",
+          "\"ふらの歓寒村\" 2026 site:x.com OR site:instagram.com after:2026-12-22",
+          "\"熱海\" \"12月25日\" \"2026\" site:threads.com OR site:facebook.com OR site:tiktok.com OR site:youtube.com",
+          "\"三井\" \"12月26日\" \"2026\" site:threads.com OR site:ptt.cc OR site:dcard.tw OR site:x.com",
+          "(\"熱海\" OR \"三井アウトレット\" OR \"歓寒村\") site:instagram.com OR site:youtube.com after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"熱海\" \"花火\" OR \"三井\" \"セール\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com) after:2026-12-22"
+        ]
+      },
+      "affiliateFit": {
+        "level": "高",
+        "reason": "尚未買跨城車票者有直接訂指定席需求，留言可自然銜接；已購票者應先查改票，避免重複購買。",
+        "products": [
+          "適用日期與路線的指定席單程票"
+        ],
+        "platforms": [
+          "Klook",
+          "KKday",
+          "Trip.com"
+        ],
+        "commentOpening": "還沒訂跨城車票的話，先確認出發站、日期與指定席，再比較購票方式；已買票的人先查原訂單能不能改。",
+        "checks": "確認12/25–1/5、實際車種、指定席是否確定、出票與退改條件、是否另需乘車券、庫存及分潤資格；本期未取得可保證適用的付費商品。",
+        "assessedOn": "2026-12-24"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已開啟東京—大阪路線頁，出現舊日期及與目的地不符的車站資料，未列推薦：https://jp.trip.com/trains/japan/route/tokyo-to-osaka/",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "搜尋新幹線指定席未取得適切交通商品；不以無關住宿代替。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "東京—大阪新幹線頁讀取失敗，另以HTTP請求得到403，不能驗證指定席商品：https://www.kkday.com/zh-tw/transportation/japan-rail/shinkansen/jp-tokyo-to-jp-osaka 。無有效推薦，不帶入cid。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已讀東海道新幹線查詢頁，但預設資料含舊日期及泛用自由席說明，未確認年末指定席方案，本期不列確定推薦：https://www.klook.com/ja/japan-rail/shinkansen/tokaido-shinkansen/",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "明天12/25起，搭「のぞみ」往返東京、名古屋、京都、大阪、博多，別再把1、2號車當自由席排。\n\n2026/12/25～2027/1/5，東京—博多間所有のぞみ全席指定。這是早已公告、明天開始適用的年末規則；如果你的跨城移動落在這段時間，現在就先核對訂單上的車種與座位。",
+          "只有自由席特急券，是否完全不能搭のぞみ？官方仍允許在普通車車廂連接處等區域站立，但不能坐指定席，也不保證擠得上想搭的班次。\n\n所以「可以站」不等於「有位子」或「一定上得去」。帶行李、同行人多，或後面還接飛機的人，安排行程時別把站立搭乘當成已確定的交通。",
+          "想坐下來，先查指定席：可透過SmartEX、JR網路訂票服務，或車站窗口、售票機確認班次與座位。票價要依你的區間、日期及票種查，本篇沒有查到即時空位。\n\n也可比較ひかり、こだま等替代車種；這段期間仍設自由席，但設有自由席不代表一定有空座，所需車程也要重新核對。",
+          "今天先做兩件事：打開車票確認是不是のぞみ、確認是否已劃到指定席；還沒訂的人再查可接受的前後班次。\n\n如果用周遊券、旅行套裝或特殊優惠票，請另核對自己的使用條件，別直接套用一般車票說明。官方日期、站立規則與購票入口都在這裡：\nhttps://railway.jr-central.co.jp/nozomi/"
+        ],
+        "angles": [
+          {
+            "name": "行前提醒",
+            "opening": "明天12/25起，のぞみ的1、2號車也改指定席。年末跨城移動，先看你的票有沒有座位。"
+          },
+          {
+            "name": "常見誤讀",
+            "opening": "のぞみ全席指定，不等於拿自由席票完全不能上車；但「可以站」也不是上車保證。"
+          },
+          {
+            "name": "同行攻略",
+            "opening": "年末一起搭新幹線，先核對車種再約月台：12/25～1/5的のぞみ沒有自由席車廂。"
+          },
+          {
+            "name": "替代安排",
+            "opening": "のぞみ訂不到想要的座位時，可以比較ひかり、こだま；有自由席設定，仍不保證坐得到。"
+          },
+          {
+            "name": "訂單檢查",
+            "opening": "出發前花一分鐘看訂單：你的12/25～1/5新幹線，是のぞみ嗎？已經劃位了嗎？"
+          }
+        ],
+        "images": [
+          {
+            "description": "JR官方年末指定席日期圖及1、2號車改指定席示意；可找到素材不代表已獲商用授權，引用或重製前核對使用條款。",
+            "url": "https://railway.jr-central.co.jp/nozomi/"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：整理各訂票方式的指定席、出票與退改差異；查到適用商品後才加獨立分潤留言。",
+          "可延伸東京—大阪不同車種與時間安排比較，不能把自由席設定當空位保證。"
+        ]
+      }
+    },
+    {
+      "id": "mitsui-outlet-sale-20261226",
+      "title": "三井14座Outlet後天開跑：最高80%OFF，不是全館兩折",
+      "region": "北海道、東北、關東、北陸、中部、關西、中國地方・14設施",
+      "category": "購物",
+      "announcementDate": "官方稿僅標2026年12月吉日，檔名為12/10但確切公告日未完全確認；媒體12/11 15:13",
+      "eventDate": "2026/12/26–2027/1/17；福袋先行販售12/26起、元日販售1/1–1/3（日本日期）",
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 14,
+        "實用性": 14,
+        "稀缺性": 8,
+        "視覺吸引力": 8,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "score": 92,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "超過7天例外：後天開始，供聖誕／跨年行程安排；非今天新公告",
+      "lifecycle": "1週",
+      "publishDecision": "現在發",
+      "publishAt": "12/24 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "台灣購物旅客可先核對行程是否遇到促銷，最高折扣與全館折扣的差異有避雷價值；不為折扣額外安排不合理交通。",
+      "facts": "官方與Travel Watch核對全期、14設施與最高80%OFF。參加設施為札幌北廣島、仙台港、木更津、入間、幕張、多摩南大澤、橫濱BAYSIDE、北陸小矢部、岡崎、長島、滋賀龍王、大阪門真、神戶Marine Pia、倉敷。最大折扣只代表部分適用商品最低兩折，不是全店、全商品。福袋先行12/26起，元日1/1–1/3，各店參加及庫存需個別確認；不是今天開賣。促銷概要未列國籍限制；會員點數活動有另外資格，不把訪日優惠券併用、免稅或會員回饋算進確定優惠。商品售完即止，未核對即時庫存與各館年末營業時間。",
+      "sources": [
+        {
+          "label": "三井官方活動新聞稿（正文日期為12月吉日）",
+          "url": "https://www.mf-shogyo.co.jp/pdf/newsrelease-20261210-1073.pdf"
+        },
+        {
+          "label": "官方活動特設頁",
+          "url": "https://mitsui-shopping-park.com/mop/special/2612_sos/"
+        },
+        {
+          "label": "Travel Watch 12/11報導",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2164086.html"
+        }
+      ],
+      "status": "已交叉查核",
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；沒有取得兩位不同作者於48小時內的原始自然貼文及可核對讚／留言數，不能建立本期社群熱榜。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月23日 site:threads.com OR site:dcard.tw OR site:ptt.cc",
+          "\"ふらの歓寒村\" 2026 site:x.com OR site:instagram.com after:2026-12-22",
+          "\"熱海\" \"12月25日\" \"2026\" site:threads.com OR site:facebook.com OR site:tiktok.com OR site:youtube.com",
+          "\"三井\" \"12月26日\" \"2026\" site:threads.com OR site:ptt.cc OR site:dcard.tw OR site:x.com",
+          "(\"熱海\" OR \"三井アウトレット\" OR \"歓寒村\") site:instagram.com OR site:youtube.com after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"熱海\" \"花火\" OR \"三井\" \"セール\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com) after:2026-12-22"
+        ]
+      },
+      "affiliateFit": {
+        "level": "中",
+        "reason": "有接駁或一日行程需求才自然銜接；促銷本身不是可分潤票券，須先決定哪座Outlet及出發地。",
+        "products": [
+          "指定Outlet往返交通",
+          "確定適用日期的一日行程"
+        ],
+        "platforms": [
+          "KKday",
+          "Klook"
+        ],
+        "commentOpening": "如果你已決定去哪座Outlet，再比較往返交通與回程時間；車資加進去後，才知道這趟購物是否划算。",
+        "checks": "核對出發地、目的Outlet、12/26後營運日、回程時間、是否含購物時間、庫存及分潤資格；不保證券與特價併用。",
+        "assessedOn": "2026-12-24"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "查找只取得旅遊指南線索，未讀到符合此促銷、指定設施的交通商品，不用文章代替商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未取得本題適切交通商品；單純購物不必額外訂房，不硬推住宿。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "取得Outlet相關部落格線索，未完成適用班次商品核對，無有效推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已讀三井旅客優惠券頁，但免費券不能當已可分潤商品，與本期特價併用未確認；頁內交通商品連結151723讀取失敗。查閱頁：https://www.klook.com/zh-CN/activity/98058-mitsui-outlet-park-mitsui-shopping-park-tourist-privilege-discount-coupon/",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "聖誕後要逛日本Outlet，可以先對一下日期：三井14座Outlet的年末年始大促銷是12/26開始，今天12/24還沒開跑。\n\n活動到2027/1/17，官方標「最大80%OFF」，意思是部分適用商品最低兩折，不是走進任何店、拿任何一件都打兩折。",
+          "這次範圍不只東京、大阪。14座包括：\n・札幌北廣島、仙台港\n・木更津、入間、幕張、多摩南大澤、橫濱BAYSIDE\n・北陸小矢部、岡崎、長島\n・滋賀龍王、大阪門真、神戶Marine Pia、倉敷\n\n先選和自己行程順路的館，再看想買的品牌有沒有參加；不要只看到最高折扣就多排一趟長途移動。",
+          "福袋也分兩段：先行販售12/26起，元日販售2027/1/1～1/3。各店是否參加、有哪些款式和剩多少，仍要逐店確認，不能保證每館都能買到同一袋。\n\n會員點數、訪日旅客優惠券、免稅與這次特價的條件也別混在一起算；本篇沒有確認優惠可以全部疊加，商品售完即止。",
+          "出發前，從活動頁選目的Outlet，查品牌內容、當天營業時間與回程交通，再決定值不值得去。\n\n促銷概要沒有列國籍限制，但個別會員活動另有資格；這次也沒有核對現場庫存。新聞稿是12月舊公告，今天整理是因為後天開始，不是剛宣布的新優惠。\n官方活動頁：https://mitsui-shopping-park.com/mop/special/2612_sos/"
+        ],
+        "angles": [
+          {
+            "name": "日期提醒",
+            "opening": "三井Outlet年末大促銷12/26才開始；聖誕去日本，先別把12/24、25當活動日。"
+          },
+          {
+            "name": "折扣避雷",
+            "opening": "最大80%OFF＝部分商品最低兩折，不是三井Outlet全館兩折。"
+          },
+          {
+            "name": "跨區攻略",
+            "opening": "這次三井大促銷有14座Outlet，從札幌到倉敷都在名單內；先找跟行程順路的館。"
+          },
+          {
+            "name": "福袋時間",
+            "opening": "想買三井Outlet福袋，不必只盯元日：先行販售12/26起，但參加店鋪與品項要分開查。"
+          },
+          {
+            "name": "交通成本",
+            "opening": "為Outlet特價多跑一趟，先把來回車資算進去：三井這波12/26～1/17，不必只追第一天。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方促銷主視覺、14設施名單與福袋販售日期圖；圖片可查找，但商用／轉載授權尚未確認。",
+            "url": "https://www.mf-shogyo.co.jp/pdf/newsrelease-20261210-1073.pdf"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：依木更津、長島等單一設施整理往返交通，再核對實際商品；未確認前不插入券或行程連結。",
+          "比較各館營業時間與品牌名單；優惠券能否併用必須逐店查證。"
+        ]
+      }
+    },
+    {
+      "id": "atami-fireworks-20261225",
+      "title": "熱海聖誕花火是明晚：20:20開始，先規劃散場交通",
+      "region": "靜岡縣熱海市・熱海灣／親水公園一帶",
+      "category": "活動",
+      "announcementDate": "2025/10/27公布2026年度日程；市府頁2026/10/19更新含翌年度資訊，不當新公告",
+      "eventDate": "2026/12/25 20:20–20:40日本時間；日程為預定，出發前確認異動",
+      "scoreBreakdown": {
+        "即時性": 19,
+        "台灣旅客相關性": 17,
+        "社群討論潛力": 13,
+        "實用性": 13,
+        "稀缺性": 9,
+        "視覺吸引力": 10,
+        "標題吸引力": 5,
+        "延伸內容價值": 4
+      },
+      "score": 90,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "超過7天例外：明晚舉行，適合已在關東／靜岡者；非今天新消息",
+      "lifecycle": "3天",
+      "publishDecision": "晚上發",
+      "publishAt": "12/24 19:30 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "聖誕日期與20分鐘窗口明確，視覺吸引力高；對在日本的旅客，入口限制與散場時間比泛泛推薦更實用。",
+      "facts": "觀光協會及熱海市核對12/25、20:20–20:40日本時間。今天12/24沒有這場。打上地點為熱海灣，當日正午起打上處附近禁止進入，不是整個觀賞區中午關閉。親水公園第一工區禁止占位；施放時Moon Terrace不得進入。市府提醒散場後熱海站擁擠；不能以20:40結束推論能立即上車，末班列車未查。官方標雨天照常，但日程仍可變更，未保證明日天候或實際舉行。此題介紹日程與公共觀賞動線，未推薦付費席，未核對收費席價格、住宿即時庫存或套裝。國籍限制未列；住宿不保證花火視野或專用席。",
+      "sources": [
+        {
+          "label": "熱海觀光協會活動日程／觀覽注意",
+          "url": "https://www.ataminews.gr.jp/event/8"
+        },
+        {
+          "label": "熱海市官方日程與安全提醒",
+          "url": "https://www.city.atami.lg.jp/event/1009037/1014753"
+        }
+      ],
+      "status": "已交叉查核",
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；沒有取得兩位不同作者於48小時內的原始自然貼文及可核對讚／留言數，不能建立本期社群熱榜。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月23日 site:threads.com OR site:dcard.tw OR site:ptt.cc",
+          "\"ふらの歓寒村\" 2026 site:x.com OR site:instagram.com after:2026-12-22",
+          "\"熱海\" \"12月25日\" \"2026\" site:threads.com OR site:facebook.com OR site:tiktok.com OR site:youtube.com",
+          "\"三井\" \"12月26日\" \"2026\" site:threads.com OR site:ptt.cc OR site:dcard.tw OR site:x.com",
+          "(\"熱海\" OR \"三井アウトレット\" OR \"歓寒村\") site:instagram.com OR site:youtube.com after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"熱海\" \"花火\" OR \"三井\" \"セール\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com) after:2026-12-22"
+        ]
+      },
+      "affiliateFit": {
+        "level": "中",
+        "reason": "明晚即舉行，多數旅客已訂住宿；僅對尚需熱海過夜者自然銜接城市住宿比較，不能把美景等同訂房需求。",
+        "products": [
+          "熱海住宿"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Booking.com"
+        ],
+        "commentOpening": "如果你還沒安排熱海過夜，可以先比較住宿位置與散場後動線；訂房前請飯店確認房型視野，不能只靠「海景」兩個字判斷看得到花火。",
+        "checks": "確認12/25入住空房、退改、夜間回程、房型視野及是否含專用席；不保證最低價、花火舉行或分潤資格。",
+        "assessedOn": "2026-12-24"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀熱海市列表，讀取內容為舊快取；僅確認城市用途，不採用頁面參考房價。",
+          "pages": [
+            {
+              "title": "Trip.com熱海市住宿列表",
+              "url": "https://tw.trip.com/hotels/atami-hotels-list-20750/",
+              "kind": "住宿列表",
+              "reason": "供仍需熱海過夜的旅客自行指定日期比較。",
+              "checks": "需重新選12/25入住；未確認空房、即時價格、視野、活動席或分潤資格。",
+              "checkedAt": "2026-12-24T10:09:23+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "booking",
+          "note": "已讀熱海城市列表，頁面含8月日曆；不能當聖誕庫存。",
+          "pages": [
+            {
+              "title": "Booking.com熱海住宿列表",
+              "url": "https://www.booking.com/city/jp/atami.zh-tw.html",
+              "kind": "住宿列表",
+              "reason": "讓尚未訂房者比較熱海住宿位置，未指定推薦飯店。",
+              "checks": "重新設定12/25與人數，確認空房退改、視野與分潤資格；住宿不等於包含觀覽席。",
+              "checkedAt": "2026-12-24T10:09:23+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "kkday",
+          "note": "相關花火文章讀取失敗，未讀到適用12/25商品；不列推薦、不帶入cid。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已讀東京出發熱海花火一日遊，但未確認12/25出發日期或庫存，不能推薦為明日適用商品：https://www.klook.com/zh-TW/activity/142016-atami-firework-festival-1-day-tour-tokyo-departure/",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "熱海的聖誕花火是明晚12/25，不是今晚平安夜。預定日本時間20:20～20:40，在熱海灣施放。\n\n如果你已在東京、靜岡一帶，想安排這20分鐘，先把回程一起查好；花火結束時間，不等於你能立刻穿過人潮搭上車。",
+          "觀賞前先看管制圖：施放地點附近從當天中午起禁止進入，不能把那一帶當成提早占位的地方。\n\n親水公園第一工區也禁止用墊子等占位，施放時Moon Terrace不得進入。這些限制有特定範圍，不是整個熱海海岸中午就關閉；到場請依現場引導走。",
+          "回程請留人潮緩衝。熱海市與觀光協會都提醒，花火結束後熱海站會擁擠；先處理回程車票、IC卡儲值，再安排能接受的班次。\n\n這次沒有核對你的末班車，不能保證看完再走一定接得上。如果住一晚，也要確認實際房型視野，訂到熱海飯店不代表房間看得到花火。",
+          "出發前再確認官方公告。官網標雨天照常，但日程仍可能變更，不能把今天看到的預定表當成明天絕不取消的保證。\n\n本篇沒有推薦收費席或套裝，也沒有確認其價格、庫存。先看自己的交通安排，再決定是否加入這一晚。\n日程與注意事項：https://www.ataminews.gr.jp/event/8"
+        ],
+        "angles": [
+          {
+            "name": "日期糾正",
+            "opening": "熱海聖誕花火是12/25，不是12/24；明晚20:20～20:40，別差一天跑去。"
+          },
+          {
+            "name": "回程攻略",
+            "opening": "熱海花火20:40結束，不代表20:40就能上車；明晚去之前，先替散場人潮留時間。"
+          },
+          {
+            "name": "觀賞避雷",
+            "opening": "想提早去熱海占位，先看限制：施放處附近中午起管制，親水公園第一工區禁止占位。"
+          },
+          {
+            "name": "旅途加一晚",
+            "opening": "已在東京或靜岡附近，明晚可以考慮熱海花火；先把往返交通排好，再決定是否加進行程。"
+          },
+          {
+            "name": "住宿選擇",
+            "opening": "為熱海花火訂房，別只看「海景房」：12/25這場20:20開始，房型視野與觀覽席要另確認。"
+          }
+        ],
+        "images": [
+          {
+            "description": "熱海觀光協會花火現場照片及立入禁止區域／散場引導圖；照片標有著作權，未確認商用授權，優先自行製作日期與動線資訊卡。",
+            "url": "https://www.ataminews.gr.jp/event/8"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：只向尚未訂房者提供熱海住宿比較；房型視野、接駁與觀覽席須另向飯店確認。",
+          "延伸散場回東京的實際班次攻略；查到當日班次前不發布末班車保證。"
+        ]
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "nozomi-yearend-20261225",
+      "title": "明天起「のぞみ」全席指定：自由席票可站立，但不保證上車",
+      "region": "東京—博多・東海道／山陽新幹線",
+      "category": "交通",
+      "announcementDate": "原始公告2026/1/7；12/10年末預約狀況稿再次說明；非今天新公告",
+      "eventDate": "2026/12/25–2027/1/5（日本日期）",
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 14,
+        "實用性": 15,
+        "稀缺性": 9,
+        "視覺吸引力": 5,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "score": 93,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "超過7天例外：明天生效，影響近期跨城移動",
+      "lifecycle": "1週",
+      "publishDecision": "現在發",
+      "publishAt": "12/24 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "日期範圍與站立例外容易誤讀，直接影響台灣旅客東京、名古屋、京都、大阪與博多間的移動；適合轉給同行者、收藏訂位步驟。",
+      "facts": "東京—博多所有のぞみ於12/25–1/5全席指定，原自由席1、2號車改指定席。自由席特急券旅客可在普通車デッキ等站立，但擁擠時可能無法搭上希望班次，不能坐空著的指定席。ひかり、こだま、みずほ、さくら、つばめ照常設自由席，不等於當班有座位。可用SmartEX、JR網路服務或車站窗口／售票機訂指定席；票價依路線與日期，本次未查即時空位或售罄。一般規則按車種與票種，不是僅限日本籍；周遊券、旅行套裝與特殊票種另核對，不以本文保證適用。12/10文件中的12/9預約統計不是今天庫存。",
+      "sources": [
+        {
+          "label": "JR東海原始1/7公告",
+          "url": "https://jr-central.co.jp/news/release/_pdf/000044849.pdf"
+        },
+        {
+          "label": "JR東海現行規則與FAQ",
+          "url": "https://railway.jr-central.co.jp/nozomi/"
+        },
+        {
+          "label": "Travel Watch 1/7報導",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2076256.html"
+        },
+        {
+          "label": "JR西日本12/10年末說明",
+          "url": "https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_nenmatsunenshi_shiteisekiyoyaku.pdf"
+        }
+      ],
+      "status": "已交叉查核",
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；沒有取得兩位不同作者於48小時內的原始自然貼文及可核對讚／留言數，不能建立本期社群熱榜。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月23日 site:threads.com OR site:dcard.tw OR site:ptt.cc",
+          "\"ふらの歓寒村\" 2026 site:x.com OR site:instagram.com after:2026-12-22",
+          "\"熱海\" \"12月25日\" \"2026\" site:threads.com OR site:facebook.com OR site:tiktok.com OR site:youtube.com",
+          "\"三井\" \"12月26日\" \"2026\" site:threads.com OR site:ptt.cc OR site:dcard.tw OR site:x.com",
+          "(\"熱海\" OR \"三井アウトレット\" OR \"歓寒村\") site:instagram.com OR site:youtube.com after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"熱海\" \"花火\" OR \"三井\" \"セール\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com) after:2026-12-22"
+        ]
+      },
+      "affiliateFit": {
+        "level": "高",
+        "reason": "尚未買跨城車票者有直接訂指定席需求，留言可自然銜接；已購票者應先查改票，避免重複購買。",
+        "products": [
+          "適用日期與路線的指定席單程票"
+        ],
+        "platforms": [
+          "Klook",
+          "KKday",
+          "Trip.com"
+        ],
+        "commentOpening": "還沒訂跨城車票的話，先確認出發站、日期與指定席，再比較購票方式；已買票的人先查原訂單能不能改。",
+        "checks": "確認12/25–1/5、實際車種、指定席是否確定、出票與退改條件、是否另需乘車券、庫存及分潤資格；本期未取得可保證適用的付費商品。",
+        "assessedOn": "2026-12-24"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已開啟東京—大阪路線頁，出現舊日期及與目的地不符的車站資料，未列推薦：https://jp.trip.com/trains/japan/route/tokyo-to-osaka/",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "搜尋新幹線指定席未取得適切交通商品；不以無關住宿代替。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "東京—大阪新幹線頁讀取失敗，另以HTTP請求得到403，不能驗證指定席商品：https://www.kkday.com/zh-tw/transportation/japan-rail/shinkansen/jp-tokyo-to-jp-osaka 。無有效推薦，不帶入cid。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已讀東海道新幹線查詢頁，但預設資料含舊日期及泛用自由席說明，未確認年末指定席方案，本期不列確定推薦：https://www.klook.com/ja/japan-rail/shinkansen/tokaido-shinkansen/",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "明天12/25起，搭「のぞみ」往返東京、名古屋、京都、大阪、博多，別再把1、2號車當自由席排。\n\n2026/12/25～2027/1/5，東京—博多間所有のぞみ全席指定。這是早已公告、明天開始適用的年末規則；如果你的跨城移動落在這段時間，現在就先核對訂單上的車種與座位。",
+          "只有自由席特急券，是否完全不能搭のぞみ？官方仍允許在普通車車廂連接處等區域站立，但不能坐指定席，也不保證擠得上想搭的班次。\n\n所以「可以站」不等於「有位子」或「一定上得去」。帶行李、同行人多，或後面還接飛機的人，安排行程時別把站立搭乘當成已確定的交通。",
+          "想坐下來，先查指定席：可透過SmartEX、JR網路訂票服務，或車站窗口、售票機確認班次與座位。票價要依你的區間、日期及票種查，本篇沒有查到即時空位。\n\n也可比較ひかり、こだま等替代車種；這段期間仍設自由席，但設有自由席不代表一定有空座，所需車程也要重新核對。",
+          "今天先做兩件事：打開車票確認是不是のぞみ、確認是否已劃到指定席；還沒訂的人再查可接受的前後班次。\n\n如果用周遊券、旅行套裝或特殊優惠票，請另核對自己的使用條件，別直接套用一般車票說明。官方日期、站立規則與購票入口都在這裡：\nhttps://railway.jr-central.co.jp/nozomi/"
+        ],
+        "angles": [
+          {
+            "name": "行前提醒",
+            "opening": "明天12/25起，のぞみ的1、2號車也改指定席。年末跨城移動，先看你的票有沒有座位。"
+          },
+          {
+            "name": "常見誤讀",
+            "opening": "のぞみ全席指定，不等於拿自由席票完全不能上車；但「可以站」也不是上車保證。"
+          },
+          {
+            "name": "同行攻略",
+            "opening": "年末一起搭新幹線，先核對車種再約月台：12/25～1/5的のぞみ沒有自由席車廂。"
+          },
+          {
+            "name": "替代安排",
+            "opening": "のぞみ訂不到想要的座位時，可以比較ひかり、こだま；有自由席設定，仍不保證坐得到。"
+          },
+          {
+            "name": "訂單檢查",
+            "opening": "出發前花一分鐘看訂單：你的12/25～1/5新幹線，是のぞみ嗎？已經劃位了嗎？"
+          }
+        ],
+        "images": [
+          {
+            "description": "JR官方年末指定席日期圖及1、2號車改指定席示意；可找到素材不代表已獲商用授權，引用或重製前核對使用條款。",
+            "url": "https://railway.jr-central.co.jp/nozomi/"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：整理各訂票方式的指定席、出票與退改差異；查到適用商品後才加獨立分潤留言。",
+          "可延伸東京—大阪不同車種與時間安排比較，不能把自由席設定當空位保證。"
+        ]
+      }
+    },
+    {
+      "id": "mitsui-outlet-sale-20261226",
+      "title": "三井14座Outlet後天開跑：最高80%OFF，不是全館兩折",
+      "region": "北海道、東北、關東、北陸、中部、關西、中國地方・14設施",
+      "category": "購物",
+      "announcementDate": "官方稿僅標2026年12月吉日，檔名為12/10但確切公告日未完全確認；媒體12/11 15:13",
+      "eventDate": "2026/12/26–2027/1/17；福袋先行販售12/26起、元日販售1/1–1/3（日本日期）",
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 14,
+        "實用性": 14,
+        "稀缺性": 8,
+        "視覺吸引力": 8,
+        "標題吸引力": 5,
+        "延伸內容價值": 5
+      },
+      "score": 92,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "超過7天例外：後天開始，供聖誕／跨年行程安排；非今天新公告",
+      "lifecycle": "1週",
+      "publishDecision": "現在發",
+      "publishAt": "12/24 12:00 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "台灣購物旅客可先核對行程是否遇到促銷，最高折扣與全館折扣的差異有避雷價值；不為折扣額外安排不合理交通。",
+      "facts": "官方與Travel Watch核對全期、14設施與最高80%OFF。參加設施為札幌北廣島、仙台港、木更津、入間、幕張、多摩南大澤、橫濱BAYSIDE、北陸小矢部、岡崎、長島、滋賀龍王、大阪門真、神戶Marine Pia、倉敷。最大折扣只代表部分適用商品最低兩折，不是全店、全商品。福袋先行12/26起，元日1/1–1/3，各店參加及庫存需個別確認；不是今天開賣。促銷概要未列國籍限制；會員點數活動有另外資格，不把訪日優惠券併用、免稅或會員回饋算進確定優惠。商品售完即止，未核對即時庫存與各館年末營業時間。",
+      "sources": [
+        {
+          "label": "三井官方活動新聞稿（正文日期為12月吉日）",
+          "url": "https://www.mf-shogyo.co.jp/pdf/newsrelease-20261210-1073.pdf"
+        },
+        {
+          "label": "官方活動特設頁",
+          "url": "https://mitsui-shopping-park.com/mop/special/2612_sos/"
+        },
+        {
+          "label": "Travel Watch 12/11報導",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2164086.html"
+        }
+      ],
+      "status": "已交叉查核",
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；沒有取得兩位不同作者於48小時內的原始自然貼文及可核對讚／留言數，不能建立本期社群熱榜。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月23日 site:threads.com OR site:dcard.tw OR site:ptt.cc",
+          "\"ふらの歓寒村\" 2026 site:x.com OR site:instagram.com after:2026-12-22",
+          "\"熱海\" \"12月25日\" \"2026\" site:threads.com OR site:facebook.com OR site:tiktok.com OR site:youtube.com",
+          "\"三井\" \"12月26日\" \"2026\" site:threads.com OR site:ptt.cc OR site:dcard.tw OR site:x.com",
+          "(\"熱海\" OR \"三井アウトレット\" OR \"歓寒村\") site:instagram.com OR site:youtube.com after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"熱海\" \"花火\" OR \"三井\" \"セール\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com) after:2026-12-22"
+        ]
+      },
+      "affiliateFit": {
+        "level": "中",
+        "reason": "有接駁或一日行程需求才自然銜接；促銷本身不是可分潤票券，須先決定哪座Outlet及出發地。",
+        "products": [
+          "指定Outlet往返交通",
+          "確定適用日期的一日行程"
+        ],
+        "platforms": [
+          "KKday",
+          "Klook"
+        ],
+        "commentOpening": "如果你已決定去哪座Outlet，再比較往返交通與回程時間；車資加進去後，才知道這趟購物是否划算。",
+        "checks": "核對出發地、目的Outlet、12/26後營運日、回程時間、是否含購物時間、庫存及分潤資格；不保證券與特價併用。",
+        "assessedOn": "2026-12-24"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "查找只取得旅遊指南線索，未讀到符合此促銷、指定設施的交通商品，不用文章代替商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未取得本題適切交通商品；單純購物不必額外訂房，不硬推住宿。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "取得Outlet相關部落格線索，未完成適用班次商品核對，無有效推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已讀三井旅客優惠券頁，但免費券不能當已可分潤商品，與本期特價併用未確認；頁內交通商品連結151723讀取失敗。查閱頁：https://www.klook.com/zh-CN/activity/98058-mitsui-outlet-park-mitsui-shopping-park-tourist-privilege-discount-coupon/",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "聖誕後要逛日本Outlet，可以先對一下日期：三井14座Outlet的年末年始大促銷是12/26開始，今天12/24還沒開跑。\n\n活動到2027/1/17，官方標「最大80%OFF」，意思是部分適用商品最低兩折，不是走進任何店、拿任何一件都打兩折。",
+          "這次範圍不只東京、大阪。14座包括：\n・札幌北廣島、仙台港\n・木更津、入間、幕張、多摩南大澤、橫濱BAYSIDE\n・北陸小矢部、岡崎、長島\n・滋賀龍王、大阪門真、神戶Marine Pia、倉敷\n\n先選和自己行程順路的館，再看想買的品牌有沒有參加；不要只看到最高折扣就多排一趟長途移動。",
+          "福袋也分兩段：先行販售12/26起，元日販售2027/1/1～1/3。各店是否參加、有哪些款式和剩多少，仍要逐店確認，不能保證每館都能買到同一袋。\n\n會員點數、訪日旅客優惠券、免稅與這次特價的條件也別混在一起算；本篇沒有確認優惠可以全部疊加，商品售完即止。",
+          "出發前，從活動頁選目的Outlet，查品牌內容、當天營業時間與回程交通，再決定值不值得去。\n\n促銷概要沒有列國籍限制，但個別會員活動另有資格；這次也沒有核對現場庫存。新聞稿是12月舊公告，今天整理是因為後天開始，不是剛宣布的新優惠。\n官方活動頁：https://mitsui-shopping-park.com/mop/special/2612_sos/"
+        ],
+        "angles": [
+          {
+            "name": "日期提醒",
+            "opening": "三井Outlet年末大促銷12/26才開始；聖誕去日本，先別把12/24、25當活動日。"
+          },
+          {
+            "name": "折扣避雷",
+            "opening": "最大80%OFF＝部分商品最低兩折，不是三井Outlet全館兩折。"
+          },
+          {
+            "name": "跨區攻略",
+            "opening": "這次三井大促銷有14座Outlet，從札幌到倉敷都在名單內；先找跟行程順路的館。"
+          },
+          {
+            "name": "福袋時間",
+            "opening": "想買三井Outlet福袋，不必只盯元日：先行販售12/26起，但參加店鋪與品項要分開查。"
+          },
+          {
+            "name": "交通成本",
+            "opening": "為Outlet特價多跑一趟，先把來回車資算進去：三井這波12/26～1/17，不必只追第一天。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方促銷主視覺、14設施名單與福袋販售日期圖；圖片可查找，但商用／轉載授權尚未確認。",
+            "url": "https://www.mf-shogyo.co.jp/pdf/newsrelease-20261210-1073.pdf"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：依木更津、長島等單一設施整理往返交通，再核對實際商品；未確認前不插入券或行程連結。",
+          "比較各館營業時間與品牌名單；優惠券能否併用必須逐店查證。"
+        ]
+      }
+    },
+    {
+      "id": "atami-fireworks-20261225",
+      "title": "熱海聖誕花火是明晚：20:20開始，先規劃散場交通",
+      "region": "靜岡縣熱海市・熱海灣／親水公園一帶",
+      "category": "活動",
+      "announcementDate": "2025/10/27公布2026年度日程；市府頁2026/10/19更新含翌年度資訊，不當新公告",
+      "eventDate": "2026/12/25 20:20–20:40日本時間；日程為預定，出發前確認異動",
+      "scoreBreakdown": {
+        "即時性": 19,
+        "台灣旅客相關性": 17,
+        "社群討論潛力": 13,
+        "實用性": 13,
+        "稀缺性": 9,
+        "視覺吸引力": 10,
+        "標題吸引力": 5,
+        "延伸內容價值": 4
+      },
+      "score": 90,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "超過7天例外：明晚舉行，適合已在關東／靜岡者；非今天新消息",
+      "lifecycle": "3天",
+      "publishDecision": "晚上發",
+      "publishAt": "12/24 19:30 Asia/Taipei（編輯建議，非帳號實測）",
+      "why": "聖誕日期與20分鐘窗口明確，視覺吸引力高；對在日本的旅客，入口限制與散場時間比泛泛推薦更實用。",
+      "facts": "觀光協會及熱海市核對12/25、20:20–20:40日本時間。今天12/24沒有這場。打上地點為熱海灣，當日正午起打上處附近禁止進入，不是整個觀賞區中午關閉。親水公園第一工區禁止占位；施放時Moon Terrace不得進入。市府提醒散場後熱海站擁擠；不能以20:40結束推論能立即上車，末班列車未查。官方標雨天照常，但日程仍可變更，未保證明日天候或實際舉行。此題介紹日程與公共觀賞動線，未推薦付費席，未核對收費席價格、住宿即時庫存或套裝。國籍限制未列；住宿不保證花火視野或專用席。",
+      "sources": [
+        {
+          "label": "熱海觀光協會活動日程／觀覽注意",
+          "url": "https://www.ataminews.gr.jp/event/8"
+        },
+        {
+          "label": "熱海市官方日程與安全提醒",
+          "url": "https://www.city.atami.lg.jp/event/1009037/1014753"
+        }
+      ],
+      "status": "已交叉查核",
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；沒有取得兩位不同作者於48小時內的原始自然貼文及可核對讚／留言數，不能建立本期社群熱榜。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "日本 旅行 2026 12月23日 site:threads.com OR site:dcard.tw OR site:ptt.cc",
+          "\"ふらの歓寒村\" 2026 site:x.com OR site:instagram.com after:2026-12-22",
+          "\"熱海\" \"12月25日\" \"2026\" site:threads.com OR site:facebook.com OR site:tiktok.com OR site:youtube.com",
+          "\"三井\" \"12月26日\" \"2026\" site:threads.com OR site:ptt.cc OR site:dcard.tw OR site:x.com",
+          "(\"熱海\" OR \"三井アウトレット\" OR \"歓寒村\") site:instagram.com OR site:youtube.com after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"熱海\" \"花火\" OR \"三井\" \"セール\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com) after:2026-12-22"
+        ]
+      },
+      "affiliateFit": {
+        "level": "中",
+        "reason": "明晚即舉行，多數旅客已訂住宿；僅對尚需熱海過夜者自然銜接城市住宿比較，不能把美景等同訂房需求。",
+        "products": [
+          "熱海住宿"
+        ],
+        "platforms": [
+          "Trip.com",
+          "Booking.com"
+        ],
+        "commentOpening": "如果你還沒安排熱海過夜，可以先比較住宿位置與散場後動線；訂房前請飯店確認房型視野，不能只靠「海景」兩個字判斷看得到花火。",
+        "checks": "確認12/25入住空房、退改、夜間回程、房型視野及是否含專用席；不保證最低價、花火舉行或分潤資格。",
+        "assessedOn": "2026-12-24"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已讀熱海市列表，讀取內容為舊快取；僅確認城市用途，不採用頁面參考房價。",
+          "pages": [
+            {
+              "title": "Trip.com熱海市住宿列表",
+              "url": "https://tw.trip.com/hotels/atami-hotels-list-20750/",
+              "kind": "住宿列表",
+              "reason": "供仍需熱海過夜的旅客自行指定日期比較。",
+              "checks": "需重新選12/25入住；未確認空房、即時價格、視野、活動席或分潤資格。",
+              "checkedAt": "2026-12-24T10:09:23+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "booking",
+          "note": "已讀熱海城市列表，頁面含8月日曆；不能當聖誕庫存。",
+          "pages": [
+            {
+              "title": "Booking.com熱海住宿列表",
+              "url": "https://www.booking.com/city/jp/atami.zh-tw.html",
+              "kind": "住宿列表",
+              "reason": "讓尚未訂房者比較熱海住宿位置，未指定推薦飯店。",
+              "checks": "重新設定12/25與人數，確認空房退改、視野與分潤資格；住宿不等於包含觀覽席。",
+              "checkedAt": "2026-12-24T10:09:23+08:00",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "platform": "kkday",
+          "note": "相關花火文章讀取失敗，未讀到適用12/25商品；不列推薦、不帶入cid。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已讀東京出發熱海花火一日遊，但未確認12/25出發日期或庫存，不能推薦為明日適用商品：https://www.klook.com/zh-TW/activity/142016-atami-firework-festival-1-day-tour-tokyo-departure/",
+          "pages": []
+        }
+      ],
+      "draft": {
+        "threads": [
+          "熱海的聖誕花火是明晚12/25，不是今晚平安夜。預定日本時間20:20～20:40，在熱海灣施放。\n\n如果你已在東京、靜岡一帶，想安排這20分鐘，先把回程一起查好；花火結束時間，不等於你能立刻穿過人潮搭上車。",
+          "觀賞前先看管制圖：施放地點附近從當天中午起禁止進入，不能把那一帶當成提早占位的地方。\n\n親水公園第一工區也禁止用墊子等占位，施放時Moon Terrace不得進入。這些限制有特定範圍，不是整個熱海海岸中午就關閉；到場請依現場引導走。",
+          "回程請留人潮緩衝。熱海市與觀光協會都提醒，花火結束後熱海站會擁擠；先處理回程車票、IC卡儲值，再安排能接受的班次。\n\n這次沒有核對你的末班車，不能保證看完再走一定接得上。如果住一晚，也要確認實際房型視野，訂到熱海飯店不代表房間看得到花火。",
+          "出發前再確認官方公告。官網標雨天照常，但日程仍可能變更，不能把今天看到的預定表當成明天絕不取消的保證。\n\n本篇沒有推薦收費席或套裝，也沒有確認其價格、庫存。先看自己的交通安排，再決定是否加入這一晚。\n日程與注意事項：https://www.ataminews.gr.jp/event/8"
+        ],
+        "angles": [
+          {
+            "name": "日期糾正",
+            "opening": "熱海聖誕花火是12/25，不是12/24；明晚20:20～20:40，別差一天跑去。"
+          },
+          {
+            "name": "回程攻略",
+            "opening": "熱海花火20:40結束，不代表20:40就能上車；明晚去之前，先替散場人潮留時間。"
+          },
+          {
+            "name": "觀賞避雷",
+            "opening": "想提早去熱海占位，先看限制：施放處附近中午起管制，親水公園第一工區禁止占位。"
+          },
+          {
+            "name": "旅途加一晚",
+            "opening": "已在東京或靜岡附近，明晚可以考慮熱海花火；先把往返交通排好，再決定是否加進行程。"
+          },
+          {
+            "name": "住宿選擇",
+            "opening": "為熱海花火訂房，別只看「海景房」：12/25這場20:20開始，房型視野與觀覽席要另確認。"
+          }
+        ],
+        "images": [
+          {
+            "description": "熱海觀光協會花火現場照片及立入禁止區域／散場引導圖；照片標有著作權，未確認商用授權，優先自行製作日期與動線資訊卡。",
+            "url": "https://www.ataminews.gr.jp/event/8"
+          }
+        ],
+        "extensions": [
+          "可延伸商業內容：只向尚未訂房者提供熱海住宿比較；房型視野、接駁與觀覽席須另向飯店確認。",
+          "延伸散場回東京的實際班次攻略；查到當日班次前不發布末班車保證。"
+        ]
+      }
+    },
+    {
+      "id": "furano-kankan-2026",
+      "title": "富良野歡寒村開幕線索",
+      "region": "北海道富良野",
+      "category": "季節情報",
+      "announcementDate": "官方消息索引12/22；活動頁11月註記仍含去年資訊",
+      "eventDate": "索引稱12/23開幕；完整當季期間待確認",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "7天內線索；不能確認精確24／48小時",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "暫不建議發布",
+      "why": "官方消息頁兩次讀取失敗。活動頁https://www.furanotourism.com/jp/spot/spot_D.php?id=477 含去年內容註記；另有頁面索引與原文年度／300或500日圓矛盾，未把舊價當今年。尚未完全確認。",
+      "facts": "尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。",
+      "status": "待查／未入選",
+      "exclusionReason": "官方消息頁兩次讀取失敗。活動頁https://www.furanotourism.com/jp/spot/spot_D.php?id=477 含去年內容註記；另有頁面索引與原文年度／300或500日圓矛盾，未把舊價當今年。尚未完全確認。",
+      "sources": [
+        {
+          "label": "待查線索（非完成交叉確認）",
+          "url": "https://www.furanotourism.com/jp/spot/news_D.php?id=2448"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實或適用條件尚未完成查核，不以分潤需求推升選題。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。",
+        "assessedOn": "2026-12-24"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"リーガロイヤル\" \"タクシー\" OR \"NOBOLT\" OR \"POTR\" \"ポケモン\" OR \"旅コレ\" OR \"ふらの歓寒村\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22",
+          "(\"POTR\" OR \"アメリカンラグシー\" OR \"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22",
+          "(\"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\" OR \"丸亀町グリーン\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"丸亀町\" \"クリスマス\" OR \"ひだ\" \"全席指定\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22"
+        ]
+      }
+    },
+    {
+      "id": "rihga-taxi-20261223",
+      "title": "大阪麗嘉皇家飯店計程車費回饋",
+      "region": "大阪中之島",
+      "category": "住宿",
+      "announcementDate": "2026/12/23官方PDF",
+      "eventDate": "方案至2027/2/28；適用入住條件待完整核對",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "日期落在前一日；時刻不明，不宣稱精確24小時",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "暫不建議發布",
+      "why": "已讀官方PDF，最多2000日圓須按實際收據與條件；另一來源為PR TIMES原稿轉載，非獨立確認，外國旅客／訂房方案限制未完成交叉核對。",
+      "facts": "尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。",
+      "status": "待查／未入選",
+      "exclusionReason": "已讀官方PDF，最多2000日圓須按實際收據與條件；另一來源為PR TIMES原稿轉載，非獨立確認，外國旅客／訂房方案限制未完成交叉核對。",
+      "sources": [
+        {
+          "label": "待查線索（非完成交叉確認）",
+          "url": "https://www.rihga.co.jp/hubfs/assets/pdf/osaka/release/2026/20261223.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實或適用條件尚未完成查核，不以分潤需求推升選題。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。",
+        "assessedOn": "2026-12-24"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"リーガロイヤル\" \"タクシー\" OR \"NOBOLT\" OR \"POTR\" \"ポケモン\" OR \"旅コレ\" OR \"ふらの歓寒村\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22",
+          "(\"POTR\" OR \"アメリカンラグシー\" OR \"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22",
+          "(\"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\" OR \"丸亀町グリーン\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"丸亀町\" \"クリスマス\" OR \"ひだ\" \"全席指定\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22"
+        ]
+      }
+    },
+    {
+      "id": "nobolt-winter-20261224",
+      "title": "NOBOLT冬假提早開館",
+      "region": "福岡",
+      "category": "活動",
+      "announcementDate": "原始公告日未確認",
+      "eventDate": "12/24–1/11線索；例外日期待完整核對",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "今天開始線索，未完全確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "暫不建議發布",
+      "why": "索引有冬假時間，但直接頁讀取內容與索引不一致；元日及1/7、8有例外，未完成兩來源，不能用一個開館時間概括全期。",
+      "facts": "尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。",
+      "status": "待查／未入選",
+      "exclusionReason": "索引有冬假時間，但直接頁讀取內容與索引不一致；元日及1/7、8有例外，未完成兩來源，不能用一個開館時間概括全期。",
+      "sources": [
+        {
+          "label": "待查線索（非完成交叉確認）",
+          "url": "https://www.taito.co.jp/NOBOLT"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實或適用條件尚未完成查核，不以分潤需求推升選題。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。",
+        "assessedOn": "2026-12-24"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"リーガロイヤル\" \"タクシー\" OR \"NOBOLT\" OR \"POTR\" \"ポケモン\" OR \"旅コレ\" OR \"ふらの歓寒村\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22",
+          "(\"POTR\" OR \"アメリカンラグシー\" OR \"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22",
+          "(\"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\" OR \"丸亀町グリーン\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"丸亀町\" \"クリスマス\" OR \"ひだ\" \"全席指定\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22"
+        ]
+      }
+    },
+    {
+      "id": "potr-pokemon-20261223",
+      "title": "POTR×寶可夢包款發售",
+      "region": "日本指定門市",
+      "category": "購物",
+      "announcementDate": "相關報導12月上旬；後續宣傳12/21線索",
+      "eventDate": "12/23門市販售線索；線上抽選已結束",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "舊公告、近日販售線索；未確認可購買狀態",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "暫不建議發布",
+      "why": "取得媒體頁，官方當季門市購買方式與庫存未核對；不得把已結束抽選當今天可預訂，沒有可計分自然熱度。",
+      "facts": "尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。",
+      "status": "待查／未入選",
+      "exclusionReason": "取得媒體頁，官方當季門市購買方式與庫存未核對；不得把已結束抽選當今天可預訂，沒有可計分自然熱度。",
+      "sources": [
+        {
+          "label": "待查線索（非完成交叉確認）",
+          "url": "https://www.fashion-press.net/news/154355"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實或適用條件尚未完成查核，不以分潤需求推升選題。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。",
+        "assessedOn": "2026-12-24"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"リーガロイヤル\" \"タクシー\" OR \"NOBOLT\" OR \"POTR\" \"ポケモン\" OR \"旅コレ\" OR \"ふらの歓寒村\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22",
+          "(\"POTR\" OR \"アメリカンラグシー\" OR \"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22",
+          "(\"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\" OR \"丸亀町グリーン\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"丸亀町\" \"クリスマス\" OR \"ひだ\" \"全席指定\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22"
+        ]
+      }
+    },
+    {
+      "id": "americanrag-nakameguro-20261224",
+      "title": "AMERICAN RAG CIE中目黑新店",
+      "region": "東京中目黑",
+      "category": "購物",
+      "announcementDate": "12/23媒體頁；原始公告待確認",
+      "eventDate": "12/24開幕線索",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "今天開店線索，未完全確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "暫不建議發布",
+      "why": "取得媒體與公關稿線索，但未完成官方原文營業時間、贈品與門市條件核對；不把發布文章日期當原公告。",
+      "facts": "尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。",
+      "status": "待查／未入選",
+      "exclusionReason": "取得媒體與公關稿線索，但未完成官方原文營業時間、贈品與門市條件核對；不把發布文章日期當原公告。",
+      "sources": [
+        {
+          "label": "待查線索（非完成交叉確認）",
+          "url": "https://www.fashion-press.net/news/155071"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實或適用條件尚未完成查核，不以分潤需求推升選題。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。",
+        "assessedOn": "2026-12-24"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"リーガロイヤル\" \"タクシー\" OR \"NOBOLT\" OR \"POTR\" \"ポケモン\" OR \"旅コレ\" OR \"ふらの歓寒村\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22",
+          "(\"POTR\" OR \"アメリカンラグシー\" OR \"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22",
+          "(\"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\" OR \"丸亀町グリーン\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"丸亀町\" \"クリスマス\" OR \"ひだ\" \"全席指定\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22"
+        ]
+      }
+    },
+    {
+      "id": "sendai-museum-winter-2026",
+      "title": "仙台市博物館冬季活動",
+      "region": "宮城仙台",
+      "category": "活動",
+      "announcementDate": "原始公告日不明",
+      "eventDate": "12/22–2027/2/23；休館日須另查",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "7天內開始，但原公告時刻不明",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "暫不建議發布",
+      "why": "已讀官方海報，年度與期間已較前期線索清楚；第二來源及票價尚未完成，不把展期等於天天開館；未有今天大量討論證據。",
+      "facts": "尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。",
+      "status": "待查／未入選",
+      "exclusionReason": "已讀官方海報，年度與期間已較前期線索清楚；第二來源及票價尚未完成，不把展期等於天天開館；未有今天大量討論證據。",
+      "sources": [
+        {
+          "label": "待查線索（非完成交叉確認）",
+          "url": "https://www.city.sendai.jp/museum/kishahappyou/documents/huyuhaku2026-posuta.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實或適用條件尚未完成查核，不以分潤需求推升選題。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。",
+        "assessedOn": "2026-12-24"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"リーガロイヤル\" \"タクシー\" OR \"NOBOLT\" OR \"POTR\" \"ポケモン\" OR \"旅コレ\" OR \"ふらの歓寒村\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22",
+          "(\"POTR\" OR \"アメリカンラグシー\" OR \"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22",
+          "(\"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\" OR \"丸亀町グリーン\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"丸亀町\" \"クリスマス\" OR \"ひだ\" \"全席指定\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22"
+        ]
+      }
+    },
+    {
+      "id": "sendai-tabikore-2026",
+      "title": "仙台旅コレ冬季市集即將結束",
+      "region": "宮城仙台",
+      "category": "活動",
+      "announcementDate": "原始公布日不明",
+      "eventDate": "12/19–25線索",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "超過7天公告可能；例外線索為明天截止",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "暫不建議發布",
+      "why": "取得官方PDF索引線索，工作坊日期與最後一天提早結束條件尚未完成原文交叉查核；不列精選。",
+      "facts": "尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。",
+      "status": "待查／未入選",
+      "exclusionReason": "取得官方PDF索引線索，工作坊日期與最後一天提早結束條件尚未完成原文交叉查核；不列精選。",
+      "sources": [
+        {
+          "label": "待查線索（非完成交叉確認）",
+          "url": "https://www.sentabi.jp/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTc0MzgxLCJwdXIiOiJibG9iX2lkIn19--5d621b56e14a4df0e1a699a746e175b3ad2da268/A4_%E6%97%85%E3%82%B3%E3%83%AC%E3%81%BE%E3%81%A4%E3%82%8A2026%E5%86%AC_5.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實或適用條件尚未完成查核，不以分潤需求推升選題。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。",
+        "assessedOn": "2026-12-24"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"リーガロイヤル\" \"タクシー\" OR \"NOBOLT\" OR \"POTR\" \"ポケモン\" OR \"旅コレ\" OR \"ふらの歓寒村\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22",
+          "(\"POTR\" OR \"アメリカンラグシー\" OR \"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22",
+          "(\"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\" OR \"丸亀町グリーン\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"丸亀町\" \"クリスマス\" OR \"ひだ\" \"全席指定\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22"
+        ]
+      }
+    },
+    {
+      "id": "kyoto-hitsuji-2026",
+      "title": "京都ひつじづくし展",
+      "region": "京都",
+      "category": "活動",
+      "announcementDate": "原始公布日未確認",
+      "eventDate": "12/22–2027/2/7線索",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "7天內開展線索，未確認熱度",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "暫不建議發布",
+      "why": "僅取得活動彙整索引，未取得主辦方原文與第二來源；不能憑月曆當精選。",
+      "facts": "尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。",
+      "status": "待查／未入選",
+      "exclusionReason": "僅取得活動彙整索引，未取得主辦方原文與第二來源；不能憑月曆當精選。",
+      "sources": [
+        {
+          "label": "待查線索（非完成交叉確認）",
+          "url": "https://japango.ufirst.jp/kyoto/month/2026-12"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實或適用條件尚未完成查核，不以分潤需求推升選題。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。",
+        "assessedOn": "2026-12-24"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"リーガロイヤル\" \"タクシー\" OR \"NOBOLT\" OR \"POTR\" \"ポケモン\" OR \"旅コレ\" OR \"ふらの歓寒村\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22",
+          "(\"POTR\" OR \"アメリカンラグシー\" OR \"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22",
+          "(\"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\" OR \"丸亀町グリーン\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"丸亀町\" \"クリスマス\" OR \"ひだ\" \"全席指定\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22"
+        ]
+      }
+    },
+    {
+      "id": "fukuoka-fureai-2026",
+      "title": "福岡もふもふ動物互動活動",
+      "region": "福岡BOSS E・ZO",
+      "category": "活動",
+      "announcementDate": "2026/10/21官方公告線索",
+      "eventDate": "12/19–2027/1/11",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "超過7天舊公告；未證明今天熱度，未入選",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "暫不建議發布",
+      "why": "取得官方活動頁https://e-zofukuoka.com/special/fureaiworld/ 及媒體線索，但未完成票價、各日開放時間與入場資格的原文交叉查核；沒有今天新進展，先保留。",
+      "facts": "尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。",
+      "status": "待查／未入選",
+      "exclusionReason": "取得官方活動頁https://e-zofukuoka.com/special/fureaiworld/ 及媒體線索，但未完成票價、各日開放時間與入場資格的原文交叉查核；沒有今天新進展，先保留。",
+      "sources": [
+        {
+          "label": "待查線索（非完成交叉確認）",
+          "url": "https://e-zofukuoka.com/news/space/2026102138104/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實或適用條件尚未完成查核，不以分潤需求推升選題。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。",
+        "assessedOn": "2026-12-24"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"リーガロイヤル\" \"タクシー\" OR \"NOBOLT\" OR \"POTR\" \"ポケモン\" OR \"旅コレ\" OR \"ふらの歓寒村\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22",
+          "(\"POTR\" OR \"アメリカンラグシー\" OR \"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22",
+          "(\"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\" OR \"丸亀町グリーン\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"丸亀町\" \"クリスマス\" OR \"ひだ\" \"全席指定\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22"
+        ]
+      }
+    },
+    {
+      "id": "okinawa-fantasy-2026",
+      "title": "沖繩Christmas Fantasy",
+      "region": "沖繩市",
+      "category": "活動",
+      "announcementDate": "2026年12月市刊；確切發行日未核對",
+      "eventDate": "12/19–31線索",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "舊公告／持續活動；未確認當日新進展",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "暫不建議發布",
+      "why": "開啟市刊取得活動線索，但票種、預售與當日價、營運狀況尚未完整雙來源確認；不沿用舊年票價。",
+      "facts": "尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。",
+      "status": "待查／未入選",
+      "exclusionReason": "開啟市刊取得活動線索，但票種、預售與當日價、營運狀況尚未完整雙來源確認；不沿用舊年票價。",
+      "sources": [
+        {
+          "label": "待查線索（非完成交叉確認）",
+          "url": "https://www.city.okinawa.okinawa.jp/documents/1950/202612_kouhou.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實或適用條件尚未完成查核，不以分潤需求推升選題。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。",
+        "assessedOn": "2026-12-24"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"リーガロイヤル\" \"タクシー\" OR \"NOBOLT\" OR \"POTR\" \"ポケモン\" OR \"旅コレ\" OR \"ふらの歓寒村\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22",
+          "(\"POTR\" OR \"アメリカンラグシー\" OR \"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22",
+          "(\"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\" OR \"丸亀町グリーン\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"丸亀町\" \"クリスマス\" OR \"ひだ\" \"全席指定\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22"
+        ]
+      }
+    },
+    {
+      "id": "hida-shinano-nanki-20261225",
+      "title": "ひだ・しなの・南紀年末指定席規則",
+      "region": "中部・名古屋／高山／長野／紀伊",
+      "category": "交通",
+      "announcementDate": "2026/1/14官方PDF索引",
+      "eventDate": "12/25–2027/1/5線索",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "超過7天例外線索：明天起行前影響",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "暫不建議發布",
+      "why": "已取得公告線索但未完成原文與第二來源的立席票規則核對；不能直接照搬のぞみ自由席票站立例外，留待查核。",
+      "facts": "尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。",
+      "status": "待查／未入選",
+      "exclusionReason": "已取得公告線索但未完成原文與第二來源的立席票規則核對；不能直接照搬のぞみ自由席票站立例外，留待查核。",
+      "sources": [
+        {
+          "label": "待查線索（非完成交叉確認）",
+          "url": "https://jr-central.co.jp/news/release/_pdf/000044855.pdf"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實或適用條件尚未完成查核，不以分潤需求推升選題。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。",
+        "assessedOn": "2026-12-24"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"リーガロイヤル\" \"タクシー\" OR \"NOBOLT\" OR \"POTR\" \"ポケモン\" OR \"旅コレ\" OR \"ふらの歓寒村\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22",
+          "(\"POTR\" OR \"アメリカンラグシー\" OR \"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22",
+          "(\"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\" OR \"丸亀町グリーン\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"丸亀町\" \"クリスマス\" OR \"ひだ\" \"全席指定\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22"
+        ]
+      }
+    },
+    {
+      "id": "marugame-christmas-2026",
+      "title": "丸龜町GREEN聖誕市集",
+      "region": "香川高松",
+      "category": "活動",
+      "announcementDate": "原始公布日未確認",
+      "eventDate": "索引稱12/5–25，年度待確認",
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "即將截止線索，年度未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "publishAt": "暫不建議發布",
+      "why": "搜尋索引與打開頁面的2025／2026年度不一致，未取得今年主辦原文；不把去年市集改成年份後重發。彙整頁僅待查線索。",
+      "facts": "尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。",
+      "status": "待查／未入選",
+      "exclusionReason": "搜尋索引與打開頁面的2025／2026年度不一致，未取得今年主辦原文；不把去年市集改成年份後重發。彙整頁僅待查線索。",
+      "sources": [
+        {
+          "label": "待查線索（非完成交叉確認）",
+          "url": "https://www.walkerplus.com/event_list/1224/ar0900/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "事實或適用條件尚未完成查核，不以分潤需求推升選題。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。",
+        "assessedOn": "2026-12-24"
+      },
+      "socialHeat": {
+        "checkedAt": "2026-12-24T10:09:23+08:00",
+        "summary": "熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "(\"リーガロイヤル\" \"タクシー\" OR \"NOBOLT\" OR \"POTR\" \"ポケモン\" OR \"旅コレ\" OR \"ふらの歓寒村\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22",
+          "(\"POTR\" OR \"アメリカンラグシー\" OR \"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22",
+          "(\"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\" OR \"丸亀町グリーン\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22",
+          "(\"のぞみ\" \"全席指定\" OR \"丸亀町\" \"クリスマス\" OR \"ひだ\" \"全席指定\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22"
+        ]
+      }
+    }
+  ],
+  "socialResearch": {
+    "checkedAt": "2026-12-24T10:09:23+08:00",
+    "windowHours": 48,
+    "methodVersion": "public-sample-v1",
+    "limitation": "15題以事件分組及跨平台關鍵字搜尋；沒有取得可計分的原始公開貼文。Facebook／TikTok部分讀取受robots限制，其餘多為索引、舊文或官方宣傳；不把新聞量、粉絲數、官方活動頁收藏數或影片索引觀看數充作近期民間討論。未對所有平台登入，不宣稱全站監控。",
+    "searchedTopicCount": 15,
+    "qualifiedTopicCount": 0,
+    "platformAccess": {
+      "threads": "索引搜尋未取得完整合格原文與指標",
+      "facebook": "搜尋及部分讀取受限，無合格樣本",
+      "instagram": "未取得近期雙作者可核對數據",
+      "dcard": "未取得事件相符近期原文數據",
+      "ptt": "未取得符合方法的近期數據",
+      "x": "索引線索不足以確認發布與讚／留言",
+      "tiktok": "robots限制，無合格樣本",
+      "youtube": "出現舊影片或官方內容，未納入計分"
+    },
+    "queries": [
+      "日本 旅行 2026 12月23日 site:threads.com OR site:dcard.tw OR site:ptt.cc",
+      "\"ふらの歓寒村\" 2026 site:x.com OR site:instagram.com after:2026-12-22",
+      "\"熱海\" \"12月25日\" \"2026\" site:threads.com OR site:facebook.com OR site:tiktok.com OR site:youtube.com",
+      "\"三井\" \"12月26日\" \"2026\" site:threads.com OR site:ptt.cc OR site:dcard.tw OR site:x.com",
+      "(\"熱海\" OR \"三井アウトレット\" OR \"歓寒村\") site:instagram.com OR site:youtube.com after:2026-12-22",
+      "(\"のぞみ\" \"全席指定\" OR \"熱海\" \"花火\" OR \"三井\" \"セール\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com) after:2026-12-22",
+      "(\"リーガロイヤル\" \"タクシー\" OR \"NOBOLT\" OR \"POTR\" \"ポケモン\" OR \"旅コレ\" OR \"ふらの歓寒村\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22",
+      "(\"POTR\" OR \"アメリカンラグシー\" OR \"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22",
+      "(\"ひつじづくし\" OR \"ふれあいワールド\" OR \"クリスマスファンタジー\" OR \"丸亀町グリーン\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22",
+      "(\"のぞみ\" \"全席指定\" OR \"丸亀町\" \"クリスマス\" OR \"ひだ\" \"全席指定\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22"
+    ]
+  },
+  "followups": [
+    {
+      "title": "熱海12/25花火舉行與管制異動",
+      "why": "未來24小時核對主辦公告及當晚回程，不預測必定舉行或聲稱已掌握即時天氣。",
+      "url": "https://www.ataminews.gr.jp/event/8"
+    },
+    {
+      "title": "三井12/26促銷各館營業時間與福袋",
+      "why": "未來48小時補各館、各店參加與庫存資訊；不保證優惠券併用。",
+      "url": "https://mitsui-shopping-park.com/mop/special/2612_sos/"
+    },
+    {
+      "title": "ひだ・しなの・南紀年末立席票條件",
+      "why": "明天起可能影響中部行程；需讀原始規則與第二來源，不能直接套用のぞみ規則。",
+      "url": "https://jr-central.co.jp/news/release/_pdf/000044855.pdf"
+    },
+    {
+      "title": "富良野歡寒村當季票價與營運",
+      "why": "待官方新公告可讀，釐清原文年度、積雪條件與票價差異；不承諾明天一定取得。",
+      "url": "https://www.furanotourism.com/jp/spot/news_D.php?id=2448"
+    }
+  ],
+  "researchText": "＝＝＝＝＝＝＝＝＝＝\n日本每日內容雷達\n日期：2026-12-24\n新聞搜尋截止：2026-12-24T10:09:23+08:00（Asia/Taipei；日本11:09:23）\n本期15個不同事件候選，3題達可發布查核標準，12題保留待查／排除；不足10題不湊數。搜尋涵蓋北海道、東北、關東、北陸、中部、關西、中國地方、四國、九州、沖繩。已比對12/23報告，不重複海之中道、しゃぶ葉與北海道退改。3題均為舊公告的近期行動提醒，沒有冒充24小時新消息。八項分數與星等為編輯預估，非已驗證熱度；未查核題以null標未評估，非0分。\n\n【今天日本發生什麼？】\n已交叉查證：12/25–1/5東京—博多所有のぞみ全席指定，今天是生效前一天。\n已交叉查證：自由席特急券站立搭乘例外仍在，但不保證能搭上希望班次；不能坐指定席。\n已交叉查證：三井14座Outlet促銷12/26開始，最高80%OFF不代表全館兩折。\n已交叉查證：熱海聖誕花火12/25 20:20–20:40日本時間，散場交通與管制區需先安排。\n編輯觀察：聖誕前夕的實用內容以『日期、搭乘條件、散場與促銷限制』優先，並非新消息數量競賽。\n研究限制：富良野與四國市集遇到索引／原文年度差異；部分商品頁有舊日曆或讀取失敗，不採用舊價格。\n社群限制：未取得近期雙作者自然貼文及可核對互動數，無法建立本期社群熱榜；目前排序為編輯內容順序。\n\n【公開社群研究】\n{\n  \"checkedAt\": \"2026-12-24T10:09:23+08:00\",\n  \"windowHours\": 48,\n  \"methodVersion\": \"public-sample-v1\",\n  \"limitation\": \"15題以事件分組及跨平台關鍵字搜尋；沒有取得可計分的原始公開貼文。Facebook／TikTok部分讀取受robots限制，其餘多為索引、舊文或官方宣傳；不把新聞量、粉絲數、官方活動頁收藏數或影片索引觀看數充作近期民間討論。未對所有平台登入，不宣稱全站監控。\",\n  \"searchedTopicCount\": 15,\n  \"qualifiedTopicCount\": 0,\n  \"platformAccess\": {\n    \"threads\": \"索引搜尋未取得完整合格原文與指標\",\n    \"facebook\": \"搜尋及部分讀取受限，無合格樣本\",\n    \"instagram\": \"未取得近期雙作者可核對數據\",\n    \"dcard\": \"未取得事件相符近期原文數據\",\n    \"ptt\": \"未取得符合方法的近期數據\",\n    \"x\": \"索引線索不足以確認發布與讚／留言\",\n    \"tiktok\": \"robots限制，無合格樣本\",\n    \"youtube\": \"出現舊影片或官方內容，未納入計分\"\n  },\n  \"queries\": [\n    \"日本 旅行 2026 12月23日 site:threads.com OR site:dcard.tw OR site:ptt.cc\",\n    \"\\\"ふらの歓寒村\\\" 2026 site:x.com OR site:instagram.com after:2026-12-22\",\n    \"\\\"熱海\\\" \\\"12月25日\\\" \\\"2026\\\" site:threads.com OR site:facebook.com OR site:tiktok.com OR site:youtube.com\",\n    \"\\\"三井\\\" \\\"12月26日\\\" \\\"2026\\\" site:threads.com OR site:ptt.cc OR site:dcard.tw OR site:x.com\",\n    \"(\\\"熱海\\\" OR \\\"三井アウトレット\\\" OR \\\"歓寒村\\\") site:instagram.com OR site:youtube.com after:2026-12-22\",\n    \"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"熱海\\\" \\\"花火\\\" OR \\\"三井\\\" \\\"セール\\\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com) after:2026-12-22\",\n    \"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\n    \"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\n    \"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\n    \"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"\n  ]\n}\n所有TOP熱度未確認；未取得合格互動數，不填0冒充低熱度。沒有跨時點實測增長。\n\n【候選池與評分紀錄】\n先建立15題候選並核對，未完成事實查核者不作潛力評分；3題按93、92、90編輯分排序，沒有因未驗證社群改序。分數順序：即時性／台灣旅客相關性／社群討論潛力／實用性／稀缺性／視覺吸引力／標題吸引力／延伸內容價值；上限20／20／15／15／10／10／5／5。星等順序爆紅／收藏／分享（1–5，編輯預估）。\n\n1. 明天起「のぞみ」全席指定：自由席票可站立，但不保證上車｜交通｜東京—博多・東海道／山陽新幹線\n公告：原始公告2026/1/7；12/10年末預約狀況稿再次說明；非今天新公告\n活動／販售：2026/12/25–2027/1/5（日本日期）\n查核：東京—博多所有のぞみ於12/25–1/5全席指定，原自由席1、2號車改指定席。自由席特急券旅客可在普通車デッキ等站立，但擁擠時可能無法搭上希望班次，不能坐空著的指定席。ひかり、こだま、みずほ、さくら、つばめ照常設自由席，不等於當班有座位。可用SmartEX、JR網路服務或車站窗口／售票機訂指定席；票價依路線與日期，本次未查即時空位或售罄。一般規則按車種與票種，不是僅限日本籍；周遊券、旅行套裝與特殊票種另核對，不以本文保證適用。12/10文件中的12/9預約統計不是今天庫存。\n編輯判斷／未入選原因：日期範圍與站立例外容易誤讀，直接影響台灣旅客東京、名古屋、京都、大阪與博多間的移動；適合轉給同行者、收藏訂位步驟。\n八項分數：20/20/14/15/9/5/5/5；總分：93/100。星等：4★/5★/5★。風險：中；時效：超過7天例外：明天生效，影響近期跨城移動；生命週期：1週；發布：現在發，12/24 12:00 Asia/Taipei（編輯建議，非帳號實測）。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；沒有取得兩位不同作者於48小時內的原始自然貼文及可核對讚／留言數，不能建立本期社群熱榜。\",\"evidence\":[],\"leads\":[],\"queries\":[\"日本 旅行 2026 12月23日 site:threads.com OR site:dcard.tw OR site:ptt.cc\",\"\\\"ふらの歓寒村\\\" 2026 site:x.com OR site:instagram.com after:2026-12-22\",\"\\\"熱海\\\" \\\"12月25日\\\" \\\"2026\\\" site:threads.com OR site:facebook.com OR site:tiktok.com OR site:youtube.com\",\"\\\"三井\\\" \\\"12月26日\\\" \\\"2026\\\" site:threads.com OR site:ptt.cc OR site:dcard.tw OR site:x.com\",\"(\\\"熱海\\\" OR \\\"三井アウトレット\\\" OR \\\"歓寒村\\\") site:instagram.com OR site:youtube.com after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"熱海\\\" \\\"花火\\\" OR \\\"三井\\\" \\\"セール\\\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"高\",\"reason\":\"尚未買跨城車票者有直接訂指定席需求，留言可自然銜接；已購票者應先查改票，避免重複購買。\",\"products\":[\"適用日期與路線的指定席單程票\"],\"platforms\":[\"Klook\",\"KKday\",\"Trip.com\"],\"commentOpening\":\"還沒訂跨城車票的話，先確認出發站、日期與指定席，再比較購票方式；已買票的人先查原訂單能不能改。\",\"checks\":\"確認12/25–1/5、實際車種、指定席是否確定、出票與退改條件、是否另需乘車券、庫存及分潤資格；本期未取得可保證適用的付費商品。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[{\"platform\":\"trip\",\"note\":\"已開啟東京—大阪路線頁，出現舊日期及與目的地不符的車站資料，未列推薦：https://jp.trip.com/trains/japan/route/tokyo-to-osaka/\",\"pages\":[]},{\"platform\":\"booking\",\"note\":\"搜尋新幹線指定席未取得適切交通商品；不以無關住宿代替。\",\"pages\":[]},{\"platform\":\"kkday\",\"note\":\"東京—大阪新幹線頁讀取失敗，另以HTTP請求得到403，不能驗證指定席商品：https://www.kkday.com/zh-tw/transportation/japan-rail/shinkansen/jp-tokyo-to-jp-osaka 。無有效推薦，不帶入cid。\",\"pages\":[]},{\"platform\":\"klook\",\"note\":\"已讀東海道新幹線查詢頁，但預設資料含舊日期及泛用自由席說明，未確認年末指定席方案，本期不列確定推薦：https://www.klook.com/ja/japan-rail/shinkansen/tokaido-shinkansen/\",\"pages\":[]}]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[JR東海原始1/7公告](https://jr-central.co.jp/news/release/_pdf/000044849.pdf)\n[JR東海現行規則與FAQ](https://railway.jr-central.co.jp/nozomi/)\n[Travel Watch 1/7報導](https://travel.watch.impress.co.jp/docs/news/2076256.html)\n[JR西日本12/10年末說明](https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_nenmatsunenshi_shiteisekiyoyaku.pdf)\n\n2. 三井14座Outlet後天開跑：最高80%OFF，不是全館兩折｜購物｜北海道、東北、關東、北陸、中部、關西、中國地方・14設施\n公告：官方稿僅標2026年12月吉日，檔名為12/10但確切公告日未完全確認；媒體12/11 15:13\n活動／販售：2026/12/26–2027/1/17；福袋先行販售12/26起、元日販售1/1–1/3（日本日期）\n查核：官方與Travel Watch核對全期、14設施與最高80%OFF。參加設施為札幌北廣島、仙台港、木更津、入間、幕張、多摩南大澤、橫濱BAYSIDE、北陸小矢部、岡崎、長島、滋賀龍王、大阪門真、神戶Marine Pia、倉敷。最大折扣只代表部分適用商品最低兩折，不是全店、全商品。福袋先行12/26起，元日1/1–1/3，各店參加及庫存需個別確認；不是今天開賣。促銷概要未列國籍限制；會員點數活動有另外資格，不把訪日優惠券併用、免稅或會員回饋算進確定優惠。商品售完即止，未核對即時庫存與各館年末營業時間。\n編輯判斷／未入選原因：台灣購物旅客可先核對行程是否遇到促銷，最高折扣與全館折扣的差異有避雷價值；不為折扣額外安排不合理交通。\n八項分數：18/20/14/14/8/8/5/5；總分：92/100。星等：4★/5★/5★。風險：中；時效：超過7天例外：後天開始，供聖誕／跨年行程安排；非今天新公告；生命週期：1週；發布：現在發，12/24 12:00 Asia/Taipei（編輯建議，非帳號實測）。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；沒有取得兩位不同作者於48小時內的原始自然貼文及可核對讚／留言數，不能建立本期社群熱榜。\",\"evidence\":[],\"leads\":[],\"queries\":[\"日本 旅行 2026 12月23日 site:threads.com OR site:dcard.tw OR site:ptt.cc\",\"\\\"ふらの歓寒村\\\" 2026 site:x.com OR site:instagram.com after:2026-12-22\",\"\\\"熱海\\\" \\\"12月25日\\\" \\\"2026\\\" site:threads.com OR site:facebook.com OR site:tiktok.com OR site:youtube.com\",\"\\\"三井\\\" \\\"12月26日\\\" \\\"2026\\\" site:threads.com OR site:ptt.cc OR site:dcard.tw OR site:x.com\",\"(\\\"熱海\\\" OR \\\"三井アウトレット\\\" OR \\\"歓寒村\\\") site:instagram.com OR site:youtube.com after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"熱海\\\" \\\"花火\\\" OR \\\"三井\\\" \\\"セール\\\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"中\",\"reason\":\"有接駁或一日行程需求才自然銜接；促銷本身不是可分潤票券，須先決定哪座Outlet及出發地。\",\"products\":[\"指定Outlet往返交通\",\"確定適用日期的一日行程\"],\"platforms\":[\"KKday\",\"Klook\"],\"commentOpening\":\"如果你已決定去哪座Outlet，再比較往返交通與回程時間；車資加進去後，才知道這趟購物是否划算。\",\"checks\":\"核對出發地、目的Outlet、12/26後營運日、回程時間、是否含購物時間、庫存及分潤資格；不保證券與特價併用。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[{\"platform\":\"trip\",\"note\":\"查找只取得旅遊指南線索，未讀到符合此促銷、指定設施的交通商品，不用文章代替商品。\",\"pages\":[]},{\"platform\":\"booking\",\"note\":\"未取得本題適切交通商品；單純購物不必額外訂房，不硬推住宿。\",\"pages\":[]},{\"platform\":\"kkday\",\"note\":\"取得Outlet相關部落格線索，未完成適用班次商品核對，無有效推薦。\",\"pages\":[]},{\"platform\":\"klook\",\"note\":\"已讀三井旅客優惠券頁，但免費券不能當已可分潤商品，與本期特價併用未確認；頁內交通商品連結151723讀取失敗。查閱頁：https://www.klook.com/zh-CN/activity/98058-mitsui-outlet-park-mitsui-shopping-park-tourist-privilege-discount-coupon/\",\"pages\":[]}]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[三井官方活動新聞稿（正文日期為12月吉日）](https://www.mf-shogyo.co.jp/pdf/newsrelease-20261210-1073.pdf)\n[官方活動特設頁](https://mitsui-shopping-park.com/mop/special/2612_sos/)\n[Travel Watch 12/11報導](https://travel.watch.impress.co.jp/docs/news/2164086.html)\n\n3. 熱海聖誕花火是明晚：20:20開始，先規劃散場交通｜活動｜靜岡縣熱海市・熱海灣／親水公園一帶\n公告：2025/10/27公布2026年度日程；市府頁2026/10/19更新含翌年度資訊，不當新公告\n活動／販售：2026/12/25 20:20–20:40日本時間；日程為預定，出發前確認異動\n查核：觀光協會及熱海市核對12/25、20:20–20:40日本時間。今天12/24沒有這場。打上地點為熱海灣，當日正午起打上處附近禁止進入，不是整個觀賞區中午關閉。親水公園第一工區禁止占位；施放時Moon Terrace不得進入。市府提醒散場後熱海站擁擠；不能以20:40結束推論能立即上車，末班列車未查。官方標雨天照常，但日程仍可變更，未保證明日天候或實際舉行。此題介紹日程與公共觀賞動線，未推薦付費席，未核對收費席價格、住宿即時庫存或套裝。國籍限制未列；住宿不保證花火視野或專用席。\n編輯判斷／未入選原因：聖誕日期與20分鐘窗口明確，視覺吸引力高；對在日本的旅客，入口限制與散場時間比泛泛推薦更實用。\n八項分數：19/17/13/13/9/10/5/4；總分：90/100。星等：4★/5★/5★。風險：中；時效：超過7天例外：明晚舉行，適合已在關東／靜岡者；非今天新消息；生命週期：3天；發布：晚上發，12/24 19:30 Asia/Taipei（編輯建議，非帳號實測）。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；沒有取得兩位不同作者於48小時內的原始自然貼文及可核對讚／留言數，不能建立本期社群熱榜。\",\"evidence\":[],\"leads\":[],\"queries\":[\"日本 旅行 2026 12月23日 site:threads.com OR site:dcard.tw OR site:ptt.cc\",\"\\\"ふらの歓寒村\\\" 2026 site:x.com OR site:instagram.com after:2026-12-22\",\"\\\"熱海\\\" \\\"12月25日\\\" \\\"2026\\\" site:threads.com OR site:facebook.com OR site:tiktok.com OR site:youtube.com\",\"\\\"三井\\\" \\\"12月26日\\\" \\\"2026\\\" site:threads.com OR site:ptt.cc OR site:dcard.tw OR site:x.com\",\"(\\\"熱海\\\" OR \\\"三井アウトレット\\\" OR \\\"歓寒村\\\") site:instagram.com OR site:youtube.com after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"熱海\\\" \\\"花火\\\" OR \\\"三井\\\" \\\"セール\\\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"中\",\"reason\":\"明晚即舉行，多數旅客已訂住宿；僅對尚需熱海過夜者自然銜接城市住宿比較，不能把美景等同訂房需求。\",\"products\":[\"熱海住宿\"],\"platforms\":[\"Trip.com\",\"Booking.com\"],\"commentOpening\":\"如果你還沒安排熱海過夜，可以先比較住宿位置與散場後動線；訂房前請飯店確認房型視野，不能只靠「海景」兩個字判斷看得到花火。\",\"checks\":\"確認12/25入住空房、退改、夜間回程、房型視野及是否含專用席；不保證最低價、花火舉行或分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[{\"platform\":\"trip\",\"note\":\"已讀熱海市列表，讀取內容為舊快取；僅確認城市用途，不採用頁面參考房價。\",\"pages\":[{\"title\":\"Trip.com熱海市住宿列表\",\"url\":\"https://tw.trip.com/hotels/atami-hotels-list-20750/\",\"kind\":\"住宿列表\",\"reason\":\"供仍需熱海過夜的旅客自行指定日期比較。\",\"checks\":\"需重新選12/25入住；未確認空房、即時價格、視野、活動席或分潤資格。\",\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"verified\":true}]},{\"platform\":\"booking\",\"note\":\"已讀熱海城市列表，頁面含8月日曆；不能當聖誕庫存。\",\"pages\":[{\"title\":\"Booking.com熱海住宿列表\",\"url\":\"https://www.booking.com/city/jp/atami.zh-tw.html\",\"kind\":\"住宿列表\",\"reason\":\"讓尚未訂房者比較熱海住宿位置，未指定推薦飯店。\",\"checks\":\"重新設定12/25與人數，確認空房退改、視野與分潤資格；住宿不等於包含觀覽席。\",\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"verified\":true}]},{\"platform\":\"kkday\",\"note\":\"相關花火文章讀取失敗，未讀到適用12/25商品；不列推薦、不帶入cid。\",\"pages\":[]},{\"platform\":\"klook\",\"note\":\"已讀東京出發熱海花火一日遊，但未確認12/25出發日期或庫存，不能推薦為明日適用商品：https://www.klook.com/zh-TW/activity/142016-atami-firework-festival-1-day-tour-tokyo-departure/\",\"pages\":[]}]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[熱海觀光協會活動日程／觀覽注意](https://www.ataminews.gr.jp/event/8)\n[熱海市官方日程與安全提醒](https://www.city.atami.lg.jp/event/1009037/1014753)\n\n4. 富良野歡寒村開幕線索｜季節情報｜北海道富良野\n公告：官方消息索引12/22；活動頁11月註記仍含去年資訊\n活動／販售：索引稱12/23開幕；完整當季期間待確認\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：官方消息頁兩次讀取失敗。活動頁https://www.furanotourism.com/jp/spot/spot_D.php?id=477 含去年內容註記；另有頁面索引與原文年度／300或500日圓矛盾，未把舊價當今年。尚未完全確認。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：7天內線索；不能確認精確24／48小時；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.furanotourism.com/jp/spot/news_D.php?id=2448)\n\n5. 大阪麗嘉皇家飯店計程車費回饋｜住宿｜大阪中之島\n公告：2026/12/23官方PDF\n活動／販售：方案至2027/2/28；適用入住條件待完整核對\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：已讀官方PDF，最多2000日圓須按實際收據與條件；另一來源為PR TIMES原稿轉載，非獨立確認，外國旅客／訂房方案限制未完成交叉核對。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：日期落在前一日；時刻不明，不宣稱精確24小時；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.rihga.co.jp/hubfs/assets/pdf/osaka/release/2026/20261223.pdf)\n\n6. NOBOLT冬假提早開館｜活動｜福岡\n公告：原始公告日未確認\n活動／販售：12/24–1/11線索；例外日期待完整核對\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：索引有冬假時間，但直接頁讀取內容與索引不一致；元日及1/7、8有例外，未完成兩來源，不能用一個開館時間概括全期。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：今天開始線索，未完全確認；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.taito.co.jp/NOBOLT)\n\n7. POTR×寶可夢包款發售｜購物｜日本指定門市\n公告：相關報導12月上旬；後續宣傳12/21線索\n活動／販售：12/23門市販售線索；線上抽選已結束\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：取得媒體頁，官方當季門市購買方式與庫存未核對；不得把已結束抽選當今天可預訂，沒有可計分自然熱度。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：舊公告、近日販售線索；未確認可購買狀態；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.fashion-press.net/news/154355)\n\n8. AMERICAN RAG CIE中目黑新店｜購物｜東京中目黑\n公告：12/23媒體頁；原始公告待確認\n活動／販售：12/24開幕線索\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：取得媒體與公關稿線索，但未完成官方原文營業時間、贈品與門市條件核對；不把發布文章日期當原公告。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：今天開店線索，未完全確認；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.fashion-press.net/news/155071)\n\n9. 仙台市博物館冬季活動｜活動｜宮城仙台\n公告：原始公告日不明\n活動／販售：12/22–2027/2/23；休館日須另查\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：已讀官方海報，年度與期間已較前期線索清楚；第二來源及票價尚未完成，不把展期等於天天開館；未有今天大量討論證據。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：7天內開始，但原公告時刻不明；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.city.sendai.jp/museum/kishahappyou/documents/huyuhaku2026-posuta.pdf)\n\n10. 仙台旅コレ冬季市集即將結束｜活動｜宮城仙台\n公告：原始公布日不明\n活動／販售：12/19–25線索\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：取得官方PDF索引線索，工作坊日期與最後一天提早結束條件尚未完成原文交叉查核；不列精選。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：超過7天公告可能；例外線索為明天截止；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.sentabi.jp/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTc0MzgxLCJwdXIiOiJibG9iX2lkIn19--5d621b56e14a4df0e1a699a746e175b3ad2da268/A4_%E6%97%85%E3%82%B3%E3%83%AC%E3%81%BE%E3%81%A4%E3%82%8A2026%E5%86%AC_5.pdf)\n\n11. 京都ひつじづくし展｜活動｜京都\n公告：原始公布日未確認\n活動／販售：12/22–2027/2/7線索\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：僅取得活動彙整索引，未取得主辦方原文與第二來源；不能憑月曆當精選。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：7天內開展線索，未確認熱度；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://japango.ufirst.jp/kyoto/month/2026-12)\n\n12. 福岡もふもふ動物互動活動｜活動｜福岡BOSS E・ZO\n公告：2026/10/21官方公告線索\n活動／販售：12/19–2027/1/11\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：取得官方活動頁https://e-zofukuoka.com/special/fureaiworld/ 及媒體線索，但未完成票價、各日開放時間與入場資格的原文交叉查核；沒有今天新進展，先保留。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：超過7天舊公告；未證明今天熱度，未入選；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://e-zofukuoka.com/news/space/2026102138104/)\n\n13. 沖繩Christmas Fantasy｜活動｜沖繩市\n公告：2026年12月市刊；確切發行日未核對\n活動／販售：12/19–31線索\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：開啟市刊取得活動線索，但票種、預售與當日價、營運狀況尚未完整雙來源確認；不沿用舊年票價。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：舊公告／持續活動；未確認當日新進展；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.city.okinawa.okinawa.jp/documents/1950/202612_kouhou.pdf)\n\n14. ひだ・しなの・南紀年末指定席規則｜交通｜中部・名古屋／高山／長野／紀伊\n公告：2026/1/14官方PDF索引\n活動／販售：12/25–2027/1/5線索\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：已取得公告線索但未完成原文與第二來源的立席票規則核對；不能直接照搬のぞみ自由席票站立例外，留待查核。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：超過7天例外線索：明天起行前影響；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://jr-central.co.jp/news/release/_pdf/000044855.pdf)\n\n15. 丸龜町GREEN聖誕市集｜活動｜香川高松\n公告：原始公布日未確認\n活動／販售：索引稱12/5–25，年度待確認\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：搜尋索引與打開頁面的2025／2026年度不一致，未取得今年主辦原文；不把去年市集改成年份後重發。彙整頁僅待查線索。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：即將截止線索，年度未確認；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.walkerplus.com/event_list/1224/ar0900/)\n\n【編輯推薦標籤】\n{\n  \"id\": \"nozomi-yearend-20261225\",\n  \"title\": \"明天起「のぞみ」全席指定：自由席票可站立，但不保證上車\",\n  \"score\": 93,\n  \"reason\": \"編輯推薦標籤，不替使用者選題。明天即生效、跨城影響廣，能解答自由席票是否可搭的實際問題；適合同行分享與行前收藏。\",\n  \"versusSecond\": \"三井促銷的購物吸引力高，但後天才開始，且各店條件不同；のぞみ明天即影響移動，今天核對訂單更有行動價值。\",\n  \"publishAt\": \"12/24 12:00 Asia/Taipei（編輯建議，非帳號實測）\",\n  \"audience\": \"12/25–1/5在東京至博多間搭新幹線的台灣旅客\",\n  \"angle\": \"全席指定與可站立例外要一起說清楚\",\n  \"lifecycle\": \"1週\"\n}\n\n【明天值得持續追蹤】\n熱海12/25花火舉行與管制異動：未來24小時核對主辦公告及當晚回程，不預測必定舉行或聲稱已掌握即時天氣。\nhttps://www.ataminews.gr.jp/event/8\n三井12/26促銷各館營業時間與福袋：未來48小時補各館、各店參加與庫存資訊；不保證優惠券併用。\nhttps://mitsui-shopping-park.com/mop/special/2612_sos/\nひだ・しなの・南紀年末立席票條件：明天起可能影響中部行程；需讀原始規則與第二來源，不能直接套用のぞみ規則。\nhttps://jr-central.co.jp/news/release/_pdf/000044855.pdf\n富良野歡寒村當季票價與營運：待官方新公告可讀，釐清原文年度、積雪條件與票價差異；不承諾明天一定取得。\nhttps://www.furanotourism.com/jp/spot/news_D.php?id=2448\n\n素材與商用授權分開：官方頁有圖片不代表取得商用或重製權。所有分潤資格、價格與庫存未驗證；主文不加入分潤連結。本期無有效KKday商品推薦，因此不新增cid帶入；既存使用者偏好不改。\n＝＝＝＝＝＝＝＝＝＝",
+  "fullText": "＝＝＝＝＝＝＝＝＝＝\n日本每日內容雷達\n日期：2026-12-24\n新聞搜尋截止：2026-12-24T10:09:23+08:00（Asia/Taipei；日本11:09:23）\n本期15個不同事件候選，3題達可發布查核標準，12題保留待查／排除；不足10題不湊數。搜尋涵蓋北海道、東北、關東、北陸、中部、關西、中國地方、四國、九州、沖繩。已比對12/23報告，不重複海之中道、しゃぶ葉與北海道退改。3題均為舊公告的近期行動提醒，沒有冒充24小時新消息。八項分數與星等為編輯預估，非已驗證熱度；未查核題以null標未評估，非0分。\n\n【今天日本發生什麼？】\n已交叉查證：12/25–1/5東京—博多所有のぞみ全席指定，今天是生效前一天。\n已交叉查證：自由席特急券站立搭乘例外仍在，但不保證能搭上希望班次；不能坐指定席。\n已交叉查證：三井14座Outlet促銷12/26開始，最高80%OFF不代表全館兩折。\n已交叉查證：熱海聖誕花火12/25 20:20–20:40日本時間，散場交通與管制區需先安排。\n編輯觀察：聖誕前夕的實用內容以『日期、搭乘條件、散場與促銷限制』優先，並非新消息數量競賽。\n研究限制：富良野與四國市集遇到索引／原文年度差異；部分商品頁有舊日曆或讀取失敗，不採用舊價格。\n社群限制：未取得近期雙作者自然貼文及可核對互動數，無法建立本期社群熱榜；目前排序為編輯內容順序。\n\n【公開社群研究】\n{\n  \"checkedAt\": \"2026-12-24T10:09:23+08:00\",\n  \"windowHours\": 48,\n  \"methodVersion\": \"public-sample-v1\",\n  \"limitation\": \"15題以事件分組及跨平台關鍵字搜尋；沒有取得可計分的原始公開貼文。Facebook／TikTok部分讀取受robots限制，其餘多為索引、舊文或官方宣傳；不把新聞量、粉絲數、官方活動頁收藏數或影片索引觀看數充作近期民間討論。未對所有平台登入，不宣稱全站監控。\",\n  \"searchedTopicCount\": 15,\n  \"qualifiedTopicCount\": 0,\n  \"platformAccess\": {\n    \"threads\": \"索引搜尋未取得完整合格原文與指標\",\n    \"facebook\": \"搜尋及部分讀取受限，無合格樣本\",\n    \"instagram\": \"未取得近期雙作者可核對數據\",\n    \"dcard\": \"未取得事件相符近期原文數據\",\n    \"ptt\": \"未取得符合方法的近期數據\",\n    \"x\": \"索引線索不足以確認發布與讚／留言\",\n    \"tiktok\": \"robots限制，無合格樣本\",\n    \"youtube\": \"出現舊影片或官方內容，未納入計分\"\n  },\n  \"queries\": [\n    \"日本 旅行 2026 12月23日 site:threads.com OR site:dcard.tw OR site:ptt.cc\",\n    \"\\\"ふらの歓寒村\\\" 2026 site:x.com OR site:instagram.com after:2026-12-22\",\n    \"\\\"熱海\\\" \\\"12月25日\\\" \\\"2026\\\" site:threads.com OR site:facebook.com OR site:tiktok.com OR site:youtube.com\",\n    \"\\\"三井\\\" \\\"12月26日\\\" \\\"2026\\\" site:threads.com OR site:ptt.cc OR site:dcard.tw OR site:x.com\",\n    \"(\\\"熱海\\\" OR \\\"三井アウトレット\\\" OR \\\"歓寒村\\\") site:instagram.com OR site:youtube.com after:2026-12-22\",\n    \"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"熱海\\\" \\\"花火\\\" OR \\\"三井\\\" \\\"セール\\\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com) after:2026-12-22\",\n    \"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\n    \"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\n    \"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\n    \"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"\n  ]\n}\n所有TOP熱度未確認；未取得合格互動數，不填0冒充低熱度。沒有跨時點實測增長。\n\n【候選池與評分紀錄】\n先建立15題候選並核對，未完成事實查核者不作潛力評分；3題按93、92、90編輯分排序，沒有因未驗證社群改序。分數順序：即時性／台灣旅客相關性／社群討論潛力／實用性／稀缺性／視覺吸引力／標題吸引力／延伸內容價值；上限20／20／15／15／10／10／5／5。星等順序爆紅／收藏／分享（1–5，編輯預估）。\n\n1. 明天起「のぞみ」全席指定：自由席票可站立，但不保證上車｜交通｜東京—博多・東海道／山陽新幹線\n公告：原始公告2026/1/7；12/10年末預約狀況稿再次說明；非今天新公告\n活動／販售：2026/12/25–2027/1/5（日本日期）\n查核：東京—博多所有のぞみ於12/25–1/5全席指定，原自由席1、2號車改指定席。自由席特急券旅客可在普通車デッキ等站立，但擁擠時可能無法搭上希望班次，不能坐空著的指定席。ひかり、こだま、みずほ、さくら、つばめ照常設自由席，不等於當班有座位。可用SmartEX、JR網路服務或車站窗口／售票機訂指定席；票價依路線與日期，本次未查即時空位或售罄。一般規則按車種與票種，不是僅限日本籍；周遊券、旅行套裝與特殊票種另核對，不以本文保證適用。12/10文件中的12/9預約統計不是今天庫存。\n編輯判斷／未入選原因：日期範圍與站立例外容易誤讀，直接影響台灣旅客東京、名古屋、京都、大阪與博多間的移動；適合轉給同行者、收藏訂位步驟。\n八項分數：20/20/14/15/9/5/5/5；總分：93/100。星等：4★/5★/5★。風險：中；時效：超過7天例外：明天生效，影響近期跨城移動；生命週期：1週；發布：現在發，12/24 12:00 Asia/Taipei（編輯建議，非帳號實測）。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；沒有取得兩位不同作者於48小時內的原始自然貼文及可核對讚／留言數，不能建立本期社群熱榜。\",\"evidence\":[],\"leads\":[],\"queries\":[\"日本 旅行 2026 12月23日 site:threads.com OR site:dcard.tw OR site:ptt.cc\",\"\\\"ふらの歓寒村\\\" 2026 site:x.com OR site:instagram.com after:2026-12-22\",\"\\\"熱海\\\" \\\"12月25日\\\" \\\"2026\\\" site:threads.com OR site:facebook.com OR site:tiktok.com OR site:youtube.com\",\"\\\"三井\\\" \\\"12月26日\\\" \\\"2026\\\" site:threads.com OR site:ptt.cc OR site:dcard.tw OR site:x.com\",\"(\\\"熱海\\\" OR \\\"三井アウトレット\\\" OR \\\"歓寒村\\\") site:instagram.com OR site:youtube.com after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"熱海\\\" \\\"花火\\\" OR \\\"三井\\\" \\\"セール\\\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"高\",\"reason\":\"尚未買跨城車票者有直接訂指定席需求，留言可自然銜接；已購票者應先查改票，避免重複購買。\",\"products\":[\"適用日期與路線的指定席單程票\"],\"platforms\":[\"Klook\",\"KKday\",\"Trip.com\"],\"commentOpening\":\"還沒訂跨城車票的話，先確認出發站、日期與指定席，再比較購票方式；已買票的人先查原訂單能不能改。\",\"checks\":\"確認12/25–1/5、實際車種、指定席是否確定、出票與退改條件、是否另需乘車券、庫存及分潤資格；本期未取得可保證適用的付費商品。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[{\"platform\":\"trip\",\"note\":\"已開啟東京—大阪路線頁，出現舊日期及與目的地不符的車站資料，未列推薦：https://jp.trip.com/trains/japan/route/tokyo-to-osaka/\",\"pages\":[]},{\"platform\":\"booking\",\"note\":\"搜尋新幹線指定席未取得適切交通商品；不以無關住宿代替。\",\"pages\":[]},{\"platform\":\"kkday\",\"note\":\"東京—大阪新幹線頁讀取失敗，另以HTTP請求得到403，不能驗證指定席商品：https://www.kkday.com/zh-tw/transportation/japan-rail/shinkansen/jp-tokyo-to-jp-osaka 。無有效推薦，不帶入cid。\",\"pages\":[]},{\"platform\":\"klook\",\"note\":\"已讀東海道新幹線查詢頁，但預設資料含舊日期及泛用自由席說明，未確認年末指定席方案，本期不列確定推薦：https://www.klook.com/ja/japan-rail/shinkansen/tokaido-shinkansen/\",\"pages\":[]}]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[JR東海原始1/7公告](https://jr-central.co.jp/news/release/_pdf/000044849.pdf)\n[JR東海現行規則與FAQ](https://railway.jr-central.co.jp/nozomi/)\n[Travel Watch 1/7報導](https://travel.watch.impress.co.jp/docs/news/2076256.html)\n[JR西日本12/10年末說明](https://www.westjr.co.jp/press/article/2026/12/10/items/261210_00_press_nenmatsunenshi_shiteisekiyoyaku.pdf)\n\n2. 三井14座Outlet後天開跑：最高80%OFF，不是全館兩折｜購物｜北海道、東北、關東、北陸、中部、關西、中國地方・14設施\n公告：官方稿僅標2026年12月吉日，檔名為12/10但確切公告日未完全確認；媒體12/11 15:13\n活動／販售：2026/12/26–2027/1/17；福袋先行販售12/26起、元日販售1/1–1/3（日本日期）\n查核：官方與Travel Watch核對全期、14設施與最高80%OFF。參加設施為札幌北廣島、仙台港、木更津、入間、幕張、多摩南大澤、橫濱BAYSIDE、北陸小矢部、岡崎、長島、滋賀龍王、大阪門真、神戶Marine Pia、倉敷。最大折扣只代表部分適用商品最低兩折，不是全店、全商品。福袋先行12/26起，元日1/1–1/3，各店參加及庫存需個別確認；不是今天開賣。促銷概要未列國籍限制；會員點數活動有另外資格，不把訪日優惠券併用、免稅或會員回饋算進確定優惠。商品售完即止，未核對即時庫存與各館年末營業時間。\n編輯判斷／未入選原因：台灣購物旅客可先核對行程是否遇到促銷，最高折扣與全館折扣的差異有避雷價值；不為折扣額外安排不合理交通。\n八項分數：18/20/14/14/8/8/5/5；總分：92/100。星等：4★/5★/5★。風險：中；時效：超過7天例外：後天開始，供聖誕／跨年行程安排；非今天新公告；生命週期：1週；發布：現在發，12/24 12:00 Asia/Taipei（編輯建議，非帳號實測）。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；沒有取得兩位不同作者於48小時內的原始自然貼文及可核對讚／留言數，不能建立本期社群熱榜。\",\"evidence\":[],\"leads\":[],\"queries\":[\"日本 旅行 2026 12月23日 site:threads.com OR site:dcard.tw OR site:ptt.cc\",\"\\\"ふらの歓寒村\\\" 2026 site:x.com OR site:instagram.com after:2026-12-22\",\"\\\"熱海\\\" \\\"12月25日\\\" \\\"2026\\\" site:threads.com OR site:facebook.com OR site:tiktok.com OR site:youtube.com\",\"\\\"三井\\\" \\\"12月26日\\\" \\\"2026\\\" site:threads.com OR site:ptt.cc OR site:dcard.tw OR site:x.com\",\"(\\\"熱海\\\" OR \\\"三井アウトレット\\\" OR \\\"歓寒村\\\") site:instagram.com OR site:youtube.com after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"熱海\\\" \\\"花火\\\" OR \\\"三井\\\" \\\"セール\\\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"中\",\"reason\":\"有接駁或一日行程需求才自然銜接；促銷本身不是可分潤票券，須先決定哪座Outlet及出發地。\",\"products\":[\"指定Outlet往返交通\",\"確定適用日期的一日行程\"],\"platforms\":[\"KKday\",\"Klook\"],\"commentOpening\":\"如果你已決定去哪座Outlet，再比較往返交通與回程時間；車資加進去後，才知道這趟購物是否划算。\",\"checks\":\"核對出發地、目的Outlet、12/26後營運日、回程時間、是否含購物時間、庫存及分潤資格；不保證券與特價併用。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[{\"platform\":\"trip\",\"note\":\"查找只取得旅遊指南線索，未讀到符合此促銷、指定設施的交通商品，不用文章代替商品。\",\"pages\":[]},{\"platform\":\"booking\",\"note\":\"未取得本題適切交通商品；單純購物不必額外訂房，不硬推住宿。\",\"pages\":[]},{\"platform\":\"kkday\",\"note\":\"取得Outlet相關部落格線索，未完成適用班次商品核對，無有效推薦。\",\"pages\":[]},{\"platform\":\"klook\",\"note\":\"已讀三井旅客優惠券頁，但免費券不能當已可分潤商品，與本期特價併用未確認；頁內交通商品連結151723讀取失敗。查閱頁：https://www.klook.com/zh-CN/activity/98058-mitsui-outlet-park-mitsui-shopping-park-tourist-privilege-discount-coupon/\",\"pages\":[]}]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[三井官方活動新聞稿（正文日期為12月吉日）](https://www.mf-shogyo.co.jp/pdf/newsrelease-20261210-1073.pdf)\n[官方活動特設頁](https://mitsui-shopping-park.com/mop/special/2612_sos/)\n[Travel Watch 12/11報導](https://travel.watch.impress.co.jp/docs/news/2164086.html)\n\n3. 熱海聖誕花火是明晚：20:20開始，先規劃散場交通｜活動｜靜岡縣熱海市・熱海灣／親水公園一帶\n公告：2025/10/27公布2026年度日程；市府頁2026/10/19更新含翌年度資訊，不當新公告\n活動／販售：2026/12/25 20:20–20:40日本時間；日程為預定，出發前確認異動\n查核：觀光協會及熱海市核對12/25、20:20–20:40日本時間。今天12/24沒有這場。打上地點為熱海灣，當日正午起打上處附近禁止進入，不是整個觀賞區中午關閉。親水公園第一工區禁止占位；施放時Moon Terrace不得進入。市府提醒散場後熱海站擁擠；不能以20:40結束推論能立即上車，末班列車未查。官方標雨天照常，但日程仍可變更，未保證明日天候或實際舉行。此題介紹日程與公共觀賞動線，未推薦付費席，未核對收費席價格、住宿即時庫存或套裝。國籍限制未列；住宿不保證花火視野或專用席。\n編輯判斷／未入選原因：聖誕日期與20分鐘窗口明確，視覺吸引力高；對在日本的旅客，入口限制與散場時間比泛泛推薦更實用。\n八項分數：19/17/13/13/9/10/5/4；總分：90/100。星等：4★/5★/5★。風險：中；時效：超過7天例外：明晚舉行，適合已在關東／靜岡者；非今天新消息；生命週期：3天；發布：晚上發，12/24 19:30 Asia/Taipei（編輯建議，非帳號實測）。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；沒有取得兩位不同作者於48小時內的原始自然貼文及可核對讚／留言數，不能建立本期社群熱榜。\",\"evidence\":[],\"leads\":[],\"queries\":[\"日本 旅行 2026 12月23日 site:threads.com OR site:dcard.tw OR site:ptt.cc\",\"\\\"ふらの歓寒村\\\" 2026 site:x.com OR site:instagram.com after:2026-12-22\",\"\\\"熱海\\\" \\\"12月25日\\\" \\\"2026\\\" site:threads.com OR site:facebook.com OR site:tiktok.com OR site:youtube.com\",\"\\\"三井\\\" \\\"12月26日\\\" \\\"2026\\\" site:threads.com OR site:ptt.cc OR site:dcard.tw OR site:x.com\",\"(\\\"熱海\\\" OR \\\"三井アウトレット\\\" OR \\\"歓寒村\\\") site:instagram.com OR site:youtube.com after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"熱海\\\" \\\"花火\\\" OR \\\"三井\\\" \\\"セール\\\") (site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:x.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"中\",\"reason\":\"明晚即舉行，多數旅客已訂住宿；僅對尚需熱海過夜者自然銜接城市住宿比較，不能把美景等同訂房需求。\",\"products\":[\"熱海住宿\"],\"platforms\":[\"Trip.com\",\"Booking.com\"],\"commentOpening\":\"如果你還沒安排熱海過夜，可以先比較住宿位置與散場後動線；訂房前請飯店確認房型視野，不能只靠「海景」兩個字判斷看得到花火。\",\"checks\":\"確認12/25入住空房、退改、夜間回程、房型視野及是否含專用席；不保證最低價、花火舉行或分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[{\"platform\":\"trip\",\"note\":\"已讀熱海市列表，讀取內容為舊快取；僅確認城市用途，不採用頁面參考房價。\",\"pages\":[{\"title\":\"Trip.com熱海市住宿列表\",\"url\":\"https://tw.trip.com/hotels/atami-hotels-list-20750/\",\"kind\":\"住宿列表\",\"reason\":\"供仍需熱海過夜的旅客自行指定日期比較。\",\"checks\":\"需重新選12/25入住；未確認空房、即時價格、視野、活動席或分潤資格。\",\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"verified\":true}]},{\"platform\":\"booking\",\"note\":\"已讀熱海城市列表，頁面含8月日曆；不能當聖誕庫存。\",\"pages\":[{\"title\":\"Booking.com熱海住宿列表\",\"url\":\"https://www.booking.com/city/jp/atami.zh-tw.html\",\"kind\":\"住宿列表\",\"reason\":\"讓尚未訂房者比較熱海住宿位置，未指定推薦飯店。\",\"checks\":\"重新設定12/25與人數，確認空房退改、視野與分潤資格；住宿不等於包含觀覽席。\",\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"verified\":true}]},{\"platform\":\"kkday\",\"note\":\"相關花火文章讀取失敗，未讀到適用12/25商品；不列推薦、不帶入cid。\",\"pages\":[]},{\"platform\":\"klook\",\"note\":\"已讀東京出發熱海花火一日遊，但未確認12/25出發日期或庫存，不能推薦為明日適用商品：https://www.klook.com/zh-TW/activity/142016-atami-firework-festival-1-day-tour-tokyo-departure/\",\"pages\":[]}]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[熱海觀光協會活動日程／觀覽注意](https://www.ataminews.gr.jp/event/8)\n[熱海市官方日程與安全提醒](https://www.city.atami.lg.jp/event/1009037/1014753)\n\n4. 富良野歡寒村開幕線索｜季節情報｜北海道富良野\n公告：官方消息索引12/22；活動頁11月註記仍含去年資訊\n活動／販售：索引稱12/23開幕；完整當季期間待確認\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：官方消息頁兩次讀取失敗。活動頁https://www.furanotourism.com/jp/spot/spot_D.php?id=477 含去年內容註記；另有頁面索引與原文年度／300或500日圓矛盾，未把舊價當今年。尚未完全確認。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：7天內線索；不能確認精確24／48小時；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.furanotourism.com/jp/spot/news_D.php?id=2448)\n\n5. 大阪麗嘉皇家飯店計程車費回饋｜住宿｜大阪中之島\n公告：2026/12/23官方PDF\n活動／販售：方案至2027/2/28；適用入住條件待完整核對\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：已讀官方PDF，最多2000日圓須按實際收據與條件；另一來源為PR TIMES原稿轉載，非獨立確認，外國旅客／訂房方案限制未完成交叉核對。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：日期落在前一日；時刻不明，不宣稱精確24小時；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.rihga.co.jp/hubfs/assets/pdf/osaka/release/2026/20261223.pdf)\n\n6. NOBOLT冬假提早開館｜活動｜福岡\n公告：原始公告日未確認\n活動／販售：12/24–1/11線索；例外日期待完整核對\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：索引有冬假時間，但直接頁讀取內容與索引不一致；元日及1/7、8有例外，未完成兩來源，不能用一個開館時間概括全期。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：今天開始線索，未完全確認；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.taito.co.jp/NOBOLT)\n\n7. POTR×寶可夢包款發售｜購物｜日本指定門市\n公告：相關報導12月上旬；後續宣傳12/21線索\n活動／販售：12/23門市販售線索；線上抽選已結束\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：取得媒體頁，官方當季門市購買方式與庫存未核對；不得把已結束抽選當今天可預訂，沒有可計分自然熱度。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：舊公告、近日販售線索；未確認可購買狀態；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.fashion-press.net/news/154355)\n\n8. AMERICAN RAG CIE中目黑新店｜購物｜東京中目黑\n公告：12/23媒體頁；原始公告待確認\n活動／販售：12/24開幕線索\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：取得媒體與公關稿線索，但未完成官方原文營業時間、贈品與門市條件核對；不把發布文章日期當原公告。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：今天開店線索，未完全確認；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.fashion-press.net/news/155071)\n\n9. 仙台市博物館冬季活動｜活動｜宮城仙台\n公告：原始公告日不明\n活動／販售：12/22–2027/2/23；休館日須另查\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：已讀官方海報，年度與期間已較前期線索清楚；第二來源及票價尚未完成，不把展期等於天天開館；未有今天大量討論證據。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：7天內開始，但原公告時刻不明；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.city.sendai.jp/museum/kishahappyou/documents/huyuhaku2026-posuta.pdf)\n\n10. 仙台旅コレ冬季市集即將結束｜活動｜宮城仙台\n公告：原始公布日不明\n活動／販售：12/19–25線索\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：取得官方PDF索引線索，工作坊日期與最後一天提早結束條件尚未完成原文交叉查核；不列精選。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：超過7天公告可能；例外線索為明天截止；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.sentabi.jp/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTc0MzgxLCJwdXIiOiJibG9iX2lkIn19--5d621b56e14a4df0e1a699a746e175b3ad2da268/A4_%E6%97%85%E3%82%B3%E3%83%AC%E3%81%BE%E3%81%A4%E3%82%8A2026%E5%86%AC_5.pdf)\n\n11. 京都ひつじづくし展｜活動｜京都\n公告：原始公布日未確認\n活動／販售：12/22–2027/2/7線索\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：僅取得活動彙整索引，未取得主辦方原文與第二來源；不能憑月曆當精選。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：7天內開展線索，未確認熱度；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://japango.ufirst.jp/kyoto/month/2026-12)\n\n12. 福岡もふもふ動物互動活動｜活動｜福岡BOSS E・ZO\n公告：2026/10/21官方公告線索\n活動／販售：12/19–2027/1/11\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：取得官方活動頁https://e-zofukuoka.com/special/fureaiworld/ 及媒體線索，但未完成票價、各日開放時間與入場資格的原文交叉查核；沒有今天新進展，先保留。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：超過7天舊公告；未證明今天熱度，未入選；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://e-zofukuoka.com/news/space/2026102138104/)\n\n13. 沖繩Christmas Fantasy｜活動｜沖繩市\n公告：2026年12月市刊；確切發行日未核對\n活動／販售：12/19–31線索\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：開啟市刊取得活動線索，但票種、預售與當日價、營運狀況尚未完整雙來源確認；不沿用舊年票價。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：舊公告／持續活動；未確認當日新進展；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.city.okinawa.okinawa.jp/documents/1950/202612_kouhou.pdf)\n\n14. ひだ・しなの・南紀年末指定席規則｜交通｜中部・名古屋／高山／長野／紀伊\n公告：2026/1/14官方PDF索引\n活動／販售：12/25–2027/1/5線索\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：已取得公告線索但未完成原文與第二來源的立席票規則核對；不能直接照搬のぞみ自由席票站立例外，留待查核。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：超過7天例外線索：明天起行前影響；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://jr-central.co.jp/news/release/_pdf/000044855.pdf)\n\n15. 丸龜町GREEN聖誕市集｜活動｜香川高松\n公告：原始公布日未確認\n活動／販售：索引稱12/5–25，年度待確認\n查核：尚未完全確認，以上日期僅為查核線索，不作旅遊安排依據。\n編輯判斷／未入選原因：搜尋索引與打開頁面的2025／2026年度不一致，未取得今年主辦原文；不把去年市集改成年份後重發。彙整頁僅待查線索。\n八項分數：未評估/未評估/未評估/未評估/未評估/未評估/未評估/未評估；總分：未評估。星等：未評估/未評估/未評估。風險：未評估；時效：即將截止線索，年度未確認；生命週期：未評估；發布：先收藏觀察，暫不建議發布。\n社群：{\"checkedAt\":\"2026-12-24T10:09:23+08:00\",\"summary\":\"熱度未確認；分組查找未取得符合原始貼文時間、雙作者及讚／留言數門檻的證據。\",\"evidence\":[],\"leads\":[],\"queries\":[\"(\\\"リーガロイヤル\\\" \\\"タクシー\\\" OR \\\"NOBOLT\\\" OR \\\"POTR\\\" \\\"ポケモン\\\" OR \\\"旅コレ\\\" OR \\\"ふらの歓寒村\\\") (site:facebook.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com) after:2026-12-22\",\"(\\\"POTR\\\" OR \\\"アメリカンラグシー\\\" OR \\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\") (site:threads.com OR site:x.com OR site:facebook.com) after:2026-12-22\",\"(\\\"ひつじづくし\\\" OR \\\"ふれあいワールド\\\" OR \\\"クリスマスファンタジー\\\" OR \\\"丸亀町グリーン\\\") (site:dcard.tw OR site:ptt.cc OR site:instagram.com OR site:youtube.com) after:2026-12-22\",\"(\\\"のぞみ\\\" \\\"全席指定\\\" OR \\\"丸亀町\\\" \\\"クリスマス\\\" OR \\\"ひだ\\\" \\\"全席指定\\\") (site:facebook.com OR site:tiktok.com OR site:instagram.com) after:2026-12-22\"]}\n留言分潤（獨立判斷）：{\"level\":\"未評估\",\"reason\":\"事實或適用條件尚未完成查核，不以分潤需求推升選題。\",\"products\":[],\"platforms\":[],\"commentOpening\":\"\",\"checks\":\"先完成公告日期、當季活動條件與至少兩來源，再查產品與分潤資格。\",\"assessedOn\":\"2026-12-24\"}\n推薦平台頁面與查閱限制：[]\n平台查閱截止：2026-12-24T10:09:23+08:00（只記查閱，不代表價格庫存更新）。\n原始來源：\n[待查線索（非完成交叉確認）](https://www.walkerplus.com/event_list/1224/ar0900/)\n\n【編輯推薦標籤】\n{\n  \"id\": \"nozomi-yearend-20261225\",\n  \"title\": \"明天起「のぞみ」全席指定：自由席票可站立，但不保證上車\",\n  \"score\": 93,\n  \"reason\": \"編輯推薦標籤，不替使用者選題。明天即生效、跨城影響廣，能解答自由席票是否可搭的實際問題；適合同行分享與行前收藏。\",\n  \"versusSecond\": \"三井促銷的購物吸引力高，但後天才開始，且各店條件不同；のぞみ明天即影響移動，今天核對訂單更有行動價值。\",\n  \"publishAt\": \"12/24 12:00 Asia/Taipei（編輯建議，非帳號實測）\",\n  \"audience\": \"12/25–1/5在東京至博多間搭新幹線的台灣旅客\",\n  \"angle\": \"全席指定與可站立例外要一起說清楚\",\n  \"lifecycle\": \"1週\"\n}\n\n【明天值得持續追蹤】\n熱海12/25花火舉行與管制異動：未來24小時核對主辦公告及當晚回程，不預測必定舉行或聲稱已掌握即時天氣。\nhttps://www.ataminews.gr.jp/event/8\n三井12/26促銷各館營業時間與福袋：未來48小時補各館、各店參加與庫存資訊；不保證優惠券併用。\nhttps://mitsui-shopping-park.com/mop/special/2612_sos/\nひだ・しなの・南紀年末立席票條件：明天起可能影響中部行程；需讀原始規則與第二來源，不能直接套用のぞみ規則。\nhttps://jr-central.co.jp/news/release/_pdf/000044855.pdf\n富良野歡寒村當季票價與營運：待官方新公告可讀，釐清原文年度、積雪條件與票價差異；不承諾明天一定取得。\nhttps://www.furanotourism.com/jp/spot/news_D.php?id=2448\n\n素材與商用授權分開：官方頁有圖片不代表取得商用或重製權。所有分潤資格、價格與庫存未驗證；主文不加入分潤連結。本期無有效KKday商品推薦，因此不新增cid帶入；既存使用者偏好不改。\n＝＝＝＝＝＝＝＝＝＝\n\n【各題獨立草稿：由使用者選題後顯示】\n明天起「のぞみ」全席指定：自由席票可站立，但不保證上車\n1/4\n明天12/25起，搭「のぞみ」往返東京、名古屋、京都、大阪、博多，別再把1、2號車當自由席排。\n\n2026/12/25～2027/1/5，東京—博多間所有のぞみ全席指定。這是早已公告、明天開始適用的年末規則；如果你的跨城移動落在這段時間，現在就先核對訂單上的車種與座位。\n\n2/4\n只有自由席特急券，是否完全不能搭のぞみ？官方仍允許在普通車車廂連接處等區域站立，但不能坐指定席，也不保證擠得上想搭的班次。\n\n所以「可以站」不等於「有位子」或「一定上得去」。帶行李、同行人多，或後面還接飛機的人，安排行程時別把站立搭乘當成已確定的交通。\n\n3/4\n想坐下來，先查指定席：可透過SmartEX、JR網路訂票服務，或車站窗口、售票機確認班次與座位。票價要依你的區間、日期及票種查，本篇沒有查到即時空位。\n\n也可比較ひかり、こだま等替代車種；這段期間仍設自由席，但設有自由席不代表一定有空座，所需車程也要重新核對。\n\n4/4\n今天先做兩件事：打開車票確認是不是のぞみ、確認是否已劃到指定席；還沒訂的人再查可接受的前後班次。\n\n如果用周遊券、旅行套裝或特殊優惠票，請另核對自己的使用條件，別直接套用一般車票說明。官方日期、站立規則與購票入口都在這裡：\nhttps://railway.jr-central.co.jp/nozomi/\n切角與開頭：[{\"name\":\"行前提醒\",\"opening\":\"明天12/25起，のぞみ的1、2號車也改指定席。年末跨城移動，先看你的票有沒有座位。\"},{\"name\":\"常見誤讀\",\"opening\":\"のぞみ全席指定，不等於拿自由席票完全不能上車；但「可以站」也不是上車保證。\"},{\"name\":\"同行攻略\",\"opening\":\"年末一起搭新幹線，先核對車種再約月台：12/25～1/5的のぞみ沒有自由席車廂。\"},{\"name\":\"替代安排\",\"opening\":\"のぞみ訂不到想要的座位時，可以比較ひかり、こだま；有自由席設定，仍不保證坐得到。\"},{\"name\":\"訂單檢查\",\"opening\":\"出發前花一分鐘看訂單：你的12/25～1/5新幹線，是のぞみ嗎？已經劃位了嗎？\"}]\n可搭配圖片：[{\"description\":\"JR官方年末指定席日期圖及1、2號車改指定席示意；可找到素材不代表已獲商用授權，引用或重製前核對使用條款。\",\"url\":\"https://railway.jr-central.co.jp/nozomi/\"}]\n延伸：可延伸商業內容：整理各訂票方式的指定席、出票與退改差異；查到適用商品後才加獨立分潤留言。\n可延伸東京—大阪不同車種與時間安排比較，不能把自由席設定當空位保證。\n\n三井14座Outlet後天開跑：最高80%OFF，不是全館兩折\n1/4\n聖誕後要逛日本Outlet，可以先對一下日期：三井14座Outlet的年末年始大促銷是12/26開始，今天12/24還沒開跑。\n\n活動到2027/1/17，官方標「最大80%OFF」，意思是部分適用商品最低兩折，不是走進任何店、拿任何一件都打兩折。\n\n2/4\n這次範圍不只東京、大阪。14座包括：\n・札幌北廣島、仙台港\n・木更津、入間、幕張、多摩南大澤、橫濱BAYSIDE\n・北陸小矢部、岡崎、長島\n・滋賀龍王、大阪門真、神戶Marine Pia、倉敷\n\n先選和自己行程順路的館，再看想買的品牌有沒有參加；不要只看到最高折扣就多排一趟長途移動。\n\n3/4\n福袋也分兩段：先行販售12/26起，元日販售2027/1/1～1/3。各店是否參加、有哪些款式和剩多少，仍要逐店確認，不能保證每館都能買到同一袋。\n\n會員點數、訪日旅客優惠券、免稅與這次特價的條件也別混在一起算；本篇沒有確認優惠可以全部疊加，商品售完即止。\n\n4/4\n出發前，從活動頁選目的Outlet，查品牌內容、當天營業時間與回程交通，再決定值不值得去。\n\n促銷概要沒有列國籍限制，但個別會員活動另有資格；這次也沒有核對現場庫存。新聞稿是12月舊公告，今天整理是因為後天開始，不是剛宣布的新優惠。\n官方活動頁：https://mitsui-shopping-park.com/mop/special/2612_sos/\n切角與開頭：[{\"name\":\"日期提醒\",\"opening\":\"三井Outlet年末大促銷12/26才開始；聖誕去日本，先別把12/24、25當活動日。\"},{\"name\":\"折扣避雷\",\"opening\":\"最大80%OFF＝部分商品最低兩折，不是三井Outlet全館兩折。\"},{\"name\":\"跨區攻略\",\"opening\":\"這次三井大促銷有14座Outlet，從札幌到倉敷都在名單內；先找跟行程順路的館。\"},{\"name\":\"福袋時間\",\"opening\":\"想買三井Outlet福袋，不必只盯元日：先行販售12/26起，但參加店鋪與品項要分開查。\"},{\"name\":\"交通成本\",\"opening\":\"為Outlet特價多跑一趟，先把來回車資算進去：三井這波12/26～1/17，不必只追第一天。\"}]\n可搭配圖片：[{\"description\":\"官方促銷主視覺、14設施名單與福袋販售日期圖；圖片可查找，但商用／轉載授權尚未確認。\",\"url\":\"https://www.mf-shogyo.co.jp/pdf/newsrelease-20261210-1073.pdf\"}]\n延伸：可延伸商業內容：依木更津、長島等單一設施整理往返交通，再核對實際商品；未確認前不插入券或行程連結。\n比較各館營業時間與品牌名單；優惠券能否併用必須逐店查證。\n\n熱海聖誕花火是明晚：20:20開始，先規劃散場交通\n1/4\n熱海的聖誕花火是明晚12/25，不是今晚平安夜。預定日本時間20:20～20:40，在熱海灣施放。\n\n如果你已在東京、靜岡一帶，想安排這20分鐘，先把回程一起查好；花火結束時間，不等於你能立刻穿過人潮搭上車。\n\n2/4\n觀賞前先看管制圖：施放地點附近從當天中午起禁止進入，不能把那一帶當成提早占位的地方。\n\n親水公園第一工區也禁止用墊子等占位，施放時Moon Terrace不得進入。這些限制有特定範圍，不是整個熱海海岸中午就關閉；到場請依現場引導走。\n\n3/4\n回程請留人潮緩衝。熱海市與觀光協會都提醒，花火結束後熱海站會擁擠；先處理回程車票、IC卡儲值，再安排能接受的班次。\n\n這次沒有核對你的末班車，不能保證看完再走一定接得上。如果住一晚，也要確認實際房型視野，訂到熱海飯店不代表房間看得到花火。\n\n4/4\n出發前再確認官方公告。官網標雨天照常，但日程仍可能變更，不能把今天看到的預定表當成明天絕不取消的保證。\n\n本篇沒有推薦收費席或套裝，也沒有確認其價格、庫存。先看自己的交通安排，再決定是否加入這一晚。\n日程與注意事項：https://www.ataminews.gr.jp/event/8\n切角與開頭：[{\"name\":\"日期糾正\",\"opening\":\"熱海聖誕花火是12/25，不是12/24；明晚20:20～20:40，別差一天跑去。\"},{\"name\":\"回程攻略\",\"opening\":\"熱海花火20:40結束，不代表20:40就能上車；明晚去之前，先替散場人潮留時間。\"},{\"name\":\"觀賞避雷\",\"opening\":\"想提早去熱海占位，先看限制：施放處附近中午起管制，親水公園第一工區禁止占位。\"},{\"name\":\"旅途加一晚\",\"opening\":\"已在東京或靜岡附近，明晚可以考慮熱海花火；先把往返交通排好，再決定是否加進行程。\"},{\"name\":\"住宿選擇\",\"opening\":\"為熱海花火訂房，別只看「海景房」：12/25這場20:20開始，房型視野與觀覽席要另確認。\"}]\n可搭配圖片：[{\"description\":\"熱海觀光協會花火現場照片及立入禁止區域／散場引導圖；照片標有著作權，未確認商用授權，優先自行製作日期與動線資訊卡。\",\"url\":\"https://www.ataminews.gr.jp/event/8\"}]\n延伸：可延伸商業內容：只向尚未訂房者提供熱海住宿比較；房型視野、接駁與觀覽席須另向飯店確認。\n延伸散場回東京的實際班次攻略；查到當日班次前不發布末班車保證。"
+}
