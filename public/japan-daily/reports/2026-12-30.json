@@ -1,0 +1,1698 @@
+{
+  "date": "2026-12-30",
+  "cutoff": "2026-12-30T10:03:46+08:00",
+  "scopeNote": "本期15個候選／線索，2題完成核心事實交叉核對並備妥草稿，13題待查或排除；未達10題。掃描涉及北海道、東北、關東、北陸、中部／名古屋、關西、中國地方、四國、九州、沖繩，並非各類別或各區完整普查。逐題註明索引／原頁／查核狀態。未核實題八項分數、星等為null（未評估，不是0分）。兩題按編輯內容分數排序，不是社群排行榜。比對已部署12/25報告，未重複長崎寶可夢及大阪新大谷；12/26–29未發布完整報告。",
+  "trends": [
+    "已查證：太宰府ライナー「旅人」巴士1/1–1/3全班停駛。",
+    "已查證：同三日有天神—太宰府直通急行，和12/31深夜臨時電車分開查表。",
+    "已查證：高知初詣票今天生效，成人2,000日圓，固定用到1/3。",
+    "已查證：高知票不含機場聯絡等巴士，12/30起不能退款。",
+    "候選查核：呉花火官方日期是12/19，已過期，不列今日活動。",
+    "編輯觀察：跨年前應優先釐清日期、接駁與資格，避免一般攻略套用元旦。",
+    "社群限制：兩題補查均無合格雙作者原始互動樣本；其他候選未完成逐題社群查核，無法建立熱榜。"
+  ],
+  "choice": {
+    "id": "dazaifu-newyear-transport-2027",
+    "title": "元旦去太宰府：1/1–1/3「旅人」巴士停駛，改查西鐵直通急行",
+    "score": 86,
+    "reason": "僅作編輯推薦標籤，不代選題。停駛直接影響福岡新年行程，讀者有立即修正、分享同行者及收藏官方班表的需求。",
+    "versusSecond": "高知票今天生效，但地區受眾較小；福岡巴士停駛可能讓沿用一般攻略者撲空，因此優先。",
+    "publishAt": "2026/12/30 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）",
+    "audience": "在福岡跨年、元旦赴太宰府的台灣自由行旅客",
+    "angle": "停駛日期＋官方電車替代入口",
+    "lifecycle": "3天"
+  },
+  "top10": [
+    {
+      "id": "dazaifu-newyear-transport-2027",
+      "title": "元旦去太宰府：1/1–1/3「旅人」巴士停駛，改查西鐵直通急行",
+      "region": "九州・福岡市／太宰府市",
+      "category": "交通",
+      "announcementDate": "西鐵網頁未標原始公告日；鐵道頻道2026/12/26 16:10日本時間報導。新聞稿PDF未成功開啟，不猜公告日期。",
+      "eventDate": "2027/1/1–1/3（日本時間）；12/31深夜另有臨時電車，須分開查表。",
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 13,
+        "實用性": 15,
+        "稀缺性": 7,
+        "視覺吸引力": 4,
+        "標題吸引力": 5,
+        "延伸內容價值": 4
+      },
+      "score": 86,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "超過7天／原公告日未確認的例外：三天後開始的重大行前交通提醒；12/26媒體日期不冒充新公告，未證實今天大量討論。",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "2026/12/30 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）",
+      "why": "台灣旅客常從博多或國際線航廈前往太宰府；停駛會直接改變元旦行程，轉傳同行者的用途明確。排名是內容判斷，不是社群熱榜。",
+      "facts": [
+        "西鐵年末年始巴士頁確認：博多巴士總站—福岡機場國際線—太宰府的ライナー「旅人」，2027/1/1–1/3全班停駛。",
+        "官方鐵道頁確認1/1–1/3西鐵福岡（天神）—太宰府直通急行「初詣号」；西鐵二日市—太宰府普通車也增班。",
+        "一般日的巴士攻略不能當新年運行依據；巴士「旅人」與同名觀光電車必須分清。",
+        "12/31巴士文字頁寫平日時刻且需到站確認；搜尋索引中的地區PDF表格似有不同標示，未完成表格視覺核驗，本稿不承諾12/31巴士有車。",
+        "本稿未核定運賃、特定班次空位及個別優惠票適用；外國旅客沒有在已讀公告中被排除，仍須正常購票。"
+      ],
+      "verification": "已閱讀西鐵巴士專頁、初詣急行專頁及鐵道頻道原文，核對1/1–1/3停駛和替代電車。媒體引用西鐵資料，不稱獨立實測；12/31未解事項排除出核心結論。",
+      "sources": [
+        {
+          "label": "西鐵：年末年始路線巴士",
+          "url": "https://www.nishitetsu.jp/bus/newyear_bus1/"
+        },
+        {
+          "label": "西鐵：初詣直通急行",
+          "url": "https://www.nishitetsu.jp/train/newyear_train3/"
+        },
+        {
+          "label": "鐵道頻道12/26報導",
+          "url": "https://tetsudo-ch.com/13048379.html"
+        },
+        {
+          "label": "西鐵：大晦日臨時電車",
+          "url": "https://www.nishitetsu.jp/train/newyear_train2/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "這是停駛及替代路線提醒，讀者多已安排新年行程；未查到可確定適用三日的外部套票，不把停駛轉成購票推銷。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "若另做交通套票攻略，須核對1/1–1/3使用限制、兌換營業日、是否含西鐵與退款；未確認分潤資格。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "搜尋到Trip.com福岡攻略，開啟失敗；不是已驗證交通商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "太宰府住宿頁開啟遇JavaScript驗證；住宿也非停駛提醒的直接替代方案。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "搜尋到KKday太宰府攻略，開啟失敗；未讀到適用新年的商品，不提供推薦或自動分潤碼。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已開啟Klook福岡景點網誌，頁面是一般攻略，不是新年班次或商品條件；不列推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者、可核對讚與留言的原始貼文。搜尋索引不計分。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=dbEVaPrjVKA",
+            "label": "2026元旦太宰府遊記索引",
+            "reason": "前一年元旦的內容，不是2027年交通事件，未作互動驗證、不計分。"
+          }
+        ],
+        "queries": [
+          "\"太宰府\" \"2026\" \"12\" site:threads.com OR site:facebook.com OR site:dcard.tw OR site:ptt.cc",
+          "\"太宰府\" \"初詣\" \"2026\" site:instagram.com OR site:x.com OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "元旦從博多或福岡機場去太宰府，先別照平常攻略等「旅人」巴士。\n\n西鐵已公告：2027/1/1～1/3，太宰府ライナー「旅人」全班停駛。受影響的是博多巴士總站—福岡機場國際線—太宰府這條巴士路線。\n\n這三天可以改查西鐵電車；別把同名的觀光電車和巴士混在一起。",
+          "替代方案可以從西鐵福岡（天神）站開始查。\n\n1/1～1/3有開往太宰府的直通急行「初詣号」，不用在二日市換車；西鐵也會增加二日市—太宰府的普通車。\n\n先在官方新年時刻表選去程，再查回程；從飯店或機場到天神的接駁要另外安排。直通急行是部分班次，不能把每班電車都當成直達。",
+          "如果你的行程是12/31跨年，日期要另外看。\n\n西鐵有跨年深夜臨時電車專頁，但那和1/1～1/3白天的初詣急行是兩份安排。本次沒有完成12/31巴士表格差異的核對，因此不把它寫成保證有車。\n\n也別先買一張泛用套票就當作所有接駁都包含；新年使用限制、運賃與兌換時間要按自己的票種確認。",
+          "現在就把行程表的「博多／機場→旅人巴士」改成待查電車路線，並把去回程時刻傳給同行者。搭車當天再查看運行公告；本篇沒有保證空位或免排隊。\n\n官方日期與班次入口：\n巴士停駛：https://www.nishitetsu.jp/bus/newyear_bus1/\n初詣急行：https://www.nishitetsu.jp/train/newyear_train3/"
+        ],
+        "angles": [
+          {
+            "name": "避開撲空",
+            "opening": "元旦去太宰府，博多和機場的「旅人」巴士1/1～1/3停駛。"
+          },
+          {
+            "name": "替代路線",
+            "opening": "2027年元旦去太宰府，可以先查天神出發的直通急行。"
+          },
+          {
+            "name": "名稱辨識",
+            "opening": "太宰府的「旅人」有巴士也有電車；這次停駛公告指的是巴士。"
+          },
+          {
+            "name": "日期拆解",
+            "opening": "12/31深夜與1/1白天去太宰府，要看不同的西鐵時刻表。"
+          },
+          {
+            "name": "同行分享",
+            "opening": "如果朋友把元旦太宰府排好了，先幫他檢查交通欄有沒有寫「旅人巴士」。"
+          }
+        ],
+        "images": [
+          {
+            "description": "西鐵巴士停駛段落與新年電車時刻表可查閱；建議自行製作日期／替代路線資訊圖。官方圖片未確認可商用授權。",
+            "url": "https://www.nishitetsu.jp/bus/newyear_bus1/"
+          },
+          {
+            "description": "初詣急行官方時刻圖；引用或轉載先確認使用條款，不宣稱可商用。",
+            "url": "https://www.nishitetsu.jp/train/newyear_train3/"
+          }
+        ],
+        "extensions": [
+          "可延伸交通攻略：博多、天神與機場三個出發點的新年太宰府去回程。現階段分潤低，不推薦未核實新年適用的交通套票。"
+        ]
+      }
+    },
+    {
+      "id": "tosaden-hatsumode-pass-20261230",
+      "title": "高知初詣票今天生效：成人2,000日圓，到1/3為止，不是任選五天",
+      "region": "四國・高知市及指定巴士路線",
+      "category": "票券",
+      "announcementDate": "營運方2026/12/21；紙票與手機票12/24開賣；12/24聯合新聞稿不當成原始公告。",
+      "eventDate": "2026/12/30–2027/1/3固定五個日期（日本時間）",
+      "saleDate": "2026/12/24–2027/1/3",
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 15,
+        "社群討論潛力": 10,
+        "實用性": 15,
+        "稀缺性": 7,
+        "視覺吸引力": 5,
+        "標題吸引力": 4,
+        "延伸內容價值": 4
+      },
+      "score": 80,
+      "stars": {
+        "viral": 3,
+        "save": 5,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "今天生效的舊公告例外；原公告12/21超過7天。未證實今天大量討論。",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "2026/12/30 12:30 Asia/Taipei（編輯建議，無帳號歷史數據）",
+      "why": "適合已在高知跨年的旅客，固定有效日期與排除機場巴士是容易買錯的條件；受眾小於福岡但實用性高。",
+      "facts": [
+        "新春初詣きっぷ成人2,000日圓、小人1,000日圓；有效期固定12/30–1/3，不從啟用日起再延長五天。",
+        "涵蓋とさでん電車與巴士全線、県交北部交通全線、高知東部交通安芸線；高速、機場聯絡、MY遊、土佐市ドラゴン、臨時及活動巴士除外。",
+        "有紙票與Jorudan手機票；手機票須安裝應用程式、購買正確票種、上車前啟用，下車依指示出示有效畫面。",
+        "營運方明載12/30起不接受退款；未見國籍限制，但海外裝置下載與個別付款卡未實測。",
+        "單日且只搭市內電車未必需要2,000日圓票；手機票頁另列市內一日券成人500日圓，區間不同，須依路線比較。"
+      ],
+      "verification": "讀取營運方12/21原公告、Jorudan銷售頁與railf12/21原文；核心日期、價格、範圍及退款規定一致。railf引用官方資料，不稱兩次獨立採訪。",
+      "sources": [
+        {
+          "label": "とさでん12/21原公告",
+          "url": "https://www.tosaden.co.jp/info/dtl.php?ID=2576"
+        },
+        {
+          "label": "Jorudan官方手機票頁",
+          "url": "https://ticket.jorudan.co.jp/tosaden/train/ja/"
+        },
+        {
+          "label": "railf鐵道ファン12/21報導",
+          "url": "https://railf.jp/news/2026/12/21/195000.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "主要購買入口是營運方／Jorudan，剩餘使用期短；沒有證據四平台販售同票，不適合用無關飯店或一日遊取代。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "若日後找到同票商品，須核對固定有效期、排除路線、退款及分潤資格；不以一般高知交通票代替。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者、可核對讚與留言的原始貼文。搜尋索引不計分。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "\"新春初詣きっぷ\" \"2026\" site:x.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com",
+          "\"高知\" \"初詣きっぷ\" site:threads.com OR site:facebook.com OR site:ptt.cc OR site:dcard.tw"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "高知跨年交通票今天開始用，但「五日券」不是任選五天。\n\nとさでん「新春初詣きっぷ」成人2,000日圓、小人1,000日圓，有效日期固定在2026/12/30～2027/1/3。\n\n如果1/2才到高知，就只剩1/2、1/3可以用，不會從你啟用那天重新算五天。適合已排好這段時間高知行程的人先算搭車需求。",
+          "可以搭哪些車？\n\n• とさでん的電車與巴士全線\n• 県交北部交通全線\n• 高知東部交通的安芸線\n\n但高速巴士、機場聯絡巴士、MY遊巴士、土佐市ドラゴン巴士，以及臨時和活動巴士不包含。不要看到「全線」就把機場接送也算進去，規劃去景點時要先核對承運公司和路線。",
+          "購買可選紙票，或Jorudan手機票。紙票可到はりまや橋服務中心、高知站巴士總站等指定窗口，先查年末年始營業時間。\n\n手機票則從官方頁進入應用程式，選「新春初詣きっぷ」，上車前啟用，依頁面指示在下車時出示有效票面。不同一日券、24小時券都在同頁，別選錯。\n\n官方未列國籍限制；海外手機與個別付款卡能否順利使用，這次沒有實測。",
+          "最後先確認行程再買：官方寫明12/30起不能退款。\n\n若只待一天、只搭市內電車，也可比較成人500日圓的市內一日券；它的適用區間不同，不能直接拿來替代全線票。把確定會搭的路線列出來，再決定哪張適合。\n\n規則：https://www.tosaden.co.jp/info/dtl.php?ID=2576\n手機票與使用方式：https://ticket.jorudan.co.jp/tosaden/train/ja/"
+        ],
+        "angles": [
+          {
+            "name": "有效期避雷",
+            "opening": "高知2,000日圓初詣票今天生效，但不是啟用後任選五天。"
+          },
+          {
+            "name": "路線邊界",
+            "opening": "高知「電車、巴士全線」初詣票，不包含機場聯絡巴士。"
+          },
+          {
+            "name": "短行程比較",
+            "opening": "只在高知待一天，先別直接買五日初詣票。"
+          },
+          {
+            "name": "購票操作",
+            "opening": "高知初詣票可用手機買；同頁有多種票，名稱和日期要一起看。"
+          },
+          {
+            "name": "退款提醒",
+            "opening": "今天開始用的高知初詣票，也從今天起不能退款。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方票券海報、適用路線資料可作核對；以自製『固定日期＋排除路線』圖最易讀。原圖商用授權未確認。",
+            "url": "https://www.tosaden.co.jp/info/dtl.php?ID=2576"
+          },
+          {
+            "description": "手機票頁的購買與出示畫面可查找；勿將示意圖冒充實際有效票券。",
+            "url": "https://ticket.jorudan.co.jp/tosaden/train/ja/"
+          }
+        ],
+        "extensions": [
+          "可延伸高知一日券、24小時券與初詣票適用範圍比較；本期不加入分潤商品，Jorudan是否提供可用聯盟方案未確認。"
+        ]
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "dazaifu-newyear-transport-2027",
+      "title": "元旦去太宰府：1/1–1/3「旅人」巴士停駛，改查西鐵直通急行",
+      "region": "九州・福岡市／太宰府市",
+      "category": "交通",
+      "announcementDate": "西鐵網頁未標原始公告日；鐵道頻道2026/12/26 16:10日本時間報導。新聞稿PDF未成功開啟，不猜公告日期。",
+      "eventDate": "2027/1/1–1/3（日本時間）；12/31深夜另有臨時電車，須分開查表。",
+      "scoreBreakdown": {
+        "即時性": 18,
+        "台灣旅客相關性": 20,
+        "社群討論潛力": 13,
+        "實用性": 15,
+        "稀缺性": 7,
+        "視覺吸引力": 4,
+        "標題吸引力": 5,
+        "延伸內容價值": 4
+      },
+      "score": 86,
+      "stars": {
+        "viral": 4,
+        "save": 5,
+        "share": 5
+      },
+      "risk": "中",
+      "freshness": "超過7天／原公告日未確認的例外：三天後開始的重大行前交通提醒；12/26媒體日期不冒充新公告，未證實今天大量討論。",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "2026/12/30 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）",
+      "why": "台灣旅客常從博多或國際線航廈前往太宰府；停駛會直接改變元旦行程，轉傳同行者的用途明確。排名是內容判斷，不是社群熱榜。",
+      "facts": [
+        "西鐵年末年始巴士頁確認：博多巴士總站—福岡機場國際線—太宰府的ライナー「旅人」，2027/1/1–1/3全班停駛。",
+        "官方鐵道頁確認1/1–1/3西鐵福岡（天神）—太宰府直通急行「初詣号」；西鐵二日市—太宰府普通車也增班。",
+        "一般日的巴士攻略不能當新年運行依據；巴士「旅人」與同名觀光電車必須分清。",
+        "12/31巴士文字頁寫平日時刻且需到站確認；搜尋索引中的地區PDF表格似有不同標示，未完成表格視覺核驗，本稿不承諾12/31巴士有車。",
+        "本稿未核定運賃、特定班次空位及個別優惠票適用；外國旅客沒有在已讀公告中被排除，仍須正常購票。"
+      ],
+      "verification": "已閱讀西鐵巴士專頁、初詣急行專頁及鐵道頻道原文，核對1/1–1/3停駛和替代電車。媒體引用西鐵資料，不稱獨立實測；12/31未解事項排除出核心結論。",
+      "sources": [
+        {
+          "label": "西鐵：年末年始路線巴士",
+          "url": "https://www.nishitetsu.jp/bus/newyear_bus1/"
+        },
+        {
+          "label": "西鐵：初詣直通急行",
+          "url": "https://www.nishitetsu.jp/train/newyear_train3/"
+        },
+        {
+          "label": "鐵道頻道12/26報導",
+          "url": "https://tetsudo-ch.com/13048379.html"
+        },
+        {
+          "label": "西鐵：大晦日臨時電車",
+          "url": "https://www.nishitetsu.jp/train/newyear_train2/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "這是停駛及替代路線提醒，讀者多已安排新年行程；未查到可確定適用三日的外部套票，不把停駛轉成購票推銷。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "若另做交通套票攻略，須核對1/1–1/3使用限制、兌換營業日、是否含西鐵與退款；未確認分潤資格。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "搜尋到Trip.com福岡攻略，開啟失敗；不是已驗證交通商品。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "太宰府住宿頁開啟遇JavaScript驗證；住宿也非停駛提醒的直接替代方案。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "搜尋到KKday太宰府攻略，開啟失敗；未讀到適用新年的商品，不提供推薦或自動分潤碼。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已開啟Klook福岡景點網誌，頁面是一般攻略，不是新年班次或商品條件；不列推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者、可核對讚與留言的原始貼文。搜尋索引不計分。",
+        "evidence": [],
+        "leads": [
+          {
+            "url": "https://www.youtube.com/watch?v=dbEVaPrjVKA",
+            "label": "2026元旦太宰府遊記索引",
+            "reason": "前一年元旦的內容，不是2027年交通事件，未作互動驗證、不計分。"
+          }
+        ],
+        "queries": [
+          "\"太宰府\" \"2026\" \"12\" site:threads.com OR site:facebook.com OR site:dcard.tw OR site:ptt.cc",
+          "\"太宰府\" \"初詣\" \"2026\" site:instagram.com OR site:x.com OR site:youtube.com OR site:tiktok.com"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "元旦從博多或福岡機場去太宰府，先別照平常攻略等「旅人」巴士。\n\n西鐵已公告：2027/1/1～1/3，太宰府ライナー「旅人」全班停駛。受影響的是博多巴士總站—福岡機場國際線—太宰府這條巴士路線。\n\n這三天可以改查西鐵電車；別把同名的觀光電車和巴士混在一起。",
+          "替代方案可以從西鐵福岡（天神）站開始查。\n\n1/1～1/3有開往太宰府的直通急行「初詣号」，不用在二日市換車；西鐵也會增加二日市—太宰府的普通車。\n\n先在官方新年時刻表選去程，再查回程；從飯店或機場到天神的接駁要另外安排。直通急行是部分班次，不能把每班電車都當成直達。",
+          "如果你的行程是12/31跨年，日期要另外看。\n\n西鐵有跨年深夜臨時電車專頁，但那和1/1～1/3白天的初詣急行是兩份安排。本次沒有完成12/31巴士表格差異的核對，因此不把它寫成保證有車。\n\n也別先買一張泛用套票就當作所有接駁都包含；新年使用限制、運賃與兌換時間要按自己的票種確認。",
+          "現在就把行程表的「博多／機場→旅人巴士」改成待查電車路線，並把去回程時刻傳給同行者。搭車當天再查看運行公告；本篇沒有保證空位或免排隊。\n\n官方日期與班次入口：\n巴士停駛：https://www.nishitetsu.jp/bus/newyear_bus1/\n初詣急行：https://www.nishitetsu.jp/train/newyear_train3/"
+        ],
+        "angles": [
+          {
+            "name": "避開撲空",
+            "opening": "元旦去太宰府，博多和機場的「旅人」巴士1/1～1/3停駛。"
+          },
+          {
+            "name": "替代路線",
+            "opening": "2027年元旦去太宰府，可以先查天神出發的直通急行。"
+          },
+          {
+            "name": "名稱辨識",
+            "opening": "太宰府的「旅人」有巴士也有電車；這次停駛公告指的是巴士。"
+          },
+          {
+            "name": "日期拆解",
+            "opening": "12/31深夜與1/1白天去太宰府，要看不同的西鐵時刻表。"
+          },
+          {
+            "name": "同行分享",
+            "opening": "如果朋友把元旦太宰府排好了，先幫他檢查交通欄有沒有寫「旅人巴士」。"
+          }
+        ],
+        "images": [
+          {
+            "description": "西鐵巴士停駛段落與新年電車時刻表可查閱；建議自行製作日期／替代路線資訊圖。官方圖片未確認可商用授權。",
+            "url": "https://www.nishitetsu.jp/bus/newyear_bus1/"
+          },
+          {
+            "description": "初詣急行官方時刻圖；引用或轉載先確認使用條款，不宣稱可商用。",
+            "url": "https://www.nishitetsu.jp/train/newyear_train3/"
+          }
+        ],
+        "extensions": [
+          "可延伸交通攻略：博多、天神與機場三個出發點的新年太宰府去回程。現階段分潤低，不推薦未核實新年適用的交通套票。"
+        ]
+      }
+    },
+    {
+      "id": "tosaden-hatsumode-pass-20261230",
+      "title": "高知初詣票今天生效：成人2,000日圓，到1/3為止，不是任選五天",
+      "region": "四國・高知市及指定巴士路線",
+      "category": "票券",
+      "announcementDate": "營運方2026/12/21；紙票與手機票12/24開賣；12/24聯合新聞稿不當成原始公告。",
+      "eventDate": "2026/12/30–2027/1/3固定五個日期（日本時間）",
+      "saleDate": "2026/12/24–2027/1/3",
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 15,
+        "社群討論潛力": 10,
+        "實用性": 15,
+        "稀缺性": 7,
+        "視覺吸引力": 5,
+        "標題吸引力": 4,
+        "延伸內容價值": 4
+      },
+      "score": 80,
+      "stars": {
+        "viral": 3,
+        "save": 5,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "今天生效的舊公告例外；原公告12/21超過7天。未證實今天大量討論。",
+      "lifecycle": "3天",
+      "publishDecision": "現在發",
+      "publishAt": "2026/12/30 12:30 Asia/Taipei（編輯建議，無帳號歷史數據）",
+      "why": "適合已在高知跨年的旅客，固定有效日期與排除機場巴士是容易買錯的條件；受眾小於福岡但實用性高。",
+      "facts": [
+        "新春初詣きっぷ成人2,000日圓、小人1,000日圓；有效期固定12/30–1/3，不從啟用日起再延長五天。",
+        "涵蓋とさでん電車與巴士全線、県交北部交通全線、高知東部交通安芸線；高速、機場聯絡、MY遊、土佐市ドラゴン、臨時及活動巴士除外。",
+        "有紙票與Jorudan手機票；手機票須安裝應用程式、購買正確票種、上車前啟用，下車依指示出示有效畫面。",
+        "營運方明載12/30起不接受退款；未見國籍限制，但海外裝置下載與個別付款卡未實測。",
+        "單日且只搭市內電車未必需要2,000日圓票；手機票頁另列市內一日券成人500日圓，區間不同，須依路線比較。"
+      ],
+      "verification": "讀取營運方12/21原公告、Jorudan銷售頁與railf12/21原文；核心日期、價格、範圍及退款規定一致。railf引用官方資料，不稱兩次獨立採訪。",
+      "sources": [
+        {
+          "label": "とさでん12/21原公告",
+          "url": "https://www.tosaden.co.jp/info/dtl.php?ID=2576"
+        },
+        {
+          "label": "Jorudan官方手機票頁",
+          "url": "https://ticket.jorudan.co.jp/tosaden/train/ja/"
+        },
+        {
+          "label": "railf鐵道ファン12/21報導",
+          "url": "https://railf.jp/news/2026/12/21/195000.html"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "主要購買入口是營運方／Jorudan，剩餘使用期短；沒有證據四平台販售同票，不適合用無關飯店或一日遊取代。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "若日後找到同票商品，須核對固定有效期、排除路線、退款及分潤資格；不以一般高知交通票代替。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "熱度未確認；未取得48小時內兩位不同作者、可核對讚與留言的原始貼文。搜尋索引不計分。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "\"新春初詣きっぷ\" \"2026\" site:x.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com",
+          "\"高知\" \"初詣きっぷ\" site:threads.com OR site:facebook.com OR site:ptt.cc OR site:dcard.tw"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "高知跨年交通票今天開始用，但「五日券」不是任選五天。\n\nとさでん「新春初詣きっぷ」成人2,000日圓、小人1,000日圓，有效日期固定在2026/12/30～2027/1/3。\n\n如果1/2才到高知，就只剩1/2、1/3可以用，不會從你啟用那天重新算五天。適合已排好這段時間高知行程的人先算搭車需求。",
+          "可以搭哪些車？\n\n• とさでん的電車與巴士全線\n• 県交北部交通全線\n• 高知東部交通的安芸線\n\n但高速巴士、機場聯絡巴士、MY遊巴士、土佐市ドラゴン巴士，以及臨時和活動巴士不包含。不要看到「全線」就把機場接送也算進去，規劃去景點時要先核對承運公司和路線。",
+          "購買可選紙票，或Jorudan手機票。紙票可到はりまや橋服務中心、高知站巴士總站等指定窗口，先查年末年始營業時間。\n\n手機票則從官方頁進入應用程式，選「新春初詣きっぷ」，上車前啟用，依頁面指示在下車時出示有效票面。不同一日券、24小時券都在同頁，別選錯。\n\n官方未列國籍限制；海外手機與個別付款卡能否順利使用，這次沒有實測。",
+          "最後先確認行程再買：官方寫明12/30起不能退款。\n\n若只待一天、只搭市內電車，也可比較成人500日圓的市內一日券；它的適用區間不同，不能直接拿來替代全線票。把確定會搭的路線列出來，再決定哪張適合。\n\n規則：https://www.tosaden.co.jp/info/dtl.php?ID=2576\n手機票與使用方式：https://ticket.jorudan.co.jp/tosaden/train/ja/"
+        ],
+        "angles": [
+          {
+            "name": "有效期避雷",
+            "opening": "高知2,000日圓初詣票今天生效，但不是啟用後任選五天。"
+          },
+          {
+            "name": "路線邊界",
+            "opening": "高知「電車、巴士全線」初詣票，不包含機場聯絡巴士。"
+          },
+          {
+            "name": "短行程比較",
+            "opening": "只在高知待一天，先別直接買五日初詣票。"
+          },
+          {
+            "name": "購票操作",
+            "opening": "高知初詣票可用手機買；同頁有多種票，名稱和日期要一起看。"
+          },
+          {
+            "name": "退款提醒",
+            "opening": "今天開始用的高知初詣票，也從今天起不能退款。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方票券海報、適用路線資料可作核對；以自製『固定日期＋排除路線』圖最易讀。原圖商用授權未確認。",
+            "url": "https://www.tosaden.co.jp/info/dtl.php?ID=2576"
+          },
+          {
+            "description": "手機票頁的購買與出示畫面可查找；勿將示意圖冒充實際有效票券。",
+            "url": "https://ticket.jorudan.co.jp/tosaden/train/ja/"
+          }
+        ],
+        "extensions": [
+          "可延伸高知一日券、24小時券與初詣票適用範圍比較；本期不加入分潤商品，Jorudan是否提供可用聯盟方案未確認。"
+        ]
+      }
+    },
+    {
+      "id": "lead-20261230-1",
+      "title": "北陸冬季道路提醒",
+      "category": "交通",
+      "region": "北陸",
+      "announcementDate": "12/28（索引）",
+      "eventDate": "年末年始",
+      "sources": [
+        {
+          "label": "候選原始連結（讀取深度見說明）",
+          "url": "https://www.hrr.mlit.go.jp/press/2026/12/261228dourobu.pdf"
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "原公告日期／時效尚未完成核定；不是已確認新公告",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "PDF開啟失敗；不能把裝備提醒寫成當日封路。",
+      "verification": "PDF開啟失敗；不能把裝備提醒寫成當日封路。",
+      "notSelectedReason": "PDF開啟失敗；不能把裝備提醒寫成當日封路。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未達本期查核／時效條件，暫不評商業適合度。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "PDF開啟失敗；不能把裝備提醒寫成當日封路。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "未完成逐題社群查核，不計分。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "lead-20261230-2",
+      "title": "NEXCO年末壅塞預測",
+      "category": "交通",
+      "region": "全國",
+      "announcementDate": "原公告日待查",
+      "eventDate": "12/30及1/2–3預測尖峰",
+      "sources": [
+        {
+          "label": "候選原始連結（讀取深度見說明）",
+          "url": "https://www.c-nexco.co.jp/corporate/pressroom/news_release/6726.html"
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "原公告日期／時效尚未完成核定；不是已確認新公告",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已開原頁，未完成第二來源及具體區間核對；預測不是即時觀測。",
+      "verification": "已開原頁，未完成第二來源及具體區間核對；預測不是即時觀測。",
+      "notSelectedReason": "已開原頁，未完成第二來源及具體區間核對；預測不是即時觀測。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未達本期查核／時效條件，暫不評商業適合度。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已開原頁，未完成第二來源及具體區間核對；預測不是即時觀測。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "未完成逐題社群查核，不計分。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "lead-20261230-3",
+      "title": "西武年末年始班表",
+      "category": "交通",
+      "region": "東京／埼玉",
+      "announcementDate": "原公告日待查",
+      "eventDate": "12/30–1/3線索",
+      "sources": [
+        {
+          "label": "候選原始連結（讀取深度見說明）",
+          "url": "https://www.seiburailway.jp.id201142.cas.iijcdn.jp/file.jsp?id=29017"
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "原公告日期／時效尚未完成核定；不是已確認新公告",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "PDF未能開啟，未達交叉查核條件。",
+      "verification": "PDF未能開啟，未達交叉查核條件。",
+      "notSelectedReason": "PDF未能開啟，未達交叉查核條件。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未達本期查核／時效條件，暫不評商業適合度。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "PDF未能開啟，未達交叉查核條件。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "未完成逐題社群查核，不計分。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "lead-20261230-4",
+      "title": "JR九州混雜預報",
+      "category": "交通",
+      "region": "九州",
+      "announcementDate": "11/27；12/4更新",
+      "eventDate": "12/29–30下行、1/2–3上行預測",
+      "sources": [
+        {
+          "label": "候選原始連結（讀取深度見說明）",
+          "url": "https://www.jrkyushu.co.jp/news/__icsFiles/afieldfile/2026/12/04/20261127_1204_Crowd_Forecast_Calendar.pdf"
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "原公告日期／時效尚未完成核定；不是已確認新公告",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已讀官方，未核第二來源及當前空位；729班是整個年末年始，不是今天加開。",
+      "verification": "已讀官方，未核第二來源及當前空位；729班是整個年末年始，不是今天加開。",
+      "notSelectedReason": "已讀官方，未核第二來源及當前空位；729班是整個年末年始，不是今天加開。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未達本期查核／時效條件，暫不評商業適合度。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已讀官方，未核第二來源及當前空位；729班是整個年末年始，不是今天加開。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "未完成逐題社群查核，不計分。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "lead-20261230-5",
+      "title": "藏王樹冰點燈",
+      "category": "季節情報",
+      "region": "東北山形",
+      "announcementDate": "JNTO月曆；首發日待查",
+      "eventDate": "12/30–1/3等指定日線索",
+      "sources": [
+        {
+          "label": "候選原始連結（讀取深度見說明）",
+          "url": "https://partners-pamph.jnto.go.jp/simg/pamph/3078.pdf#page=1"
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "原公告日期／時效尚未完成核定；不是已確認新公告",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已開JNTO月曆，未確認今日纜車、天候及樹冰現況。",
+      "verification": "已開JNTO月曆，未確認今日纜車、天候及樹冰現況。",
+      "notSelectedReason": "已開JNTO月曆，未確認今日纜車、天候及樹冰現況。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未達本期查核／時效條件，暫不評商業適合度。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已開JNTO月曆，未確認今日纜車、天候及樹冰現況。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "未完成逐題社群查核，不計分。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "lead-20261230-6",
+      "title": "富良野年末滑雪燈光活動線索",
+      "category": "季節情報",
+      "region": "北海道",
+      "announcementDate": "待查",
+      "eventDate": "年末；日期待查",
+      "sources": [
+        {
+          "label": "候選原始連結（讀取深度見說明）",
+          "url": "https://rapinc.co.jp/event-inbox/events/?pref=hokkaido"
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "原公告日期／時效尚未完成核定；不是已確認新公告",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "只有彙整索引，未讀主辦原頁，不推薦。",
+      "verification": "只有彙整索引，未讀主辦原頁，不推薦。",
+      "notSelectedReason": "只有彙整索引，未讀主辦原頁，不推薦。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未達本期查核／時效條件，暫不評商業適合度。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "只有彙整索引，未讀主辦原頁，不推薦。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "未完成逐題社群查核，不計分。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "lead-20261230-7",
+      "title": "沖繩東方酒店年末活動",
+      "category": "住宿",
+      "region": "沖繩名護",
+      "announcementDate": "原公告待查；觀光局12/24更新不是首發",
+      "eventDate": "12/30–1/2",
+      "sources": [
+        {
+          "label": "候選原始連結（讀取深度見說明）",
+          "url": "https://www.okinawa.oriental-hotels.com/news/946/"
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "原公告日期／時效尚未完成核定；不是已確認新公告",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已開官方及觀光局，活動日期吻合；各節目參加資格、費用、當日狀態未完成核對。",
+      "verification": "已開官方及觀光局，活動日期吻合；各節目參加資格、費用、當日狀態未完成核對。",
+      "notSelectedReason": "已開官方及觀光局，活動日期吻合；各節目參加資格、費用、當日狀態未完成核對。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未達本期查核／時效條件，暫不評商業適合度。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已開官方及觀光局，活動日期吻合；各節目參加資格、費用、當日狀態未完成核對。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "未完成逐題社群查核，不計分。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "lead-20261230-8",
+      "title": "Southern Beach新年活動",
+      "category": "住宿",
+      "region": "沖繩糸滿",
+      "announcementDate": "原公告日待查",
+      "eventDate": "12/31–1/2",
+      "sources": [
+        {
+          "label": "候選原始連結（讀取深度見說明）",
+          "url": "https://www.southernbeach-okinawa.com/news/74/"
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "原公告日期／時效尚未完成核定；不是已確認新公告",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已開官方；住客限定，第二來源及房況未確認，臨時訂房時間短。",
+      "verification": "已開官方；住客限定，第二來源及房況未確認，臨時訂房時間短。",
+      "notSelectedReason": "已開官方；住客限定，第二來源及房況未確認，臨時訂房時間短。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未達本期查核／時效條件，暫不評商業適合度。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已開官方；住客限定，第二來源及房況未確認，臨時訂房時間短。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "未完成逐題社群查核，不計分。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "lead-20261230-9",
+      "title": "呉冬季花火",
+      "category": "活動",
+      "region": "中國地方・廣島呉",
+      "announcementDate": "12/15",
+      "eventDate": "12/19",
+      "sources": [
+        {
+          "label": "候選原始連結（讀取深度見說明）",
+          "url": "https://www.city.kure.lg.jp/uploaded/attachment/116281.pdf#page=1"
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "過期排除",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已讀官方PDF，活動已過期，排除。",
+      "verification": "已讀官方PDF，活動已過期，排除。",
+      "notSelectedReason": "已讀官方PDF，活動已過期，排除。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未達本期查核／時效條件，暫不評商業適合度。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已讀官方PDF，活動已過期，排除。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "未完成逐題社群查核，不計分。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "lead-20261230-10",
+      "title": "寶登山動物園新愛稱與優惠",
+      "category": "活動",
+      "region": "埼玉長瀞",
+      "announcementDate": "媒體12/30 09:00；原公告待查",
+      "eventDate": "1/1–1/3優惠線索",
+      "sources": [
+        {
+          "label": "候選原始連結（讀取深度見說明）",
+          "url": "https://tetsudo-ch.com/13048229.html"
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "原公告日期／時效尚未完成核定；不是已確認新公告",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已讀媒體：屬羊及姓名含羊優惠有條件，未核官方及外國證件，不能寫成人人免費。",
+      "verification": "已讀媒體：屬羊及姓名含羊優惠有條件，未核官方及外國證件，不能寫成人人免費。",
+      "notSelectedReason": "已讀媒體：屬羊及姓名含羊優惠有條件，未核官方及外國證件，不能寫成人人免費。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未達本期查核／時效條件，暫不評商業適合度。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已讀媒體：屬羊及姓名含羊優惠有條件，未核官方及外國證件，不能寫成人人免費。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "未完成逐題社群查核，不計分。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "lead-20261230-11",
+      "title": "ソレイユの丘新年活動",
+      "category": "活動",
+      "region": "神奈川橫須賀",
+      "announcementDate": "媒體12/30；原公告待查",
+      "eventDate": "1/1–1/11線索",
+      "sources": [
+        {
+          "label": "候選原始連結（讀取深度見說明）",
+          "url": "https://tetsudo-ch.com/13048563.html"
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "原公告日期／時效尚未完成核定；不是已確認新公告",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已開媒體，未完成主辦費用及節目條件交叉核對。",
+      "verification": "已開媒體，未完成主辦費用及節目條件交叉核對。",
+      "notSelectedReason": "已開媒體，未完成主辦費用及節目條件交叉核對。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未達本期查核／時效條件，暫不評商業適合度。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已開媒體，未完成主辦費用及節目條件交叉核對。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "未完成逐題社群查核，不計分。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "lead-20261230-12",
+      "title": "淺草暖桌屋台祭",
+      "category": "美食",
+      "region": "東京淺草",
+      "announcementDate": "媒體12/29；原公告待查",
+      "eventDate": "開催中；完整日期待查",
+      "sources": [
+        {
+          "label": "候選原始連結（讀取深度見說明）",
+          "url": "https://tetsudo-ch.com/13048701.html"
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "原公告日期／時效尚未完成核定；不是已確認新公告",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已開媒體，未核餐點、座位費及年末營業，不宣稱免費。",
+      "verification": "已開媒體，未核餐點、座位費及年末營業，不宣稱免費。",
+      "notSelectedReason": "已開媒體，未核餐點、座位費及年末營業，不宣稱免費。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未達本期查核／時效條件，暫不評商業適合度。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已開媒體，未核餐點、座位費及年末營業，不宣稱免費。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "未完成逐題社群查核，不計分。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "lead-20261230-13",
+      "title": "關西跨年電車安排",
+      "category": "交通",
+      "region": "京都／大阪／神戶",
+      "announcementDate": "媒體12/26；各公司公告待查",
+      "eventDate": "12/31夜–1/1",
+      "sources": [
+        {
+          "label": "候選原始連結（讀取深度見說明）",
+          "url": "https://tetsudo-ch.com/13047373.html"
+        }
+      ],
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "score": null,
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "原公告日期／時效尚未完成核定；不是已確認新公告",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "why": "已開媒體，未逐公司核對終夜與延長，不能把三時左右當各站末班。",
+      "verification": "已開媒體，未逐公司核對終夜與延長，不能把三時左右當各站末班。",
+      "notSelectedReason": "已開媒體，未逐公司核對終夜與延長，不能把三時左右當各站末班。",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "未達本期查核／時效條件，暫不評商業適合度。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "已開媒體，未逐公司核對終夜與延長，不能把三時左右當各站末班。",
+        "assessedOn": "2026-12-30"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "未入選；未逐題查閱商品，不提供未核推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2026-12-30T10:03:46+08:00",
+        "summary": "未完成逐題社群查核，不計分。",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    }
+  ],
+  "socialResearch": {
+    "checkedAt": "2026-12-30T10:03:46+08:00",
+    "windowHours": 48,
+    "methodVersion": "public-sample-v1",
+    "limitation": "沒有兩位不同作者、近48小時原始貼文且讚與留言均可核對的樣本。Facebook與TikTok回報robots限制；其他平台搜尋未取得有效原文，不代表沒人討論。YouTube找到前一年元旦內容而排除。未完成15題逐題社群查核，searchedTopicCount記2。",
+    "searchedTopicCount": 2,
+    "qualifiedTopicCount": 0,
+    "platformAccess": [
+      {
+        "platform": "Threads",
+        "status": "搜尋未取得本事件合格近期原始樣本"
+      },
+      {
+        "platform": "Facebook",
+        "status": "工具回報robots限制"
+      },
+      {
+        "platform": "Instagram",
+        "status": "搜尋未取得本事件合格近期原始樣本"
+      },
+      {
+        "platform": "Dcard",
+        "status": "搜尋未取得本事件合格近期原始樣本"
+      },
+      {
+        "platform": "PTT",
+        "status": "搜尋未取得本事件合格近期原始樣本"
+      },
+      {
+        "platform": "X",
+        "status": "搜尋未取得本事件合格近期原始樣本"
+      },
+      {
+        "platform": "TikTok",
+        "status": "工具回報robots限制"
+      },
+      {
+        "platform": "YouTube",
+        "status": "搜尋未取得本事件合格近期原始樣本"
+      }
+    ],
+    "queries": [
+      "\"太宰府\" \"2026\" \"12\" site:threads.com OR site:facebook.com OR site:dcard.tw OR site:ptt.cc",
+      "\"太宰府\" \"初詣\" \"2026\" site:instagram.com OR site:x.com OR site:youtube.com OR site:tiktok.com",
+      "\"新春初詣きっぷ\" \"2026\" site:x.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com",
+      "\"高知\" \"初詣きっぷ\" site:threads.com OR site:facebook.com OR site:ptt.cc OR site:dcard.tw"
+    ]
+  },
+  "platformResearch": {
+    "checkedAt": "2026-12-30T10:03:46+08:00",
+    "queries": [
+      "太宰府 交通 site:trip.com OR site:booking.com OR site:kkday.com OR site:klook.com",
+      "\"太宰府\" \"交通\" site:booking.com",
+      "\"とさでん\" \"初詣\" site:kkday.com OR site:klook.com OR site:trip.com OR site:booking.com",
+      "\"高知\" \"交通\" site:trip.com OR site:booking.com OR site:kkday.com OR site:klook.com"
+    ],
+    "limitation": "尚無適用本題的已驗證商品頁；四組pages均空，不保證庫存、售價或分潤資格，不帶入cid。",
+    "leads": [
+      {
+        "url": "https://www.kkday.com/zh-hk/blog/jp-day-trips/136068/dazaifu-day-trip",
+        "reason": "攻略開啟失敗"
+      },
+      {
+        "url": "https://tw.trip.com/guide/destination/%E7%A6%8F%E5%B2%A1%E4%B8%80%E6%97%A5%E9%81%8A.html",
+        "reason": "攻略開啟失敗"
+      },
+      {
+        "url": "https://www.klook.com/zh-HK/blog/fukuoka-attractions/",
+        "reason": "已讀一般網誌，非新年商品"
+      },
+      {
+        "url": "https://www.booking.com/hotel/jp/mei-noyou-zhu-nowu-umenoyu-takenoya-tai-zai-fu.zh-tw.html",
+        "reason": "要求JavaScript驗證，未讀商品內容"
+      }
+    ]
+  },
+  "followups": [
+    {
+      "title": "太宰府12/31巴士安排",
+      "next": "24小時內補核文字頁與地區PDF差異；目前不承諾12/31巴士有車。",
+      "sources": [
+        {
+          "label": "西鐵：年末年始路線巴士",
+          "url": "https://www.nishitetsu.jp/bus/newyear_bus1/"
+        },
+        {
+          "label": "西鐵：大晦日臨時電車",
+          "url": "https://www.nishitetsu.jp/train/newyear_train2/"
+        }
+      ]
+    },
+    {
+      "title": "高知初詣票與窗口營業",
+      "next": "24–72小時追蹤窗口休業及運行公告；沒有新進展不重新包裝成新發售。",
+      "sources": [
+        {
+          "label": "とさでん12/21原公告",
+          "url": "https://www.tosaden.co.jp/info/dtl.php?ID=2576"
+        },
+        {
+          "label": "年末年始運行公告",
+          "url": "https://www.tosaden.co.jp/info/dtl.php?ID=2583"
+        }
+      ]
+    },
+    {
+      "title": "寶登山新年優惠資格",
+      "next": "元旦前查主辦公告及海外證件認定；只有媒體細節時不宣稱人人免費。",
+      "sources": [
+        {
+          "label": "今日媒體線索",
+          "url": "https://tetsudo-ch.com/13048229.html"
+        }
+      ]
+    },
+    {
+      "title": "沖繩跨年酒店活動",
+      "next": "12/31前核對住客資格及天候調整；觀察項目，不保證有房或花火必然實施。",
+      "sources": [
+        {
+          "label": "酒店官方",
+          "url": "https://www.southernbeach-okinawa.com/news/74/"
+        }
+      ]
+    }
+  ],
+  "researchText": "日本每日內容雷達\n日期：2026-12-30\n搜尋截止：2026/12/30 10:03:46 Asia/Taipei；日本11:03:46 Asia/Tokyo。\n本期15個候選／線索，2題完成核心事實交叉核對並備妥草稿，13題待查或排除；未達10題。掃描涉及北海道、東北、關東、北陸、中部／名古屋、關西、中國地方、四國、九州、沖繩，並非各類別或各區完整普查。逐題註明索引／原頁／查核狀態。未核實題八項分數、星等為null（未評估，不是0分）。兩題按編輯內容分數排序，不是社群排行榜。比對已部署12/25報告，未重複長崎寶可夢及大阪新大谷；12/26–29未發布完整報告。\n\n【今天日本發生什麼？】\n已查證：太宰府ライナー「旅人」巴士1/1–1/3全班停駛。\n已查證：同三日有天神—太宰府直通急行，和12/31深夜臨時電車分開查表。\n已查證：高知初詣票今天生效，成人2,000日圓，固定用到1/3。\n已查證：高知票不含機場聯絡等巴士，12/30起不能退款。\n候選查核：呉花火官方日期是12/19，已過期，不列今日活動。\n編輯觀察：跨年前應優先釐清日期、接駁與資格，避免一般攻略套用元旦。\n社群限制：兩題補查均無合格雙作者原始互動樣本；其他候選未完成逐題社群查核，無法建立熱榜。\n\n【編輯推薦】\n{\n  \"id\": \"dazaifu-newyear-transport-2027\",\n  \"title\": \"元旦去太宰府：1/1–1/3「旅人」巴士停駛，改查西鐵直通急行\",\n  \"score\": 86,\n  \"reason\": \"僅作編輯推薦標籤，不代選題。停駛直接影響福岡新年行程，讀者有立即修正、分享同行者及收藏官方班表的需求。\",\n  \"versusSecond\": \"高知票今天生效，但地區受眾較小；福岡巴士停駛可能讓沿用一般攻略者撲空，因此優先。\",\n  \"publishAt\": \"2026/12/30 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\",\n  \"audience\": \"在福岡跨年、元旦赴太宰府的台灣自由行旅客\",\n  \"angle\": \"停駛日期＋官方電車替代入口\",\n  \"lifecycle\": \"3天\"\n}\n\n【候選池與評分紀錄】\n八項上限20/20/15/15/10/10/5/5。分數與爆紅／收藏／分享星等是編輯預估，非已驗證熱度、觀看保證。先整理候選再選兩個查核合格題，其餘未評估，不填假分數。\n\n候選1\n{\n  \"id\": \"dazaifu-newyear-transport-2027\",\n  \"title\": \"元旦去太宰府：1/1–1/3「旅人」巴士停駛，改查西鐵直通急行\",\n  \"region\": \"九州・福岡市／太宰府市\",\n  \"category\": \"交通\",\n  \"announcementDate\": \"西鐵網頁未標原始公告日；鐵道頻道2026/12/26 16:10日本時間報導。新聞稿PDF未成功開啟，不猜公告日期。\",\n  \"eventDate\": \"2027/1/1–1/3（日本時間）；12/31深夜另有臨時電車，須分開查表。\",\n  \"scoreBreakdown\": {\n    \"即時性\": 18,\n    \"台灣旅客相關性\": 20,\n    \"社群討論潛力\": 13,\n    \"實用性\": 15,\n    \"稀缺性\": 7,\n    \"視覺吸引力\": 4,\n    \"標題吸引力\": 5,\n    \"延伸內容價值\": 4\n  },\n  \"score\": 86,\n  \"stars\": {\n    \"viral\": 4,\n    \"save\": 5,\n    \"share\": 5\n  },\n  \"risk\": \"中\",\n  \"freshness\": \"超過7天／原公告日未確認的例外：三天後開始的重大行前交通提醒；12/26媒體日期不冒充新公告，未證實今天大量討論。\",\n  \"lifecycle\": \"3天\",\n  \"publishDecision\": \"現在發\",\n  \"publishAt\": \"2026/12/30 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\",\n  \"why\": \"台灣旅客常從博多或國際線航廈前往太宰府；停駛會直接改變元旦行程，轉傳同行者的用途明確。排名是內容判斷，不是社群熱榜。\",\n  \"facts\": [\n    \"西鐵年末年始巴士頁確認：博多巴士總站—福岡機場國際線—太宰府的ライナー「旅人」，2027/1/1–1/3全班停駛。\",\n    \"官方鐵道頁確認1/1–1/3西鐵福岡（天神）—太宰府直通急行「初詣号」；西鐵二日市—太宰府普通車也增班。\",\n    \"一般日的巴士攻略不能當新年運行依據；巴士「旅人」與同名觀光電車必須分清。\",\n    \"12/31巴士文字頁寫平日時刻且需到站確認；搜尋索引中的地區PDF表格似有不同標示，未完成表格視覺核驗，本稿不承諾12/31巴士有車。\",\n    \"本稿未核定運賃、特定班次空位及個別優惠票適用；外國旅客沒有在已讀公告中被排除，仍須正常購票。\"\n  ],\n  \"verification\": \"已閱讀西鐵巴士專頁、初詣急行專頁及鐵道頻道原文，核對1/1–1/3停駛和替代電車。媒體引用西鐵資料，不稱獨立實測；12/31未解事項排除出核心結論。\",\n  \"sources\": [\n    {\n      \"label\": \"西鐵：年末年始路線巴士\",\n      \"url\": \"https://www.nishitetsu.jp/bus/newyear_bus1/\"\n    },\n    {\n      \"label\": \"西鐵：初詣直通急行\",\n      \"url\": \"https://www.nishitetsu.jp/train/newyear_train3/\"\n    },\n    {\n      \"label\": \"鐵道頻道12/26報導\",\n      \"url\": \"https://tetsudo-ch.com/13048379.html\"\n    },\n    {\n      \"label\": \"西鐵：大晦日臨時電車\",\n      \"url\": \"https://www.nishitetsu.jp/train/newyear_train2/\"\n    }\n  ],\n  \"affiliateFit\": {\n    \"level\": \"低\",\n    \"reason\": \"這是停駛及替代路線提醒，讀者多已安排新年行程；未查到可確定適用三日的外部套票，不把停駛轉成購票推銷。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"若另做交通套票攻略，須核對1/1–1/3使用限制、兌換營業日、是否含西鐵與退款；未確認分潤資格。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"搜尋到Trip.com福岡攻略，開啟失敗；不是已驗證交通商品。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"太宰府住宿頁開啟遇JavaScript驗證；住宿也非停駛提醒的直接替代方案。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"搜尋到KKday太宰府攻略，開啟失敗；未讀到適用新年的商品，不提供推薦或自動分潤碼。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"已開啟Klook福岡景點網誌，頁面是一般攻略，不是新年班次或商品條件；不列推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"熱度未確認；未取得48小時內兩位不同作者、可核對讚與留言的原始貼文。搜尋索引不計分。\",\n    \"evidence\": [],\n    \"leads\": [\n      {\n        \"url\": \"https://www.youtube.com/watch?v=dbEVaPrjVKA\",\n        \"label\": \"2026元旦太宰府遊記索引\",\n        \"reason\": \"前一年元旦的內容，不是2027年交通事件，未作互動驗證、不計分。\"\n      }\n    ],\n    \"queries\": [\n      \"\\\"太宰府\\\" \\\"2026\\\" \\\"12\\\" site:threads.com OR site:facebook.com OR site:dcard.tw OR site:ptt.cc\",\n      \"\\\"太宰府\\\" \\\"初詣\\\" \\\"2026\\\" site:instagram.com OR site:x.com OR site:youtube.com OR site:tiktok.com\"\n    ]\n  }\n}\n\n候選2\n{\n  \"id\": \"tosaden-hatsumode-pass-20261230\",\n  \"title\": \"高知初詣票今天生效：成人2,000日圓，到1/3為止，不是任選五天\",\n  \"region\": \"四國・高知市及指定巴士路線\",\n  \"category\": \"票券\",\n  \"announcementDate\": \"營運方2026/12/21；紙票與手機票12/24開賣；12/24聯合新聞稿不當成原始公告。\",\n  \"eventDate\": \"2026/12/30–2027/1/3固定五個日期（日本時間）\",\n  \"saleDate\": \"2026/12/24–2027/1/3\",\n  \"scoreBreakdown\": {\n    \"即時性\": 20,\n    \"台灣旅客相關性\": 15,\n    \"社群討論潛力\": 10,\n    \"實用性\": 15,\n    \"稀缺性\": 7,\n    \"視覺吸引力\": 5,\n    \"標題吸引力\": 4,\n    \"延伸內容價值\": 4\n  },\n  \"score\": 80,\n  \"stars\": {\n    \"viral\": 3,\n    \"save\": 5,\n    \"share\": 4\n  },\n  \"risk\": \"低\",\n  \"freshness\": \"今天生效的舊公告例外；原公告12/21超過7天。未證實今天大量討論。\",\n  \"lifecycle\": \"3天\",\n  \"publishDecision\": \"現在發\",\n  \"publishAt\": \"2026/12/30 12:30 Asia/Taipei（編輯建議，無帳號歷史數據）\",\n  \"why\": \"適合已在高知跨年的旅客，固定有效日期與排除機場巴士是容易買錯的條件；受眾小於福岡但實用性高。\",\n  \"facts\": [\n    \"新春初詣きっぷ成人2,000日圓、小人1,000日圓；有效期固定12/30–1/3，不從啟用日起再延長五天。\",\n    \"涵蓋とさでん電車與巴士全線、県交北部交通全線、高知東部交通安芸線；高速、機場聯絡、MY遊、土佐市ドラゴン、臨時及活動巴士除外。\",\n    \"有紙票與Jorudan手機票；手機票須安裝應用程式、購買正確票種、上車前啟用，下車依指示出示有效畫面。\",\n    \"營運方明載12/30起不接受退款；未見國籍限制，但海外裝置下載與個別付款卡未實測。\",\n    \"單日且只搭市內電車未必需要2,000日圓票；手機票頁另列市內一日券成人500日圓，區間不同，須依路線比較。\"\n  ],\n  \"verification\": \"讀取營運方12/21原公告、Jorudan銷售頁與railf12/21原文；核心日期、價格、範圍及退款規定一致。railf引用官方資料，不稱兩次獨立採訪。\",\n  \"sources\": [\n    {\n      \"label\": \"とさでん12/21原公告\",\n      \"url\": \"https://www.tosaden.co.jp/info/dtl.php?ID=2576\"\n    },\n    {\n      \"label\": \"Jorudan官方手機票頁\",\n      \"url\": \"https://ticket.jorudan.co.jp/tosaden/train/ja/\"\n    },\n    {\n      \"label\": \"railf鐵道ファン12/21報導\",\n      \"url\": \"https://railf.jp/news/2026/12/21/195000.html\"\n    }\n  ],\n  \"affiliateFit\": {\n    \"level\": \"低\",\n    \"reason\": \"主要購買入口是營運方／Jorudan，剩餘使用期短；沒有證據四平台販售同票，不適合用無關飯店或一日遊取代。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"若日後找到同票商品，須核對固定有效期、排除路線、退款及分潤資格；不以一般高知交通票代替。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"熱度未確認；未取得48小時內兩位不同作者、可核對讚與留言的原始貼文。搜尋索引不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": [\n      \"\\\"新春初詣きっぷ\\\" \\\"2026\\\" site:x.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com\",\n      \"\\\"高知\\\" \\\"初詣きっぷ\\\" site:threads.com OR site:facebook.com OR site:ptt.cc OR site:dcard.tw\"\n    ]\n  }\n}\n\n候選3\n{\n  \"id\": \"lead-20261230-1\",\n  \"title\": \"北陸冬季道路提醒\",\n  \"category\": \"交通\",\n  \"region\": \"北陸\",\n  \"announcementDate\": \"12/28（索引）\",\n  \"eventDate\": \"年末年始\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://www.hrr.mlit.go.jp/press/2026/12/261228dourobu.pdf\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"PDF開啟失敗；不能把裝備提醒寫成當日封路。\",\n  \"verification\": \"PDF開啟失敗；不能把裝備提醒寫成當日封路。\",\n  \"notSelectedReason\": \"PDF開啟失敗；不能把裝備提醒寫成當日封路。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"PDF開啟失敗；不能把裝備提醒寫成當日封路。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選4\n{\n  \"id\": \"lead-20261230-2\",\n  \"title\": \"NEXCO年末壅塞預測\",\n  \"category\": \"交通\",\n  \"region\": \"全國\",\n  \"announcementDate\": \"原公告日待查\",\n  \"eventDate\": \"12/30及1/2–3預測尖峰\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://www.c-nexco.co.jp/corporate/pressroom/news_release/6726.html\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已開原頁，未完成第二來源及具體區間核對；預測不是即時觀測。\",\n  \"verification\": \"已開原頁，未完成第二來源及具體區間核對；預測不是即時觀測。\",\n  \"notSelectedReason\": \"已開原頁，未完成第二來源及具體區間核對；預測不是即時觀測。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已開原頁，未完成第二來源及具體區間核對；預測不是即時觀測。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選5\n{\n  \"id\": \"lead-20261230-3\",\n  \"title\": \"西武年末年始班表\",\n  \"category\": \"交通\",\n  \"region\": \"東京／埼玉\",\n  \"announcementDate\": \"原公告日待查\",\n  \"eventDate\": \"12/30–1/3線索\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://www.seiburailway.jp.id201142.cas.iijcdn.jp/file.jsp?id=29017\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"PDF未能開啟，未達交叉查核條件。\",\n  \"verification\": \"PDF未能開啟，未達交叉查核條件。\",\n  \"notSelectedReason\": \"PDF未能開啟，未達交叉查核條件。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"PDF未能開啟，未達交叉查核條件。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選6\n{\n  \"id\": \"lead-20261230-4\",\n  \"title\": \"JR九州混雜預報\",\n  \"category\": \"交通\",\n  \"region\": \"九州\",\n  \"announcementDate\": \"11/27；12/4更新\",\n  \"eventDate\": \"12/29–30下行、1/2–3上行預測\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://www.jrkyushu.co.jp/news/__icsFiles/afieldfile/2026/12/04/20261127_1204_Crowd_Forecast_Calendar.pdf\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已讀官方，未核第二來源及當前空位；729班是整個年末年始，不是今天加開。\",\n  \"verification\": \"已讀官方，未核第二來源及當前空位；729班是整個年末年始，不是今天加開。\",\n  \"notSelectedReason\": \"已讀官方，未核第二來源及當前空位；729班是整個年末年始，不是今天加開。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已讀官方，未核第二來源及當前空位；729班是整個年末年始，不是今天加開。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選7\n{\n  \"id\": \"lead-20261230-5\",\n  \"title\": \"藏王樹冰點燈\",\n  \"category\": \"季節情報\",\n  \"region\": \"東北山形\",\n  \"announcementDate\": \"JNTO月曆；首發日待查\",\n  \"eventDate\": \"12/30–1/3等指定日線索\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://partners-pamph.jnto.go.jp/simg/pamph/3078.pdf#page=1\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已開JNTO月曆，未確認今日纜車、天候及樹冰現況。\",\n  \"verification\": \"已開JNTO月曆，未確認今日纜車、天候及樹冰現況。\",\n  \"notSelectedReason\": \"已開JNTO月曆，未確認今日纜車、天候及樹冰現況。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已開JNTO月曆，未確認今日纜車、天候及樹冰現況。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選8\n{\n  \"id\": \"lead-20261230-6\",\n  \"title\": \"富良野年末滑雪燈光活動線索\",\n  \"category\": \"季節情報\",\n  \"region\": \"北海道\",\n  \"announcementDate\": \"待查\",\n  \"eventDate\": \"年末；日期待查\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://rapinc.co.jp/event-inbox/events/?pref=hokkaido\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"只有彙整索引，未讀主辦原頁，不推薦。\",\n  \"verification\": \"只有彙整索引，未讀主辦原頁，不推薦。\",\n  \"notSelectedReason\": \"只有彙整索引，未讀主辦原頁，不推薦。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"只有彙整索引，未讀主辦原頁，不推薦。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選9\n{\n  \"id\": \"lead-20261230-7\",\n  \"title\": \"沖繩東方酒店年末活動\",\n  \"category\": \"住宿\",\n  \"region\": \"沖繩名護\",\n  \"announcementDate\": \"原公告待查；觀光局12/24更新不是首發\",\n  \"eventDate\": \"12/30–1/2\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://www.okinawa.oriental-hotels.com/news/946/\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已開官方及觀光局，活動日期吻合；各節目參加資格、費用、當日狀態未完成核對。\",\n  \"verification\": \"已開官方及觀光局，活動日期吻合；各節目參加資格、費用、當日狀態未完成核對。\",\n  \"notSelectedReason\": \"已開官方及觀光局，活動日期吻合；各節目參加資格、費用、當日狀態未完成核對。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已開官方及觀光局，活動日期吻合；各節目參加資格、費用、當日狀態未完成核對。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選10\n{\n  \"id\": \"lead-20261230-8\",\n  \"title\": \"Southern Beach新年活動\",\n  \"category\": \"住宿\",\n  \"region\": \"沖繩糸滿\",\n  \"announcementDate\": \"原公告日待查\",\n  \"eventDate\": \"12/31–1/2\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://www.southernbeach-okinawa.com/news/74/\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已開官方；住客限定，第二來源及房況未確認，臨時訂房時間短。\",\n  \"verification\": \"已開官方；住客限定，第二來源及房況未確認，臨時訂房時間短。\",\n  \"notSelectedReason\": \"已開官方；住客限定，第二來源及房況未確認，臨時訂房時間短。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已開官方；住客限定，第二來源及房況未確認，臨時訂房時間短。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選11\n{\n  \"id\": \"lead-20261230-9\",\n  \"title\": \"呉冬季花火\",\n  \"category\": \"活動\",\n  \"region\": \"中國地方・廣島呉\",\n  \"announcementDate\": \"12/15\",\n  \"eventDate\": \"12/19\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://www.city.kure.lg.jp/uploaded/attachment/116281.pdf#page=1\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"過期排除\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已讀官方PDF，活動已過期，排除。\",\n  \"verification\": \"已讀官方PDF，活動已過期，排除。\",\n  \"notSelectedReason\": \"已讀官方PDF，活動已過期，排除。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已讀官方PDF，活動已過期，排除。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選12\n{\n  \"id\": \"lead-20261230-10\",\n  \"title\": \"寶登山動物園新愛稱與優惠\",\n  \"category\": \"活動\",\n  \"region\": \"埼玉長瀞\",\n  \"announcementDate\": \"媒體12/30 09:00；原公告待查\",\n  \"eventDate\": \"1/1–1/3優惠線索\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://tetsudo-ch.com/13048229.html\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已讀媒體：屬羊及姓名含羊優惠有條件，未核官方及外國證件，不能寫成人人免費。\",\n  \"verification\": \"已讀媒體：屬羊及姓名含羊優惠有條件，未核官方及外國證件，不能寫成人人免費。\",\n  \"notSelectedReason\": \"已讀媒體：屬羊及姓名含羊優惠有條件，未核官方及外國證件，不能寫成人人免費。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已讀媒體：屬羊及姓名含羊優惠有條件，未核官方及外國證件，不能寫成人人免費。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選13\n{\n  \"id\": \"lead-20261230-11\",\n  \"title\": \"ソレイユの丘新年活動\",\n  \"category\": \"活動\",\n  \"region\": \"神奈川橫須賀\",\n  \"announcementDate\": \"媒體12/30；原公告待查\",\n  \"eventDate\": \"1/1–1/11線索\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://tetsudo-ch.com/13048563.html\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已開媒體，未完成主辦費用及節目條件交叉核對。\",\n  \"verification\": \"已開媒體，未完成主辦費用及節目條件交叉核對。\",\n  \"notSelectedReason\": \"已開媒體，未完成主辦費用及節目條件交叉核對。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已開媒體，未完成主辦費用及節目條件交叉核對。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選14\n{\n  \"id\": \"lead-20261230-12\",\n  \"title\": \"淺草暖桌屋台祭\",\n  \"category\": \"美食\",\n  \"region\": \"東京淺草\",\n  \"announcementDate\": \"媒體12/29；原公告待查\",\n  \"eventDate\": \"開催中；完整日期待查\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://tetsudo-ch.com/13048701.html\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已開媒體，未核餐點、座位費及年末營業，不宣稱免費。\",\n  \"verification\": \"已開媒體，未核餐點、座位費及年末營業，不宣稱免費。\",\n  \"notSelectedReason\": \"已開媒體，未核餐點、座位費及年末營業，不宣稱免費。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已開媒體，未核餐點、座位費及年末營業，不宣稱免費。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選15\n{\n  \"id\": \"lead-20261230-13\",\n  \"title\": \"關西跨年電車安排\",\n  \"category\": \"交通\",\n  \"region\": \"京都／大阪／神戶\",\n  \"announcementDate\": \"媒體12/26；各公司公告待查\",\n  \"eventDate\": \"12/31夜–1/1\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://tetsudo-ch.com/13047373.html\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已開媒體，未逐公司核對終夜與延長，不能把三時左右當各站末班。\",\n  \"verification\": \"已開媒體，未逐公司核對終夜與延長，不能把三時左右當各站末班。\",\n  \"notSelectedReason\": \"已開媒體，未逐公司核對終夜與延長，不能把三時左右當各站末班。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已開媒體，未逐公司核對終夜與延長，不能把三時左右當各站末班。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n【社群搜尋與限制】\n{\n  \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n  \"windowHours\": 48,\n  \"methodVersion\": \"public-sample-v1\",\n  \"limitation\": \"沒有兩位不同作者、近48小時原始貼文且讚與留言均可核對的樣本。Facebook與TikTok回報robots限制；其他平台搜尋未取得有效原文，不代表沒人討論。YouTube找到前一年元旦內容而排除。未完成15題逐題社群查核，searchedTopicCount記2。\",\n  \"searchedTopicCount\": 2,\n  \"qualifiedTopicCount\": 0,\n  \"platformAccess\": [\n    {\n      \"platform\": \"Threads\",\n      \"status\": \"搜尋未取得本事件合格近期原始樣本\"\n    },\n    {\n      \"platform\": \"Facebook\",\n      \"status\": \"工具回報robots限制\"\n    },\n    {\n      \"platform\": \"Instagram\",\n      \"status\": \"搜尋未取得本事件合格近期原始樣本\"\n    },\n    {\n      \"platform\": \"Dcard\",\n      \"status\": \"搜尋未取得本事件合格近期原始樣本\"\n    },\n    {\n      \"platform\": \"PTT\",\n      \"status\": \"搜尋未取得本事件合格近期原始樣本\"\n    },\n    {\n      \"platform\": \"X\",\n      \"status\": \"搜尋未取得本事件合格近期原始樣本\"\n    },\n    {\n      \"platform\": \"TikTok\",\n      \"status\": \"工具回報robots限制\"\n    },\n    {\n      \"platform\": \"YouTube\",\n      \"status\": \"搜尋未取得本事件合格近期原始樣本\"\n    }\n  ],\n  \"queries\": [\n    \"\\\"太宰府\\\" \\\"2026\\\" \\\"12\\\" site:threads.com OR site:facebook.com OR site:dcard.tw OR site:ptt.cc\",\n    \"\\\"太宰府\\\" \\\"初詣\\\" \\\"2026\\\" site:instagram.com OR site:x.com OR site:youtube.com OR site:tiktok.com\",\n    \"\\\"新春初詣きっぷ\\\" \\\"2026\\\" site:x.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com\",\n    \"\\\"高知\\\" \\\"初詣きっぷ\\\" site:threads.com OR site:facebook.com OR site:ptt.cc OR site:dcard.tw\"\n  ]\n}\n\n【平台頁面查核】\n{\n  \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n  \"queries\": [\n    \"太宰府 交通 site:trip.com OR site:booking.com OR site:kkday.com OR site:klook.com\",\n    \"\\\"太宰府\\\" \\\"交通\\\" site:booking.com\",\n    \"\\\"とさでん\\\" \\\"初詣\\\" site:kkday.com OR site:klook.com OR site:trip.com OR site:booking.com\",\n    \"\\\"高知\\\" \\\"交通\\\" site:trip.com OR site:booking.com OR site:kkday.com OR site:klook.com\"\n  ],\n  \"limitation\": \"尚無適用本題的已驗證商品頁；四組pages均空，不保證庫存、售價或分潤資格，不帶入cid。\",\n  \"leads\": [\n    {\n      \"url\": \"https://www.kkday.com/zh-hk/blog/jp-day-trips/136068/dazaifu-day-trip\",\n      \"reason\": \"攻略開啟失敗\"\n    },\n    {\n      \"url\": \"https://tw.trip.com/guide/destination/%E7%A6%8F%E5%B2%A1%E4%B8%80%E6%97%A5%E9%81%8A.html\",\n      \"reason\": \"攻略開啟失敗\"\n    },\n    {\n      \"url\": \"https://www.klook.com/zh-HK/blog/fukuoka-attractions/\",\n      \"reason\": \"已讀一般網誌，非新年商品\"\n    },\n    {\n      \"url\": \"https://www.booking.com/hotel/jp/mei-noyou-zhu-nowu-umenoyu-takenoya-tai-zai-fu.zh-tw.html\",\n      \"reason\": \"要求JavaScript驗證，未讀商品內容\"\n    }\n  ]\n}\n\n【明天值得持續追蹤】\n[\n  {\n    \"title\": \"太宰府12/31巴士安排\",\n    \"next\": \"24小時內補核文字頁與地區PDF差異；目前不承諾12/31巴士有車。\",\n    \"sources\": [\n      {\n        \"label\": \"西鐵：年末年始路線巴士\",\n        \"url\": \"https://www.nishitetsu.jp/bus/newyear_bus1/\"\n      },\n      {\n        \"label\": \"西鐵：大晦日臨時電車\",\n        \"url\": \"https://www.nishitetsu.jp/train/newyear_train2/\"\n      }\n    ]\n  },\n  {\n    \"title\": \"高知初詣票與窗口營業\",\n    \"next\": \"24–72小時追蹤窗口休業及運行公告；沒有新進展不重新包裝成新發售。\",\n    \"sources\": [\n      {\n        \"label\": \"とさでん12/21原公告\",\n        \"url\": \"https://www.tosaden.co.jp/info/dtl.php?ID=2576\"\n      },\n      {\n        \"label\": \"年末年始運行公告\",\n        \"url\": \"https://www.tosaden.co.jp/info/dtl.php?ID=2583\"\n      }\n    ]\n  },\n  {\n    \"title\": \"寶登山新年優惠資格\",\n    \"next\": \"元旦前查主辦公告及海外證件認定；只有媒體細節時不宣稱人人免費。\",\n    \"sources\": [\n      {\n        \"label\": \"今日媒體線索\",\n        \"url\": \"https://tetsudo-ch.com/13048229.html\"\n      }\n    ]\n  },\n  {\n    \"title\": \"沖繩跨年酒店活動\",\n    \"next\": \"12/31前核對住客資格及天候調整；觀察項目，不保證有房或花火必然實施。\",\n    \"sources\": [\n      {\n        \"label\": \"酒店官方\",\n        \"url\": \"https://www.southernbeach-okinawa.com/news/74/\"\n      }\n    ]\n  }\n]",
+  "fullText": "日本每日內容雷達\n日期：2026-12-30\n搜尋截止：2026/12/30 10:03:46 Asia/Taipei；日本11:03:46 Asia/Tokyo。\n本期15個候選／線索，2題完成核心事實交叉核對並備妥草稿，13題待查或排除；未達10題。掃描涉及北海道、東北、關東、北陸、中部／名古屋、關西、中國地方、四國、九州、沖繩，並非各類別或各區完整普查。逐題註明索引／原頁／查核狀態。未核實題八項分數、星等為null（未評估，不是0分）。兩題按編輯內容分數排序，不是社群排行榜。比對已部署12/25報告，未重複長崎寶可夢及大阪新大谷；12/26–29未發布完整報告。\n\n【今天日本發生什麼？】\n已查證：太宰府ライナー「旅人」巴士1/1–1/3全班停駛。\n已查證：同三日有天神—太宰府直通急行，和12/31深夜臨時電車分開查表。\n已查證：高知初詣票今天生效，成人2,000日圓，固定用到1/3。\n已查證：高知票不含機場聯絡等巴士，12/30起不能退款。\n候選查核：呉花火官方日期是12/19，已過期，不列今日活動。\n編輯觀察：跨年前應優先釐清日期、接駁與資格，避免一般攻略套用元旦。\n社群限制：兩題補查均無合格雙作者原始互動樣本；其他候選未完成逐題社群查核，無法建立熱榜。\n\n【編輯推薦】\n{\n  \"id\": \"dazaifu-newyear-transport-2027\",\n  \"title\": \"元旦去太宰府：1/1–1/3「旅人」巴士停駛，改查西鐵直通急行\",\n  \"score\": 86,\n  \"reason\": \"僅作編輯推薦標籤，不代選題。停駛直接影響福岡新年行程，讀者有立即修正、分享同行者及收藏官方班表的需求。\",\n  \"versusSecond\": \"高知票今天生效，但地區受眾較小；福岡巴士停駛可能讓沿用一般攻略者撲空，因此優先。\",\n  \"publishAt\": \"2026/12/30 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\",\n  \"audience\": \"在福岡跨年、元旦赴太宰府的台灣自由行旅客\",\n  \"angle\": \"停駛日期＋官方電車替代入口\",\n  \"lifecycle\": \"3天\"\n}\n\n【候選池與評分紀錄】\n八項上限20/20/15/15/10/10/5/5。分數與爆紅／收藏／分享星等是編輯預估，非已驗證熱度、觀看保證。先整理候選再選兩個查核合格題，其餘未評估，不填假分數。\n\n候選1\n{\n  \"id\": \"dazaifu-newyear-transport-2027\",\n  \"title\": \"元旦去太宰府：1/1–1/3「旅人」巴士停駛，改查西鐵直通急行\",\n  \"region\": \"九州・福岡市／太宰府市\",\n  \"category\": \"交通\",\n  \"announcementDate\": \"西鐵網頁未標原始公告日；鐵道頻道2026/12/26 16:10日本時間報導。新聞稿PDF未成功開啟，不猜公告日期。\",\n  \"eventDate\": \"2027/1/1–1/3（日本時間）；12/31深夜另有臨時電車，須分開查表。\",\n  \"scoreBreakdown\": {\n    \"即時性\": 18,\n    \"台灣旅客相關性\": 20,\n    \"社群討論潛力\": 13,\n    \"實用性\": 15,\n    \"稀缺性\": 7,\n    \"視覺吸引力\": 4,\n    \"標題吸引力\": 5,\n    \"延伸內容價值\": 4\n  },\n  \"score\": 86,\n  \"stars\": {\n    \"viral\": 4,\n    \"save\": 5,\n    \"share\": 5\n  },\n  \"risk\": \"中\",\n  \"freshness\": \"超過7天／原公告日未確認的例外：三天後開始的重大行前交通提醒；12/26媒體日期不冒充新公告，未證實今天大量討論。\",\n  \"lifecycle\": \"3天\",\n  \"publishDecision\": \"現在發\",\n  \"publishAt\": \"2026/12/30 12:00 Asia/Taipei（編輯建議，無帳號歷史數據）\",\n  \"why\": \"台灣旅客常從博多或國際線航廈前往太宰府；停駛會直接改變元旦行程，轉傳同行者的用途明確。排名是內容判斷，不是社群熱榜。\",\n  \"facts\": [\n    \"西鐵年末年始巴士頁確認：博多巴士總站—福岡機場國際線—太宰府的ライナー「旅人」，2027/1/1–1/3全班停駛。\",\n    \"官方鐵道頁確認1/1–1/3西鐵福岡（天神）—太宰府直通急行「初詣号」；西鐵二日市—太宰府普通車也增班。\",\n    \"一般日的巴士攻略不能當新年運行依據；巴士「旅人」與同名觀光電車必須分清。\",\n    \"12/31巴士文字頁寫平日時刻且需到站確認；搜尋索引中的地區PDF表格似有不同標示，未完成表格視覺核驗，本稿不承諾12/31巴士有車。\",\n    \"本稿未核定運賃、特定班次空位及個別優惠票適用；外國旅客沒有在已讀公告中被排除，仍須正常購票。\"\n  ],\n  \"verification\": \"已閱讀西鐵巴士專頁、初詣急行專頁及鐵道頻道原文，核對1/1–1/3停駛和替代電車。媒體引用西鐵資料，不稱獨立實測；12/31未解事項排除出核心結論。\",\n  \"sources\": [\n    {\n      \"label\": \"西鐵：年末年始路線巴士\",\n      \"url\": \"https://www.nishitetsu.jp/bus/newyear_bus1/\"\n    },\n    {\n      \"label\": \"西鐵：初詣直通急行\",\n      \"url\": \"https://www.nishitetsu.jp/train/newyear_train3/\"\n    },\n    {\n      \"label\": \"鐵道頻道12/26報導\",\n      \"url\": \"https://tetsudo-ch.com/13048379.html\"\n    },\n    {\n      \"label\": \"西鐵：大晦日臨時電車\",\n      \"url\": \"https://www.nishitetsu.jp/train/newyear_train2/\"\n    }\n  ],\n  \"affiliateFit\": {\n    \"level\": \"低\",\n    \"reason\": \"這是停駛及替代路線提醒，讀者多已安排新年行程；未查到可確定適用三日的外部套票，不把停駛轉成購票推銷。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"若另做交通套票攻略，須核對1/1–1/3使用限制、兌換營業日、是否含西鐵與退款；未確認分潤資格。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"搜尋到Trip.com福岡攻略，開啟失敗；不是已驗證交通商品。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"太宰府住宿頁開啟遇JavaScript驗證；住宿也非停駛提醒的直接替代方案。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"搜尋到KKday太宰府攻略，開啟失敗；未讀到適用新年的商品，不提供推薦或自動分潤碼。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"已開啟Klook福岡景點網誌，頁面是一般攻略，不是新年班次或商品條件；不列推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"熱度未確認；未取得48小時內兩位不同作者、可核對讚與留言的原始貼文。搜尋索引不計分。\",\n    \"evidence\": [],\n    \"leads\": [\n      {\n        \"url\": \"https://www.youtube.com/watch?v=dbEVaPrjVKA\",\n        \"label\": \"2026元旦太宰府遊記索引\",\n        \"reason\": \"前一年元旦的內容，不是2027年交通事件，未作互動驗證、不計分。\"\n      }\n    ],\n    \"queries\": [\n      \"\\\"太宰府\\\" \\\"2026\\\" \\\"12\\\" site:threads.com OR site:facebook.com OR site:dcard.tw OR site:ptt.cc\",\n      \"\\\"太宰府\\\" \\\"初詣\\\" \\\"2026\\\" site:instagram.com OR site:x.com OR site:youtube.com OR site:tiktok.com\"\n    ]\n  }\n}\n\n候選2\n{\n  \"id\": \"tosaden-hatsumode-pass-20261230\",\n  \"title\": \"高知初詣票今天生效：成人2,000日圓，到1/3為止，不是任選五天\",\n  \"region\": \"四國・高知市及指定巴士路線\",\n  \"category\": \"票券\",\n  \"announcementDate\": \"營運方2026/12/21；紙票與手機票12/24開賣；12/24聯合新聞稿不當成原始公告。\",\n  \"eventDate\": \"2026/12/30–2027/1/3固定五個日期（日本時間）\",\n  \"saleDate\": \"2026/12/24–2027/1/3\",\n  \"scoreBreakdown\": {\n    \"即時性\": 20,\n    \"台灣旅客相關性\": 15,\n    \"社群討論潛力\": 10,\n    \"實用性\": 15,\n    \"稀缺性\": 7,\n    \"視覺吸引力\": 5,\n    \"標題吸引力\": 4,\n    \"延伸內容價值\": 4\n  },\n  \"score\": 80,\n  \"stars\": {\n    \"viral\": 3,\n    \"save\": 5,\n    \"share\": 4\n  },\n  \"risk\": \"低\",\n  \"freshness\": \"今天生效的舊公告例外；原公告12/21超過7天。未證實今天大量討論。\",\n  \"lifecycle\": \"3天\",\n  \"publishDecision\": \"現在發\",\n  \"publishAt\": \"2026/12/30 12:30 Asia/Taipei（編輯建議，無帳號歷史數據）\",\n  \"why\": \"適合已在高知跨年的旅客，固定有效日期與排除機場巴士是容易買錯的條件；受眾小於福岡但實用性高。\",\n  \"facts\": [\n    \"新春初詣きっぷ成人2,000日圓、小人1,000日圓；有效期固定12/30–1/3，不從啟用日起再延長五天。\",\n    \"涵蓋とさでん電車與巴士全線、県交北部交通全線、高知東部交通安芸線；高速、機場聯絡、MY遊、土佐市ドラゴン、臨時及活動巴士除外。\",\n    \"有紙票與Jorudan手機票；手機票須安裝應用程式、購買正確票種、上車前啟用，下車依指示出示有效畫面。\",\n    \"營運方明載12/30起不接受退款；未見國籍限制，但海外裝置下載與個別付款卡未實測。\",\n    \"單日且只搭市內電車未必需要2,000日圓票；手機票頁另列市內一日券成人500日圓，區間不同，須依路線比較。\"\n  ],\n  \"verification\": \"讀取營運方12/21原公告、Jorudan銷售頁與railf12/21原文；核心日期、價格、範圍及退款規定一致。railf引用官方資料，不稱兩次獨立採訪。\",\n  \"sources\": [\n    {\n      \"label\": \"とさでん12/21原公告\",\n      \"url\": \"https://www.tosaden.co.jp/info/dtl.php?ID=2576\"\n    },\n    {\n      \"label\": \"Jorudan官方手機票頁\",\n      \"url\": \"https://ticket.jorudan.co.jp/tosaden/train/ja/\"\n    },\n    {\n      \"label\": \"railf鐵道ファン12/21報導\",\n      \"url\": \"https://railf.jp/news/2026/12/21/195000.html\"\n    }\n  ],\n  \"affiliateFit\": {\n    \"level\": \"低\",\n    \"reason\": \"主要購買入口是營運方／Jorudan，剩餘使用期短；沒有證據四平台販售同票，不適合用無關飯店或一日遊取代。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"若日後找到同票商品，須核對固定有效期、排除路線、退款及分潤資格；不以一般高知交通票代替。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"已以高知交通／新春初詣票搭配四平台網域搜尋，未取得同票可讀商品；此題分潤低，不硬配住宿或其他交通票。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"熱度未確認；未取得48小時內兩位不同作者、可核對讚與留言的原始貼文。搜尋索引不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": [\n      \"\\\"新春初詣きっぷ\\\" \\\"2026\\\" site:x.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com\",\n      \"\\\"高知\\\" \\\"初詣きっぷ\\\" site:threads.com OR site:facebook.com OR site:ptt.cc OR site:dcard.tw\"\n    ]\n  }\n}\n\n候選3\n{\n  \"id\": \"lead-20261230-1\",\n  \"title\": \"北陸冬季道路提醒\",\n  \"category\": \"交通\",\n  \"region\": \"北陸\",\n  \"announcementDate\": \"12/28（索引）\",\n  \"eventDate\": \"年末年始\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://www.hrr.mlit.go.jp/press/2026/12/261228dourobu.pdf\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"PDF開啟失敗；不能把裝備提醒寫成當日封路。\",\n  \"verification\": \"PDF開啟失敗；不能把裝備提醒寫成當日封路。\",\n  \"notSelectedReason\": \"PDF開啟失敗；不能把裝備提醒寫成當日封路。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"PDF開啟失敗；不能把裝備提醒寫成當日封路。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選4\n{\n  \"id\": \"lead-20261230-2\",\n  \"title\": \"NEXCO年末壅塞預測\",\n  \"category\": \"交通\",\n  \"region\": \"全國\",\n  \"announcementDate\": \"原公告日待查\",\n  \"eventDate\": \"12/30及1/2–3預測尖峰\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://www.c-nexco.co.jp/corporate/pressroom/news_release/6726.html\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已開原頁，未完成第二來源及具體區間核對；預測不是即時觀測。\",\n  \"verification\": \"已開原頁，未完成第二來源及具體區間核對；預測不是即時觀測。\",\n  \"notSelectedReason\": \"已開原頁，未完成第二來源及具體區間核對；預測不是即時觀測。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已開原頁，未完成第二來源及具體區間核對；預測不是即時觀測。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選5\n{\n  \"id\": \"lead-20261230-3\",\n  \"title\": \"西武年末年始班表\",\n  \"category\": \"交通\",\n  \"region\": \"東京／埼玉\",\n  \"announcementDate\": \"原公告日待查\",\n  \"eventDate\": \"12/30–1/3線索\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://www.seiburailway.jp.id201142.cas.iijcdn.jp/file.jsp?id=29017\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"PDF未能開啟，未達交叉查核條件。\",\n  \"verification\": \"PDF未能開啟，未達交叉查核條件。\",\n  \"notSelectedReason\": \"PDF未能開啟，未達交叉查核條件。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"PDF未能開啟，未達交叉查核條件。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選6\n{\n  \"id\": \"lead-20261230-4\",\n  \"title\": \"JR九州混雜預報\",\n  \"category\": \"交通\",\n  \"region\": \"九州\",\n  \"announcementDate\": \"11/27；12/4更新\",\n  \"eventDate\": \"12/29–30下行、1/2–3上行預測\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://www.jrkyushu.co.jp/news/__icsFiles/afieldfile/2026/12/04/20261127_1204_Crowd_Forecast_Calendar.pdf\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已讀官方，未核第二來源及當前空位；729班是整個年末年始，不是今天加開。\",\n  \"verification\": \"已讀官方，未核第二來源及當前空位；729班是整個年末年始，不是今天加開。\",\n  \"notSelectedReason\": \"已讀官方，未核第二來源及當前空位；729班是整個年末年始，不是今天加開。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已讀官方，未核第二來源及當前空位；729班是整個年末年始，不是今天加開。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選7\n{\n  \"id\": \"lead-20261230-5\",\n  \"title\": \"藏王樹冰點燈\",\n  \"category\": \"季節情報\",\n  \"region\": \"東北山形\",\n  \"announcementDate\": \"JNTO月曆；首發日待查\",\n  \"eventDate\": \"12/30–1/3等指定日線索\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://partners-pamph.jnto.go.jp/simg/pamph/3078.pdf#page=1\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已開JNTO月曆，未確認今日纜車、天候及樹冰現況。\",\n  \"verification\": \"已開JNTO月曆，未確認今日纜車、天候及樹冰現況。\",\n  \"notSelectedReason\": \"已開JNTO月曆，未確認今日纜車、天候及樹冰現況。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已開JNTO月曆，未確認今日纜車、天候及樹冰現況。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選8\n{\n  \"id\": \"lead-20261230-6\",\n  \"title\": \"富良野年末滑雪燈光活動線索\",\n  \"category\": \"季節情報\",\n  \"region\": \"北海道\",\n  \"announcementDate\": \"待查\",\n  \"eventDate\": \"年末；日期待查\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://rapinc.co.jp/event-inbox/events/?pref=hokkaido\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"只有彙整索引，未讀主辦原頁，不推薦。\",\n  \"verification\": \"只有彙整索引，未讀主辦原頁，不推薦。\",\n  \"notSelectedReason\": \"只有彙整索引，未讀主辦原頁，不推薦。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"只有彙整索引，未讀主辦原頁，不推薦。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選9\n{\n  \"id\": \"lead-20261230-7\",\n  \"title\": \"沖繩東方酒店年末活動\",\n  \"category\": \"住宿\",\n  \"region\": \"沖繩名護\",\n  \"announcementDate\": \"原公告待查；觀光局12/24更新不是首發\",\n  \"eventDate\": \"12/30–1/2\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://www.okinawa.oriental-hotels.com/news/946/\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已開官方及觀光局，活動日期吻合；各節目參加資格、費用、當日狀態未完成核對。\",\n  \"verification\": \"已開官方及觀光局，活動日期吻合；各節目參加資格、費用、當日狀態未完成核對。\",\n  \"notSelectedReason\": \"已開官方及觀光局，活動日期吻合；各節目參加資格、費用、當日狀態未完成核對。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已開官方及觀光局，活動日期吻合；各節目參加資格、費用、當日狀態未完成核對。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選10\n{\n  \"id\": \"lead-20261230-8\",\n  \"title\": \"Southern Beach新年活動\",\n  \"category\": \"住宿\",\n  \"region\": \"沖繩糸滿\",\n  \"announcementDate\": \"原公告日待查\",\n  \"eventDate\": \"12/31–1/2\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://www.southernbeach-okinawa.com/news/74/\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已開官方；住客限定，第二來源及房況未確認，臨時訂房時間短。\",\n  \"verification\": \"已開官方；住客限定，第二來源及房況未確認，臨時訂房時間短。\",\n  \"notSelectedReason\": \"已開官方；住客限定，第二來源及房況未確認，臨時訂房時間短。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已開官方；住客限定，第二來源及房況未確認，臨時訂房時間短。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選11\n{\n  \"id\": \"lead-20261230-9\",\n  \"title\": \"呉冬季花火\",\n  \"category\": \"活動\",\n  \"region\": \"中國地方・廣島呉\",\n  \"announcementDate\": \"12/15\",\n  \"eventDate\": \"12/19\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://www.city.kure.lg.jp/uploaded/attachment/116281.pdf#page=1\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"過期排除\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已讀官方PDF，活動已過期，排除。\",\n  \"verification\": \"已讀官方PDF，活動已過期，排除。\",\n  \"notSelectedReason\": \"已讀官方PDF，活動已過期，排除。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已讀官方PDF，活動已過期，排除。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選12\n{\n  \"id\": \"lead-20261230-10\",\n  \"title\": \"寶登山動物園新愛稱與優惠\",\n  \"category\": \"活動\",\n  \"region\": \"埼玉長瀞\",\n  \"announcementDate\": \"媒體12/30 09:00；原公告待查\",\n  \"eventDate\": \"1/1–1/3優惠線索\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://tetsudo-ch.com/13048229.html\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已讀媒體：屬羊及姓名含羊優惠有條件，未核官方及外國證件，不能寫成人人免費。\",\n  \"verification\": \"已讀媒體：屬羊及姓名含羊優惠有條件，未核官方及外國證件，不能寫成人人免費。\",\n  \"notSelectedReason\": \"已讀媒體：屬羊及姓名含羊優惠有條件，未核官方及外國證件，不能寫成人人免費。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已讀媒體：屬羊及姓名含羊優惠有條件，未核官方及外國證件，不能寫成人人免費。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選13\n{\n  \"id\": \"lead-20261230-11\",\n  \"title\": \"ソレイユの丘新年活動\",\n  \"category\": \"活動\",\n  \"region\": \"神奈川橫須賀\",\n  \"announcementDate\": \"媒體12/30；原公告待查\",\n  \"eventDate\": \"1/1–1/11線索\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://tetsudo-ch.com/13048563.html\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已開媒體，未完成主辦費用及節目條件交叉核對。\",\n  \"verification\": \"已開媒體，未完成主辦費用及節目條件交叉核對。\",\n  \"notSelectedReason\": \"已開媒體，未完成主辦費用及節目條件交叉核對。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已開媒體，未完成主辦費用及節目條件交叉核對。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選14\n{\n  \"id\": \"lead-20261230-12\",\n  \"title\": \"淺草暖桌屋台祭\",\n  \"category\": \"美食\",\n  \"region\": \"東京淺草\",\n  \"announcementDate\": \"媒體12/29；原公告待查\",\n  \"eventDate\": \"開催中；完整日期待查\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://tetsudo-ch.com/13048701.html\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已開媒體，未核餐點、座位費及年末營業，不宣稱免費。\",\n  \"verification\": \"已開媒體，未核餐點、座位費及年末營業，不宣稱免費。\",\n  \"notSelectedReason\": \"已開媒體，未核餐點、座位費及年末營業，不宣稱免費。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已開媒體，未核餐點、座位費及年末營業，不宣稱免費。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n候選15\n{\n  \"id\": \"lead-20261230-13\",\n  \"title\": \"關西跨年電車安排\",\n  \"category\": \"交通\",\n  \"region\": \"京都／大阪／神戶\",\n  \"announcementDate\": \"媒體12/26；各公司公告待查\",\n  \"eventDate\": \"12/31夜–1/1\",\n  \"sources\": [\n    {\n      \"label\": \"候選原始連結（讀取深度見說明）\",\n      \"url\": \"https://tetsudo-ch.com/13047373.html\"\n    }\n  ],\n  \"scoreBreakdown\": {\n    \"即時性\": null,\n    \"台灣旅客相關性\": null,\n    \"社群討論潛力\": null,\n    \"實用性\": null,\n    \"稀缺性\": null,\n    \"視覺吸引力\": null,\n    \"標題吸引力\": null,\n    \"延伸內容價值\": null\n  },\n  \"score\": null,\n  \"stars\": {\n    \"viral\": null,\n    \"save\": null,\n    \"share\": null\n  },\n  \"risk\": \"未評估\",\n  \"freshness\": \"原公告日期／時效尚未完成核定；不是已確認新公告\",\n  \"lifecycle\": \"未評估\",\n  \"publishDecision\": \"先收藏觀察\",\n  \"why\": \"已開媒體，未逐公司核對終夜與延長，不能把三時左右當各站末班。\",\n  \"verification\": \"已開媒體，未逐公司核對終夜與延長，不能把三時左右當各站末班。\",\n  \"notSelectedReason\": \"已開媒體，未逐公司核對終夜與延長，不能把三時左右當各站末班。\",\n  \"affiliateFit\": {\n    \"level\": \"未評估\",\n    \"reason\": \"未達本期查核／時效條件，暫不評商業適合度。\",\n    \"products\": [],\n    \"platforms\": [],\n    \"commentOpening\": \"\",\n    \"checks\": \"已開媒體，未逐公司核對終夜與延長，不能把三時左右當各站末班。\",\n    \"assessedOn\": \"2026-12-30\"\n  },\n  \"affiliatePages\": [\n    {\n      \"platform\": \"trip\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"booking\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"kkday\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    },\n    {\n      \"platform\": \"klook\",\n      \"note\": \"未入選；未逐題查閱商品，不提供未核推薦。\",\n      \"pages\": []\n    }\n  ],\n  \"socialHeat\": {\n    \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n    \"summary\": \"未完成逐題社群查核，不計分。\",\n    \"evidence\": [],\n    \"leads\": [],\n    \"queries\": []\n  }\n}\n\n【社群搜尋與限制】\n{\n  \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n  \"windowHours\": 48,\n  \"methodVersion\": \"public-sample-v1\",\n  \"limitation\": \"沒有兩位不同作者、近48小時原始貼文且讚與留言均可核對的樣本。Facebook與TikTok回報robots限制；其他平台搜尋未取得有效原文，不代表沒人討論。YouTube找到前一年元旦內容而排除。未完成15題逐題社群查核，searchedTopicCount記2。\",\n  \"searchedTopicCount\": 2,\n  \"qualifiedTopicCount\": 0,\n  \"platformAccess\": [\n    {\n      \"platform\": \"Threads\",\n      \"status\": \"搜尋未取得本事件合格近期原始樣本\"\n    },\n    {\n      \"platform\": \"Facebook\",\n      \"status\": \"工具回報robots限制\"\n    },\n    {\n      \"platform\": \"Instagram\",\n      \"status\": \"搜尋未取得本事件合格近期原始樣本\"\n    },\n    {\n      \"platform\": \"Dcard\",\n      \"status\": \"搜尋未取得本事件合格近期原始樣本\"\n    },\n    {\n      \"platform\": \"PTT\",\n      \"status\": \"搜尋未取得本事件合格近期原始樣本\"\n    },\n    {\n      \"platform\": \"X\",\n      \"status\": \"搜尋未取得本事件合格近期原始樣本\"\n    },\n    {\n      \"platform\": \"TikTok\",\n      \"status\": \"工具回報robots限制\"\n    },\n    {\n      \"platform\": \"YouTube\",\n      \"status\": \"搜尋未取得本事件合格近期原始樣本\"\n    }\n  ],\n  \"queries\": [\n    \"\\\"太宰府\\\" \\\"2026\\\" \\\"12\\\" site:threads.com OR site:facebook.com OR site:dcard.tw OR site:ptt.cc\",\n    \"\\\"太宰府\\\" \\\"初詣\\\" \\\"2026\\\" site:instagram.com OR site:x.com OR site:youtube.com OR site:tiktok.com\",\n    \"\\\"新春初詣きっぷ\\\" \\\"2026\\\" site:x.com OR site:instagram.com OR site:youtube.com OR site:tiktok.com\",\n    \"\\\"高知\\\" \\\"初詣きっぷ\\\" site:threads.com OR site:facebook.com OR site:ptt.cc OR site:dcard.tw\"\n  ]\n}\n\n【平台頁面查核】\n{\n  \"checkedAt\": \"2026-12-30T10:03:46+08:00\",\n  \"queries\": [\n    \"太宰府 交通 site:trip.com OR site:booking.com OR site:kkday.com OR site:klook.com\",\n    \"\\\"太宰府\\\" \\\"交通\\\" site:booking.com\",\n    \"\\\"とさでん\\\" \\\"初詣\\\" site:kkday.com OR site:klook.com OR site:trip.com OR site:booking.com\",\n    \"\\\"高知\\\" \\\"交通\\\" site:trip.com OR site:booking.com OR site:kkday.com OR site:klook.com\"\n  ],\n  \"limitation\": \"尚無適用本題的已驗證商品頁；四組pages均空，不保證庫存、售價或分潤資格，不帶入cid。\",\n  \"leads\": [\n    {\n      \"url\": \"https://www.kkday.com/zh-hk/blog/jp-day-trips/136068/dazaifu-day-trip\",\n      \"reason\": \"攻略開啟失敗\"\n    },\n    {\n      \"url\": \"https://tw.trip.com/guide/destination/%E7%A6%8F%E5%B2%A1%E4%B8%80%E6%97%A5%E9%81%8A.html\",\n      \"reason\": \"攻略開啟失敗\"\n    },\n    {\n      \"url\": \"https://www.klook.com/zh-HK/blog/fukuoka-attractions/\",\n      \"reason\": \"已讀一般網誌，非新年商品\"\n    },\n    {\n      \"url\": \"https://www.booking.com/hotel/jp/mei-noyou-zhu-nowu-umenoyu-takenoya-tai-zai-fu.zh-tw.html\",\n      \"reason\": \"要求JavaScript驗證，未讀商品內容\"\n    }\n  ]\n}\n\n【明天值得持續追蹤】\n[\n  {\n    \"title\": \"太宰府12/31巴士安排\",\n    \"next\": \"24小時內補核文字頁與地區PDF差異；目前不承諾12/31巴士有車。\",\n    \"sources\": [\n      {\n        \"label\": \"西鐵：年末年始路線巴士\",\n        \"url\": \"https://www.nishitetsu.jp/bus/newyear_bus1/\"\n      },\n      {\n        \"label\": \"西鐵：大晦日臨時電車\",\n        \"url\": \"https://www.nishitetsu.jp/train/newyear_train2/\"\n      }\n    ]\n  },\n  {\n    \"title\": \"高知初詣票與窗口營業\",\n    \"next\": \"24–72小時追蹤窗口休業及運行公告；沒有新進展不重新包裝成新發售。\",\n    \"sources\": [\n      {\n        \"label\": \"とさでん12/21原公告\",\n        \"url\": \"https://www.tosaden.co.jp/info/dtl.php?ID=2576\"\n      },\n      {\n        \"label\": \"年末年始運行公告\",\n        \"url\": \"https://www.tosaden.co.jp/info/dtl.php?ID=2583\"\n      }\n    ]\n  },\n  {\n    \"title\": \"寶登山新年優惠資格\",\n    \"next\": \"元旦前查主辦公告及海外證件認定；只有媒體細節時不宣稱人人免費。\",\n    \"sources\": [\n      {\n        \"label\": \"今日媒體線索\",\n        \"url\": \"https://tetsudo-ch.com/13048229.html\"\n      }\n    ]\n  },\n  {\n    \"title\": \"沖繩跨年酒店活動\",\n    \"next\": \"12/31前核對住客資格及天候調整；觀察項目，不保證有房或花火必然實施。\",\n    \"sources\": [\n      {\n        \"label\": \"酒店官方\",\n        \"url\": \"https://www.southernbeach-okinawa.com/news/74/\"\n      }\n    ]\n  }\n]\n\n【各題完整Threads草稿／切角／圖片／延伸內容】\n元旦去太宰府：1/1–1/3「旅人」巴士停駛，改查西鐵直通急行\n{\n  \"threads\": [\n    \"元旦從博多或福岡機場去太宰府，先別照平常攻略等「旅人」巴士。\\n\\n西鐵已公告：2027/1/1～1/3，太宰府ライナー「旅人」全班停駛。受影響的是博多巴士總站—福岡機場國際線—太宰府這條巴士路線。\\n\\n這三天可以改查西鐵電車；別把同名的觀光電車和巴士混在一起。\",\n    \"替代方案可以從西鐵福岡（天神）站開始查。\\n\\n1/1～1/3有開往太宰府的直通急行「初詣号」，不用在二日市換車；西鐵也會增加二日市—太宰府的普通車。\\n\\n先在官方新年時刻表選去程，再查回程；從飯店或機場到天神的接駁要另外安排。直通急行是部分班次，不能把每班電車都當成直達。\",\n    \"如果你的行程是12/31跨年，日期要另外看。\\n\\n西鐵有跨年深夜臨時電車專頁，但那和1/1～1/3白天的初詣急行是兩份安排。本次沒有完成12/31巴士表格差異的核對，因此不把它寫成保證有車。\\n\\n也別先買一張泛用套票就當作所有接駁都包含；新年使用限制、運賃與兌換時間要按自己的票種確認。\",\n    \"現在就把行程表的「博多／機場→旅人巴士」改成待查電車路線，並把去回程時刻傳給同行者。搭車當天再查看運行公告；本篇沒有保證空位或免排隊。\\n\\n官方日期與班次入口：\\n巴士停駛：https://www.nishitetsu.jp/bus/newyear_bus1/\\n初詣急行：https://www.nishitetsu.jp/train/newyear_train3/\"\n  ],\n  \"angles\": [\n    {\n      \"name\": \"避開撲空\",\n      \"opening\": \"元旦去太宰府，博多和機場的「旅人」巴士1/1～1/3停駛。\"\n    },\n    {\n      \"name\": \"替代路線\",\n      \"opening\": \"2027年元旦去太宰府，可以先查天神出發的直通急行。\"\n    },\n    {\n      \"name\": \"名稱辨識\",\n      \"opening\": \"太宰府的「旅人」有巴士也有電車；這次停駛公告指的是巴士。\"\n    },\n    {\n      \"name\": \"日期拆解\",\n      \"opening\": \"12/31深夜與1/1白天去太宰府，要看不同的西鐵時刻表。\"\n    },\n    {\n      \"name\": \"同行分享\",\n      \"opening\": \"如果朋友把元旦太宰府排好了，先幫他檢查交通欄有沒有寫「旅人巴士」。\"\n    }\n  ],\n  \"images\": [\n    {\n      \"description\": \"西鐵巴士停駛段落與新年電車時刻表可查閱；建議自行製作日期／替代路線資訊圖。官方圖片未確認可商用授權。\",\n      \"url\": \"https://www.nishitetsu.jp/bus/newyear_bus1/\"\n    },\n    {\n      \"description\": \"初詣急行官方時刻圖；引用或轉載先確認使用條款，不宣稱可商用。\",\n      \"url\": \"https://www.nishitetsu.jp/train/newyear_train3/\"\n    }\n  ],\n  \"extensions\": [\n    \"可延伸交通攻略：博多、天神與機場三個出發點的新年太宰府去回程。現階段分潤低，不推薦未核實新年適用的交通套票。\"\n  ]\n}\n\n高知初詣票今天生效：成人2,000日圓，到1/3為止，不是任選五天\n{\n  \"threads\": [\n    \"高知跨年交通票今天開始用，但「五日券」不是任選五天。\\n\\nとさでん「新春初詣きっぷ」成人2,000日圓、小人1,000日圓，有效日期固定在2026/12/30～2027/1/3。\\n\\n如果1/2才到高知，就只剩1/2、1/3可以用，不會從你啟用那天重新算五天。適合已排好這段時間高知行程的人先算搭車需求。\",\n    \"可以搭哪些車？\\n\\n• とさでん的電車與巴士全線\\n• 県交北部交通全線\\n• 高知東部交通的安芸線\\n\\n但高速巴士、機場聯絡巴士、MY遊巴士、土佐市ドラゴン巴士，以及臨時和活動巴士不包含。不要看到「全線」就把機場接送也算進去，規劃去景點時要先核對承運公司和路線。\",\n    \"購買可選紙票，或Jorudan手機票。紙票可到はりまや橋服務中心、高知站巴士總站等指定窗口，先查年末年始營業時間。\\n\\n手機票則從官方頁進入應用程式，選「新春初詣きっぷ」，上車前啟用，依頁面指示在下車時出示有效票面。不同一日券、24小時券都在同頁，別選錯。\\n\\n官方未列國籍限制；海外手機與個別付款卡能否順利使用，這次沒有實測。\",\n    \"最後先確認行程再買：官方寫明12/30起不能退款。\\n\\n若只待一天、只搭市內電車，也可比較成人500日圓的市內一日券；它的適用區間不同，不能直接拿來替代全線票。把確定會搭的路線列出來，再決定哪張適合。\\n\\n規則：https://www.tosaden.co.jp/info/dtl.php?ID=2576\\n手機票與使用方式：https://ticket.jorudan.co.jp/tosaden/train/ja/\"\n  ],\n  \"angles\": [\n    {\n      \"name\": \"有效期避雷\",\n      \"opening\": \"高知2,000日圓初詣票今天生效，但不是啟用後任選五天。\"\n    },\n    {\n      \"name\": \"路線邊界\",\n      \"opening\": \"高知「電車、巴士全線」初詣票，不包含機場聯絡巴士。\"\n    },\n    {\n      \"name\": \"短行程比較\",\n      \"opening\": \"只在高知待一天，先別直接買五日初詣票。\"\n    },\n    {\n      \"name\": \"購票操作\",\n      \"opening\": \"高知初詣票可用手機買；同頁有多種票，名稱和日期要一起看。\"\n    },\n    {\n      \"name\": \"退款提醒\",\n      \"opening\": \"今天開始用的高知初詣票，也從今天起不能退款。\"\n    }\n  ],\n  \"images\": [\n    {\n      \"description\": \"官方票券海報、適用路線資料可作核對；以自製『固定日期＋排除路線』圖最易讀。原圖商用授權未確認。\",\n      \"url\": \"https://www.tosaden.co.jp/info/dtl.php?ID=2576\"\n    },\n    {\n      \"description\": \"手機票頁的購買與出示畫面可查找；勿將示意圖冒充實際有效票券。\",\n      \"url\": \"https://ticket.jorudan.co.jp/tosaden/train/ja/\"\n    }\n  ],\n  \"extensions\": [\n    \"可延伸高知一日券、24小時券與初詣票適用範圍比較；本期不加入分潤商品，Jorudan是否提供可用聯盟方案未確認。\"\n  ]\n}"
+}
