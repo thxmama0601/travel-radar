@@ -1,0 +1,739 @@
+{
+  "date": "2027-01-02",
+  "cutoff": "2027-01-02T10:04:36+08:00",
+  "scopeNote": "本期9個候選／線索，只有1題完成核心事實交叉查核，未達15候選與10精選目標。廣泛搜尋取得的可用資料有限；關東、關西、中國地方未完成具體候選核對，不能聲稱全面普查。8題未入選不虛構評分。比對12/31與1/1，沒有重包裝已過跨年夜交通。",
+  "trends": [
+    "已確認：天神地下街初賣今天10時日本時間開始。",
+    "已確認：促銷到1/31，福袋則依店售完為止。",
+    "已確認：最高折扣不是全部商品適用。",
+    "待查：北海道減班報導有進展，但即時列車清單尚未核實。",
+    "編輯觀察：購物題應先解釋適用範圍，不用折扣上限誇大。",
+    "社群限制：未取得合格樣本，不能建立本期熱榜。"
+  ],
+  "choice": {
+    "id": "tenchika-sale-2027",
+    "title": "天神地下街初賣今天開始：最大70%折扣，福袋依店售完為止",
+    "score": 83,
+    "reason": "唯一完成核心查核題；僅推薦標籤，不代選。",
+    "versusSecond": "無第二個合格題，不能作虛構比較。",
+    "publishAt": "2027/1/2 12:00 Asia/Taipei（編輯建議）",
+    "audience": "目前在福岡的台灣旅客",
+    "angle": "折扣與福袋限制",
+    "lifecycle": "1週"
+  },
+  "top10": [
+    {
+      "id": "tenchika-sale-2027",
+      "title": "天神地下街初賣今天開始：最大70%折扣，福袋依店售完為止",
+      "region": "九州・福岡天神",
+      "category": "購物",
+      "announcementDate": "官方2026/12/15；媒體頁顯示12/17與12/19，不以更新作新公告",
+      "eventDate": "2027/1/2 10:00起至1/31（日本時間）；福袋售完為止",
+      "score": 83,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 18,
+        "社群討論潛力": 11,
+        "實用性": 13,
+        "稀缺性": 6,
+        "視覺吸引力": 7,
+        "標題吸引力": 4,
+        "延伸內容價值": 4
+      },
+      "why": "今天開跑、福岡旅客可立即利用；重點是折扣範圍與福袋限制。",
+      "stars": {
+        "viral": 4,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：今天正式開始；原公告12/15",
+      "lifecycle": "1週",
+      "publishDecision": "現在發",
+      "publishAt": "2027/1/2 12:00 Asia/Taipei（編輯建議）",
+      "verification": "已讀官方PDF與地方媒體核心活動資訊；未確認逐店即時庫存、會員外國人資格及免稅適用。",
+      "sources": [
+        {
+          "label": "官方12/15公告",
+          "url": "https://www.tenchika.com/up/topics/e1434271df2c7c814f69d1f6e0c62867fcd633e2.pdf"
+        },
+        {
+          "label": "ファンファン福岡",
+          "url": "https://fanfun.jp/343323/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "門市購物無直接預訂商品需求，不為促銷硬接飯店或票券。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認商品庫存、免稅與分潤資格；會員抽獎不是人人折扣。",
+        "assessedOn": "2027-01-02"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2027-01-02T10:04:36+08:00",
+        "summary": "熱度未確認；沒有兩位作者的近期原始互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "天神地下街 2027 初売り site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com OR site:tiktok.com",
+          "2027 天神 初売り site:instagram.com OR site:facebook.com OR site:x.com"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "今天在福岡想逛初賣，可以把天神地下街排進行程，但「最大70%折扣」不是全館商品都打三折。\n\nTENCHIKA SALE 從2027/1/2日本時間10:00開始，到1/31為止，約60間店參加；實際折扣要看各店、各商品標示。",
+          "福袋另有約55間店參與，販售方式與內容依店不同，售完為止。部分店早在12月底就開始賣，不代表今天每款都有現貨。\n\n先確認想買的品牌，再看該店福袋的價格、內容與取貨方式，不必為了整個地下街的宣傳數字逐店碰運氣。",
+          "官方另有會員抽獎，但不是買滿就直接折500日圓。\n\n1/2–1/11單筆含稅3,000日圓以上、出示指定App的會員才是活動對象，抽中的券也有另外的使用期間。外國旅客的會員適用方式本次未確認，短期旅行先別把它算進必得折扣。",
+          "出發前先查目標店公告，到店再確認含稅價格與是否售罄；本次沒有核對每店即時庫存，也不保證所有商品可免稅。\n\n如果你原本就在天神附近，這題適合拿來排購物動線，無需為了最高折扣專程改掉整天行程。官方活動與各店資訊：https://www.tenchika.com/up/topics/e1434271df2c7c814f69d1f6e0c62867fcd633e2.pdf"
+        ],
+        "angles": [
+          {
+            "name": "折扣範圍",
+            "opening": "天神地下街今天初賣，最大70%折扣不等於每件都三折。"
+          },
+          {
+            "name": "福袋庫存",
+            "opening": "約55間店賣福袋，但有些12月底已開賣，今天要先問現貨。"
+          },
+          {
+            "name": "會員條件",
+            "opening": "買滿3,000日圓不等於現折500：天神地下街的是會員抽獎。"
+          },
+          {
+            "name": "行程安排",
+            "opening": "今天就在天神附近？初賣可以順路排，先鎖定你想逛的店。"
+          },
+          {
+            "name": "日期提醒",
+            "opening": "天神地下街促銷到1/31，福袋卻可能提早售完。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方PDF活動主視覺與商品表可查找；商用轉載授權未確認，可自製日期與限制比較卡。",
+            "url": "https://www.tenchika.com/up/topics/e1434271df2c7c814f69d1f6e0c62867fcd633e2.pdf"
+          }
+        ],
+        "extensions": [
+          "可延伸天神購物動線與各店福袋比較；無自然分潤商品，不硬推。"
+        ]
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "tenchika-sale-2027",
+      "title": "天神地下街初賣今天開始：最大70%折扣，福袋依店售完為止",
+      "region": "九州・福岡天神",
+      "category": "購物",
+      "announcementDate": "官方2026/12/15；媒體頁顯示12/17與12/19，不以更新作新公告",
+      "eventDate": "2027/1/2 10:00起至1/31（日本時間）；福袋售完為止",
+      "score": 83,
+      "scoreBreakdown": {
+        "即時性": 20,
+        "台灣旅客相關性": 18,
+        "社群討論潛力": 11,
+        "實用性": 13,
+        "稀缺性": 6,
+        "視覺吸引力": 7,
+        "標題吸引力": 4,
+        "延伸內容價值": 4
+      },
+      "why": "今天開跑、福岡旅客可立即利用；重點是折扣範圍與福袋限制。",
+      "stars": {
+        "viral": 4,
+        "save": 4,
+        "share": 4
+      },
+      "risk": "低",
+      "freshness": "超過7天例外：今天正式開始；原公告12/15",
+      "lifecycle": "1週",
+      "publishDecision": "現在發",
+      "publishAt": "2027/1/2 12:00 Asia/Taipei（編輯建議）",
+      "verification": "已讀官方PDF與地方媒體核心活動資訊；未確認逐店即時庫存、會員外國人資格及免稅適用。",
+      "sources": [
+        {
+          "label": "官方12/15公告",
+          "url": "https://www.tenchika.com/up/topics/e1434271df2c7c814f69d1f6e0c62867fcd633e2.pdf"
+        },
+        {
+          "label": "ファンファン福岡",
+          "url": "https://fanfun.jp/343323/"
+        }
+      ],
+      "affiliateFit": {
+        "level": "低",
+        "reason": "門市購物無直接預訂商品需求，不為促銷硬接飯店或票券。",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "未確認商品庫存、免稅與分潤資格；會員抽獎不是人人折扣。",
+        "assessedOn": "2027-01-02"
+      },
+      "affiliatePages": [
+        {
+          "platform": "trip",
+          "note": "聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "booking",
+          "note": "聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "kkday",
+          "note": "聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。",
+          "pages": []
+        },
+        {
+          "platform": "klook",
+          "note": "聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。",
+          "pages": []
+        }
+      ],
+      "socialHeat": {
+        "checkedAt": "2027-01-02T10:04:36+08:00",
+        "summary": "熱度未確認；沒有兩位作者的近期原始互動樣本。",
+        "evidence": [],
+        "leads": [],
+        "queries": [
+          "天神地下街 2027 初売り site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com OR site:tiktok.com",
+          "2027 天神 初売り site:instagram.com OR site:facebook.com OR site:x.com"
+        ]
+      },
+      "draft": {
+        "threads": [
+          "今天在福岡想逛初賣，可以把天神地下街排進行程，但「最大70%折扣」不是全館商品都打三折。\n\nTENCHIKA SALE 從2027/1/2日本時間10:00開始，到1/31為止，約60間店參加；實際折扣要看各店、各商品標示。",
+          "福袋另有約55間店參與，販售方式與內容依店不同，售完為止。部分店早在12月底就開始賣，不代表今天每款都有現貨。\n\n先確認想買的品牌，再看該店福袋的價格、內容與取貨方式，不必為了整個地下街的宣傳數字逐店碰運氣。",
+          "官方另有會員抽獎，但不是買滿就直接折500日圓。\n\n1/2–1/11單筆含稅3,000日圓以上、出示指定App的會員才是活動對象，抽中的券也有另外的使用期間。外國旅客的會員適用方式本次未確認，短期旅行先別把它算進必得折扣。",
+          "出發前先查目標店公告，到店再確認含稅價格與是否售罄；本次沒有核對每店即時庫存，也不保證所有商品可免稅。\n\n如果你原本就在天神附近，這題適合拿來排購物動線，無需為了最高折扣專程改掉整天行程。官方活動與各店資訊：https://www.tenchika.com/up/topics/e1434271df2c7c814f69d1f6e0c62867fcd633e2.pdf"
+        ],
+        "angles": [
+          {
+            "name": "折扣範圍",
+            "opening": "天神地下街今天初賣，最大70%折扣不等於每件都三折。"
+          },
+          {
+            "name": "福袋庫存",
+            "opening": "約55間店賣福袋，但有些12月底已開賣，今天要先問現貨。"
+          },
+          {
+            "name": "會員條件",
+            "opening": "買滿3,000日圓不等於現折500：天神地下街的是會員抽獎。"
+          },
+          {
+            "name": "行程安排",
+            "opening": "今天就在天神附近？初賣可以順路排，先鎖定你想逛的店。"
+          },
+          {
+            "name": "日期提醒",
+            "opening": "天神地下街促銷到1/31，福袋卻可能提早售完。"
+          }
+        ],
+        "images": [
+          {
+            "description": "官方PDF活動主視覺與商品表可查找；商用轉載授權未確認，可自製日期與限制比較卡。",
+            "url": "https://www.tenchika.com/up/topics/e1434271df2c7c814f69d1f6e0c62867fcd633e2.pdf"
+          }
+        ],
+        "extensions": [
+          "可延伸天神購物動線與各店福袋比較；無自然分潤商品，不硬推。"
+        ]
+      }
+    },
+    {
+      "id": "jan02-lead-0",
+      "title": "JR北海道1/2減班",
+      "region": "北海道",
+      "category": "交通",
+      "sources": [
+        {
+          "label": "待查線索",
+          "url": "https://www.uhb.jp/news/single.html?id=64601"
+        }
+      ],
+      "why": "媒體已開啟；未取得最新官方動態清單，不將總數當即時狀態。",
+      "announcementDate": "尚未核對",
+      "eventDate": "尚未完全確認",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心資訊待查",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "尚未評估",
+        "assessedOn": "2027-01-02"
+      },
+      "socialHeat": {
+        "checkedAt": "2027-01-02T10:04:36+08:00",
+        "summary": "未完成逐題查核",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "jan02-lead-1",
+      "title": "札幌週六除雪停駛",
+      "region": "北海道",
+      "category": "交通",
+      "sources": [
+        {
+          "label": "待查線索",
+          "url": "https://www3.jrhokkaido.co.jp/CM/Info/hpunkou/pdf/20270102_KO_jyosetsuunkyu.pdf"
+        }
+      ],
+      "why": "PDF無可讀文字，未完成班次核對。",
+      "announcementDate": "尚未核對",
+      "eventDate": "尚未完全確認",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心資訊待查",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "尚未評估",
+        "assessedOn": "2027-01-02"
+      },
+      "socialHeat": {
+        "checkedAt": "2027-01-02T10:04:36+08:00",
+        "summary": "未完成逐題查核",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "jan02-lead-2",
+      "title": "うすい初賣",
+      "region": "東北・福島",
+      "category": "購物",
+      "sources": [
+        {
+          "label": "待查線索",
+          "url": "https://www.usui-dept.co.jp/up_pdf/270101-01.pdf"
+        }
+      ],
+      "why": "僅索引，資格及第二來源待查。",
+      "announcementDate": "尚未核對",
+      "eventDate": "尚未完全確認",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心資訊待查",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "尚未評估",
+        "assessedOn": "2027-01-02"
+      },
+      "socialHeat": {
+        "checkedAt": "2027-01-02T10:04:36+08:00",
+        "summary": "未完成逐題查核",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "jan02-lead-3",
+      "title": "小倉井筒屋初賣",
+      "region": "九州・北九州",
+      "category": "購物",
+      "sources": [
+        {
+          "label": "待查線索",
+          "url": "https://www.izutsuya.co.jp/digitalflyer/270102_kokura.pdf"
+        }
+      ],
+      "why": "僅索引，抽選福袋旅客資格待查。",
+      "announcementDate": "尚未核對",
+      "eventDate": "尚未完全確認",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心資訊待查",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "尚未評估",
+        "assessedOn": "2027-01-02"
+      },
+      "socialHeat": {
+        "checkedAt": "2027-01-02T10:04:36+08:00",
+        "summary": "未完成逐題查核",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "jan02-lead-4",
+      "title": "高松新年派對",
+      "region": "四國・高松",
+      "category": "活動",
+      "sources": [
+        {
+          "label": "待查線索",
+          "url": "https://maripla.jp/?p=8847"
+        }
+      ],
+      "why": "僅索引，時間及第二來源待查。",
+      "announcementDate": "尚未核對",
+      "eventDate": "尚未完全確認",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心資訊待查",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "尚未評估",
+        "assessedOn": "2027-01-02"
+      },
+      "socialHeat": {
+        "checkedAt": "2027-01-02T10:04:36+08:00",
+        "summary": "未完成逐題查核",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "jan02-lead-5",
+      "title": "沖繩飯店新年活動",
+      "region": "沖繩",
+      "category": "住宿",
+      "sources": [
+        {
+          "label": "待查線索",
+          "url": "https://www.southernbeach-okinawa.com/news/74/"
+        }
+      ],
+      "why": "僅索引，住宿客限制待查。",
+      "announcementDate": "尚未核對",
+      "eventDate": "尚未完全確認",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心資訊待查",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "尚未評估",
+        "assessedOn": "2027-01-02"
+      },
+      "socialHeat": {
+        "checkedAt": "2027-01-02T10:04:36+08:00",
+        "summary": "未完成逐題查核",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "jan02-lead-6",
+      "title": "長野三輪初賣",
+      "region": "中部・長野",
+      "category": "購物",
+      "sources": [
+        {
+          "label": "待查線索",
+          "url": "https://www.aeontown.co.jp/chuzai/uploads/pdfs/aeontown/000092/000092/a149e9e0.pdf"
+        }
+      ],
+      "why": "僅索引，商品條件待查。",
+      "announcementDate": "尚未核對",
+      "eventDate": "尚未完全確認",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心資訊待查",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "尚未評估",
+        "assessedOn": "2027-01-02"
+      },
+      "socialHeat": {
+        "checkedAt": "2027-01-02T10:04:36+08:00",
+        "summary": "未完成逐題查核",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    },
+    {
+      "id": "jan02-lead-7",
+      "title": "首里城新春之宴",
+      "region": "沖繩",
+      "category": "活動",
+      "sources": [
+        {
+          "label": "待查線索",
+          "url": "https://seetheseaokinawa.jp/okinawanow/okinawa-events-2027-01/"
+        }
+      ],
+      "why": "整理頁索引，尚未核對主辦原頁及門票。",
+      "announcementDate": "尚未核對",
+      "eventDate": "尚未完全確認",
+      "score": null,
+      "scoreBreakdown": {
+        "即時性": null,
+        "台灣旅客相關性": null,
+        "社群討論潛力": null,
+        "實用性": null,
+        "稀缺性": null,
+        "視覺吸引力": null,
+        "標題吸引力": null,
+        "延伸內容價值": null
+      },
+      "stars": {
+        "viral": null,
+        "save": null,
+        "share": null
+      },
+      "risk": "未評估",
+      "freshness": "未確認",
+      "lifecycle": "未評估",
+      "publishDecision": "先收藏觀察",
+      "affiliateFit": {
+        "level": "未評估",
+        "reason": "核心資訊待查",
+        "products": [],
+        "platforms": [],
+        "commentOpening": "",
+        "checks": "尚未評估",
+        "assessedOn": "2027-01-02"
+      },
+      "socialHeat": {
+        "checkedAt": "2027-01-02T10:04:36+08:00",
+        "summary": "未完成逐題查核",
+        "evidence": [],
+        "leads": [],
+        "queries": []
+      }
+    }
+  ],
+  "socialResearch": {
+    "checkedAt": "2027-01-02T10:04:36+08:00",
+    "windowHours": 48,
+    "methodVersion": "public-sample-v1",
+    "limitation": "Facebook與TikTok讀取受robots限制；其餘未取得雙作者原始時間與互動指標。8待查題未完成逐題社群查核。",
+    "searchedTopicCount": 1,
+    "qualifiedTopicCount": 0,
+    "platformAccess": [
+      {
+        "platform": "Threads",
+        "status": "未取得合格證據"
+      },
+      {
+        "platform": "Facebook",
+        "status": "未取得合格證據"
+      },
+      {
+        "platform": "Instagram",
+        "status": "未取得合格證據"
+      },
+      {
+        "platform": "Dcard",
+        "status": "未取得合格證據"
+      },
+      {
+        "platform": "PTT",
+        "status": "未取得合格證據"
+      },
+      {
+        "platform": "X",
+        "status": "未取得合格證據"
+      },
+      {
+        "platform": "TikTok",
+        "status": "未取得合格證據"
+      },
+      {
+        "platform": "YouTube",
+        "status": "未取得合格證據"
+      }
+    ]
+  },
+  "followups": [
+    {
+      "title": "JR北海道1/2減班",
+      "detail": "觀察：補查官方最新狀態及第二來源，不預測一定熱門。媒體已開啟；未取得最新官方動態清單，不將總數當即時狀態。",
+      "url": "https://www.uhb.jp/news/single.html?id=64601"
+    },
+    {
+      "title": "札幌週六除雪停駛",
+      "detail": "觀察：補查官方最新狀態及第二來源，不預測一定熱門。PDF無可讀文字，未完成班次核對。",
+      "url": "https://www3.jrhokkaido.co.jp/CM/Info/hpunkou/pdf/20270102_KO_jyosetsuunkyu.pdf"
+    },
+    {
+      "title": "うすい初賣",
+      "detail": "觀察：補查官方最新狀態及第二來源，不預測一定熱門。僅索引，資格及第二來源待查。",
+      "url": "https://www.usui-dept.co.jp/up_pdf/270101-01.pdf"
+    }
+  ],
+  "researchText": "日本每日內容雷達 2027/1/2\n截止10:04:36 Asia/Taipei／日本11:04:36\n本期9個候選／線索，只有1題完成核心事實交叉查核，未達15候選與10精選目標。廣泛搜尋取得的可用資料有限；關東、關西、中國地方未完成具體候選核對，不能聲稱全面普查。8題未入選不虛構評分。比對12/31與1/1，沒有重包裝已過跨年夜交通。\n已確認：天神地下街初賣今天10時日本時間開始。\n已確認：促銷到1/31，福袋則依店售完為止。\n已確認：最高折扣不是全部商品適用。\n待查：北海道減班報導有進展，但即時列車清單尚未核實。\n編輯觀察：購物題應先解釋適用範圍，不用折扣上限誇大。\n社群限制：未取得合格樣本，不能建立本期熱榜。\n八項上限20/20/15/15/10/10/5/5；分數與星等為編輯預估，非熱度證據。\n[\n  {\n    \"id\": \"tenchika-sale-2027\",\n    \"title\": \"天神地下街初賣今天開始：最大70%折扣，福袋依店售完為止\",\n    \"region\": \"九州・福岡天神\",\n    \"category\": \"購物\",\n    \"announcementDate\": \"官方2026/12/15；媒體頁顯示12/17與12/19，不以更新作新公告\",\n    \"eventDate\": \"2027/1/2 10:00起至1/31（日本時間）；福袋售完為止\",\n    \"score\": 83,\n    \"scoreBreakdown\": {\n      \"即時性\": 20,\n      \"台灣旅客相關性\": 18,\n      \"社群討論潛力\": 11,\n      \"實用性\": 13,\n      \"稀缺性\": 6,\n      \"視覺吸引力\": 7,\n      \"標題吸引力\": 4,\n      \"延伸內容價值\": 4\n    },\n    \"why\": \"今天開跑、福岡旅客可立即利用；重點是折扣範圍與福袋限制。\",\n    \"stars\": {\n      \"viral\": 4,\n      \"save\": 4,\n      \"share\": 4\n    },\n    \"risk\": \"低\",\n    \"freshness\": \"超過7天例外：今天正式開始；原公告12/15\",\n    \"lifecycle\": \"1週\",\n    \"publishDecision\": \"現在發\",\n    \"publishAt\": \"2027/1/2 12:00 Asia/Taipei（編輯建議）\",\n    \"verification\": \"已讀官方PDF與地方媒體核心活動資訊；未確認逐店即時庫存、會員外國人資格及免稅適用。\",\n    \"sources\": [\n      {\n        \"label\": \"官方12/15公告\",\n        \"url\": \"https://www.tenchika.com/up/topics/e1434271df2c7c814f69d1f6e0c62867fcd633e2.pdf\"\n      },\n      {\n        \"label\": \"ファンファン福岡\",\n        \"url\": \"https://fanfun.jp/343323/\"\n      }\n    ],\n    \"affiliateFit\": {\n      \"level\": \"低\",\n      \"reason\": \"門市購物無直接預訂商品需求，不為促銷硬接飯店或票券。\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"未確認商品庫存、免稅與分潤資格；會員抽獎不是人人折扣。\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"affiliatePages\": [\n      {\n        \"platform\": \"trip\",\n        \"note\": \"聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。\",\n        \"pages\": []\n      },\n      {\n        \"platform\": \"booking\",\n        \"note\": \"聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。\",\n        \"pages\": []\n      },\n      {\n        \"platform\": \"kkday\",\n        \"note\": \"聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。\",\n        \"pages\": []\n      },\n      {\n        \"platform\": \"klook\",\n        \"note\": \"聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。\",\n        \"pages\": []\n      }\n    ],\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"熱度未確認；沒有兩位作者的近期原始互動樣本。\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": [\n        \"天神地下街 2027 初売り site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com OR site:tiktok.com\",\n        \"2027 天神 初売り site:instagram.com OR site:facebook.com OR site:x.com\"\n      ]\n    }\n  },\n  {\n    \"id\": \"jan02-lead-0\",\n    \"title\": \"JR北海道1/2減班\",\n    \"region\": \"北海道\",\n    \"category\": \"交通\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://www.uhb.jp/news/single.html?id=64601\"\n      }\n    ],\n    \"why\": \"媒體已開啟；未取得最新官方動態清單，不將總數當即時狀態。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  },\n  {\n    \"id\": \"jan02-lead-1\",\n    \"title\": \"札幌週六除雪停駛\",\n    \"region\": \"北海道\",\n    \"category\": \"交通\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://www3.jrhokkaido.co.jp/CM/Info/hpunkou/pdf/20270102_KO_jyosetsuunkyu.pdf\"\n      }\n    ],\n    \"why\": \"PDF無可讀文字，未完成班次核對。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  },\n  {\n    \"id\": \"jan02-lead-2\",\n    \"title\": \"うすい初賣\",\n    \"region\": \"東北・福島\",\n    \"category\": \"購物\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://www.usui-dept.co.jp/up_pdf/270101-01.pdf\"\n      }\n    ],\n    \"why\": \"僅索引，資格及第二來源待查。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  },\n  {\n    \"id\": \"jan02-lead-3\",\n    \"title\": \"小倉井筒屋初賣\",\n    \"region\": \"九州・北九州\",\n    \"category\": \"購物\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://www.izutsuya.co.jp/digitalflyer/270102_kokura.pdf\"\n      }\n    ],\n    \"why\": \"僅索引，抽選福袋旅客資格待查。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  },\n  {\n    \"id\": \"jan02-lead-4\",\n    \"title\": \"高松新年派對\",\n    \"region\": \"四國・高松\",\n    \"category\": \"活動\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://maripla.jp/?p=8847\"\n      }\n    ],\n    \"why\": \"僅索引，時間及第二來源待查。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  },\n  {\n    \"id\": \"jan02-lead-5\",\n    \"title\": \"沖繩飯店新年活動\",\n    \"region\": \"沖繩\",\n    \"category\": \"住宿\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://www.southernbeach-okinawa.com/news/74/\"\n      }\n    ],\n    \"why\": \"僅索引，住宿客限制待查。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  },\n  {\n    \"id\": \"jan02-lead-6\",\n    \"title\": \"長野三輪初賣\",\n    \"region\": \"中部・長野\",\n    \"category\": \"購物\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://www.aeontown.co.jp/chuzai/uploads/pdfs/aeontown/000092/000092/a149e9e0.pdf\"\n      }\n    ],\n    \"why\": \"僅索引，商品條件待查。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  },\n  {\n    \"id\": \"jan02-lead-7\",\n    \"title\": \"首里城新春之宴\",\n    \"region\": \"沖繩\",\n    \"category\": \"活動\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://seetheseaokinawa.jp/okinawanow/okinawa-events-2027-01/\"\n      }\n    ],\n    \"why\": \"整理頁索引，尚未核對主辦原頁及門票。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  }\n]\n{\"checkedAt\":\"2027-01-02T10:04:36+08:00\",\"windowHours\":48,\"methodVersion\":\"public-sample-v1\",\"limitation\":\"Facebook與TikTok讀取受robots限制；其餘未取得雙作者原始時間與互動指標。8待查題未完成逐題社群查核。\",\"searchedTopicCount\":1,\"qualifiedTopicCount\":0,\"platformAccess\":[{\"platform\":\"Threads\",\"status\":\"未取得合格證據\"},{\"platform\":\"Facebook\",\"status\":\"未取得合格證據\"},{\"platform\":\"Instagram\",\"status\":\"未取得合格證據\"},{\"platform\":\"Dcard\",\"status\":\"未取得合格證據\"},{\"platform\":\"PTT\",\"status\":\"未取得合格證據\"},{\"platform\":\"X\",\"status\":\"未取得合格證據\"},{\"platform\":\"TikTok\",\"status\":\"未取得合格證據\"},{\"platform\":\"YouTube\",\"status\":\"未取得合格證據\"}]}\n推薦平台搜尋截至同一截止時間；沒有實際核對適用商品，不產生分潤網址。\n[{\"title\":\"JR北海道1/2減班\",\"detail\":\"觀察：補查官方最新狀態及第二來源，不預測一定熱門。媒體已開啟；未取得最新官方動態清單，不將總數當即時狀態。\",\"url\":\"https://www.uhb.jp/news/single.html?id=64601\"},{\"title\":\"札幌週六除雪停駛\",\"detail\":\"觀察：補查官方最新狀態及第二來源，不預測一定熱門。PDF無可讀文字，未完成班次核對。\",\"url\":\"https://www3.jrhokkaido.co.jp/CM/Info/hpunkou/pdf/20270102_KO_jyosetsuunkyu.pdf\"},{\"title\":\"うすい初賣\",\"detail\":\"觀察：補查官方最新狀態及第二來源，不預測一定熱門。僅索引，資格及第二來源待查。\",\"url\":\"https://www.usui-dept.co.jp/up_pdf/270101-01.pdf\"}]",
+  "fullText": "日本每日內容雷達 2027/1/2\n截止10:04:36 Asia/Taipei／日本11:04:36\n本期9個候選／線索，只有1題完成核心事實交叉查核，未達15候選與10精選目標。廣泛搜尋取得的可用資料有限；關東、關西、中國地方未完成具體候選核對，不能聲稱全面普查。8題未入選不虛構評分。比對12/31與1/1，沒有重包裝已過跨年夜交通。\n已確認：天神地下街初賣今天10時日本時間開始。\n已確認：促銷到1/31，福袋則依店售完為止。\n已確認：最高折扣不是全部商品適用。\n待查：北海道減班報導有進展，但即時列車清單尚未核實。\n編輯觀察：購物題應先解釋適用範圍，不用折扣上限誇大。\n社群限制：未取得合格樣本，不能建立本期熱榜。\n八項上限20/20/15/15/10/10/5/5；分數與星等為編輯預估，非熱度證據。\n[\n  {\n    \"id\": \"tenchika-sale-2027\",\n    \"title\": \"天神地下街初賣今天開始：最大70%折扣，福袋依店售完為止\",\n    \"region\": \"九州・福岡天神\",\n    \"category\": \"購物\",\n    \"announcementDate\": \"官方2026/12/15；媒體頁顯示12/17與12/19，不以更新作新公告\",\n    \"eventDate\": \"2027/1/2 10:00起至1/31（日本時間）；福袋售完為止\",\n    \"score\": 83,\n    \"scoreBreakdown\": {\n      \"即時性\": 20,\n      \"台灣旅客相關性\": 18,\n      \"社群討論潛力\": 11,\n      \"實用性\": 13,\n      \"稀缺性\": 6,\n      \"視覺吸引力\": 7,\n      \"標題吸引力\": 4,\n      \"延伸內容價值\": 4\n    },\n    \"why\": \"今天開跑、福岡旅客可立即利用；重點是折扣範圍與福袋限制。\",\n    \"stars\": {\n      \"viral\": 4,\n      \"save\": 4,\n      \"share\": 4\n    },\n    \"risk\": \"低\",\n    \"freshness\": \"超過7天例外：今天正式開始；原公告12/15\",\n    \"lifecycle\": \"1週\",\n    \"publishDecision\": \"現在發\",\n    \"publishAt\": \"2027/1/2 12:00 Asia/Taipei（編輯建議）\",\n    \"verification\": \"已讀官方PDF與地方媒體核心活動資訊；未確認逐店即時庫存、會員外國人資格及免稅適用。\",\n    \"sources\": [\n      {\n        \"label\": \"官方12/15公告\",\n        \"url\": \"https://www.tenchika.com/up/topics/e1434271df2c7c814f69d1f6e0c62867fcd633e2.pdf\"\n      },\n      {\n        \"label\": \"ファンファン福岡\",\n        \"url\": \"https://fanfun.jp/343323/\"\n      }\n    ],\n    \"affiliateFit\": {\n      \"level\": \"低\",\n      \"reason\": \"門市購物無直接預訂商品需求，不為促銷硬接飯店或票券。\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"未確認商品庫存、免稅與分潤資格；會員抽獎不是人人折扣。\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"affiliatePages\": [\n      {\n        \"platform\": \"trip\",\n        \"note\": \"聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。\",\n        \"pages\": []\n      },\n      {\n        \"platform\": \"booking\",\n        \"note\": \"聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。\",\n        \"pages\": []\n      },\n      {\n        \"platform\": \"kkday\",\n        \"note\": \"聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。\",\n        \"pages\": []\n      },\n      {\n        \"platform\": \"klook\",\n        \"note\": \"聯合搜尋未取得與初賣直接相關的可核對商品；一般目的地與部落格不當活動商品推薦。\",\n        \"pages\": []\n      }\n    ],\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"熱度未確認；沒有兩位作者的近期原始互動樣本。\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": [\n        \"天神地下街 2027 初売り site:threads.com OR site:dcard.tw OR site:ptt.cc OR site:youtube.com OR site:tiktok.com\",\n        \"2027 天神 初売り site:instagram.com OR site:facebook.com OR site:x.com\"\n      ]\n    }\n  },\n  {\n    \"id\": \"jan02-lead-0\",\n    \"title\": \"JR北海道1/2減班\",\n    \"region\": \"北海道\",\n    \"category\": \"交通\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://www.uhb.jp/news/single.html?id=64601\"\n      }\n    ],\n    \"why\": \"媒體已開啟；未取得最新官方動態清單，不將總數當即時狀態。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  },\n  {\n    \"id\": \"jan02-lead-1\",\n    \"title\": \"札幌週六除雪停駛\",\n    \"region\": \"北海道\",\n    \"category\": \"交通\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://www3.jrhokkaido.co.jp/CM/Info/hpunkou/pdf/20270102_KO_jyosetsuunkyu.pdf\"\n      }\n    ],\n    \"why\": \"PDF無可讀文字，未完成班次核對。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  },\n  {\n    \"id\": \"jan02-lead-2\",\n    \"title\": \"うすい初賣\",\n    \"region\": \"東北・福島\",\n    \"category\": \"購物\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://www.usui-dept.co.jp/up_pdf/270101-01.pdf\"\n      }\n    ],\n    \"why\": \"僅索引，資格及第二來源待查。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  },\n  {\n    \"id\": \"jan02-lead-3\",\n    \"title\": \"小倉井筒屋初賣\",\n    \"region\": \"九州・北九州\",\n    \"category\": \"購物\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://www.izutsuya.co.jp/digitalflyer/270102_kokura.pdf\"\n      }\n    ],\n    \"why\": \"僅索引，抽選福袋旅客資格待查。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  },\n  {\n    \"id\": \"jan02-lead-4\",\n    \"title\": \"高松新年派對\",\n    \"region\": \"四國・高松\",\n    \"category\": \"活動\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://maripla.jp/?p=8847\"\n      }\n    ],\n    \"why\": \"僅索引，時間及第二來源待查。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  },\n  {\n    \"id\": \"jan02-lead-5\",\n    \"title\": \"沖繩飯店新年活動\",\n    \"region\": \"沖繩\",\n    \"category\": \"住宿\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://www.southernbeach-okinawa.com/news/74/\"\n      }\n    ],\n    \"why\": \"僅索引，住宿客限制待查。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  },\n  {\n    \"id\": \"jan02-lead-6\",\n    \"title\": \"長野三輪初賣\",\n    \"region\": \"中部・長野\",\n    \"category\": \"購物\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://www.aeontown.co.jp/chuzai/uploads/pdfs/aeontown/000092/000092/a149e9e0.pdf\"\n      }\n    ],\n    \"why\": \"僅索引，商品條件待查。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  },\n  {\n    \"id\": \"jan02-lead-7\",\n    \"title\": \"首里城新春之宴\",\n    \"region\": \"沖繩\",\n    \"category\": \"活動\",\n    \"sources\": [\n      {\n        \"label\": \"待查線索\",\n        \"url\": \"https://seetheseaokinawa.jp/okinawanow/okinawa-events-2027-01/\"\n      }\n    ],\n    \"why\": \"整理頁索引，尚未核對主辦原頁及門票。\",\n    \"announcementDate\": \"尚未核對\",\n    \"eventDate\": \"尚未完全確認\",\n    \"score\": null,\n    \"scoreBreakdown\": {\n      \"即時性\": null,\n      \"台灣旅客相關性\": null,\n      \"社群討論潛力\": null,\n      \"實用性\": null,\n      \"稀缺性\": null,\n      \"視覺吸引力\": null,\n      \"標題吸引力\": null,\n      \"延伸內容價值\": null\n    },\n    \"stars\": {\n      \"viral\": null,\n      \"save\": null,\n      \"share\": null\n    },\n    \"risk\": \"未評估\",\n    \"freshness\": \"未確認\",\n    \"lifecycle\": \"未評估\",\n    \"publishDecision\": \"先收藏觀察\",\n    \"affiliateFit\": {\n      \"level\": \"未評估\",\n      \"reason\": \"核心資訊待查\",\n      \"products\": [],\n      \"platforms\": [],\n      \"commentOpening\": \"\",\n      \"checks\": \"尚未評估\",\n      \"assessedOn\": \"2027-01-02\"\n    },\n    \"socialHeat\": {\n      \"checkedAt\": \"2027-01-02T10:04:36+08:00\",\n      \"summary\": \"未完成逐題查核\",\n      \"evidence\": [],\n      \"leads\": [],\n      \"queries\": []\n    }\n  }\n]\n{\"checkedAt\":\"2027-01-02T10:04:36+08:00\",\"windowHours\":48,\"methodVersion\":\"public-sample-v1\",\"limitation\":\"Facebook與TikTok讀取受robots限制；其餘未取得雙作者原始時間與互動指標。8待查題未完成逐題社群查核。\",\"searchedTopicCount\":1,\"qualifiedTopicCount\":0,\"platformAccess\":[{\"platform\":\"Threads\",\"status\":\"未取得合格證據\"},{\"platform\":\"Facebook\",\"status\":\"未取得合格證據\"},{\"platform\":\"Instagram\",\"status\":\"未取得合格證據\"},{\"platform\":\"Dcard\",\"status\":\"未取得合格證據\"},{\"platform\":\"PTT\",\"status\":\"未取得合格證據\"},{\"platform\":\"X\",\"status\":\"未取得合格證據\"},{\"platform\":\"TikTok\",\"status\":\"未取得合格證據\"},{\"platform\":\"YouTube\",\"status\":\"未取得合格證據\"}]}\n推薦平台搜尋截至同一截止時間；沒有實際核對適用商品，不產生分潤網址。\n[{\"title\":\"JR北海道1/2減班\",\"detail\":\"觀察：補查官方最新狀態及第二來源，不預測一定熱門。媒體已開啟；未取得最新官方動態清單，不將總數當即時狀態。\",\"url\":\"https://www.uhb.jp/news/single.html?id=64601\"},{\"title\":\"札幌週六除雪停駛\",\"detail\":\"觀察：補查官方最新狀態及第二來源，不預測一定熱門。PDF無可讀文字，未完成班次核對。\",\"url\":\"https://www3.jrhokkaido.co.jp/CM/Info/hpunkou/pdf/20270102_KO_jyosetsuunkyu.pdf\"},{\"title\":\"うすい初賣\",\"detail\":\"觀察：補查官方最新狀態及第二來源，不預測一定熱門。僅索引，資格及第二來源待查。\",\"url\":\"https://www.usui-dept.co.jp/up_pdf/270101-01.pdf\"}]\n每題獨立草稿\n{\n  \"threads\": [\n    \"今天在福岡想逛初賣，可以把天神地下街排進行程，但「最大70%折扣」不是全館商品都打三折。\\n\\nTENCHIKA SALE 從2027/1/2日本時間10:00開始，到1/31為止，約60間店參加；實際折扣要看各店、各商品標示。\",\n    \"福袋另有約55間店參與，販售方式與內容依店不同，售完為止。部分店早在12月底就開始賣，不代表今天每款都有現貨。\\n\\n先確認想買的品牌，再看該店福袋的價格、內容與取貨方式，不必為了整個地下街的宣傳數字逐店碰運氣。\",\n    \"官方另有會員抽獎，但不是買滿就直接折500日圓。\\n\\n1/2–1/11單筆含稅3,000日圓以上、出示指定App的會員才是活動對象，抽中的券也有另外的使用期間。外國旅客的會員適用方式本次未確認，短期旅行先別把它算進必得折扣。\",\n    \"出發前先查目標店公告，到店再確認含稅價格與是否售罄；本次沒有核對每店即時庫存，也不保證所有商品可免稅。\\n\\n如果你原本就在天神附近，這題適合拿來排購物動線，無需為了最高折扣專程改掉整天行程。官方活動與各店資訊：https://www.tenchika.com/up/topics/e1434271df2c7c814f69d1f6e0c62867fcd633e2.pdf\"\n  ],\n  \"angles\": [\n    {\n      \"name\": \"折扣範圍\",\n      \"opening\": \"天神地下街今天初賣，最大70%折扣不等於每件都三折。\"\n    },\n    {\n      \"name\": \"福袋庫存\",\n      \"opening\": \"約55間店賣福袋，但有些12月底已開賣，今天要先問現貨。\"\n    },\n    {\n      \"name\": \"會員條件\",\n      \"opening\": \"買滿3,000日圓不等於現折500：天神地下街的是會員抽獎。\"\n    },\n    {\n      \"name\": \"行程安排\",\n      \"opening\": \"今天就在天神附近？初賣可以順路排，先鎖定你想逛的店。\"\n    },\n    {\n      \"name\": \"日期提醒\",\n      \"opening\": \"天神地下街促銷到1/31，福袋卻可能提早售完。\"\n    }\n  ],\n  \"images\": [\n    {\n      \"description\": \"官方PDF活動主視覺與商品表可查找；商用轉載授權未確認，可自製日期與限制比較卡。\",\n      \"url\": \"https://www.tenchika.com/up/topics/e1434271df2c7c814f69d1f6e0c62867fcd633e2.pdf\"\n    }\n  ],\n  \"extensions\": [\n    \"可延伸天神購物動線與各店福袋比較；無自然分潤商品，不硬推。\"\n  ]\n}"
+}
